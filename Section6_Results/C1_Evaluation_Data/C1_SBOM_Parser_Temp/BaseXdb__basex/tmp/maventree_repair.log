@@ -1,0 +1,145 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] BaseX                                                              [pom]
+[INFO] BaseX Core                                                         [jar]
+[INFO] BaseX API                                                          [jar]
+[INFO] 
+[INFO] -----------------------< org.basex:basex-parent >-----------------------
+[INFO] Building BaseX 11.5-SNAPSHOT                                       [1/3]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ basex-parent ---
+[INFO] org.basex:basex-parent:pom:11.5-SNAPSHOT
+[INFO] 
+[INFO] --------------------------< org.basex:basex >---------------------------
+[INFO] Building BaseX Core 11.5-SNAPSHOT                                  [2/3]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ basex ---
+[INFO] org.basex:basex:jar:11.5-SNAPSHOT
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:provided
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:provided
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:provided
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.0; scope managed from compile)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:provided
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:provided
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:provided - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:provided
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:provided
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:provided - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.0; scope managed from compile; omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:provided - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[INFO] +- jp.sourceforge.igo:igo:jar:0.4.3:runtime
+[INFO] +- org.apache:lucene-stemmers:jar:3.4.0:runtime
+[INFO] +- org.ccil.cowan.tagsoup:tagsoup:jar:1.2.1:compile
+[INFO] +- jline:jline:jar:2.14.6:compile
+[INFO] +- org.relaxng:jing:jar:20220510:runtime
+[INFO] +- de.bottlecaps:markup-blitz:jar:1.4:compile
+[INFO] \- com.ibm.icu:icu4j:jar:75.1:provided
+[INFO] 
+[INFO] ------------------------< org.basex:basex-api >-------------------------
+[INFO] Building BaseX API 11.5-SNAPSHOT                                   [3/3]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from basex: https://files.basex.org/maven/org/basex/basex/11.5-SNAPSHOT/maven-metadata.xml
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/basex/basex/11.5-SNAPSHOT/maven-metadata.xml
+Progress (1): 974 B
+                   
+Downloaded from basex: https://files.basex.org/maven/org/basex/basex/11.5-SNAPSHOT/maven-metadata.xml (974 B at 757 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ basex-api ---
+[INFO] org.basex:basex-api:jar:11.5-SNAPSHOT
+[INFO] +- org.basex:basex:jar:11.5-SNAPSHOT:compile
+[INFO] +- net.xqj:basex-xqj:jar:11.0:compile
+[INFO] |  +- javax.xml.xquery:xqj-api:jar:1.0:compile
+[INFO] |  +- com.xqj2:xqj2:jar:0.2.0:compile
+[INFO] |  |  \- (javax.xml.xquery:xqj-api:jar:1.0:compile - omitted for duplicate)
+[INFO] |  \- com.thoughtworks.xstream:xstream:jar:1.4.20:optional
+[INFO] |     \- io.github.x-stream:mxparser:jar:1.2.2:runtime
+[INFO] |        \- xmlpull:xmlpull:jar:1.1.3.1:runtime
+[INFO] +- org.xmldb:xmldb-api:jar:1.0:compile
+[INFO] +- org.eclipse.jetty:jetty-server:jar:11.0.24:provided
+[INFO] |  +- org.eclipse.jetty:jetty-http:jar:11.0.24:provided
+[INFO] |  |  +- (org.eclipse.jetty:jetty-io:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  |  +- (org.eclipse.jetty:jetty-util:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] |  +- org.eclipse.jetty:jetty-io:jar:11.0.24:provided
+[INFO] |  |  +- (org.eclipse.jetty:jetty-util:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] |  +- org.eclipse.jetty.toolchain:jetty-jakarta-servlet-api:jar:5.0.2:provided
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.9:compile
+[INFO] +- org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided
+[INFO] |  +- org.eclipse.jetty:jetty-security:jar:11.0.24:provided
+[INFO] |  |  +- (org.eclipse.jetty:jetty-server:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] +- org.eclipse.jetty:jetty-servlets:jar:11.0.24:provided
+[INFO] |  +- (org.eclipse.jetty:jetty-http:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  +- (org.eclipse.jetty:jetty-io:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  +- org.eclipse.jetty:jetty-util:jar:11.0.24:provided
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] +- org.eclipse.jetty:jetty-webapp:jar:11.0.24:provided
+[INFO] |  +- (org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[INFO] |  +- org.eclipse.jetty:jetty-xml:jar:11.0.24:provided
+[INFO] |  |  +- (org.eclipse.jetty:jetty-util:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] +- org.eclipse.jetty.websocket:websocket-jetty-server:jar:11.0.24:provided
+[INFO] |  +- (org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[INFO] |  +- (org.eclipse.jetty:jetty-webapp:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[INFO] |  +- (org.eclipse.jetty.toolchain:jetty-jakarta-servlet-api:jar:5.0.2:provided - omitted for duplicate)
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-jetty-api:jar:11.0.24:provided
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-jetty-common:jar:11.0.24:provided
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-core-common:jar:11.0.24:provided
+[INFO] |  |  |  +- (org.eclipse.jetty:jetty-http:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  |  |  +- (org.eclipse.jetty:jetty-io:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] |  |  \- (org.eclipse.jetty.websocket:websocket-jetty-api:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-servlet:jar:11.0.24:provided
+[INFO] |  |  +- (org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-core-server:jar:11.0.24:provided
+[INFO] |  |  |  +- (org.eclipse.jetty:jetty-server:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[INFO] |  |  |  \- (org.eclipse.jetty.websocket:websocket-core-common:jar:11.0.24:provided - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[INFO] +- com.ettrema:milton-api:jar:1.8.1.4:compile
+[INFO] |  +- org.jdom:jdom:jar:1.1:compile
+[INFO] |  +- commons-codec:commons-codec:jar:1.4:compile
+[INFO] |  +- commons-io:commons-io:jar:1.4:compile
+[INFO] |  \- eu.medsea.mimeutil:mime-util:jar:2.1.3:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - omitted for conflict with 2.0.9)
+[INFO] \- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[INFO]    |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO]    |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.0; scope managed from compile)
+[INFO]    |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[INFO]    |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[INFO]    |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[INFO]       +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[INFO]       |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO]       |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.0; scope managed from compile; omitted for duplicate)
+[INFO]       |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]       +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[INFO]       \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for BaseX 11.5-SNAPSHOT:
+[INFO] 
+[INFO] BaseX .............................................. SUCCESS [  0.564 s]
+[INFO] BaseX Core ......................................... SUCCESS [  0.074 s]
+[INFO] BaseX API .......................................... SUCCESS [  1.575 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.552 s
+[INFO] Finished at: 2024-10-24T08:09:58Z
+[INFO] ------------------------------------------------------------------------

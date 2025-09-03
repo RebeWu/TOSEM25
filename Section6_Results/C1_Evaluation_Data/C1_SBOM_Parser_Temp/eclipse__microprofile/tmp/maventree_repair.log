@@ -1,0 +1,77 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] MicroProfile                                                       [pom]
+[INFO] MicroProfile Specification                                         [pom]
+[INFO] 
+[INFO] ---------------< org.eclipse.microprofile:microprofile >----------------
+[INFO] Building MicroProfile 7.1-SNAPSHOT                                 [1/2]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ microprofile ---
+[INFO] org.eclipse.microprofile:microprofile:pom:7.1-SNAPSHOT
+[INFO] +- jakarta.platform:jakarta.jakartaee-core-api:jar:10.0.0:compile
+[INFO] |  +- jakarta.ws.rs:jakarta.ws.rs-api:jar:3.1.0:compile
+[INFO] |  +- jakarta.json:jakarta.json-api:jar:2.1.0:compile
+[INFO] |  +- jakarta.json.bind:jakarta.json.bind-api:jar:3.0.0:compile
+[INFO] |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  +- jakarta.interceptor:jakarta.interceptor-api:jar:2.1.0:compile
+[INFO] |  +- jakarta.enterprise:jakarta.enterprise.cdi-api:jar:4.0.1:compile
+[INFO] |  +- jakarta.inject:jakarta.inject-api:jar:2.0.1:compile
+[INFO] |  \- jakarta.enterprise:jakarta.enterprise.lang-model:jar:4.0.1:compile
+[INFO] +- org.eclipse.microprofile.config:microprofile-config-api:jar:3.1:compile
+[INFO] +- org.eclipse.microprofile.fault-tolerance:microprofile-fault-tolerance-api:jar:4.1:compile
+[INFO] +- org.eclipse.microprofile.health:microprofile-health-api:jar:4.0.1:compile
+[INFO] +- org.eclipse.microprofile.metrics:microprofile-metrics-api:jar:5.1.0:compile
+[INFO] +- org.eclipse.microprofile.jwt:microprofile-jwt-auth-api:jar:2.1:compile
+[INFO] +- org.eclipse.microprofile.openapi:microprofile-openapi-api:jar:4.0:compile
+[INFO] +- org.eclipse.microprofile.rest.client:microprofile-rest-client-api:jar:4.0:compile
+[INFO] |  \- (jakarta.inject:jakarta.inject-api:jar:2.0.1:compile - omitted for duplicate)
+[INFO] \- org.eclipse.microprofile.telemetry:microprofile-telemetry-api:pom:2.0:compile
+[INFO]    +- io.opentelemetry:opentelemetry-api:jar:1.39.0:compile
+[INFO]    |  \- io.opentelemetry:opentelemetry-context:jar:1.39.0:compile
+[INFO]    +- io.opentelemetry.instrumentation:opentelemetry-instrumentation-annotations:jar:2.5.0:compile
+[INFO]    |  \- (io.opentelemetry:opentelemetry-api:jar:1.39.0:compile - omitted for duplicate)
+[INFO]    \- io.opentelemetry.semconv:opentelemetry-semconv:jar:1.25.0-alpha:compile
+[INFO] 
+[INFO] -------------< org.eclipse.microprofile:microprofile-spec >-------------
+[INFO] Building MicroProfile Specification 7.1-SNAPSHOT                   [2/2]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ microprofile-spec ---
+[INFO] org.eclipse.microprofile:microprofile-spec:pom:7.1-SNAPSHOT
+[INFO] +- jakarta.platform:jakarta.jakartaee-core-api:jar:10.0.0:compile
+[INFO] |  +- jakarta.ws.rs:jakarta.ws.rs-api:jar:3.1.0:compile
+[INFO] |  +- jakarta.json:jakarta.json-api:jar:2.1.0:compile
+[INFO] |  +- jakarta.json.bind:jakarta.json.bind-api:jar:3.0.0:compile
+[INFO] |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  +- jakarta.interceptor:jakarta.interceptor-api:jar:2.1.0:compile
+[INFO] |  +- jakarta.enterprise:jakarta.enterprise.cdi-api:jar:4.0.1:compile
+[INFO] |  +- jakarta.inject:jakarta.inject-api:jar:2.0.1:compile
+[INFO] |  \- jakarta.enterprise:jakarta.enterprise.lang-model:jar:4.0.1:compile
+[INFO] +- org.eclipse.microprofile.config:microprofile-config-api:jar:3.1:compile
+[INFO] +- org.eclipse.microprofile.fault-tolerance:microprofile-fault-tolerance-api:jar:4.1:compile
+[INFO] +- org.eclipse.microprofile.health:microprofile-health-api:jar:4.0.1:compile
+[INFO] +- org.eclipse.microprofile.metrics:microprofile-metrics-api:jar:5.1.0:compile
+[INFO] +- org.eclipse.microprofile.jwt:microprofile-jwt-auth-api:jar:2.1:compile
+[INFO] +- org.eclipse.microprofile.openapi:microprofile-openapi-api:jar:4.0:compile
+[INFO] +- org.eclipse.microprofile.rest.client:microprofile-rest-client-api:jar:4.0:compile
+[INFO] |  \- (jakarta.inject:jakarta.inject-api:jar:2.0.1:compile - omitted for duplicate)
+[INFO] \- org.eclipse.microprofile.telemetry:microprofile-telemetry-api:pom:2.0:compile
+[INFO]    +- io.opentelemetry:opentelemetry-api:jar:1.39.0:compile
+[INFO]    |  \- io.opentelemetry:opentelemetry-context:jar:1.39.0:compile
+[INFO]    +- io.opentelemetry.instrumentation:opentelemetry-instrumentation-annotations:jar:2.5.0:compile
+[INFO]    |  \- (io.opentelemetry:opentelemetry-api:jar:1.39.0:compile - omitted for duplicate)
+[INFO]    \- io.opentelemetry.semconv:opentelemetry-semconv:jar:1.25.0-alpha:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for MicroProfile 7.1-SNAPSHOT:
+[INFO] 
+[INFO] MicroProfile ....................................... SUCCESS [  0.687 s]
+[INFO] MicroProfile Specification ......................... SUCCESS [  0.029 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.947 s
+[INFO] Finished at: 2024-10-24T09:28:43Z
+[INFO] ------------------------------------------------------------------------

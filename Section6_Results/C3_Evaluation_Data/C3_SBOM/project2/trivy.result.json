@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:1412ec51-4c38-4361-bc76-2cf844bc6895",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-28T10:10:42+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "ea60aa91-7b2c-4683-b03d-99df5a7fc299",
+      "type": "application",
+      "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/dyload_toy/project2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "4398acdb-fe3e-4b40-9fee-1a1d3589654c",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.dyload/project2@1",
+      "type": "library",
+      "name": "com.dyload:project2",
+      "version": "1",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.dyload/project2@1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.dyload:project2:1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "4398acdb-fe3e-4b40-9fee-1a1d3589654c",
+      "dependsOn": [
+        "pkg:maven/com.dyload/project2@1"
+      ]
+    },
+    {
+      "ref": "ea60aa91-7b2c-4683-b03d-99df5a7fc299",
+      "dependsOn": [
+        "4398acdb-fe3e-4b40-9fee-1a1d3589654c"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.dyload/project2@1",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

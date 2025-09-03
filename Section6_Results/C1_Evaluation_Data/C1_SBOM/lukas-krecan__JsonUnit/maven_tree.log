@@ -1,0 +1,868 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] json-unit-parent                                                   [pom]
+[INFO] json-unit-core                                                  [bundle]
+[INFO] json-unit                                                       [bundle]
+[INFO] json-unit-json-path                                             [bundle]
+[INFO] json-unit-fluent                                                [bundle]
+[INFO] json-unit-assertj                                               [bundle]
+[INFO] json-unit-spring                                                   [jar]
+[INFO] json-unit-kotest                                                   [jar]
+[INFO] tests                                                              [pom]
+[INFO] test-base                                                          [jar]
+[INFO] test-kotlin                                                        [jar]
+[INFO] test-jackson2                                                      [jar]
+[INFO] test-jackson2-config                                               [jar]
+[INFO] test-johnzon                                                       [jar]
+[INFO] test-gson                                                          [jar]
+[INFO] test-jsonorg                                                       [jar]
+[INFO] test-moshi                                                         [jar]
+[INFO] test-json-path                                                     [jar]
+[INFO] test-no-hamcrest                                                   [jar]
+[INFO] test-junit4                                                        [jar]
+[INFO] 
+[INFO] -------------< net.javacrumbs.json-unit:json-unit-parent >--------------
+[INFO] Building json-unit-parent 3.4.2-SNAPSHOT                          [1/20]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit-parent ---
+[INFO] net.javacrumbs.json-unit:json-unit-parent:pom:3.4.2-SNAPSHOT
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] --------------< net.javacrumbs.json-unit:json-unit-core >---------------
+[INFO] Building json-unit-core 3.4.2-SNAPSHOT                            [2/20]
+[INFO]   from json-unit-core/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit-core ---
+[INFO] net.javacrumbs.json-unit:json-unit-core:bundle:3.4.2-SNAPSHOT
+[INFO] +- org.opentest4j:opentest4j:jar:1.3.0:compile
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:compile
+[INFO] +- org.apache.johnzon:johnzon-mapper:jar:1.2.21:compile
+[INFO] |  \- org.apache.johnzon:johnzon-core:jar:1.2.21:compile
+[INFO] +- org.apache.geronimo.specs:geronimo-json_1.1_spec:jar:1.5:compile
+[INFO] +- com.google.code.gson:gson:jar:2.11.0:compile
+[INFO] |  \- com.google.errorprone:error_prone_annotations:jar:2.27.0:compile
+[INFO] +- org.json:json:jar:20240303:compile
+[INFO] +- com.squareup.moshi:moshi:jar:1.15.1:compile
+[INFO] |  +- com.squareup.okio:okio-jvm:jar:3.7.0:compile
+[INFO] |  |  \- org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.21:compile
+[INFO] |  |     \- (org.jetbrains:annotations:jar:13.0:compile - omitted for conflict with 24.1.0)
+[INFO] |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.8.21:compile
+[INFO] |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:compile - omitted for conflict with 1.9.21)
+[INFO] |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.8.21:compile
+[INFO] |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:compile - omitted for conflict with 1.9.21)
+[INFO] +- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] +- org.hamcrest:hamcrest-library:jar:3.0:test
+[INFO] |  \- (org.hamcrest:hamcrest-core:jar:3.0:test - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- org.assertj:assertj-core:jar:3.26.3:test
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.18:test
+[INFO] +- org.junit.vintage:junit-vintage-engine:jar:5.11.0:test
+[INFO] |  +- (org.junit.platform:junit-platform-engine:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  +- junit:junit:jar:4.13.2:test
+[INFO] |  |  \- (org.hamcrest:hamcrest-core:jar:1.3:test - omitted for conflict with 3.0)
+[INFO] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided (scope not updated to compile)
+[INFO] 
+[INFO] -----------------< net.javacrumbs.json-unit:json-unit >-----------------
+[INFO] Building json-unit 3.4.2-SNAPSHOT                                 [3/20]
+[INFO]   from json-unit/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit ---
+[INFO] net.javacrumbs.json-unit:json-unit:bundle:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] ------------< net.javacrumbs.json-unit:json-unit-json-path >------------
+[INFO] Building json-unit-json-path 3.4.2-SNAPSHOT                       [4/20]
+[INFO]   from json-unit-json-path/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit-json-path ---
+[INFO] net.javacrumbs.json-unit:json-unit-json-path:bundle:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] +- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |  +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |  |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |  |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.11:runtime
+[INFO] +- org.assertj:assertj-core:jar:3.26.3:test
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.18:test
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] -------------< net.javacrumbs.json-unit:json-unit-fluent >--------------
+[INFO] Building json-unit-fluent 3.4.2-SNAPSHOT                          [5/20]
+[INFO]   from json-unit-fluent/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit-fluent ---
+[INFO] net.javacrumbs.json-unit:json-unit-fluent:bundle:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] -------------< net.javacrumbs.json-unit:json-unit-assertj >-------------
+[INFO] Building json-unit-assertj 3.4.2-SNAPSHOT                         [6/20]
+[INFO]   from json-unit-assertj/pom.xml
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit-assertj ---
+[INFO] net.javacrumbs.json-unit:json-unit-assertj:bundle:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.11:runtime
+[INFO] +- org.jetbrains.kotlin:kotlin-stdlib:jar:2.0.20:provided
+[INFO] |  \- (org.jetbrains:annotations:jar:13.0:provided - omitted for conflict with 24.1.0)
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] -------------< net.javacrumbs.json-unit:json-unit-spring >--------------
+[INFO] Building json-unit-spring 3.4.2-SNAPSHOT                          [7/20]
+[INFO]   from json-unit-spring/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit-spring ---
+[INFO] net.javacrumbs.json-unit:json-unit-spring:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  \- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |     +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |     \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |        +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |        |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |        |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |        \- org.slf4j:slf4j-api:jar:2.0.11:runtime
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] +- org.jetbrains.kotlin:kotlin-stdlib:jar:2.0.20:compile
+[INFO] |  \- (org.jetbrains:annotations:jar:13.0:compile - omitted for conflict with 24.1.0)
+[INFO] +- org.springframework:spring-test:jar:6.1.12:compile
+[INFO] |  \- org.springframework:spring-core:jar:6.1.12:compile
+[INFO] |     \- org.springframework:spring-jcl:jar:6.1.12:compile
+[INFO] +- org.springframework:spring-webmvc:jar:6.1.12:test
+[INFO] |  +- org.springframework:spring-aop:jar:6.1.12:test
+[INFO] |  |  +- (org.springframework:spring-beans:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-beans:jar:6.1.12:compile - scope updated from test; omitted for duplicate)
+[INFO] |  +- org.springframework:spring-context:jar:6.1.12:test
+[INFO] |  |  +- (org.springframework:spring-aop:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-beans:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-core:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-expression:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  |  \- (io.micrometer:micrometer-observation:jar:1.12.9:test - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-expression:jar:6.1.12:test
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.1.12:test - omitted for duplicate)
+[INFO] |  \- (org.springframework:spring-web:jar:6.1.12:test - omitted for duplicate)
+[INFO] +- org.springframework:spring-web:jar:6.1.12:compile
+[INFO] |  +- org.springframework:spring-beans:jar:6.1.12:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.1.12:compile - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:6.1.12:compile - omitted for duplicate)
+[INFO] |  \- io.micrometer:micrometer-observation:jar:1.12.9:compile
+[INFO] |     \- io.micrometer:micrometer-commons:jar:1.12.9:compile
+[INFO] +- org.springframework:spring-webflux:jar:6.1.12:compile
+[INFO] |  +- (org.springframework:spring-beans:jar:6.1.12:compile - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:6.1.12:compile - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-web:jar:6.1.12:compile - omitted for duplicate)
+[INFO] |  \- io.projectreactor:reactor-core:jar:3.6.9:compile
+[INFO] |     \- org.reactivestreams:reactive-streams:jar:1.0.4:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] +- jakarta.servlet:jakarta.servlet-api:jar:6.1.0:provided
+[INFO] +- org.jetbrains.kotlin:kotlin-reflect:jar:2.0.20:test
+[INFO] |  \- (org.jetbrains.kotlin:kotlin-stdlib:jar:2.0.20:test - omitted for duplicate)
+[INFO] +- org.hamcrest:hamcrest-library:jar:3.0:test
+[INFO] |  \- (org.hamcrest:hamcrest-core:jar:3.0:compile - scope updated from test; omitted for duplicate)
+[INFO] +- org.mockito:mockito-core:jar:5.12.0:test
+[INFO] |  +- (net.bytebuddy:byte-buddy:jar:1.14.15:compile - scope updated from test; omitted for duplicate)
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.14.15:test
+[INFO] |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] +- org.assertj:assertj-core:jar:3.26.3:test (scope not updated to compile)
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.18:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided (scope not updated to compile)
+[INFO] 
+[INFO] -------------< net.javacrumbs.json-unit:json-unit-kotest >--------------
+[INFO] Building json-unit-kotest 3.4.2-SNAPSHOT                          [8/20]
+[INFO]   from json-unit-kotest/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ json-unit-kotest ---
+[INFO] net.javacrumbs.json-unit:json-unit-kotest:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.11:runtime
+[INFO] +- io.kotest:kotest-assertions-shared-jvm:jar:5.9.1:compile
+[INFO] |  +- io.kotest:kotest-assertions-api-jvm:jar:5.9.1:compile
+[INFO] |  |  \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.23:compile - omitted for duplicate)
+[INFO] |  +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.23:compile - omitted for conflict with 2.0.20)
+[INFO] |  +- org.jetbrains.kotlinx:kotlinx-coroutines-jdk8:jar:1.8.0:runtime
+[INFO] |  |  +- (org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:jar:1.8.0:runtime - omitted for duplicate)
+[INFO] |  |  \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.21:runtime - omitted for conflict with 1.9.23)
+[INFO] |  +- io.github.java-diff-utils:java-diff-utils:jar:4.12:runtime
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.3.0:runtime
+[INFO] |  +- org.jetbrains.kotlin:kotlin-reflect:jar:1.9.23:runtime
+[INFO] |  |  \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.23:runtime - omitted for duplicate)
+[INFO] |  +- io.kotest:kotest-common-jvm:jar:5.9.1:runtime
+[INFO] |  |  +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.23:runtime - omitted for duplicate)
+[INFO] |  |  +- (org.jetbrains.kotlin:kotlin-reflect:jar:1.9.23:runtime - omitted for duplicate)
+[INFO] |  |  \- (org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:jar:1.8.0:runtime - omitted for duplicate)
+[INFO] |  \- org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:jar:1.8.0:runtime
+[INFO] |     +- (org.jetbrains:annotations:jar:23.0.0:runtime - omitted for conflict with 13.0)
+[INFO] |     \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.21:runtime - omitted for conflict with 1.9.23)
+[INFO] +- io.kotest:kotest-assertions-json-jvm:jar:5.9.1:test
+[INFO] |  +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.23:test - omitted for duplicate)
+[INFO] |  +- (com.jayway.jsonpath:json-path:jar:2.9.0:test - omitted for duplicate)
+[INFO] |  +- (io.kotest:kotest-common-jvm:jar:5.9.1:test - omitted for duplicate)
+[INFO] |  +- org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:jar:1.6.3:test
+[INFO] |  |  +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.22:test - omitted for conflict with 1.9.23)
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.9.22:test
+[INFO] |  |  \- org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:jar:1.6.3:test
+[INFO] |  |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.22:test - omitted for conflict with 1.9.23)
+[INFO] |  |     \- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.9.22:test - omitted for duplicate)
+[INFO] |  +- (io.kotest:kotest-assertions-shared-jvm:jar:5.9.1:test - omitted for duplicate)
+[INFO] |  \- io.kotest:kotest-assertions-core-jvm:jar:5.9.1:test
+[INFO] |     +- (io.kotest:kotest-assertions-shared-jvm:jar:5.9.1:test - omitted for duplicate)
+[INFO] |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.23:test - omitted for duplicate)
+[INFO] |     +- (org.jetbrains.kotlinx:kotlinx-coroutines-jdk8:jar:1.8.0:test - omitted for duplicate)
+[INFO] |     +- (org.jetbrains.kotlin:kotlin-reflect:jar:1.9.23:test - omitted for duplicate)
+[INFO] |     +- (io.kotest:kotest-common-jvm:jar:5.9.1:test - omitted for duplicate)
+[INFO] |     +- (io.kotest:kotest-assertions-api-jvm:jar:5.9.1:test - omitted for duplicate)
+[INFO] |     \- (org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:jar:1.8.0:test - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] +- org.jetbrains.kotlin:kotlin-stdlib:jar:2.0.20:compile
+[INFO] |  \- (org.jetbrains:annotations:jar:13.0:compile - omitted for conflict with 24.1.0)
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided (scope not updated to compile)
+[INFO] 
+[INFO] -------------------< net.javacrumbs.json-unit:tests >-------------------
+[INFO] Building tests 3.4.2-SNAPSHOT                                     [9/20]
+[INFO]   from tests/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ tests ---
+[INFO] net.javacrumbs.json-unit:tests:pom:3.4.2-SNAPSHOT
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] -----------------< net.javacrumbs.json-unit:test-base >-----------------
+[INFO] Building test-base 3.4.2-SNAPSHOT                                [10/20]
+[INFO]   from tests/test-base/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-base ---
+[INFO] net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:compile
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:compile
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:compile
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:compile
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:compile
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:compile - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:compile
+[INFO] +- org.jetbrains.kotlin:kotlin-stdlib:jar:2.0.20:compile
+[INFO] |  \- (org.jetbrains:annotations:jar:13.0:compile - omitted for conflict with 24.1.0)
+[INFO] +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:compile
+[INFO] +- org.apache.johnzon:johnzon-mapper:jar:1.2.21:compile
+[INFO] |  \- org.apache.johnzon:johnzon-core:jar:1.2.21:compile
+[INFO] +- org.apache.geronimo.specs:geronimo-json_1.1_spec:jar:1.5:compile
+[INFO] +- com.google.code.gson:gson:jar:2.11.0:compile
+[INFO] |  \- com.google.errorprone:error_prone_annotations:jar:2.27.0:compile
+[INFO] +- org.json:json:jar:20240303:compile
+[INFO] +- com.squareup.moshi:moshi:jar:1.15.1:compile
+[INFO] |  +- com.squareup.okio:okio-jvm:jar:3.7.0:compile
+[INFO] |  |  \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.21:compile - omitted for conflict with 2.0.20)
+[INFO] |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.8.21:compile
+[INFO] |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:compile - omitted for conflict with 2.0.20)
+[INFO] |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.8.21:compile
+[INFO] |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:compile - omitted for conflict with 2.0.20)
+[INFO] +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |     \- (org.slf4j:slf4j-api:jar:2.0.11:runtime - omitted for conflict with 2.0.15)
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.15:compile
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided (scope not updated to compile)
+[INFO] 
+[INFO] ----------------< net.javacrumbs.json-unit:test-kotlin >----------------
+[INFO] Building test-kotlin 3.4.2-SNAPSHOT                              [11/20]
+[INFO]   from tests/test-kotlin/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-kotlin ---
+[INFO] net.javacrumbs.json-unit:test-kotlin:jar:3.4.2-SNAPSHOT
+[INFO] +- org.jetbrains.kotlin:kotlin-stdlib:jar:2.0.20:compile
+[INFO] |  \- (org.jetbrains:annotations:jar:13.0:compile - omitted for conflict with 24.1.0)
+[INFO] +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:test
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:test
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:test
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:test
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:test
+[INFO] |  \- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:test
+[INFO] |     +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:test - omitted for duplicate)
+[INFO] |     \- com.jayway.jsonpath:json-path:jar:2.9.0:test
+[INFO] |        +- net.minidev:json-smart:jar:2.5.0:test
+[INFO] |        |  \- net.minidev:accessors-smart:jar:2.5.0:test
+[INFO] |        |     \- org.ow2.asm:asm:jar:9.3:test
+[INFO] |        \- (org.slf4j:slf4j-api:jar:2.0.11:test - omitted for conflict with 2.0.16)
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.16:test
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided (scope not updated to compile)
+[INFO] 
+[INFO] ---------------< net.javacrumbs.json-unit:test-jackson2 >---------------
+[INFO] Building test-jackson2 3.4.2-SNAPSHOT                            [12/20]
+[INFO]   from tests/test-jackson2/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-jackson2 ---
+[INFO] net.javacrumbs.json-unit:test-jackson2:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test (scope managed from compile)
+[INFO] |  |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |  |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |  |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |  |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:runtime - omitted for conflict with 2.0.16)
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |     +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - scope updated from test; omitted for duplicate)
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] -----------< net.javacrumbs.json-unit:test-jackson2-config >------------
+[INFO] Building test-jackson2-config 3.4.2-SNAPSHOT                     [13/20]
+[INFO]   from tests/test-jackson2-config/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-jackson2-config ---
+[INFO] net.javacrumbs.json-unit:test-jackson2-config:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test (scope managed from compile)
+[INFO] |  |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |  |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |  |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |  |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:runtime - omitted for conflict with 2.0.16)
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |     +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.17.2:test
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test - omitted for duplicate)
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test - omitted for duplicate)
+[INFO] |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - scope updated from test; omitted for duplicate)
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] ---------------< net.javacrumbs.json-unit:test-johnzon >----------------
+[INFO] Building test-johnzon 3.4.2-SNAPSHOT                             [14/20]
+[INFO]   from tests/test-johnzon/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-johnzon ---
+[INFO] net.javacrumbs.json-unit:test-johnzon:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test (scope managed from compile)
+[INFO] |  |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |  |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |  |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |  |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:runtime - omitted for conflict with 2.0.15)
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |     +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.15:compile
+[INFO] +- org.apache.johnzon:johnzon-mapper:jar:1.2.21:test
+[INFO] |  \- org.apache.johnzon:johnzon-core:jar:1.2.21:test
+[INFO] +- org.apache.geronimo.specs:geronimo-json_1.1_spec:jar:1.5:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] -----------------< net.javacrumbs.json-unit:test-gson >-----------------
+[INFO] Building test-gson 3.4.2-SNAPSHOT                                [15/20]
+[INFO]   from tests/test-gson/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-gson ---
+[INFO] net.javacrumbs.json-unit:test-gson:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test (scope managed from compile)
+[INFO] |  |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |  |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |  |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |  |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:runtime - omitted for conflict with 2.0.16)
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |     +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- com.google.code.gson:gson:jar:2.11.0:test
+[INFO] |  \- com.google.errorprone:error_prone_annotations:jar:2.27.0:test
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - scope updated from test; omitted for duplicate)
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] ---------------< net.javacrumbs.json-unit:test-jsonorg >----------------
+[INFO] Building test-jsonorg 3.4.2-SNAPSHOT                             [16/20]
+[INFO]   from tests/test-jsonorg/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-jsonorg ---
+[INFO] net.javacrumbs.json-unit:test-jsonorg:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test (scope managed from compile)
+[INFO] |  |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |  |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |  |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |  |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:runtime - omitted for conflict with 2.0.15)
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |     +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.15:compile
+[INFO] +- org.json:json:jar:20240303:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] ----------------< net.javacrumbs.json-unit:test-moshi >-----------------
+[INFO] Building test-moshi 3.4.2-SNAPSHOT                               [17/20]
+[INFO]   from tests/test-moshi/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-moshi ---
+[INFO] net.javacrumbs.json-unit:test-moshi:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test (scope managed from compile)
+[INFO] |  |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- com.jayway.jsonpath:json-path:jar:2.9.0:compile
+[INFO] |  |     +- net.minidev:json-smart:jar:2.5.0:runtime
+[INFO] |  |     |  \- net.minidev:accessors-smart:jar:2.5.0:runtime
+[INFO] |  |     |     \- org.ow2.asm:asm:jar:9.3:runtime
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:runtime - omitted for conflict with 2.0.16)
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |     +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- com.squareup.moshi:moshi:jar:1.15.1:test
+[INFO] |  +- com.squareup.okio:okio-jvm:jar:3.7.0:test
+[INFO] |  |  \- org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.21:test
+[INFO] |  |     \- (org.jetbrains:annotations:jar:13.0:test - omitted for conflict with 24.1.0)
+[INFO] |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.8.21:test
+[INFO] |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:test - omitted for conflict with 1.9.21)
+[INFO] |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.8.21:test
+[INFO] |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:test - omitted for conflict with 1.9.21)
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - scope updated from test; omitted for duplicate)
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] --------------< net.javacrumbs.json-unit:test-json-path >---------------
+[INFO] Building test-json-path 3.4.2-SNAPSHOT                           [18/20]
+[INFO]   from tests/test-json-path/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-json-path ---
+[INFO] net.javacrumbs.json-unit:test-json-path:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:test-base:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test (scope managed from compile)
+[INFO] |  |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.26.3:compile
+[INFO] |  |  \- net.bytebuddy:byte-buddy:jar:1.14.18:compile
+[INFO] |  +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- net.javacrumbs.json-unit:json-unit-assertj:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.assertj:assertj-core:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:3.0:compile
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:3.0:compile
+[INFO] |  |     \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] |  +- (net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |     +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |     \- (org.hamcrest:hamcrest-core:jar:3.0:compile - omitted for duplicate)
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] +- net.javacrumbs.json-unit:json-unit-json-path:jar:3.4.2-SNAPSHOT:test (scope not updated to compile)
+[INFO] |  +- (net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:test - omitted for duplicate)
+[INFO] |  \- com.jayway.jsonpath:json-path:jar:2.9.0:test
+[INFO] |     +- net.minidev:json-smart:jar:2.5.0:test
+[INFO] |     |  \- net.minidev:accessors-smart:jar:2.5.0:test
+[INFO] |     |     \- org.ow2.asm:asm:jar:9.3:test
+[INFO] |     \- (org.slf4j:slf4j-api:jar:2.0.11:test - omitted for conflict with 2.0.16)
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - scope updated from test; omitted for duplicate)
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] -------------< net.javacrumbs.json-unit:test-no-hamcrest >--------------
+[INFO] Building test-no-hamcrest 3.4.2-SNAPSHOT                         [19/20]
+[INFO]   from tests/test-no-hamcrest/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-no-hamcrest ---
+[INFO] net.javacrumbs.json-unit:test-no-hamcrest:jar:3.4.2-SNAPSHOT
+[INFO] +- net.javacrumbs.json-unit:json-unit-fluent:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:test
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:test
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:test
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.16:test
+[INFO] +- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] 
+[INFO] ----------------< net.javacrumbs.json-unit:test-junit4 >----------------
+[INFO] Building test-junit4 3.4.2-SNAPSHOT                              [20/20]
+[INFO]   from tests/test-junit4/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ test-junit4 ---
+[INFO] net.javacrumbs.json-unit:test-junit4:jar:3.4.2-SNAPSHOT
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- (org.hamcrest:hamcrest-core:jar:1.3:compile - scope updated from test; omitted for duplicate)
+[INFO] +- org.assertj:assertj-core:jar:3.26.3:test
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.18:test
+[INFO] +- net.javacrumbs.json-unit:json-unit:jar:3.4.2-SNAPSHOT:compile
+[INFO] |  \- net.javacrumbs.json-unit:json-unit-core:jar:3.4.2-SNAPSHOT:compile
+[INFO] |     \- org.hamcrest:hamcrest-core:jar:1.3:compile
+[INFO] |        \- org.hamcrest:hamcrest:jar:3.0:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:compile
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.7:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.7:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.15:compile
+[INFO] \- org.jetbrains:annotations:jar:24.1.0:provided
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for json-unit-parent 3.4.2-SNAPSHOT:
+[INFO] 
+[INFO] json-unit-parent ................................... SUCCESS [  0.311 s]
+[INFO] json-unit-core ..................................... SUCCESS [  0.161 s]
+[INFO] json-unit .......................................... SUCCESS [  0.005 s]
+[INFO] json-unit-json-path ................................ SUCCESS [  0.020 s]
+[INFO] json-unit-fluent ................................... SUCCESS [  0.003 s]
+[INFO] json-unit-assertj .................................. SUCCESS [  0.036 s]
+[INFO] json-unit-spring ................................... SUCCESS [  0.060 s]
+[INFO] json-unit-kotest ................................... SUCCESS [  0.042 s]
+[INFO] tests .............................................. SUCCESS [  0.002 s]
+[INFO] test-base .......................................... SUCCESS [  0.027 s]
+[INFO] test-kotlin ........................................ SUCCESS [  0.017 s]
+[INFO] test-jackson2 ...................................... SUCCESS [  0.008 s]
+[INFO] test-jackson2-config ............................... SUCCESS [  0.026 s]
+[INFO] test-johnzon ....................................... SUCCESS [  0.018 s]
+[INFO] test-gson .......................................... SUCCESS [  0.010 s]
+[INFO] test-jsonorg ....................................... SUCCESS [  0.007 s]
+[INFO] test-moshi ......................................... SUCCESS [  0.009 s]
+[INFO] test-json-path ..................................... SUCCESS [  0.007 s]
+[INFO] test-no-hamcrest ................................... SUCCESS [  0.005 s]
+[INFO] test-junit4 ........................................ SUCCESS [  0.008 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.444 s
+[INFO] Finished at: 2024-10-23T18:49:33Z
+[INFO] ------------------------------------------------------------------------

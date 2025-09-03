@@ -1,0 +1,728 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] OFD Reader And Writer                                              [pom]
+[[1;34mINFO[m] ofdrw-gv                                                           [jar]
+[[1;34mINFO[m] ofdrw-core                                                         [jar]
+[[1;34mINFO[m] ofdrw-pkg                                                          [jar]
+[[1;34mINFO[m] ofdrw-gm                                                           [jar]
+[[1;34mINFO[m] ofdrw-reader                                                       [jar]
+[[1;34mINFO[m] ofdrw-font                                                         [jar]
+[[1;34mINFO[m] ofdrw-layout                                                       [jar]
+[[1;34mINFO[m] ofdrw-sign                                                         [jar]
+[[1;34mINFO[m] ofdrw-graphics2d                                                   [jar]
+[[1;34mINFO[m] ofdrw-converter                                                    [jar]
+[[1;34mINFO[m] ofdrw-tool                                                         [jar]
+[[1;34mINFO[m] ofdrw-full                                                         [jar]
+[[1;34mINFO[m] ofdrw-crypto                                                       [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------------< [0;36morg.ofdrw:ofdrw[0;1m >---------------------------[m
+[[1;34mINFO[m] [1mBuilding OFD Reader And Writer 2.3.2                              [1/14][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw:pom:2.3.2
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------------< [0;36morg.ofdrw:ofdrw-gv[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-gv 2.3.2                                           [2/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-gv[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-gv:jar:2.3.2
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.ofdrw:ofdrw-core[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-core 2.3.2                                         [3/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-core[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-core:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.ofdrw:ofdrw-pkg[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-pkg 2.3.2                                          [4/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-pkg[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-pkg:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] +- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] \- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m]    +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m]    +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m]    \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m]       \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------------< [0;36morg.ofdrw:ofdrw-gm[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-gm 2.3.2                                           [5/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-gm[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-gm:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36morg.ofdrw:ofdrw-reader[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-reader 2.3.2                                       [6/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-reader[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-reader:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[[1;34mINFO[m] |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[[1;34mINFO[m] |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] +- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.ofdrw:ofdrw-font[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-font 2.3.2                                         [7/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-font[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-font:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] \- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m]    +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m]    +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m]    \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m]       \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36morg.ofdrw:ofdrw-layout[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-layout 2.3.2                                       [8/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-layout[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-layout:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[[1;34mINFO[m] |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[[1;34mINFO[m] |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[[1;34mINFO[m] |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[[1;34mINFO[m] |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[[1;34mINFO[m] |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[[1;34mINFO[m] |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] |  \- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[[1;34mINFO[m] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[[1;34mINFO[m] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[[1;34mINFO[m] \- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[[1;34mINFO[m]    +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.ofdrw:ofdrw-sign[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-sign 2.3.2                                         [9/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-sign[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-sign:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[[1;34mINFO[m] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[[1;34mINFO[m] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36morg.ofdrw:ofdrw-graphics2d[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-graphics2d 2.3.2                                  [10/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-graphics2d[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-graphics2d:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] \- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m]    +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m]    +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m]    \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m]       \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36morg.ofdrw:ofdrw-converter[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-converter 2.3.2                                   [11/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-converter[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-converter:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[[1;34mINFO[m] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[[1;34mINFO[m] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-layout:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[[1;34mINFO[m] |  |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[[1;34mINFO[m] |  |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[[1;34mINFO[m] |     +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-graphics2d:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] +- org.apache.pdfbox:fontbox:jar:2.0.27:compile
+[[1;34mINFO[m] |  \- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] +- org.apache.pdfbox:pdfbox:jar:2.0.27:compile
+[[1;34mINFO[m] |  +- (org.apache.pdfbox:fontbox:jar:2.0.27:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.ujmp:ujmp-core:jar:0.3.0:compile
+[[1;34mINFO[m] |  \- org.json:json:jar:20141113:compile
+[[1;34mINFO[m] +- org.apache.logging.log4j:log4j-slf4j-impl:jar:2.16.0:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - scope updated from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.logging.log4j:log4j-api:jar:2.16.0:test
+[[1;34mINFO[m] |  \- org.apache.logging.log4j:log4j-core:jar:2.16.0:test
+[[1;34mINFO[m] |     \- (org.apache.logging.log4j:log4j-api:jar:2.16.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- com.itextpdf:kernel:jar:7.1.13:compile
+[[1;34mINFO[m] |  +- com.itextpdf:io:jar:7.1.13:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.13)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.slf4j:slf4j-api:jar:1.7.13:compile
+[[1;34mINFO[m] +- com.itextpdf:layout:jar:7.1.13:compile
+[[1;34mINFO[m] |  +- (com.itextpdf:kernel:jar:7.1.13:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.itextpdf:font-asian:jar:7.1.13:compile
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[[1;34mINFO[m] \- org.apache.xmlgraphics:batik-transcoder:jar:1.17:compile
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-anim:jar:1.17:compile
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- org.apache.xmlgraphics:batik-css:jar:1.17:compile
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- org.apache.xmlgraphics:batik-ext:jar:1.17:compile
+[[1;34mINFO[m]    |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- org.apache.xmlgraphics:batik-parser:jar:1.17:compile
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile
+[[1;34mINFO[m]    |     +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.11.0; omitted for duplicate)
+[[1;34mINFO[m]    |     \- (commons-logging:commons-logging:jar:1.0.4:compile - omitted for conflict with 1.2)
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-bridge:jar:1.17:compile
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-gvt:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- org.apache.xmlgraphics:batik-script:jar:1.17:compile
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-dom:jar:1.17:compile
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- xml-apis:xml-apis:jar:1.4.01:compile
+[[1;34mINFO[m]    |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-gvt:jar:1.17:compile
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-svggen:jar:1.17:compile
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-util:jar:1.17:compile
+[[1;34mINFO[m]    |  +- org.apache.xmlgraphics:batik-constants:jar:1.17:compile
+[[1;34mINFO[m]    |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- org.apache.xmlgraphics:batik-i18n:jar:1.17:compile
+[[1;34mINFO[m]    |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.xmlgraphics:batik-xml:jar:1.17:compile
+[[1;34mINFO[m]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m]    \- xml-apis:xml-apis-ext:jar:1.3.04:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.ofdrw:ofdrw-tool[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-tool 2.3.2                                        [12/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-tool[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-tool:jar:2.3.2
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[[1;34mINFO[m] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[[1;34mINFO[m] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] |  +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[[1;34mINFO[m] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[[1;34mINFO[m] \- org.ofdrw:ofdrw-layout:jar:2.3.2:compile
+[[1;34mINFO[m]    +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[[1;34mINFO[m]    |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[[1;34mINFO[m]    |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[[1;34mINFO[m]    |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[[1;34mINFO[m]    |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[[1;34mINFO[m]    |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[[1;34mINFO[m]    |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    \- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[[1;34mINFO[m]       +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]       \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.ofdrw:ofdrw-full[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-full 2.3.2                                        [13/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-full[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-full:jar:2.3.2
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-layout:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[[1;34mINFO[m] |  |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[[1;34mINFO[m] |  |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[[1;34mINFO[m] |  |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.ofdrw:ofdrw-font:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.11.0; omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[[1;34mINFO[m] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[[1;34mINFO[m] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-sign:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-converter:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-layout:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-graphics2d:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.pdfbox:fontbox:jar:2.0.27:compile
+[[1;34mINFO[m] |  |  \- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  +- org.apache.pdfbox:pdfbox:jar:2.0.27:compile
+[[1;34mINFO[m] |  |  +- (org.apache.pdfbox:fontbox:jar:2.0.27:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.ujmp:ujmp-core:jar:0.3.0:compile
+[[1;34mINFO[m] |  |  \- org.json:json:jar:20141113:compile
+[[1;34mINFO[m] |  +- com.itextpdf:kernel:jar:7.1.13:compile
+[[1;34mINFO[m] |  |  +- com.itextpdf:io:jar:7.1.13:compile
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.13:compile
+[[1;34mINFO[m] |  +- com.itextpdf:layout:jar:7.1.13:compile
+[[1;34mINFO[m] |  |  +- (com.itextpdf:kernel:jar:7.1.13:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.itextpdf:font-asian:jar:7.1.13:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.xmlgraphics:batik-transcoder:jar:1.17:compile
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-anim:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.apache.xmlgraphics:batik-css:jar:1.17:compile
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.apache.xmlgraphics:batik-ext:jar:1.17:compile
+[[1;34mINFO[m] |     |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.apache.xmlgraphics:batik-parser:jar:1.17:compile
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile
+[[1;34mINFO[m] |     |     +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.11.0; omitted for duplicate)
+[[1;34mINFO[m] |     |     \- (commons-logging:commons-logging:jar:1.0.4:compile - omitted for conflict with 1.2)
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-bridge:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-gvt:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.apache.xmlgraphics:batik-script:jar:1.17:compile
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-dom:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- xml-apis:xml-apis:jar:1.4.01:compile
+[[1;34mINFO[m] |     |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-gvt:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-svggen:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-util:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- org.apache.xmlgraphics:batik-constants:jar:1.17:compile
+[[1;34mINFO[m] |     |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.apache.xmlgraphics:batik-i18n:jar:1.17:compile
+[[1;34mINFO[m] |     |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.apache.xmlgraphics:batik-xml:jar:1.17:compile
+[[1;34mINFO[m] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- xml-apis:xml-apis-ext:jar:1.3.04:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-tool:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.ofdrw:ofdrw-layout:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-graphics2d:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] \- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36morg.ofdrw:ofdrw-crypto[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding ofdrw-crypto 2.3.2                                      [14/14][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mofdrw-crypto[0;1m ---[m
+[[1;34mINFO[m] org.ofdrw:ofdrw-crypto:jar:2.3.2
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[[1;34mINFO[m] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[[1;34mINFO[m] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[[1;34mINFO[m] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[[1;34mINFO[m] \- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[[1;34mINFO[m]    +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[[1;34mINFO[m]    |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[[1;34mINFO[m]    |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[[1;34mINFO[m]    +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[[1;34mINFO[m]    |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[[1;34mINFO[m]    |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- commons-io:commons-io:jar:2.16.1:compile
+[[1;34mINFO[m]    +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[[1;34mINFO[m]    |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- jaxen:jaxen:jar:1.2.0:compile
+[[1;34mINFO[m]    |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[[1;34mINFO[m]    |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for OFD Reader And Writer 2.3.2:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] OFD Reader And Writer .............................. [1;32mSUCCESS[m [  0.410 s]
+[[1;34mINFO[m] ofdrw-gv ........................................... [1;32mSUCCESS[m [  0.018 s]
+[[1;34mINFO[m] ofdrw-core ......................................... [1;32mSUCCESS[m [  0.027 s]
+[[1;34mINFO[m] ofdrw-pkg .......................................... [1;32mSUCCESS[m [  0.037 s]
+[[1;34mINFO[m] ofdrw-gm ........................................... [1;32mSUCCESS[m [  0.009 s]
+[[1;34mINFO[m] ofdrw-reader ....................................... [1;32mSUCCESS[m [  0.082 s]
+[[1;34mINFO[m] ofdrw-font ......................................... [1;32mSUCCESS[m [  0.006 s]
+[[1;34mINFO[m] ofdrw-layout ....................................... [1;32mSUCCESS[m [  0.062 s]
+[[1;34mINFO[m] ofdrw-sign ......................................... [1;32mSUCCESS[m [  0.014 s]
+[[1;34mINFO[m] ofdrw-graphics2d ................................... [1;32mSUCCESS[m [  0.009 s]
+[[1;34mINFO[m] ofdrw-converter .................................... [1;32mSUCCESS[m [  0.224 s]
+[[1;34mINFO[m] ofdrw-tool ......................................... [1;32mSUCCESS[m [  0.018 s]
+[[1;34mINFO[m] ofdrw-full ......................................... [1;32mSUCCESS[m [  0.056 s]
+[[1;34mINFO[m] ofdrw-crypto ....................................... [1;32mSUCCESS[m [  0.010 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  1.168 s
+[[1;34mINFO[m] Finished at: 2024-10-23T17:58:38Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

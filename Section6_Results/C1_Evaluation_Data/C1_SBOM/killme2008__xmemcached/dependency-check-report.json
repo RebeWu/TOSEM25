@@ -1,0 +1,485 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "killme2008__xmemcached",
+    "reportDate" : "2024-10-23T15:32:16.594Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "charts.js",
+    "filePath" : "/home/dataset/build1/killme2008__xmemcached/benchmark/report/charts.js",
+    "md5" : "e586e48cd0139171b2440dbecee9c2b2",
+    "sha1" : "052993a8b2c6f70709ffcc340bbebbbe23b15ad1",
+    "sha256" : "4f5f79aa255a5dc18f3c81827b8ea226f630437901e5663eb30ff9e0d1532b25",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "java_memcached-release_2.5.1.jar",
+    "filePath" : "/home/dataset/build1/killme2008__xmemcached/benchmark/memcachedjava251/lib/java_memcached-release_2.5.1.jar",
+    "md5" : "e36c5e457c7638e9208780097acccc0b",
+    "sha1" : "1bbb44e089e286f31e4c5ac368fd61e2bcbeaec1",
+    "sha256" : "18e50ec47c739f022f8e3a595accec63d400fd684470d552d0eac171e77a5c6e",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "java_memcached-release"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "memcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "schooner"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "java_memcached-release"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "memcached"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "java_memcached-release"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.5.1"
+      } ]
+    },
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:memcached:memcached:2.5.1:*:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "memcached-2.5.jar",
+    "filePath" : "/home/dataset/build1/killme2008__xmemcached/benchmark/spymemcached25/lib/memcached-2.5.jar",
+    "md5" : "a45f87972022d329dd1172d0b20a70b2",
+    "sha1" : "c2f032518175925ecda7485265910db0bf45b81c",
+    "sha256" : "80ac317c781653190a735543593396905e17dbb6f452b76de637989147c37382",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "memcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "memcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "net"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-by",
+        "value" : "ingenthr"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "2006-2009  Dustin Sallings"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "memcached"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "memcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "memcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spy"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-by",
+        "value" : "ingenthr"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "Java memcached client"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "memcached"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.5"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : ""
+      } ]
+    },
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:memcached:memcached:2.5:*:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "xmemcached-1.2.6.1.jar",
+    "filePath" : "/home/dataset/build1/killme2008__xmemcached/benchmark/xmemcached1261/lib/xmemcached-1.2.6.1.jar",
+    "md5" : "a760252117b05dd8023b39762fc983c0",
+    "sha1" : "f8773f57b50564801737a72e4f3d70ab72386bec",
+    "sha256" : "e02208875b6b783e855a2f5cbf7f017a1206e7125f55167820d5509d5ff55fbe",
+    "description" : "Extreme performance modern memcached client for java",
+    "license" : "Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "net"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "rubyeye"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "dennis zhuang"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://code.google.com/p/xmemcached/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "rubyeye"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "dennis zhuang"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://code.google.com/p/xmemcached/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.2.6.1"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.2.6.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.googlecode.xmemcached/xmemcached@1.2.6.1",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.googlecode.xmemcached/xmemcached@1.2.6.1?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "xmemcached-2.4.9-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/killme2008__xmemcached/target/xmemcached-2.4.9-SNAPSHOT.jar",
+    "md5" : "038d18f67a22921062433d46b165d006",
+    "sha1" : "95c518e869d94f24322f803f7f8ae888901f8030",
+    "sha256" : "48a67cc4d3f880a9a51b54550d476768c866161be5e2ca387509fa92473db77a",
+    "description" : "Extreme performance modern memcached client for java",
+    "license" : "Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "net"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "rubyeye"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "dennis zhuang"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "killme2008/xmemcached"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "rubyeye"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "dennis zhuang"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "xmemcached"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "killme2008/xmemcached"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.4.9-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.googlecode.xmemcached/xmemcached@2.4.9-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.googlecode.xmemcached/xmemcached@2.4.9-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  } ]
+}

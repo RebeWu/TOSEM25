@@ -1,0 +1,2166 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:7be52265-d065-4339-bc7d-dcd29e44a36a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T09:28:55.814Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "publisher": "MicroProfile",
+      "group": "org.eclipse.microprofile",
+      "name": "microprofile",
+      "version": "7.1-SNAPSHOT",
+      "description": "The MicroProfile Specification and Information Repository",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile/microprofile@7.1-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eclipse/microprofile"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse/microprofile/issues"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://groups.google.com/group/microprofile/subscribe"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse/microprofile"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile/microprofile@7.1-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.platform",
+      "name": "jakarta.jakartaee-core-api",
+      "version": "10.0.0",
+      "description": "Eclipse Enterprise for Java (EE4J) is an open source initiative to create standard APIs, implementations of those APIs, and technology compatibility kits for Java runtimes that enable development, deployment, and management of server-side and cloud-native applications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c254714ce369d91a93a69d641a249f5d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "45bb2788cf544ffb0c2e6839d86230ff784e425d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "045681a5a8b437fe4f65cb81746db7cec1338c0d263ce10d912a819e1724c78f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a808a06512752024fb01879ee87f915fc5cb561d47499b18989bb90f27141ec71fd93ea08e60c6e03894659fa0dc4ee70b9ea03d7c597e2ef53354d7e8b479bb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3a1fc1de1ecf59525397e36295ba7c2c3184f183c40edac763516d6a5299eda45d4c49ae843dcb9999a8c15e2f74b73c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+            "url": "https://www.gnu.org/software/classpath/license.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.platform/jakarta.jakartaee-core-api@10.0.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.platform/jakarta.jakartaee-core-api@10.0.0?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.ws.rs",
+      "name": "jakarta.ws.rs-api",
+      "version": "3.1.0",
+      "description": "Jakarta RESTful Web Services",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6ce4c6749e048456b2c452c1091689ca"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "15ce10d249a38865b58fc39521f10f29ab0e3363"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6b3b3628b8b4aedda0d24c3354335e985497d8ef3c510b8f3028e920d5b8663d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "55c245378d7529503c934d2132cfc3bcc638f6297eae6687ae419a5b57aa4646f771cf054295fb6cda1f6d89134942c2a2c39f47380be839e26b44884e4bb75c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "aa6baaa80978a53fdb4af8e07559a955c9828266ec9b41562b7a2583a1d8d760726d66c13d61f0ec0282220d65d4c1b9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0",
+            "url": "https://www.eclipse.org/legal/epl-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception",
+            "url": "https://www.gnu.org/software/classpath/license.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@3.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@3.1.0?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.json",
+      "name": "jakarta.json-api",
+      "version": "2.1.0",
+      "description": "Jakarta JSON Processing defines a Java(R) based framework for parsing, generating, transforming, and querying JSON documents.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1279d8783f4a03345baf05cca23a298a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1e713a9cd9ea9bd4dc6ec263d47e1b7f1cf18082"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "01663e555ab3d0a5d082c9763e3ef739ca48dae3a40bc8bf526b0725b7213257"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "dce971d9bae9e5a20a4865ceec866ef93742524b48dbd3a0b8d259bb18ceef03ad25f621c9b03a51ee74eca119f4a962d77c475143b7b8a1026973e2d9abbfbe"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "17a8512e6c78112c8db8e1817fd787b8f48f4938febca8b3757696e8ab2a7959572ce3e286933bb6ec602b983ad1dce7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0",
+            "url": "https://www.eclipse.org/legal/epl-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+            "url": "https://projects.eclipse.org/license/secondary-gpl-2.0-cp"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.json/jakarta.json-api@2.1.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/jakarta.json/jakarta.json-api@2.1.0?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.json.bind",
+      "name": "jakarta.json.bind-api",
+      "version": "3.0.0",
+      "description": "Jakarta JSON Binding is a standard binding layer for converting Java objects to/from JSON documents.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e109d36b85d6398df559fe3166846029"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9dab3b7d91ed6b22f7c76cc3674805482247af32"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "da50834db61a045cee742b8828cbb2c4073b65debe74db47d2855391d2ca9553"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f47e71f1b105bba96030abb625f98ed1c5d0aa2a8ab8c187741fabc2f8b4870dd260d6aa79f6db8f27de3ce99ef27436a897e0d5704e43e73794479e7c0989d6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b82d93f0a6292e29720d370030c83c3303824c3515ab1017e7039a6e0ae7333e18f55d1c1e80b212294edc10fdcaac5f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0",
+            "url": "https://www.eclipse.org/legal/epl-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+            "url": "https://projects.eclipse.org/license/secondary-gpl-2.0-cp"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.json.bind/jakarta.json.bind-api@3.0.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.json.bind/jakarta.json.bind-api@3.0.0?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.annotation",
+      "name": "jakarta.annotation-api",
+      "version": "2.1.1",
+      "description": "Jakarta Annotations API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5dac2f68e8288d0add4dc92cb161711d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "48b9bda22b091b1f48b13af03fe36db3be6e1ae3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "eabe8b855b735663684052ec4cc357cc737936fa57cebf144eb09f70b3b6c600db7fa6f1c93a4f36c5994b1b37dad2dfcec87a41448872e69552accfd7f52af6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "798597a6b80b423844d70609c54b00d725a357031888da7e5c3efd3914d1770be69aa7135de13ddb89a4420a5550e35b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.annotation/jakarta.annotation-api@2.1.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@2.1.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.interceptor",
+      "name": "jakarta.interceptor-api",
+      "version": "2.1.0",
+      "description": "Jakarta Interceptors defines a means of interposing on business method invocations and specific events—such as lifecycle events and timeout events—that occur on instances of Jakarta EE components and other managed classes.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c68f893a96a6ddbcd08c09d508ae0040"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1d06a662708601400af4556577ee514c4ad01549"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ef787d3f713fc6ff4f02cd4b0dbed08f93d8af3400c90cbb43fb4b5c0583710b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d4d297f7239852f764bd211413898784bfdb18f76c2715ceb6e7be24237aee05affba392b70aa612212292106516de71a0b8967aaa75296873fa175ff5ef53df"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2a6eadc9b5031c42e80712df5c3c3cd74b813f5818494ccdd972b99134d1a3950607f793a134f255bb3f186f915cbc48"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.interceptor/jakarta.interceptor-api@2.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.interceptor/jakarta.interceptor-api@2.1.0?type=jar"
+    },
+    {
+      "publisher": "JBoss by Red Hat, Inc.",
+      "group": "jakarta.enterprise",
+      "name": "jakarta.enterprise.cdi-api",
+      "version": "4.0.1",
+      "description": "APIs for CDI (Contexts and Dependency Injection for Java)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4ddecd5a6280ef5f222e693ce9d29898"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2012f388c6de83e29101cbf82c3ed2bd37931c64"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "beaf74c4f2618189309e3f4a09c43effab633dd96aa1f6dc58a6ba7ee0042717"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f8e7a532dd0a842b931371810437866fb04c2d3cc121c6ce471b5a082d654e651b0ec8f98e31bf76a5071b2317f18d97de35c4d15a6405818ccc90d80ec9e7af"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ae83b0403f27477ac4900b7e0f455e33cdc6cc1e645575f879c269aeb1aa804ec1a8ff2df9ec91980d7fbf66738d76c3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.enterprise/jakarta.enterprise.cdi-api@4.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.enterprise/jakarta.enterprise.cdi-api@4.0.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.inject",
+      "name": "jakarta.inject-api",
+      "version": "2.0.1",
+      "description": "Jakarta Dependency Injection",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "72003bf6efcc8455d414bbd7da86c11c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4c28afe1991a941d7702fe1362c365f0a8641d1e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f186b2ada470abba1cc3b4f8c4373d940fb7c71a051b2c26f7c204ad4dfb69235fbf3f9c33da36d744cb90f52d921c51d76c0ff263bacb35eafb66cab83dc47d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "405bd297a73901f013d48a0da028d04d400f3e61f4997c0e7297eb08120670a0e242e0002db8f130c33ab16cb02feb2d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.enterprise",
+      "name": "jakarta.enterprise.lang-model",
+      "version": "4.0.1",
+      "description": "Build Compatible (Reflection-Free) Java Language Model for CDI",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fe02deb673794ba67c5e423bcca3d229"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2b195781faad31c1724d8122136909c34c3ae79e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "53acafe65b6ef0195fa1b8a0ef2650e5aa024c32cb4059c4df372d6b32089cd3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bc8a5fa72b9db31e0f34bcfa18e3b094ecebe074dabf6e2534665a8efd691b1c725dd5481897adf1795228ec9f5f3cacf0b1ce25636972c9c62e1fb2d74da6cc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "de22bbfb3e9e196783c5697f00ea0e6ba700264332402ad1f1b5ca1e7190f13b02685ccfb441c6d8d02e52835ff91042"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.enterprise/jakarta.enterprise.lang-model@4.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.enterprise/jakarta.enterprise.lang-model@4.0.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.microprofile.config",
+      "name": "microprofile-config-api",
+      "version": "3.1",
+      "description": "MicroProfile Config :: API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "eafb265a1776be25ab19d4f7834c6ec8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "cef8b70598a93582a4084fe67f4686eb399e70fd"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dee277f81e1edfeafd5e43589441ecdf434500fe4a31d035e74b8e6d8e7bfd91"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "76c956d2faf8bcb6de0af0882997a285e204dec0924748f4fb9df102eb974008edcae681f91294608c43c91de3431d9bd1519a4481dac9261ecdb8e56150ee0a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "be594326923f6ed6912ebaf0102f44663a525327b4029962af226faa1ba8807317bbb68aecbc967081c7494f46c1b1bc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.config/microprofile-config-api@3.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.config/microprofile-config-api@3.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.microprofile.fault-tolerance",
+      "name": "microprofile-fault-tolerance-api",
+      "version": "4.1",
+      "description": "Fault Tolerance APIs for MicroProfile :: API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "90265c4c8872e05eaf5a8c594da77b01"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bdbb4730b317a8afc5ebd1012f2717d95786b290"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ad9bd05c3461ec49588b624559c06e474df9015661aeed71f11b6a109c73dcad"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "877df59b5379d0c2dcf25d57ff20162d47042608fabeb3f7fabdea474c030cccb6e594fe97c481954446faf20a6b9a995ed73ffe950005e963f9ee72b766ce43"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3e9069e88ca6717c662ccc3690eadcb7689d256111bc9bf518d1d4cfb64d3112fa1149d09287a159e643539130babec6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.fault-tolerance/microprofile-fault-tolerance-api@4.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.fault-tolerance/microprofile-fault-tolerance-api@4.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.microprofile.health",
+      "name": "microprofile-health-api",
+      "version": "4.0.1",
+      "description": "MicroProfile Health :: API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1d023ee3b9b8545318fdeebe98d66d74"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "395ea08f4f636696fb23b84a18ba81430cfebe7c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b89ca4b6c4f7a044250d31c0673f6bc221e40fd669fc5871dbad5e5a0769ca47"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "87ea9c7443bf0dbe0a3d38f3f7fd5287e24440f6285fcafdaade6312380fcce802bfe083646669207d11d36b660f05a6ef6e27ab03f3093905821d44024e5764"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4ddaceabea79f53c70fd17c6140453a19d4a9dfc1c3e8910449ce32ddef4b9023dbccbd6dbfbad49b50316389df25c8c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.health/microprofile-health-api@4.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.health/microprofile-health-api@4.0.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.microprofile.metrics",
+      "name": "microprofile-metrics-api",
+      "version": "5.1.0",
+      "description": "MicroProfile Metrics :: API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d4baa6dda9954576d061560b6e04cd3d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ec53f0ca9f44dfc19f9a01bbfb13e69cf552b9c5"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9c845a4dfcfab576a791acaaa3f001248b93be66cb8400d7a140ff724177b66f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bca818c8346869350a9f26cd264dc5710ea0722e44b83a12a49c6ec8445fcdb958ca9a06c865f311d7b8843e24936701268fb0ec693263461001750236a19567"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6f1a287cb4c04210c2c49630c0d8b571142dd72159107819518225d4dbcb146207a12021eb0f4a71ae79d27274677e65"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.metrics/microprofile-metrics-api@5.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.metrics/microprofile-metrics-api@5.1.0?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.microprofile.jwt",
+      "name": "microprofile-jwt-auth-api",
+      "version": "2.1",
+      "description": "MicroProfile Parent POM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "eae8e3df5ec1c2ef20161232279b42ab"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "895da00d45d76ffcdaf5e3a45987a1b286e22a58"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e81a237ecb81e4f360ed5e7928d42bf3eedd1d73fe3a343d65ed1578f5169bad"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "cf9b2568c96546ec425fe3c7196ce5c4c3bffeaaa72b95ea949ffd06ef55c421e8659b9f14bdccef09f3f016c765dbada33104fa4b6a48c3a4e835fc87fd85f8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2aeeec8ea363bb8f086375bfa3631bd279ffb9e243ad5e96a5cd3532a0f4422ca8df7d388d9fae82f91f71fca1f4fc71"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.jwt/microprofile-jwt-auth-api@2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.jwt/microprofile-jwt-auth-api@2.1?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.microprofile.openapi",
+      "name": "microprofile-openapi-api",
+      "version": "4.0",
+      "description": "MicroProfile OpenAPI :: API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2a757c172d49a771a9bdec4616e1d443"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "eab2094ca234236303faa60d65f9049cd511aeff"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "bba6585855ebe6d0149765e9dab079c249d48a0ed5d23ee06bd381b299ee3680"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3320595927752af2f830e352eaff14f974ba769dbf982035cbee529afbbfb1419c1a9e5be85838b6932e6b088558105a9a0601a0c9567bc2c8a9c93a54122c3e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8980adaea34238b8b4ab72d3c14d0a03ce2e2da8907ddf77c9d18b5aff941f17d68ec973fd5b2b5e5feaf5fbfa71d7c6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.openapi/microprofile-openapi-api@4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.openapi/microprofile-openapi-api@4.0?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.microprofile.rest.client",
+      "name": "microprofile-rest-client-api",
+      "version": "4.0",
+      "description": "Typesafe Rest Client APIs for MicroProfile :: API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "727b9620c406921b39a8674a0a5acd2b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a5db500efa3d576ecf7736d1773acebee2b05e64"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "61cddc4934d3c8413386210a21c83325a54a0afcd7388ed708b7bd21d8fd3d7d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "aa2bd2b14950731339f761cf8313d385699251fa250f19a43971c24a64896eaaeab34c2e308d284574b9f2ea88bd3a8f393ad9febc264be425d7664645d4fa97"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f7873efdbe767720611c10af062ef9db49d80d920a5ad4679d59c0237445db775965575c4bbd04c09ba0551a0b7b0a6c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.rest.client/microprofile-rest-client-api@4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.rest.client/microprofile-rest-client-api@4.0?type=jar"
+    },
+    {
+      "group": "org.eclipse.microprofile.telemetry",
+      "name": "microprofile-telemetry-api",
+      "version": "2.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e8c603ed14bd6754775bd6847807df85"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "21913f8df7ed2c2e1b5b95db650f289623c2d05d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9e42379af41251f6375d2ce77c5e396deeee4e00b1e04cdd613060266c8cf15c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8e40d24be82ed503bda7eb9ba1ef44e8510f00b501055ee6821a32a47d565f7d147e528f201ce870812b1d020a0594f4a70a8235f13e6e7f5cb44f7a710d5a2b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3470b628d482f826a448df86e7aa3f6d8fb21b302f9b56dfaaed4ff94d9f88ee433676f23b5bf2b82b4c7f95986a22db"
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.microprofile.telemetry/microprofile-telemetry-api@2.0?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile.telemetry/microprofile-telemetry-api@2.0?type=pom"
+    },
+    {
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-api",
+      "version": "1.39.0",
+      "description": "OpenTelemetry API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "426640202b52438691bf9d53367ea9bd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "396b89a66526bd5694ad3bef4604b876177e0b44"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ffe18c37246fd34da9460b8d604825bb265c99d3c141698b770c31dd3e38f6c5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2f1a695ed809004e8bbd105aa5d3ff4601c9fe0c7b4a36a5f022ca064f025059bd64911c4aaeac287eef6b5b7ca5030a8f88d078b241d10764159a132d5255c2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "10572ce8a97833f2b5eb996e563223cc163f142da13d63bea92d7d1b3ee3bcd9b2c4eec0993a4ddeb816ef051b8f1c62"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-api@1.39.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-api@1.39.0?type=jar"
+    },
+    {
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-context",
+      "version": "1.39.0",
+      "description": "OpenTelemetry Context (Incubator)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0fc4d788525fcdd5738ce1986ab63afa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f0601fb1c06f661afeffbc73a1dbe29797b2f13b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3c86e7de8cc34a2c1a6077b0409bafebe4321495e297e355c371d1cfd39c26f3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "54adfcc063dbefcdadd7381fd624ca5ae24c3c2288074107918f570f53debd51afe466670d79a39b437f5b906a4a5d5c279a56e68c2c9520075bc3d0dc1d5313"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "072e5bf081f81b2c6410b283596ce37c8439e1581fa4f4813a87a218292feb586519fba6254067b767eec4e7c299dae3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-context@1.39.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-context@1.39.0?type=jar"
+    },
+    {
+      "group": "io.opentelemetry.instrumentation",
+      "name": "opentelemetry-instrumentation-annotations",
+      "version": "2.5.0",
+      "description": "Instrumentation of Java libraries using OpenTelemetry.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4b3fa7851e4ed56e22655eab31e9d849"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d37fc04e3ff17704cd715acbf44ae3f81aa4a5cf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f75b30df5119e73e630c8bc81b60889c384ef1fcda036b03b29585645081ca4a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6784a4649c6132b7ad47e8fe3d1ede06e5ebb632022f9f4329b190f3419f32abe704a78785d179094dd93d775d36be4dce6c253f89d741b4c6138bde46708224"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "be204be1d149c2e8f05532d59b71cd51ff65ec463127277fcd058d8be0b22ac6692e8201d3fb65f170e9fdabc06d37ce"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentelemetry.instrumentation/opentelemetry-instrumentation-annotations@2.5.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry.instrumentation/opentelemetry-instrumentation-annotations@2.5.0?type=jar"
+    },
+    {
+      "group": "io.opentelemetry.semconv",
+      "name": "opentelemetry-semconv",
+      "version": "1.25.0-alpha",
+      "description": "OpenTelemetry Stable Semantic Conventions generated classes for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "44b727a6673a05783c19aa47f540823a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "76b3d4ca0a8f20b27c1590ceece54f0c7fb5857e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "745a86a75ecb5e03f464f05ea2dc76e0f04d07273c5509fa74f393bff9b222b7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "69e3bc88f8e453cc8878beae2552be36694a96a3591b2eac30af01fac9adab58e98e385ffa1627b6f0168af9df0c74d3dd96ce67a1850b99a24273b6a12aa80b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8db2a630783183ee3adbf17c37501dbfa990697497320c90c7344a94da8b043d52419c311f5d8241fba954a24e6fa8fa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.25.0-alpha?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.25.0-alpha?type=jar"
+    },
+    {
+      "group": "org.eclipse.microprofile",
+      "name": "microprofile-spec",
+      "version": "7.1-SNAPSHOT",
+      "purl": "pkg:maven/org.eclipse.microprofile/microprofile-spec@7.1-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.microprofile/microprofile-spec@7.1-SNAPSHOT?type=pom"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-plugin-api",
+      "version": "3.0",
+      "description": "Maven is a project development management and comprehension tool. Based on the concept of a project object model: builds, dependency management, documentation creation, site publication, and distribution publication are all controlled from the declarative file. Maven can be extended by plugins to utilise a number of other development tools for reporting or the build process.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1d67a37a5822b12abc55e5133e47ca0e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "98f886f59bb0e69f8e86cdc082e69f2f4c13d648"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f5ecc6eaa4a32ee0c115d31525f588f491b2cc75fdeb4ed3c0c662c12ac0c32f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "84ea3b9fb254eec55eeb910ca5e3e56d5db511546c06f448b8d4a90108e636ea459e1674b7100536f3ded0027ba7318dae0cdcd453605627bf96f017e3f1a3cd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "50cd379b9a86740ae25911431e94eb471a314cdb663dbe0395039860d31291aa7d8ff41665a27445c3c720aa882391f6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-plugin-api@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-plugin-api@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-model",
+      "version": "3.0",
+      "description": "Maven Model",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "562636665b6ac87297513246c5bdccd2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "24ce598c94a78341c42556fe9192dad6a2822405"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "27e426d73f8662b47f60df0e43439b3dec2909c42b89175a6e4431dfed3edafd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "013ff22f9e422fed0d0a9bd0ada431530da158579cce366847e1d16f337c7736c042c5798cc8eab705d07cb5b0663b213e9a997a1e913b8cd39e18e0ef3ca58e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5d924408bd32fca9e9f91a236879a78d6a1b29bd9a83324765f537a9a9e43376ec9ddf8e3ae20a1b720d530173c6c8a4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-model@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-model@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-artifact",
+      "version": "3.0",
+      "description": "Maven is a project development management and comprehension tool. Based on the concept of a project object model: builds, dependency management, documentation creation, site publication, and distribution publication are all controlled from the declarative file. Maven can be extended by plugins to utilise a number of other development tools for reporting or the build process.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "43e506190356b85edccfdc7db1f630d8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c29cfa43ce2ba09975a07c40d7241655d7c2fa29"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "759079b9cf0cddae5ba06c96fd72347d82d0bc1d903c95d398c96522b139e470"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b51e56a68020fa21d1eee29d60674be2a6c8b093bf863898cdf53ba6c109f28405657e8cfd172fe1aa4da7eae2eb1ce32ab92a7da8a3dbcce496705d70f8dc0a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5fbbfa39ffea33afef832acb7f801d6fc2089caf010cdf6a771fa83bbfd28846f7bdee28172b37eba12b83e4d99094fe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-artifact@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-artifact@3.0?type=jar"
+    },
+    {
+      "publisher": "Sonatype, Inc.",
+      "group": "org.sonatype.sisu",
+      "name": "sisu-inject-plexus",
+      "version": "1.4.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9c1bfd74a76af0757b348554d9a1facc"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "53d863ed4879d4a43ad7aee7bc63f935cc513353"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a65e27aefbe74102d73cd7e3c5c7637021d294a9e7f33132f3c782a76714d0a3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9d73b922ff6f369f77fe18897e6c2a98569716206e48f52df3925fe964561922cf347207f9c7d6dd5eef694d7c39d345b582f1401a0ce9d914c43f926a4a320f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bdb0744db342d925efe436909d7c6a443bc5012f63ea2609c770cfb647662ba3573b61e068d4f7d14d59a825915ffdf4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.sisu/sisu-inject-plexus@1.4.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.sisu/sisu-inject-plexus@1.4.2?type=jar"
+    },
+    {
+      "publisher": "Sonatype, Inc.",
+      "group": "org.sonatype.sisu",
+      "name": "sisu-inject-bean",
+      "version": "1.4.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "400f9ca3cb77d34f159127769cb89e92"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5cf37202afbaae899d63dd51b46d173df650af1b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fb3160e1e3a7852b441016dbcc97a34e3cf4eeb8ceb9e82edf2729439858f080"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8bfd754b4bac265b82795066a7eee04ceb7d9de0a0835687ec0bc44ca644cfa5268bed639934ce169a1a93f7cd0d4591865c969288fb5e31b497bafaf1f17b0a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5bec5b8c215bb5a4b3fb63ddbcb5575fb4e3ed587e7462375e730795df91592d9bd1a0545dd11af8a3d332f419b695e9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.sisu/sisu-inject-bean@1.4.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.sisu/sisu-inject-bean@1.4.2?type=jar"
+    },
+    {
+      "group": "org.sonatype.sisu",
+      "name": "sisu-guice",
+      "version": "2.1.7",
+      "description": "Guice trunk with some patches applied for Sisu",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f1d341b68fc25c53321eb00cf87b82b0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8cb56e976b8e0e7b23f2969c32bef7b830c6d6ed"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "240113a2f22fd1f0b182b32baecf0e7876b3a8e41f3c4da3335eeb9ffb24b9f4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "75f4e008cef58dde84a511e30db440cc89d344c6978c779115a7da609b9cf06e9626b5693d413101afa1a809ddf1d958d340a1a7aaf59d378c7d03f956b3408a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "506798acc8431a1cdbb6d4bb993f1fa0257b6a2eb0d011fd5b51330d6a485a6387fd2b26c2f8e84c5c361794d8d8e4cf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.sisu/sisu-guice@2.1.7?classifier=noaop&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.sisu/sisu-guice@2.1.7?classifier=noaop&type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven.plugin-tools",
+      "name": "maven-plugin-annotations",
+      "version": "3.0",
+      "description": "Java 5 annotations to use in Mojos.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f78f78300b0b21ad371402b6d2acd747"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3dc97e469836e18c251fe3df000e87030bb7b0c0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8e1a83bb3b4cb3c35591d7ccb86eb55676c91a077a75143c41c46c37a5f34911"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6fe101438c42b45038b5cd4a55d516b0698d200dac77f35c814d2bcad4aaaea69dcd2496e9034d442b733bc52aa0c47966c55e569235dd0631d05b28d158a840"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9fd8e2cf4de656f0cb11f3b38dfca4282c726cb262b61cc07ab99231713e42e78424fcde63f9748fae4806fc0efd8111"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven.plugin-tools/maven-plugin-annotations@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven.plugin-tools/maven-plugin-annotations@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-core",
+      "version": "3.0",
+      "description": "Maven is a project development management and comprehension tool. Based on the concept of a project object model: builds, dependency management, documentation creation, site publication, and distribution publication are all controlled from the declarative file. Maven can be extended by plugins to utilise a number of other development tools for reporting or the build process.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9bd377874764a4fad7209021abfe7cf7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "73728ce32c9016c8bd05584301fa3ba3a6f5d20a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ba03294ee53e7ba31838e4950f280d033c7744c6c7b31253afc75aa351fbd989"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a2a898f91472a920ff189de7f3651c0c1c3e809477ee5bff8a9de79060f890496d697cc552896a5470592a9c3acb14b49911eb087400b1a8242d07c82839830b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8c87c3283186c0958e6f648a5f2f58c77ceec4c055d2216fd9af1261bf476f1b65aaea786651716af752e87aae8551f1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-core@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-core@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-settings",
+      "version": "3.0",
+      "description": "Maven Settings",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1ae2f464cfe3c9ba4bbfdfd3255b6ac7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8ee129adae535dd610f2dc952fddce68ac42fd86"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3b1a46b4bc26a0176acaf99312ff2f3a631faf3224b0996af546aa48bd73c647"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0675bca9190ddb810c082d21c603f9f1bba9c9bf144fe2425a51136c34e09b3798c31f6d7e6e9c1f7a26d2816bca03b8b96f6b86ebe1bbfa67c27456ee12d512"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1c21e03399bf21b74bc9628f79ee80397a6941a5b90d76155e82b858401f8ebac5a57bc205f316fb8215dd3ba7cf8b4d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-settings@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-settings@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-settings-builder",
+      "version": "3.0",
+      "description": "Maven is a project development management and comprehension tool. Based on the concept of a project object model: builds, dependency management, documentation creation, site publication, and distribution publication are all controlled from the declarative file. Maven can be extended by plugins to utilise a number of other development tools for reporting or the build process.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "134523c7b38175615b26504e642c960d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "08234c1bdf7a9a28c671b0abf11f8adaa66440cd"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e17e706c6f03c453f6000599cab607c2af5f1cc6e3a3b1e6fce27e5ef4999eab"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5ed19e0cc2bfc8e4c9217b385d535fcb420a08ec70e2e4027a7f08b2e2e5891d6590fd6088225bfeae240eb85c6de476db1a00863cf45dc3298a22dc371bfb5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1783a273c4d1f22e675477bd57366e3f21768287b302ecb31c511842adb3e9aa5fd8d2c2a8ba64ec3dbc6130487db773"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-settings-builder@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-settings-builder@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-repository-metadata",
+      "version": "3.0",
+      "description": "Per-directory repository metadata.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5a8cee4b67ea39a141b9579323b70e27"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e3c41f7565b1e189ff7a312796b9d2c470c09a8b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c938e4d8cdf0674496749a87e6d3b29aa41b1b35a39898a1ade2bc9eae214c17"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1e6ba2beb6a2a005bb4896c351298e90fc15faa53a72abc4d6371551182bc29e06f0842d3a3d2bf66c3a7dbf95fe5d4c924374a5eb95a15c026a52b009874068"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5524992cc2a3fcb02ee8531357702b522044647b913c7fbda2cb492537414687c104d25821d01181eb82678fc4b7d8ee"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-repository-metadata@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-repository-metadata@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-model-builder",
+      "version": "3.0",
+      "description": "Maven is a project development management and comprehension tool. Based on the concept of a project object model: builds, dependency management, documentation creation, site publication, and distribution publication are all controlled from the declarative file. Maven can be extended by plugins to utilise a number of other development tools for reporting or the build process.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b995b6ca151d6d74f5a64047807e6318"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bedc161a3b07a4bcd175b9428cdf18725d292b37"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1c98a4ec9eb0cb86ecf01710aa75c0346ee3f96edc6edeabcb21ed984120e154"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0373544d8bdf824e597e21f83f2126789e21f036aa2ffaddca9b00b139ccb08cf63977a03c59fd416924c7ab7f654821376d186dbf4c609447ddfcf5e3d660e9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b8d2b52171fcbaf2cc84d152ba61cd4930fc922ea5bb076230c5d9ed0153fd1114a00fd1b467a37ec7c39fd313f4de20"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-model-builder@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-model-builder@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven",
+      "name": "maven-aether-provider",
+      "version": "3.0",
+      "description": "This module provides extensions to Aether for utilizing the Maven POM and Maven metadata.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "859740166efa8857d7a598b05249ac24"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "419f5eb63cf743a1a0f2a80ea5dde37fd1a4fec0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1205a1f229999170dcadcfb885a278ad0bc2295540a251f4c438f887ead7bbd9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bed4993fe0329de86f8bc51f146c8b0cd9dec8c0dfdb7b06a441964e37fd8660473336101cb53d2bd9a03022e795309cbf62abf10c963a7b197f8887a3b7af9f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e27c2fe42901e61618c84eb5080d0694cc6b430a1cb9baf66065ca03bc06bc251abea6f515587dcf85766e47a37872f7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven/maven-aether-provider@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven/maven-aether-provider@3.0?type=jar"
+    },
+    {
+      "publisher": "Sonatype, Inc.",
+      "group": "org.sonatype.aether",
+      "name": "aether-impl",
+      "version": "1.7",
+      "description": "An implementation of the repository system.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "88f67bb92b68df022a22ca837b0ebeee"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5cc1803eb7126f759d34007b74e6dc44e9a9fb08"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "288149850d8d131763df4151f7e443fd2739e48510a6e4cfe49ca082c76130fa"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4a8262cd4d5fb5e1f400e8875e569bce3acca06793907b69898e7854e5e8010b96385f987fb553f67b6cf83ca629bcf52d900508828f31bc7f87fbdf28ae1dfe"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ab48735aa130fc7b2cbc95e07ecfbbaf9aa158919435ddeb98b45696c555435c59591acdc1ac6dff55ff2989e68d25c6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.aether/aether-impl@1.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.aether/aether-impl@1.7?type=jar"
+    },
+    {
+      "publisher": "Sonatype, Inc.",
+      "group": "org.sonatype.aether",
+      "name": "aether-spi",
+      "version": "1.7",
+      "description": "The service provider interface for repository system implementations and repository connectors.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ba2419eb80b2eca0c804e21b58fb3e1f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1ea472b28d9d891d353c0311593f5e2a0e73d4be"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f54a0a28ce3d62af0e1cfe41dde616f645c28e452e77f77b78bc36e74d5e1a69"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "001afe688cc010cb5d335527ddcf53860a28fbf4578beef59b362e10693c61524ca914ab6584d778878f48889c28e5f97f6b0ff155e690975089a4c7144b4655"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7b3c7289ce2dcbdaba603acad60ec032785701855944a79ce359dd4ec2e01753b61259caff3f37b2684bda7d6f0b15fa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.aether/aether-spi@1.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.aether/aether-spi@1.7?type=jar"
+    },
+    {
+      "publisher": "Sonatype, Inc.",
+      "group": "org.sonatype.aether",
+      "name": "aether-api",
+      "version": "1.7",
+      "description": "The application programming interface for the repository system.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fa35448855735ad6aa16952b0efc7a4e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0c491a637ee6795143b6708ce5f112e6a9f548f4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1c5c5ac5e8f29aefc8faa051ffa14eccd85b9e20f4bb35dc82fba7d5da50d326"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "29528e2beaa6c80195962e9434ebc4f2e0ab4ffb414b62d78e36d47811de425ebdf94cf01bfc13da7119670cf09e47abb8ce30d7f813f69ee6bff9a24e41ee18"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "93311792de74653e202d2627bd627d69c4d44e7cfbf5b09e5383344f258e9da7d5f7f6af1c6785fc296c56e69339960e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar"
+    },
+    {
+      "publisher": "Sonatype, Inc.",
+      "group": "org.sonatype.aether",
+      "name": "aether-util",
+      "version": "1.7",
+      "description": "A collection of utility classes to ease usage of the repository system.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "df02504fdf485555fc8bec459325d4ba"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "38485c9c086c3c867c2dd5371909337bd056c492"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ff690ffc550b7ada3a4b79ef4ca89bf002b24f43a13a35d10195c3bba63d7654"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9836e0777c9c897558796de4da0658308ba02bf62625f6289ea58cc3643332f0727ae08a3b776521364fbae85e7d0f7e8b0a18aeac69e320a022166cd4206588"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5c97e15de43308396f5bfe04903cf1474fd6fa57cc6c5fb1aeca37f274de9468c343a6796a6692d3a8e832edbd5d01f4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.aether/aether-util@1.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.aether/aether-util@1.7?type=jar"
+    },
+    {
+      "publisher": "Codehaus",
+      "group": "org.codehaus.plexus",
+      "name": "plexus-interpolation",
+      "version": "1.14",
+      "description": "The Plexus project provides a full software stack for creating and executing software projects.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f92db8b194fc417d72cc74c428afacf8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c88dd864fe8b8256c25558ce7cd63be66ba07693"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7fc63378d3e84663619b9bedace9f9fe78b276c2be3c62ca2245449294c84176"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d83880dc325fb8443571a6342f5d749000b9d9a276e2e6e30f1a5d136d8e5522bc4c3a4e876ce8e72a5705dfc06acc8dc84a8887442b592e850229b31cfcfbe7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d75d53812987880603042b486c9aed2043a24a603afd70173f8847047152d57619a3657f73ba175a7f395e990bb6f0af"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.14?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.14?type=jar"
+    },
+    {
+      "publisher": "Codehaus",
+      "group": "org.codehaus.plexus",
+      "name": "plexus-utils",
+      "version": "2.0.4",
+      "description": "A collection of various utility classes to ease working with strings, files, command lines, XML and more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e57fcf72a8e45ab48a367cc75a247458"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1a363fa733fba4285967162f9a6ffe6fd356ec24"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6a17cfbfffe6bb87215ad38bcaac716383e552ec2ba7b204e2673ee66a2afaaa"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a206407ac231999ae70071485ad04f326f3ec4bfb6db5d45df28982dc6cdf9277d5c63df9d7966e715a14c0960bd0a0eb848c815b12981dda12b41b58f55acbd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e4364b88e75b21879b53f1dcc5529ff6d874ad06fb8576e70581b6e5b060a50778468dcd6df7ca9a4af21866223e9972"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar"
+    },
+    {
+      "publisher": "Codehaus",
+      "group": "org.codehaus.plexus",
+      "name": "plexus-classworlds",
+      "version": "2.2.3",
+      "description": "A class loader framework",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e6673b3089c11931211b77d24bbc4f8e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "93b34d7a40ed56fe33274480c5792b656d3697a9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7d95ad21733b060bfda2142b62439a196bde7644f9f127c299ae86d92179b518"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c6ba483aca6612813a14e84522fc6747857e2657289953712ff8e1b14ab839071a3cc227d8efbcd578b29d9595f49cf0fc445dff0dfc0e8dc1a35f58e1ea270e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6a30c73bb80d5e94bb30560920cc875e4e0af4a026fcbe0d2375f9077ed259437978973e6070346504ccc7d27f2a226e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-classworlds@2.2.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.codehaus.plexus/plexus-classworlds@2.2.3?type=jar"
+    },
+    {
+      "publisher": "Codehaus",
+      "group": "org.codehaus.plexus",
+      "name": "plexus-component-annotations",
+      "version": "1.5.5",
+      "description": "Plexus Component \"Java 5\" Annotations, to describe plexus components properties in java sources with standard annotations instead of javadoc annotations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ef37dcdb84030422db428b63c4354e5b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c72f2660d0cbed24246ddb55d7fdc4f7374d2078"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4df7a6a7be64b35bbccf60b5c115697f9ea3421d22674ae67135dde375fcca1f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2ea4afb8888f157483c6a8e99852fa8a80e90a3cf0756b3b22c73a8bc59a4aa3d7b50b975a1d810f28a090023b268dab49af14e8f8e33c7553fa61315afe06b2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "94193ec354f65fa8427b4b5115d1f47cb3bd70b0589c612cb5c604d8a2ddf0cce1d8683bf70c5576c27fc3dad33f0ac0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar"
+    },
+    {
+      "group": "org.sonatype.plexus",
+      "name": "plexus-sec-dispatcher",
+      "version": "1.3",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "53160199f5667de3fca69b723173639b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dedc02034fb8fcd7615d66593228cb71709134b4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3b0559bb8432f28937efe6ca193ef54a8506d0075d73fd7406b9b116c6a11063"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8b609608e4ce1346fdd3a0793d66dbdb893d6af046594ccc456eaceabca3f7a251cc8a6f1cad22fc17688911d0842cc84fa2303027fdf241c77f4078905aaacd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "539392b84ed3dfeeaa97c42a4befa559a05d18baabcadda2537b18fe8f340e11823ce0646e8931b92a4cfb24cd39d981"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.plexus/plexus-sec-dispatcher@1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.plexus/plexus-sec-dispatcher@1.3?type=jar"
+    },
+    {
+      "group": "org.sonatype.plexus",
+      "name": "plexus-cipher",
+      "version": "1.4",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7b2d6fcf0d5800d5b1ce09d98d98dcaf"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "50ade46f23bb38cd984b4ec560c46223432aac38"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5a15fdba22669e0fdd06e10dcce6320879e1f7398fbc910cd0677b50672a78c4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "deb948be3a9f6a2fa74adca17e54b1074948267b3a35dd4000d92c559d0387650770ccee096ad8f01dd51c36caf63878dc0bcf57dfb1f2e3e1a9d51204096617"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "29d6722d6d4c412a98ed95f1fd6620047b22ce8d7e3160bcc49ca616a016b57be0c4d35daa8896ef93a80bcff77725ec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.sonatype.plexus/plexus-cipher@1.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.sonatype.plexus/plexus-cipher@1.4?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile/microprofile@7.1-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/jakarta.platform/jakarta.jakartaee-core-api@10.0.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.config/microprofile-config-api@3.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.fault-tolerance/microprofile-fault-tolerance-api@4.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.health/microprofile-health-api@4.0.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.jwt/microprofile-jwt-auth-api@2.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.metrics/microprofile-metrics-api@5.1.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.openapi/microprofile-openapi-api@4.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.rest.client/microprofile-rest-client-api@4.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.telemetry/microprofile-telemetry-api@2.0?type=pom",
+        "pkg:maven/org.eclipse.microprofile/microprofile-spec@7.1-SNAPSHOT?type=pom"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jakarta.platform/jakarta.jakartaee-core-api@10.0.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/jakarta.annotation/jakarta.annotation-api@2.1.1?type=jar",
+        "pkg:maven/jakarta.enterprise/jakarta.enterprise.cdi-api@4.0.1?type=jar",
+        "pkg:maven/jakarta.enterprise/jakarta.enterprise.lang-model@4.0.1?type=jar",
+        "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar",
+        "pkg:maven/jakarta.interceptor/jakarta.interceptor-api@2.1.0?type=jar",
+        "pkg:maven/jakarta.json.bind/jakarta.json.bind-api@3.0.0?type=jar",
+        "pkg:maven/jakarta.json/jakarta.json-api@2.1.0?type=jar",
+        "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@3.1.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@3.1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.json/jakarta.json-api@2.1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.json.bind/jakarta.json.bind-api@3.0.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@2.1.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.interceptor/jakarta.interceptor-api@2.1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.enterprise/jakarta.enterprise.cdi-api@4.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.enterprise/jakarta.enterprise.lang-model@4.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.config/microprofile-config-api@3.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.fault-tolerance/microprofile-fault-tolerance-api@4.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.health/microprofile-health-api@4.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.metrics/microprofile-metrics-api@5.1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.jwt/microprofile-jwt-auth-api@2.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.openapi/microprofile-openapi-api@4.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.rest.client/microprofile-rest-client-api@4.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.telemetry/microprofile-telemetry-api@2.0?type=pom",
+      "dependsOn": [
+        "pkg:maven/io.opentelemetry.instrumentation/opentelemetry-instrumentation-annotations@2.5.0?type=jar",
+        "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.25.0-alpha?type=jar",
+        "pkg:maven/io.opentelemetry/opentelemetry-api@1.39.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-api@1.39.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.opentelemetry/opentelemetry-context@1.39.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-context@1.39.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry.instrumentation/opentelemetry-instrumentation-annotations@2.5.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.opentelemetry/opentelemetry-api@1.39.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.25.0-alpha?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile/microprofile-spec@7.1-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/jakarta.platform/jakarta.jakartaee-core-api@10.0.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.config/microprofile-config-api@3.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.fault-tolerance/microprofile-fault-tolerance-api@4.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.health/microprofile-health-api@4.0.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.jwt/microprofile-jwt-auth-api@2.1?type=jar",
+        "pkg:maven/org.eclipse.microprofile.metrics/microprofile-metrics-api@5.1.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.openapi/microprofile-openapi-api@4.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.rest.client/microprofile-rest-client-api@4.0?type=jar",
+        "pkg:maven/org.eclipse.microprofile.telemetry/microprofile-telemetry-api@2.0?type=pom"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.maven/microprofile-maven-build-plugin@1.0?type=maven-plugin",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven.plugin-tools/maven-plugin-annotations@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-core@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-plugin-api@3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-plugin-api@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven/maven-artifact@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-model@3.0?type=jar",
+        "pkg:maven/org.sonatype.sisu/sisu-inject-plexus@1.4.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-model@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-artifact@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.sisu/sisu-inject-plexus@1.4.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.plexus/plexus-classworlds@2.2.3?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar",
+        "pkg:maven/org.sonatype.sisu/sisu-inject-bean@1.4.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.plexus/plexus-classworlds@2.2.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.sisu/sisu-inject-bean@1.4.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.sonatype.sisu/sisu-guice@2.1.7?classifier=noaop&type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.sisu/sisu-guice@2.1.7?classifier=noaop&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven.plugin-tools/maven-plugin-annotations@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven/maven-artifact@3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-core@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven/maven-aether-provider@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-artifact@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-model-builder@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-model@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-plugin-api@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-repository-metadata@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-settings-builder@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-settings@3.0?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-classworlds@2.2.3?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.14?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-impl@1.7?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-util@1.7?type=jar",
+        "pkg:maven/org.sonatype.plexus/plexus-sec-dispatcher@1.3?type=jar",
+        "pkg:maven/org.sonatype.sisu/sisu-inject-plexus@1.4.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-settings@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-settings-builder@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven/maven-settings@3.0?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.14?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar",
+        "pkg:maven/org.sonatype.plexus/plexus-sec-dispatcher@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.14?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.plexus/plexus-sec-dispatcher@1.3?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar",
+        "pkg:maven/org.sonatype.plexus/plexus-cipher@1.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.plexus/plexus-cipher@1.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-repository-metadata@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-model-builder@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven/maven-model@3.0?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.14?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-utils@2.0.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven/maven-aether-provider@3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven/maven-model-builder@3.0?type=jar",
+        "pkg:maven/org.apache.maven/maven-repository-metadata@3.0?type=jar",
+        "pkg:maven/org.codehaus.plexus/plexus-component-annotations@1.5.5?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-impl@1.7?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-util@1.7?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.aether/aether-util@1.7?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.aether/aether-impl@1.7?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-spi@1.7?type=jar",
+        "pkg:maven/org.sonatype.aether/aether-util@1.7?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.sonatype.aether/aether-spi@1.7?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.sonatype.aether/aether-api@1.7?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.maven.it/simple-it@1.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.microprofile.maven/microprofile-maven-build-extension@1.0?type=maven-plugin",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:9a9e7b26-32e3-4119-a4f1-c7d340ff5130",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-22T08:23:27+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "b2b39b30-dc36-4eca-94f8-88e698ed2465",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/mwiede__jsch",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "67d99fcb-aa9b-4647-8dc0-3bf82aa3f63f",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.mwiede/jsch@0.2.21-SNAPSHOT",
+      "type": "library",
+      "name": "com.github.mwiede:jsch",
+      "version": "0.2.21-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Revised BSD"
+          }
+        },
+        {
+          "license": {
+            "name": "Revised BSD"
+          }
+        },
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.mwiede/jsch@0.2.21-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.mwiede:jsch:0.2.21-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "67d99fcb-aa9b-4647-8dc0-3bf82aa3f63f",
+      "dependsOn": [
+        "pkg:maven/com.github.mwiede/jsch@0.2.21-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "b2b39b30-dc36-4eca-94f8-88e698ed2465",
+      "dependsOn": [
+        "67d99fcb-aa9b-4647-8dc0-3bf82aa3f63f"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.mwiede/jsch@0.2.21-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

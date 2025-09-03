@@ -1,0 +1,259 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] jMolecules                                                         [pom]
+[[1;34mINFO[m] jMolecules - DDD                                                   [jar]
+[[1;34mINFO[m] jMolecules - Events                                                [jar]
+[[1;34mINFO[m] jMolecules - Architecture                                          [pom]
+[[1;34mINFO[m] jMolecules - CQRS Architecture                                     [jar]
+[[1;34mINFO[m] jMolecules - Hexagonal Architecture                                [jar]
+[[1;34mINFO[m] jMolecules - Layered Architecure                                   [jar]
+[[1;34mINFO[m] jMolecules - Onion Architecture                                    [jar]
+[[1;34mINFO[m] kMolecules - DDD                                                   [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36morg.jmolecules:jmolecules[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding jMolecules 1.10.0-SNAPSHOT                                [1/9][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules:pom:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36morg.jmolecules:jmolecules-ddd[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding jMolecules - DDD 1.10.0-SNAPSHOT                          [2/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules-ddd[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules-ddd:jar:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------< [0;36morg.jmolecules:jmolecules-events[0;1m >------------------[m
+[[1;34mINFO[m] [1mBuilding jMolecules - Events 1.10.0-SNAPSHOT                       [3/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules-events[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules-events:jar:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------< [0;36morg.jmolecules:jmolecules-architecture[0;1m >---------------[m
+[[1;34mINFO[m] [1mBuilding jMolecules - Architecture 1.10.0-SNAPSHOT                 [4/9][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules-architecture[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules-architecture:pom:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------< [0;36morg.jmolecules:jmolecules-cqrs-architecture[0;1m >-------------[m
+[[1;34mINFO[m] [1mBuilding jMolecules - CQRS Architecture 1.10.0-SNAPSHOT            [5/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules-cqrs-architecture[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules-cqrs-architecture:jar:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------< [0;36morg.jmolecules:jmolecules-hexagonal-architecture[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding jMolecules - Hexagonal Architecture 1.10.0-SNAPSHOT       [6/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules-hexagonal-architecture[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules-hexagonal-architecture:jar:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------< [0;36morg.jmolecules:jmolecules-layered-architecture[0;1m >-----------[m
+[[1;34mINFO[m] [1mBuilding jMolecules - Layered Architecure 1.10.0-SNAPSHOT          [7/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules-layered-architecture[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules-layered-architecture:jar:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------< [0;36morg.jmolecules:jmolecules-onion-architecture[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding jMolecules - Onion Architecture 1.10.0-SNAPSHOT           [8/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjmolecules-onion-architecture[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:jmolecules-onion-architecture:jar:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36morg.jmolecules:kmolecules-ddd[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding kMolecules - DDD 1.10.0-SNAPSHOT                          [9/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mkmolecules-ddd[0;1m ---[m
+[[1;34mINFO[m] org.jmolecules:kmolecules-ddd:jar:1.10.0-SNAPSHOT
+[[1;34mINFO[m] +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.22:compile
+[[1;34mINFO[m] |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.8.22:compile
+[[1;34mINFO[m] |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] \- org.assertj:assertj-core:jar:3.24.2:test
+[[1;34mINFO[m]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for jMolecules 1.10.0-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] jMolecules ......................................... [1;32mSUCCESS[m [  1.019 s]
+[[1;34mINFO[m] jMolecules - DDD ................................... [1;32mSUCCESS[m [  0.029 s]
+[[1;34mINFO[m] jMolecules - Events ................................ [1;32mSUCCESS[m [  0.017 s]
+[[1;34mINFO[m] jMolecules - Architecture .......................... [1;32mSUCCESS[m [  0.021 s]
+[[1;34mINFO[m] jMolecules - CQRS Architecture ..................... [1;32mSUCCESS[m [  0.021 s]
+[[1;34mINFO[m] jMolecules - Hexagonal Architecture ................ [1;32mSUCCESS[m [  0.013 s]
+[[1;34mINFO[m] jMolecules - Layered Architecure ................... [1;32mSUCCESS[m [  0.016 s]
+[[1;34mINFO[m] jMolecules - Onion Architecture .................... [1;32mSUCCESS[m [  0.010 s]
+[[1;34mINFO[m] kMolecules - DDD ................................... [1;32mSUCCESS[m [  0.038 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  1.700 s
+[[1;34mINFO[m] Finished at: 2024-10-24T10:11:52Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

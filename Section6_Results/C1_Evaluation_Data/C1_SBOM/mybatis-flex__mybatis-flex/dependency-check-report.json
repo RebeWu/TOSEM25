@@ -1,0 +1,2521 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "mybatis-flex__mybatis-flex",
+    "reportDate" : "2024-10-24T10:07:24.266Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/docs/.vitepress/theme/index.js",
+    "md5" : "3ec61c7baae524bcb7c662c5f8387709",
+    "sha1" : "6769eab801e1534cf76f7bb0ffadd85db16bf609",
+    "sha256" : "d432d30713954702bfcd706b2ff18930d2261edfc37322ec37a2d942ded4ce3a",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-annotation-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-annotation/target/mybatis-flex-annotation-1.9.6.jar",
+    "md5" : "776585c2153a8c17a1e3dfa0d582af6c",
+    "sha1" : "4f9d25c22eab692612536fdb01ac538d4c7584d0",
+    "sha256" : "15fb42064041732c8f3c98d58d39efc5893094c3b0481b9b574ba26ba750504f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-annotation"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "annotation"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "annotation"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-annotation"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-annotation"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "annotation"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "annotation"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-annotation"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-annotation@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-annotation@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-codegen-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-codegen/target/mybatis-flex-codegen-1.9.6.jar",
+    "md5" : "0046c0a4bbb4458712556a7746889ed1",
+    "sha1" : "f1e5b320f052068fbaed7bedd8ce6c5c4afb2eee",
+    "sha256" : "c566815da68d9c587966889ee0ae273610eff369925e5315639c0fda71d4cf0b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-codegen"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "codegen"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "codegen"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-codegen"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-codegen"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "codegen"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "codegen"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-codegen"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-codegen@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-codegen@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-core-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-core/target/mybatis-flex-core-1.9.6.jar",
+    "md5" : "ea05b02ffaf123e2cfbd0bc9752fe211",
+    "sha1" : "6b210a510251862549e7be75dcfbe5d418bb31eb",
+    "sha256" : "233490a519f3cc324eefdecfd0a09ec7af21804a71664f71aaf92e425f1a5cca",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatis"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatis"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-core@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-core@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-native-test-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-test/mybatis-flex-native-test/target/mybatis-flex-native-test-1.9.6.jar",
+    "md5" : "93128aff52d4dca6c39625b767509ce6",
+    "sha1" : "34666b02ed6ae8d6e2791360661fa619c79bdb76",
+    "sha256" : "d64c3e5b9bdd621c889ac2070c45f1d5146bc4a93bc1bbcc62c2ffa238d46603",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-native-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-native-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-native-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-native-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-native-test@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-native-test@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-processor-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-processor/target/mybatis-flex-processor-1.9.6.jar",
+    "md5" : "133ae6f15ae665913a931c20cae7b4f0",
+    "sha1" : "3617bcd38660d4d26f63ba0bd2cbc60783090123",
+    "sha256" : "5230634e97a867525e66b9aaa3d684351c059f2776552a255ca2c6df74b77bd5",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-processor"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "processor"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "processor"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-processor"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-processor"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "processor"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "processor"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-processor"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-processor@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-processor@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-solon-plugin-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-solon-plugin/target/mybatis-flex-solon-plugin-1.9.6.jar",
+    "md5" : "d74d5fb1f0cfd7f8efb894d6a5242bc3",
+    "sha1" : "f1a6c93fe5d3db4d2a016f1133f2d9b87462456b",
+    "sha256" : "2b9827e24d2af6f006ca7645cfb76a099f2b2ae52e846b5672114c2664a3aa92",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-solon-plugin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "integration"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "solon"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "solon"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-solon-plugin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-solon-plugin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "integration"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "solon"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "solon"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-solon-plugin"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-solon-plugin@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-solon-plugin@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    }, {
+      "id" : "cpe:2.3:a:solon:solon:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Asolon&cpe_product=cpe%3A%2F%3Asolon%3Asolon&cpe_version=cpe%3A%2F%3Asolon%3Asolon%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2023-35839",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "Solon before 2.3.3 allows Deserialization of Untrusted Data.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/noear/solon/issues/145",
+        "name" : "EXPLOIT,ISSUE_TRACKING"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/noear/solon/compare/v2.3.2...v2.3.3",
+        "name" : "RELEASE_NOTES"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:solon:solon:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2.3.3"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-spring-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-spring/target/mybatis-flex-spring-1.9.6.jar",
+    "md5" : "9e013f372e578cac58fd5645c549b17a",
+    "sha1" : "0c0f7f8dc9ee4210298e22d13f81196b9c5cc977",
+    "sha256" : "1be9931950ca457a2612d548b6bddbf68e39d02ddce8a88853da80c2308d2c24",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-spring@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-spring@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-spring-boot-starter-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-spring-boot-starter/target/mybatis-flex-spring-boot-starter-1.9.6.jar",
+    "md5" : "5556c4e50bfa56cbea48037864e2f16c",
+    "sha1" : "f3b89b4034785eeead80467489eebcc6373ca399",
+    "sha256" : "ff72a7da1f4bc24299061a8bc8f0d702bf78d2e6b52527451d396221ee4f7c6e",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-boot-starter"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "boot"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "boot"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-boot-starter"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-boot-starter"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "boot"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "boot"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "spring"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-boot-starter"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-spring-boot-starter@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-spring-boot-starter@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-spring-boot-test-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-test/mybatis-flex-spring-boot-test/target/mybatis-flex-spring-boot-test-1.9.6.jar",
+    "md5" : "cba448f5a1e66f84b67503f91dc2fdc4",
+    "sha1" : "9d8f3e0abab76f88395353027af881a80f8e0d1b",
+    "sha256" : "7373d36ec458b860cd4dee6b9f53b74e4577b011a1899b821b8627fdbb201b30",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-boot-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-boot-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-boot-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-boot-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-spring-boot-test@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-spring-boot-test@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-spring-boot3-starter-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-spring-boot3-starter/target/mybatis-flex-spring-boot3-starter-1.9.6.jar",
+    "md5" : "a8e57c6d773c225a7ba5d6eeb1ab8b70",
+    "sha1" : "6970cc15ea55de177ada832103e557f4f7406866",
+    "sha256" : "884b11056dc60edcaffb9c13e525dd4a6ecde51649b95dc7721799569af24466",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-boot3-starter"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-boot3-starter"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-boot3-starter"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-boot3-starter"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-spring-boot3-starter@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-spring-boot3-starter@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-spring-cloud-test-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-test/mybatis-flex-spring-cloud-test/target/mybatis-flex-spring-cloud-test-1.9.6.jar",
+    "md5" : "a37c02144326c9912943902775ec3b60",
+    "sha1" : "5c0cad5b64b6fe7413742bc7928eaa6e2f99f88e",
+    "sha256" : "9c491b23ea3526245ea6c71bd8f37c6984a8546856b2550ca5cf35c2092e4c00",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-cloud-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-cloud-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-cloud-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-cloud-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-spring-cloud-test@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-spring-cloud-test@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "mybatis-flex-spring-test-1.9.6.jar",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/mybatis-flex-test/mybatis-flex-spring-test/target/mybatis-flex-spring-test-1.9.6.jar",
+    "md5" : "be521a8175d4f8809e3f255a4ab7d515",
+    "sha1" : "02f857ab48749dec615de35351afac725dc93689",
+    "sha256" : "77612918edd0b89597d3238b29e27f06292fac0bb40adac4420b0f0c3e93b908",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "model"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "mybatisflex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "mybatis-flex-spring-test"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "model"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "mybatis-flex-spring-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.mybatis-flex"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "mybatis-flex-test"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.9.6"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.9.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.mybatis-flex/mybatis-flex-spring-test@1.9.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.mybatis-flex/mybatis-flex-spring-test@1.9.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:mybatis:mybatis:1.9.6:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Amybatis&cpe_product=cpe%3A%2F%3Amybatis%3Amybatis&cpe_version=cpe%3A%2F%3Amybatis%3Amybatis%3A1.9.6"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-25330",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-89" ],
+      "description" : "A SQL injection vulnerability in Mybatis plus below 3.5.3.1 allows remote attackers to execute arbitrary SQL commands via the tenant ID valuer.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/FCncdn/MybatisPlusTenantPluginSQLInjection-POC/blob/master/Readme.en.md",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.3.1"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-26945",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.1,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "HIGH",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "4.9",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 8.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "MyBatis before 3.5.6 mishandles deserialization of object streams.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/pull/2079",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/mybatis/mybatis-3/compare/mybatis-3.5.5...mybatis-3.5.6",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:mybatis:mybatis:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "3.5.6"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "package.json",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/docs/.vitepress/cache/deps/package.json",
+    "md5" : "d0707362e90f00edd12435e9d3b9d71c",
+    "sha1" : "50faeb965b15dfc6854cb1235b06dbb5e79148d2",
+    "sha256" : "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "package.json",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/docs/package.json",
+    "md5" : "d2f7c5fefd32e495932cd74b3531ae16",
+    "sha1" : "36b891b7ad49107de2971dd09efb709cf51a1c34",
+    "sha256" : "cffa2033ffa6a779f5977300a2b8804d8af4e5b8123e677b197ef9fa17ca02f9",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "vue.js",
+    "filePath" : "/home/dataset/rebuild2/mybatis-flex__mybatis-flex/docs/.vitepress/cache/deps/vue.js",
+    "md5" : "bd99fc0bdd3abe9bc60bee7c349d42cc",
+    "sha1" : "de9a7bdec7f9a359755179237dd39563292798c8",
+    "sha256" : "22418d985a7bfbd12d146103dae199102ef0e0cd626279c9700873e9695569a2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  } ]
+}

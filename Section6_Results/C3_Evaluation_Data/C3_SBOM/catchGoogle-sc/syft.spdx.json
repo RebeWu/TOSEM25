@@ -1,0 +1,122 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/catchGoogle-sc",
+ "documentNamespace": "https://anchore.com/syft/dir/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/catchGoogle-sc-cc5bcf46-04f8-438a-ace4-fd67279b9062",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-28T10:13:17Z"
+ },
+ "packages": [
+  {
+   "name": "catchGoogle-sc",
+   "SPDXID": "SPDXRef-Package-java-archive-catchGoogle-sc-25a2ed049525421f",
+   "versionInfo": "1.0-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "11e3b9568d64857b3a9a0aa95383beae32b97782"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /target/catchGoogle-sc-1.0-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:catchGoogle-sc:catchGoogle-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:catchGoogle-sc:catchGoogle_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:catchGoogle_sc:catchGoogle-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:catchGoogle_sc:catchGoogle_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:catchGoogle:catchGoogle-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:catchGoogle:catchGoogle_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:catchGoogle-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:catchGoogle_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.example/catchGoogle-sc@1.0-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/catchGoogle-sc",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-catchGoogle-sc",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/target/catchGoogle-sc-1.0-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-target-catchGoogle-sc-1.0-SNAPSHOT.jar-82a0604f38eaba25",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-catchGoogle-sc-25a2ed049525421f",
+   "relatedSpdxElement": "SPDXRef-File-target-catchGoogle-sc-1.0-SNAPSHOT.jar-82a0604f38eaba25",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-catchGoogle-sc",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-catchGoogle-sc-25a2ed049525421f",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-catchGoogle-sc",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

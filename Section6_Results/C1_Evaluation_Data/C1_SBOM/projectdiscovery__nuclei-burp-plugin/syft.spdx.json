@@ -1,0 +1,964 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/dataset/build1/projectdiscovery__nuclei-burp-plugin",
+ "documentNamespace": "https://anchore.com/syft/dir/home/dataset/build1/projectdiscovery__nuclei-burp-plugin-670cdf6c-66b1-40b8-a36b-dc6fb7e7c384",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-23T14:20:40Z"
+ },
+ "packages": [
+  {
+   "name": "actions/checkout",
+   "SPDXID": "SPDXRef-Package-github-action-actions-checkout-9b0d065d981ea893",
+   "versionInfo": "v2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: /.github/workflows/ci.yaml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:github/actions/checkout@v2"
+    }
+   ]
+  },
+  {
+   "name": "actions/setup-java",
+   "SPDXID": "SPDXRef-Package-github-action-actions-setup-java-1ec5617b92e20ce1",
+   "versionInfo": "v2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: /.github/workflows/ci.yaml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup-java:actions\\/setup-java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup-java:actions\\/setup_java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup_java:actions\\/setup-java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup_java:actions\\/setup_java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup:actions\\/setup-java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup:actions\\/setup_java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:github/actions/setup-java@v2"
+    }
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "SPDXID": "SPDXRef-Package-github-action-actions-upload-artifact-e7ae7917f23b694a",
+   "versionInfo": "v2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: /.github/workflows/ci.yaml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:github/actions/upload-artifact@v2"
+    }
+   ]
+  },
+  {
+   "name": "annotations",
+   "SPDXID": "SPDXRef-Package-java-archive-annotations-cf185565857761d9",
+   "versionInfo": "24.1.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:annotations:annotations:24.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jetbrains:annotations:24.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.jetbrains/annotations@24.1.0"
+    }
+   ]
+  },
+  {
+   "name": "autocomplete",
+   "SPDXID": "SPDXRef-Package-java-archive-autocomplete-9cab2f29194245dc",
+   "versionInfo": "3.3.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:autocomplete:autocomplete:3.3.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fifesoft:autocomplete:3.3.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.fifesoft/autocomplete@3.3.1"
+    }
+   ]
+  },
+  {
+   "name": "burp-extender-api",
+   "SPDXID": "SPDXRef-Package-java-archive-burp-extender-api-a0493ce3edd4eceb",
+   "versionInfo": "2.3",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp-extender-api:burp-extender-api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp-extender-api:burp_extender_api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp_extender_api:burp-extender-api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp_extender_api:burp_extender_api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp-extender:burp-extender-api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp-extender:burp_extender_api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp_extender:burp-extender-api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp_extender:burp_extender_api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:portswigger:burp-extender-api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:portswigger:burp_extender_api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extender:burp-extender-api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extender:burp_extender_api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp-extender-api:burp:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp:burp-extender-api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp:burp_extender_api:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp_extender_api:burp:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp-extender:burp:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp_extender:burp:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:portswigger:burp:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extender:burp:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:burp:burp:2.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.portswigger.burp.extender/burp-extender-api@2.3"
+    }
+   ]
+  },
+  {
+   "name": "gson",
+   "SPDXID": "SPDXRef-Package-java-archive-gson-0dbb021bb3402a22",
+   "versionInfo": "2.10.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:gson:2.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:code:gson:2.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:gson:gson:2.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.google.code.gson/gson@2.10.1"
+    }
+   ]
+  },
+  {
+   "name": "gson",
+   "SPDXID": "SPDXRef-Package-java-archive-gson-0dc74ee2e9c590eb",
+   "versionInfo": "2.10.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /target/nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:gson:2.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:code:gson:2.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:gson:gson:2.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.google.code.gson/gson@2.10.1"
+    }
+   ]
+  },
+  {
+   "name": "junit-jupiter",
+   "SPDXID": "SPDXRef-Package-java-archive-junit-jupiter-4d18cbcf40001233",
+   "versionInfo": "5.10.2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit-jupiter:junit-jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit-jupiter:junit_jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit_jupiter:junit-jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit_jupiter:junit_jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit-jupiter:jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit_jupiter:jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jupiter:junit-jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jupiter:junit_jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit:junit-jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit:junit_jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jupiter:jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit:jupiter:5.10.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.junit.jupiter/junit-jupiter@5.10.2"
+    }
+   ]
+  },
+  {
+   "name": "nuclei-burp-plugin",
+   "SPDXID": "SPDXRef-Package-java-archive-nuclei-burp-plugin-a95fbef956ed6f56",
+   "versionInfo": "1.1.3-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "9924c0ed0c07282b35dfd4f884379a71f0f2670d"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /target/nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:TemplateGeneratorWindow:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:TemplateGeneratorWindow:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp-plugin:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp-plugin:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp_plugin:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp_plugin:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:projectdiscovery:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:projectdiscovery:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:gui:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:gui:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/io.projectdiscovery/nuclei-burp-plugin@1.1.3-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "nuclei-burp-plugin",
+   "SPDXID": "SPDXRef-Package-java-archive-nuclei-burp-plugin-0326e6ee3207f47f",
+   "versionInfo": "1.1.3-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "5ef0bbdf50b7577814f67380e12ce1154d6577b4"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /target/nuclei-burp-plugin-1.1.3-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp-plugin:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp-plugin:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp_plugin:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp_plugin:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:projectdiscovery:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:projectdiscovery:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei-burp:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei_burp:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei:nuclei-burp-plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:nuclei:nuclei_burp_plugin:1.1.3-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/io.projectdiscovery/nuclei-burp-plugin@1.1.3-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "rsyntaxtextarea",
+   "SPDXID": "SPDXRef-Package-java-archive-rsyntaxtextarea-d7fba3886a8736aa",
+   "versionInfo": "3.3.4",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:rsyntaxtextarea:rsyntaxtextarea:3.3.4:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fifesoft:rsyntaxtextarea:3.3.4:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.fifesoft/rsyntaxtextarea@3.3.4"
+    }
+   ]
+  },
+  {
+   "name": "snakeyaml",
+   "SPDXID": "SPDXRef-Package-java-archive-snakeyaml-b4615241b3e4102c",
+   "versionInfo": "1.33",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:snakeyaml:snakeyaml:1.33:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:yaml:snakeyaml:1.33:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.yaml/snakeyaml@1.33"
+    }
+   ]
+  },
+  {
+   "name": "snakeyaml",
+   "SPDXID": "SPDXRef-Package-java-archive-snakeyaml-86afc818913f32a4",
+   "versionInfo": "1.33",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /target/nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:snakeyaml:snakeyaml:1.33:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:yaml:snakeyaml:1.33:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.yaml/snakeyaml@1.33"
+    }
+   ]
+  },
+  {
+   "name": "/home/dataset/build1/projectdiscovery__nuclei-burp-plugin",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/.github/workflows/ci.yaml",
+   "SPDXID": "SPDXRef-File-.github-workflows-ci.yaml-b716bc1981a7ad37",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/pom.xml",
+   "SPDXID": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/target/nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar",
+   "SPDXID": "SPDXRef-File-...nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar-4fdb10d9e7ffaf32",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/target/nuclei-burp-plugin-1.1.3-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...nuclei-burp-plugin-1.1.3-SNAPSHOT.jar-dd5eb4ee5c34e6e1",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-nuclei-burp-plugin-0326e6ee3207f47f",
+   "relatedSpdxElement": "SPDXRef-File-...nuclei-burp-plugin-1.1.3-SNAPSHOT.jar-dd5eb4ee5c34e6e1",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-gson-0dbb021bb3402a22",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-gson-0dc74ee2e9c590eb",
+   "relatedSpdxElement": "SPDXRef-File-...nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar-4fdb10d9e7ffaf32",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-github-action-actions-setup-java-1ec5617b92e20ce1",
+   "relatedSpdxElement": "SPDXRef-File-.github-workflows-ci.yaml-b716bc1981a7ad37",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-junit-jupiter-4d18cbcf40001233",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-snakeyaml-86afc818913f32a4",
+   "relatedSpdxElement": "SPDXRef-File-...nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar-4fdb10d9e7ffaf32",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-github-action-actions-checkout-9b0d065d981ea893",
+   "relatedSpdxElement": "SPDXRef-File-.github-workflows-ci.yaml-b716bc1981a7ad37",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-autocomplete-9cab2f29194245dc",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-burp-extender-api-a0493ce3edd4eceb",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-nuclei-burp-plugin-a95fbef956ed6f56",
+   "relatedSpdxElement": "SPDXRef-File-...nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar-4fdb10d9e7ffaf32",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-snakeyaml-b4615241b3e4102c",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-annotations-cf185565857761d9",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-rsyntaxtextarea-d7fba3886a8736aa",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-github-action-actions-upload-artifact-e7ae7917f23b694a",
+   "relatedSpdxElement": "SPDXRef-File-.github-workflows-ci.yaml-b716bc1981a7ad37",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-github-action-actions-checkout-9b0d065d981ea893",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-github-action-actions-setup-java-1ec5617b92e20ce1",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-github-action-actions-upload-artifact-e7ae7917f23b694a",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-annotations-cf185565857761d9",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-autocomplete-9cab2f29194245dc",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-burp-extender-api-a0493ce3edd4eceb",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-gson-0dbb021bb3402a22",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-gson-0dc74ee2e9c590eb",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-junit-jupiter-4d18cbcf40001233",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-nuclei-burp-plugin-a95fbef956ed6f56",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-nuclei-burp-plugin-0326e6ee3207f47f",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-rsyntaxtextarea-d7fba3886a8736aa",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-snakeyaml-b4615241b3e4102c",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-snakeyaml-86afc818913f32a4",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-projectdiscovery--nuclei-burp-plugin",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

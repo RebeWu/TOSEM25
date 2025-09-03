@@ -1,0 +1,1926 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for com.tduck:tduck-common:jar:0.0.1-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: com.tencentcloudapi:tencentcloud-sdk-java:jar -> version (?) vs 3.1.977 @ line 91, column 21
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for com.tduck:tduck-storage:jar:0.0.1-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: com.aliyun.oss:aliyun-sdk-oss:jar -> duplicate declaration of version (?) @ line 33, column 21
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] tduck-platform                                                     [pom]
+[[1;34mINFO[m] tduck-common                                                       [jar]
+[[1;34mINFO[m] tduck-storage                                                      [jar]
+[[1;34mINFO[m] tduck-webhook                                                      [jar]
+[[1;34mINFO[m] tduck-form                                                         [jar]
+[[1;34mINFO[m] tduck-account                                                      [jar]
+[[1;34mINFO[m] tduck-wx-mp                                                        [jar]
+[[1;34mINFO[m] tduck-api                                                          [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mcom.tduck:tduck-platform[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-platform 0.0.1-SNAPSHOT                             [1/8][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-platform[0;1m ---[m
+[[1;34mINFO[m] com.tduck:tduck-platform:pom:0.0.1-SNAPSHOT
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36mcom.tduck:tduck-common[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-common 0.0.1-SNAPSHOT                               [2/8][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/com/aliyun/tea/maven-metadata.xml
+Progress (1): 2.5 kB                    Downloaded from public: https://maven.aliyun.com/nexus/content/groups/public/com/aliyun/tea/maven-metadata.xml (2.5 kB at 3.4 kB/s)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-common[0;1m ---[m
+[[1;34mINFO[m] artifact com.aliyun:tea: checking for updates from public
+[[1;34mINFO[m] artifact com.aliyun:tea: checking for updates from aliyunmaven
+[[1;34mINFO[m] com.tduck:tduck-common:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.5.3; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[[1;34mINFO[m] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-core:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.30:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-web:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile
+[[1;34mINFO[m] |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  +- (org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:compile
+[[1;34mINFO[m] |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-webmvc:jar:5.3.25:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-aop:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-context:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-expression:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.mysql:mysql-connector-j:jar:8.0.32:compile
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.24:compile
+[[1;34mINFO[m] +- com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[[1;34mINFO[m] |  +- com.baomidou:mybatis-plus:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[[1;34mINFO[m] |  |     +- com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[[1;34mINFO[m] |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[[1;34mINFO[m] |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[[1;34mINFO[m] |  |     |  \- org.mybatis:mybatis:jar:3.5.10:compile
+[[1;34mINFO[m] |  |     \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.8:compile (version managed from 2.5.3)
+[[1;34mINFO[m] |     +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[[1;34mINFO[m] |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |     \- org.springframework:spring-jdbc:jar:5.3.25:compile
+[[1;34mINFO[m] |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |        \- org.springframework:spring-tx:jar:5.3.25:compile
+[[1;34mINFO[m] |           +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |           \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.google.guava:guava:jar:30.1.1-jre:compile
+[[1;34mINFO[m] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[[1;34mINFO[m] |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[[1;34mINFO[m] |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] +- cn.hutool:hutool-all:jar:5.8.16:compile
+[[1;34mINFO[m] +- org.springdoc:springdoc-openapi-ui:jar:1.6.9:compile
+[[1;34mINFO[m] |  +- org.springdoc:springdoc-openapi-webmvc-core:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  +- org.springdoc:springdoc-openapi-common:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- io.swagger.core.v3:swagger-core:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |     +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile (version managed from 2.3.2)
+[[1;34mINFO[m] |  |  |     |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[[1;34mINFO[m] |  |  |     +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.2.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |  |  |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     |  +- (org.yaml:snakeyaml:jar:1.30:compile - version managed from 1.31; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     +- (com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     +- io.swagger.core.v3:swagger-annotations:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |     +- io.swagger.core.v3:swagger-models:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |     |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (jakarta.validation:jakarta.validation-api:jar:2.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-webmvc:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.webjars:swagger-ui:jar:4.11.1:compile
+[[1;34mINFO[m] |  +- org.webjars:webjars-locator-core:jar:0.50:compile
+[[1;34mINFO[m] |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.7; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |  \- io.github.classgraph:classgraph:jar:4.8.147:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-validation:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile
+[[1;34mINFO[m] |  \- org.hibernate.validator:hibernate-validator:jar:6.2.5.Final:compile
+[[1;34mINFO[m] |     +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[[1;34mINFO[m] |     +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile (version managed from 3.4.1.Final)
+[[1;34mINFO[m] |     \- com.fasterxml:classmate:jar:1.5.1:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-mail:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-context-support:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[[1;34mINFO[m] |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile (version managed from 1.2.1)
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] +- com.tencentcloudapi:tencentcloud-sdk-java:jar:3.1.977:compile
+[[1;34mINFO[m] |  +- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  +- com.squareup.okhttp3:okhttp:jar:4.11.0:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.5.0:compile (version managed from 3.2.0)
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.5.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile - version managed from 1.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile
+[[1;34mINFO[m] |  |  |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile
+[[1;34mINFO[m] |  |  |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] |  |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile
+[[1;34mINFO[m] |  |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.6.21:compile
+[[1;34mINFO[m] |  |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.google.code.gson:gson:jar:2.9.1:compile (version managed from 2.8.9)
+[[1;34mINFO[m] |  +- com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 4.9.3; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.4.10; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m] +- com.aliyun:dysmsapi20170525:jar:2.0.24:compile
+[[1;34mINFO[m] |  +- com.aliyun:tea-util:jar:0.2.18:compile
+[[1;34mINFO[m] |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.aliyun:endpoint-util:jar:0.0.7:compile
+[[1;34mINFO[m] |  +- com.aliyun:tea:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.aliyun:tea-openapi:jar:0.2.8:compile
+[[1;34mINFO[m] |  |  +- (com.aliyun:tea-util:jar:0.2.14:compile - omitted for conflict with 0.2.18)
+[[1;34mINFO[m] |  |  +- com.aliyun:credentials-java:jar:0.2.4:compile
+[[1;34mINFO[m] |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.3:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile (version managed from 2.3.0)
+[[1;34mINFO[m] |  |  |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  \- com.sun.xml.bind:jaxb-impl:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  +- (com.aliyun:openapiutil:jar:0.1.14:compile - omitted for conflict with 0.2.1)
+[[1;34mINFO[m] |  |  +- (com.aliyun:tea:jar:1.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:alibabacloud-gateway-spi:jar:0.0.1:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea:jar:1.1.14:compile - omitted for conflict with 1.2.0)
+[[1;34mINFO[m] |  |  |  \- (com.aliyun:credentials-java:jar:0.2.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-xml:jar:0.1.5:compile
+[[1;34mINFO[m] |  |  |  \- org.dom4j:dom4j:jar:2.0.3:compile
+[[1;34mINFO[m] |  |  \- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.aliyun:openapiutil:jar:0.2.1:compile
+[[1;34mINFO[m] |     +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |     |  +- org.bouncycastle:bcprov-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |     |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |     |     \- (org.bouncycastle:bcprov-jdk15on:jar:1.70:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.10.1; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-cache:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-context-support:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] +- net.sf.ehcache:ehcache:jar:2.9.1:compile
+[[1;34mINFO[m] |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] \- com.tencentcloudapi:tencentcloud-sdk-java-common:jar:3.1.977:compile
+[[1;34mINFO[m]    +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m]    +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m]    +- (com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m]    \- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mcom.tduck:tduck-storage[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-storage 0.0.1-SNAPSHOT                              [3/8][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/com/tduck/tduck-common/0.0.1-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-storage[0;1m ---[m
+[[1;34mINFO[m] com.tduck:tduck-storage:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[[1;34mINFO[m] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-core:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.30:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile
+[[1;34mINFO[m] |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:compile
+[[1;34mINFO[m] |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-web:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-webmvc:jar:5.3.25:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-aop:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-context:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-expression:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.mysql:mysql-connector-j:jar:8.0.32:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.18.24:compile
+[[1;34mINFO[m] |  +- com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  +- com.baomidou:mybatis-plus:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     +- com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[[1;34mINFO[m] |  |  |     |  \- org.mybatis:mybatis:jar:3.5.10:compile
+[[1;34mINFO[m] |  |  |     \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.5.3; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.8:compile (version managed from 2.5.3)
+[[1;34mINFO[m] |  |     +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[[1;34mINFO[m] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.springframework:spring-jdbc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        \- org.springframework:spring-tx:jar:5.3.25:compile
+[[1;34mINFO[m] |  |           +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |           \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.google.guava:guava:jar:30.1.1-jre:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[[1;34mINFO[m] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[[1;34mINFO[m] |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] |  +- cn.hutool:hutool-all:jar:5.8.16:compile
+[[1;34mINFO[m] |  +- org.springdoc:springdoc-openapi-ui:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  +- org.springdoc:springdoc-openapi-webmvc-core:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  +- org.springdoc:springdoc-openapi-common:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- io.swagger.core.v3:swagger-core:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile (version managed from 2.3.2)
+[[1;34mINFO[m] |  |  |  |     |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[[1;34mINFO[m] |  |  |  |     +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[[1;34mINFO[m] |  |  |  |     +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.2.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |  |  |  |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  +- (org.yaml:snakeyaml:jar:1.30:compile - version managed from 1.31; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-annotations:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-models:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     \- (jakarta.validation:jakarta.validation-api:jar:2.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-webmvc:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.webjars:swagger-ui:jar:4.11.1:compile
+[[1;34mINFO[m] |  |  +- org.webjars:webjars-locator-core:jar:0.50:compile
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.github.classgraph:classgraph:jar:4.8.147:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-validation:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.hibernate.validator:hibernate-validator:jar:6.2.5.Final:compile
+[[1;34mINFO[m] |  |     +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[[1;34mINFO[m] |  |     +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile (version managed from 3.4.1.Final)
+[[1;34mINFO[m] |  |     \- com.fasterxml:classmate:jar:1.5.1:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-mail:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-context-support:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[[1;34mINFO[m] |  |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile (version managed from 1.2.1)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |  |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.tencentcloudapi:tencentcloud-sdk-java:jar:4.0.11:compile (version managed from 3.1.977)
+[[1;34mINFO[m] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.5.0:compile (version managed from 1.12.0)
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.5.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile - version managed from 1.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.squareup.okhttp:okhttp:jar:2.5.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 1.6.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.google.code.gson:gson:jar:2.9.1:compile (version managed from 2.2.4)
+[[1;34mINFO[m] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile (version managed from 2.3.0)
+[[1;34mINFO[m] |  |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  \- com.squareup.okhttp:logging-interceptor:jar:2.7.5:compile
+[[1;34mINFO[m] |  |     \- (com.squareup.okhttp:okhttp:jar:2.7.5:compile - omitted for conflict with 2.5.0)
+[[1;34mINFO[m] |  +- com.aliyun:dysmsapi20170525:jar:2.0.24:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-util:jar:0.2.18:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:endpoint-util:jar:0.0.7:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for conflict with 0.8.5)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-openapi:jar:0.2.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea-util:jar:0.2.14:compile - omitted for conflict with 0.2.18)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:credentials-java:jar:0.2.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.3:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  |  \- com.sun.xml.bind:jaxb-impl:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:openapiutil:jar:0.1.14:compile - omitted for conflict with 0.2.1)
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea:jar:1.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:alibabacloud-gateway-spi:jar:0.0.1:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.aliyun:tea:jar:1.1.14:compile - omitted for conflict with 1.2.0)
+[[1;34mINFO[m] |  |  |  |  \- (com.aliyun:credentials-java:jar:0.2.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:tea-xml:jar:0.1.5:compile
+[[1;34mINFO[m] |  |  |  |  \- org.dom4j:dom4j:jar:2.0.3:compile
+[[1;34mINFO[m] |  |  |  \- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:openapiutil:jar:0.2.1:compile
+[[1;34mINFO[m] |  |     +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  +- org.bouncycastle:bcprov-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |     \- (org.bouncycastle:bcprov-jdk15on:jar:1.70:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.10.1; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-cache:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-context-support:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.sf.ehcache:ehcache:jar:2.10.9.2:compile (version managed from 2.9.1)
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  \- com.tencentcloudapi:tencentcloud-sdk-java-common:jar:3.1.977:compile
+[[1;34mINFO[m] |     +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.14.9; omitted for duplicate)
+[[1;34mINFO[m] |     +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |     |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 4.9.3; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.4.10; omitted for duplicate)
+[[1;34mINFO[m] |     \- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m] +- com.aliyun.oss:aliyun-sdk-oss:jar:3.12.0:compile
+[[1;34mINFO[m] |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile (version managed from 4.4.1)
+[[1;34mINFO[m] |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile
+[[1;34mINFO[m] |  |  \- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] |  +- org.jdom:jdom2:jar:2.0.6.1:compile (version managed from 2.0.6)
+[[1;34mINFO[m] |  +- org.codehaus.jettison:jettison:jar:1.1:compile
+[[1;34mINFO[m] |  |  \- stax:stax-api:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.aliyun:aliyun-java-sdk-core:jar:4.5.10:compile
+[[1;34mINFO[m] |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.6; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5.12; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.apache.httpcomponents:httpcore:jar:4.4.16:compile - version managed from 4.4.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.5:compile
+[[1;34mINFO[m] |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.opentracing:opentracing-api:jar:0.33.0:compile
+[[1;34mINFO[m] |  |  \- io.opentracing:opentracing-util:jar:0.33.0:compile
+[[1;34mINFO[m] |  |     +- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- io.opentracing:opentracing-noop:jar:0.33.0:compile
+[[1;34mINFO[m] |  |        \- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.aliyun:aliyun-java-sdk-ram:jar:3.1.0:compile
+[[1;34mINFO[m] |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  \- com.aliyun:aliyun-java-sdk-kms:jar:2.11.0:compile
+[[1;34mINFO[m] |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] +- com.qiniu:qiniu-java-sdk:jar:7.11.0:compile
+[[1;34mINFO[m] |  +- (org.projectlombok:lombok:jar:1.18.24:runtime - version managed from 1.18.22; omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.14.4; scope updated from runtime; omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; scope updated from runtime; omitted for duplicate)
+[[1;34mINFO[m] +- com.upyun:java-sdk:jar:4.2.2:compile
+[[1;34mINFO[m] |  +- junit:junit:jar:4.13.2:compile (version managed from 4.13.1)
+[[1;34mINFO[m] |  |  \- org.hamcrest:hamcrest-core:jar:2.2:compile (version managed from 1.3)
+[[1;34mINFO[m] |  |     \- org.hamcrest:hamcrest:jar:2.2:compile
+[[1;34mINFO[m] |  +- org.json:json:jar:20160212:compile
+[[1;34mINFO[m] |  \- com.squareup.okhttp3:okhttp:jar:4.11.0:compile
+[[1;34mINFO[m] |     +- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 3.2.0; omitted for duplicate)
+[[1;34mINFO[m] |     +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile (version managed from 1.6.20)
+[[1;34mINFO[m] |     |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile
+[[1;34mINFO[m] |     |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile (version managed from 1.6.20)
+[[1;34mINFO[m] |        +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |        \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.6.21:compile
+[[1;34mINFO[m] |           \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] \- com.amazonaws:aws-java-sdk-s3:jar:1.12.400:compile
+[[1;34mINFO[m]    +- com.amazonaws:aws-java-sdk-kms:jar:1.12.400:compile
+[[1;34mINFO[m]    |  +- (com.amazonaws:aws-java-sdk-core:jar:1.12.400:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (com.amazonaws:jmespath-java:jar:1.12.400:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- com.amazonaws:aws-java-sdk-core:jar:1.12.400:compile
+[[1;34mINFO[m]    |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[[1;34mINFO[m]    |  +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5.13; omitted for duplicate)
+[[1;34mINFO[m]    |  +- software.amazon.ion:ion-java:jar:1.0.2:compile
+[[1;34mINFO[m]    |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.12.7.1; omitted for duplicate)
+[[1;34mINFO[m]    |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-cbor:jar:2.13.4:compile (version managed from 2.12.6)
+[[1;34mINFO[m]    |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m]    |  \- joda-time:joda-time:jar:2.8.1:compile
+[[1;34mINFO[m]    \- com.amazonaws:jmespath-java:jar:1.12.400:compile
+[[1;34mINFO[m]       \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.12.7.1; omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mcom.tduck:tduck-webhook[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-webhook 0.0.1-SNAPSHOT                              [4/8][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-webhook[0;1m ---[m
+[[1;34mINFO[m] com.tduck:tduck-webhook:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.5.3; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[[1;34mINFO[m] |  |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework:spring-core:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- org.yaml:snakeyaml:jar:1.30:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile
+[[1;34mINFO[m] |  |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |  +- (org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-web:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework:spring-webmvc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     +- org.springframework:spring-aop:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- org.springframework:spring-context:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- org.springframework:spring-expression:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.mysql:mysql-connector-j:jar:8.0.32:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.18.24:compile
+[[1;34mINFO[m] |  +- com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  +- com.baomidou:mybatis-plus:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     +- com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[[1;34mINFO[m] |  |  |     |  \- org.mybatis:mybatis:jar:3.5.10:compile
+[[1;34mINFO[m] |  |  |     \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.8:compile (version managed from 2.5.3)
+[[1;34mINFO[m] |  |     +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[[1;34mINFO[m] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.springframework:spring-jdbc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        \- org.springframework:spring-tx:jar:5.3.25:compile
+[[1;34mINFO[m] |  |           +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |           \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.google.guava:guava:jar:30.1.1-jre:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[[1;34mINFO[m] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[[1;34mINFO[m] |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] |  +- cn.hutool:hutool-all:jar:5.8.16:compile
+[[1;34mINFO[m] |  +- org.springdoc:springdoc-openapi-ui:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  +- org.springdoc:springdoc-openapi-webmvc-core:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  +- org.springdoc:springdoc-openapi-common:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- io.swagger.core.v3:swagger-core:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile (version managed from 2.3.2)
+[[1;34mINFO[m] |  |  |  |     |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[[1;34mINFO[m] |  |  |  |     +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[[1;34mINFO[m] |  |  |  |     +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.2.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |  |  |  |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  +- (org.yaml:snakeyaml:jar:1.30:compile - version managed from 1.31; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-annotations:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-models:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     \- (jakarta.validation:jakarta.validation-api:jar:2.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-webmvc:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.webjars:swagger-ui:jar:4.11.1:compile
+[[1;34mINFO[m] |  |  +- org.webjars:webjars-locator-core:jar:0.50:compile
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  \- io.github.classgraph:classgraph:jar:4.8.147:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-validation:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  \- org.hibernate.validator:hibernate-validator:jar:6.2.5.Final:compile
+[[1;34mINFO[m] |  |     +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[[1;34mINFO[m] |  |     +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile (version managed from 3.4.1.Final)
+[[1;34mINFO[m] |  |     \- com.fasterxml:classmate:jar:1.5.1:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-mail:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-context-support:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[[1;34mINFO[m] |  |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile (version managed from 1.2.1)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |  |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.tencentcloudapi:tencentcloud-sdk-java:jar:4.0.11:compile (version managed from 3.1.977)
+[[1;34mINFO[m] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.5.0:compile (version managed from 1.12.0)
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.5.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okhttp:okhttp:jar:2.5.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 1.6.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.google.code.gson:gson:jar:2.9.1:compile (version managed from 2.2.4)
+[[1;34mINFO[m] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile (version managed from 2.3.0)
+[[1;34mINFO[m] |  |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  \- com.squareup.okhttp:logging-interceptor:jar:2.7.5:compile
+[[1;34mINFO[m] |  |     \- (com.squareup.okhttp:okhttp:jar:2.7.5:compile - omitted for conflict with 2.5.0)
+[[1;34mINFO[m] |  +- com.aliyun:dysmsapi20170525:jar:2.0.24:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-util:jar:0.2.18:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:endpoint-util:jar:0.0.7:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-openapi:jar:0.2.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea-util:jar:0.2.14:compile - omitted for conflict with 0.2.18)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:credentials-java:jar:0.2.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.3:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  |  \- com.sun.xml.bind:jaxb-impl:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:openapiutil:jar:0.1.14:compile - omitted for conflict with 0.2.1)
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea:jar:1.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:alibabacloud-gateway-spi:jar:0.0.1:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.aliyun:tea:jar:1.1.14:compile - omitted for conflict with 1.2.0)
+[[1;34mINFO[m] |  |  |  |  \- (com.aliyun:credentials-java:jar:0.2.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:tea-xml:jar:0.1.5:compile
+[[1;34mINFO[m] |  |  |  |  \- org.dom4j:dom4j:jar:2.0.3:compile
+[[1;34mINFO[m] |  |  |  \- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:openapiutil:jar:0.2.1:compile
+[[1;34mINFO[m] |  |     +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  +- org.bouncycastle:bcprov-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |     \- (org.bouncycastle:bcprov-jdk15on:jar:1.70:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.10.1; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-cache:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-context-support:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.sf.ehcache:ehcache:jar:2.10.9.2:compile (version managed from 2.9.1)
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  \- com.tencentcloudapi:tencentcloud-sdk-java-common:jar:3.1.977:compile
+[[1;34mINFO[m] |     +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:okhttp:jar:4.11.0:compile
+[[1;34mINFO[m] |     |  +- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 3.2.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile (version managed from 1.6.20)
+[[1;34mINFO[m] |     |  |  +- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile - version managed from 1.9.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] |     |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile
+[[1;34mINFO[m] |     |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.6.21:compile
+[[1;34mINFO[m] |     |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |     |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 4.9.3; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.4.10; omitted for duplicate)
+[[1;34mINFO[m] |     \- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m] \- org.springframework.retry:spring-retry:jar:1.3.4:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36mcom.tduck:tduck-form[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-form 0.0.1-SNAPSHOT                                 [5/8][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/com/tduck/tduck-storage/0.0.1-SNAPSHOT/maven-metadata.xml
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/com/tduck/tduck-webhook/0.0.1-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-form[0;1m ---[m
+[[1;34mINFO[m] com.tduck:tduck-form:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile
+[[1;34mINFO[m] |  |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |  +- (org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-web:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework:spring-webmvc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     +- org.springframework:spring-aop:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.mysql:mysql-connector-j:jar:8.0.32:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.18.24:compile
+[[1;34mINFO[m] |  +- com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  +- com.baomidou:mybatis-plus:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     +- com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[[1;34mINFO[m] |  |  |     |  \- org.mybatis:mybatis:jar:3.5.10:compile
+[[1;34mINFO[m] |  |  |     \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.8:compile (version managed from 2.5.3)
+[[1;34mINFO[m] |  |     +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[[1;34mINFO[m] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.springframework:spring-jdbc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        \- (org.springframework:spring-tx:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.google.guava:guava:jar:30.1.1-jre:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[[1;34mINFO[m] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[[1;34mINFO[m] |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] |  +- cn.hutool:hutool-all:jar:5.8.16:compile
+[[1;34mINFO[m] |  +- org.springdoc:springdoc-openapi-ui:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  +- org.springdoc:springdoc-openapi-webmvc-core:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  +- org.springdoc:springdoc-openapi-common:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- io.swagger.core.v3:swagger-core:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile (version managed from 2.3.2)
+[[1;34mINFO[m] |  |  |  |     |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[[1;34mINFO[m] |  |  |  |     +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[[1;34mINFO[m] |  |  |  |     +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.2.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |  |  |  |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  +- (org.yaml:snakeyaml:jar:1.30:compile - version managed from 1.31; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-annotations:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-models:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     \- (jakarta.validation:jakarta.validation-api:jar:2.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-webmvc:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.webjars:swagger-ui:jar:4.11.1:compile
+[[1;34mINFO[m] |  |  +- org.webjars:webjars-locator-core:jar:0.50:compile
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  \- io.github.classgraph:classgraph:jar:4.8.147:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-validation:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  \- org.hibernate.validator:hibernate-validator:jar:6.2.5.Final:compile
+[[1;34mINFO[m] |  |     +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[[1;34mINFO[m] |  |     +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile (version managed from 3.4.1.Final)
+[[1;34mINFO[m] |  |     \- com.fasterxml:classmate:jar:1.5.1:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-mail:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-context-support:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[[1;34mINFO[m] |  |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile (version managed from 1.2.1)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |  |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.tencentcloudapi:tencentcloud-sdk-java:jar:4.0.11:compile (version managed from 3.1.977)
+[[1;34mINFO[m] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.5.0:compile (version managed from 1.12.0)
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.5.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okhttp:okhttp:jar:2.5.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 1.6.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.google.code.gson:gson:jar:2.9.1:compile (version managed from 2.2.4)
+[[1;34mINFO[m] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile (version managed from 2.3.0)
+[[1;34mINFO[m] |  |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  \- com.squareup.okhttp:logging-interceptor:jar:2.7.5:compile
+[[1;34mINFO[m] |  |     \- (com.squareup.okhttp:okhttp:jar:2.7.5:compile - omitted for conflict with 2.5.0)
+[[1;34mINFO[m] |  +- com.aliyun:dysmsapi20170525:jar:2.0.24:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-util:jar:0.2.18:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:endpoint-util:jar:0.0.7:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-openapi:jar:0.2.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea-util:jar:0.2.14:compile - omitted for conflict with 0.2.18)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:credentials-java:jar:0.2.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.3:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  |  \- com.sun.xml.bind:jaxb-impl:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:openapiutil:jar:0.1.14:compile - omitted for conflict with 0.2.1)
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea:jar:1.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:alibabacloud-gateway-spi:jar:0.0.1:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.aliyun:tea:jar:1.1.14:compile - omitted for conflict with 1.2.0)
+[[1;34mINFO[m] |  |  |  |  \- (com.aliyun:credentials-java:jar:0.2.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:tea-xml:jar:0.1.5:compile
+[[1;34mINFO[m] |  |  |  |  \- org.dom4j:dom4j:jar:2.0.3:compile
+[[1;34mINFO[m] |  |  |  \- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:openapiutil:jar:0.2.1:compile
+[[1;34mINFO[m] |  |     +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  +- org.bouncycastle:bcprov-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |     \- (org.bouncycastle:bcprov-jdk15on:jar:1.70:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.10.1; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-cache:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-context-support:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.sf.ehcache:ehcache:jar:2.10.9.2:compile (version managed from 2.9.1)
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  \- com.tencentcloudapi:tencentcloud-sdk-java-common:jar:3.1.977:compile
+[[1;34mINFO[m] |     +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:okhttp:jar:4.11.0:compile
+[[1;34mINFO[m] |     |  +- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 3.2.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile (version managed from 1.6.20)
+[[1;34mINFO[m] |     |  |  +- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile - version managed from 1.9.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] |     |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile
+[[1;34mINFO[m] |     |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.6.21:compile
+[[1;34mINFO[m] |     |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |     |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 4.9.3; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.4.10; omitted for duplicate)
+[[1;34mINFO[m] |     \- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m] +- com.tduck:tduck-storage:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.aliyun.oss:aliyun-sdk-oss:jar:3.12.0:compile
+[[1;34mINFO[m] |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile (version managed from 4.4.1)
+[[1;34mINFO[m] |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile
+[[1;34mINFO[m] |  |  |  \- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.jdom:jdom2:jar:2.0.6.1:compile (version managed from 2.0.6)
+[[1;34mINFO[m] |  |  +- org.codehaus.jettison:jettison:jar:1.1:compile
+[[1;34mINFO[m] |  |  |  \- stax:stax-api:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:aliyun-java-sdk-core:jar:4.5.10:compile
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.6; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5.12; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.httpcomponents:httpcore:jar:4.4.16:compile - version managed from 4.4.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.5:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- io.opentracing:opentracing-api:jar:0.33.0:compile
+[[1;34mINFO[m] |  |  |  \- io.opentracing:opentracing-util:jar:0.33.0:compile
+[[1;34mINFO[m] |  |  |     +- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- io.opentracing:opentracing-noop:jar:0.33.0:compile
+[[1;34mINFO[m] |  |  |        \- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:aliyun-java-sdk-ram:jar:3.1.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:aliyun-java-sdk-kms:jar:2.11.0:compile
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.qiniu:qiniu-java-sdk:jar:7.11.0:compile
+[[1;34mINFO[m] |  |  +- (org.projectlombok:lombok:jar:1.18.24:runtime - version managed from 1.18.22; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:runtime - version managed from 3.14.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.google.code.gson:gson:jar:2.9.1:runtime - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.upyun:java-sdk:jar:4.2.2:compile
+[[1;34mINFO[m] |  |  +- junit:junit:jar:4.13.2:compile (version managed from 4.13.1)
+[[1;34mINFO[m] |  |  |  \- org.hamcrest:hamcrest-core:jar:2.2:compile (version managed from 1.3)
+[[1;34mINFO[m] |  |  |     \- org.hamcrest:hamcrest:jar:2.2:compile
+[[1;34mINFO[m] |  |  +- org.json:json:jar:20160212:compile
+[[1;34mINFO[m] |  |  \- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.14.9; omitted for duplicate)
+[[1;34mINFO[m] |  \- com.amazonaws:aws-java-sdk-s3:jar:1.12.400:compile
+[[1;34mINFO[m] |     +- com.amazonaws:aws-java-sdk-kms:jar:1.12.400:compile
+[[1;34mINFO[m] |     |  +- (com.amazonaws:aws-java-sdk-core:jar:1.12.400:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (com.amazonaws:jmespath-java:jar:1.12.400:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.amazonaws:aws-java-sdk-core:jar:1.12.400:compile
+[[1;34mINFO[m] |     |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[[1;34mINFO[m] |     |  +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5.13; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- software.amazon.ion:ion-java:jar:1.0.2:compile
+[[1;34mINFO[m] |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.12.7.1; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-cbor:jar:2.13.4:compile (version managed from 2.12.6)
+[[1;34mINFO[m] |     |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- joda-time:joda-time:jar:2.8.1:compile
+[[1;34mINFO[m] |     \- com.amazonaws:jmespath-java:jar:1.12.400:compile
+[[1;34mINFO[m] |        \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.12.7.1; omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.poi:poi:jar:5.1.0:compile
+[[1;34mINFO[m] |  +- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] |  +- org.apache.commons:commons-collections4:jar:4.4:compile
+[[1;34mINFO[m] |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[[1;34mINFO[m] |  +- commons-io:commons-io:jar:2.9.0:compile (version managed from 2.11.0)
+[[1;34mINFO[m] |  +- com.zaxxer:SparseBitSet:jar:1.2:compile
+[[1;34mINFO[m] |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile
+[[1;34mINFO[m] +- org.apache.poi:poi-ooxml:jar:5.1.0:compile
+[[1;34mINFO[m] |  +- (org.apache.poi:poi:jar:5.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.poi:poi-ooxml-lite:jar:5.1.0:compile
+[[1;34mINFO[m] |  |  \- (org.apache.xmlbeans:xmlbeans:jar:5.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.xmlbeans:xmlbeans:jar:5.0.2:compile
+[[1;34mINFO[m] |  |  +- (org.apache.logging.log4j:log4j-api:jar:2.17.2:compile - version managed from 2.14.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- xml-apis:xml-apis:jar:1.4.01:compile
+[[1;34mINFO[m] |  +- org.apache.commons:commons-compress:jar:1.21:compile
+[[1;34mINFO[m] |  +- (commons-io:commons-io:jar:2.9.0:compile - version managed from 2.11.0; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.github.virtuald:curvesapi:jar:1.06:compile
+[[1;34mINFO[m] |  +- (org.apache.logging.log4j:log4j-api:jar:2.17.2:compile - version managed from 2.14.1; omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-collections4:jar:4.4:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-data-mongodb:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.17.2:compile - version managed from 2.14.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[[1;34mINFO[m] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-core:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.30:compile (version managed from 1.31)
+[[1;34mINFO[m] |  +- org.mongodb:mongodb-driver-sync:jar:4.6.1:compile
+[[1;34mINFO[m] |  |  +- org.mongodb:bson:jar:4.6.1:compile
+[[1;34mINFO[m] |  |  \- org.mongodb:mongodb-driver-core:jar:4.6.1:compile
+[[1;34mINFO[m] |  |     +- (org.mongodb:bson:jar:4.6.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.mongodb:bson-record-codec:jar:4.6.1:runtime
+[[1;34mINFO[m] |  |        \- (org.mongodb:bson:jar:4.6.1:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework.data:spring-data-mongodb:jar:3.4.7:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-tx:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-context:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-beans:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-expression:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework.data:spring-data-commons:jar:2.7.7:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.mongodb:mongodb-driver-core:jar:4.6.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[[1;34mINFO[m] \- com.tduck:tduck-webhook:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]    +- (com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m]    \- org.springframework.retry:spring-retry:jar:1.3.4:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mcom.tduck:tduck-account[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-account 0.0.1-SNAPSHOT                              [6/8][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-account[0;1m ---[m
+[[1;34mINFO[m] com.tduck:tduck-account:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.5.3; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[[1;34mINFO[m] |  |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework:spring-core:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- org.yaml:snakeyaml:jar:1.30:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.8.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |  +- (org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-web:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework:spring-webmvc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     +- org.springframework:spring-aop:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- org.springframework:spring-context:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- org.springframework:spring-expression:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.mysql:mysql-connector-j:jar:8.0.32:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.18.24:compile
+[[1;34mINFO[m] |  +- com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  +- com.baomidou:mybatis-plus:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     +- com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[[1;34mINFO[m] |  |  |     |  \- org.mybatis:mybatis:jar:3.5.10:compile
+[[1;34mINFO[m] |  |  |     \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.8:compile (version managed from 2.5.3)
+[[1;34mINFO[m] |  |     +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[[1;34mINFO[m] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.springframework:spring-jdbc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        \- org.springframework:spring-tx:jar:5.3.25:compile
+[[1;34mINFO[m] |  |           +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |           \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.google.guava:guava:jar:30.1.1-jre:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[[1;34mINFO[m] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[[1;34mINFO[m] |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] |  +- cn.hutool:hutool-all:jar:5.8.16:compile
+[[1;34mINFO[m] |  +- org.springdoc:springdoc-openapi-ui:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  +- org.springdoc:springdoc-openapi-webmvc-core:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  +- org.springdoc:springdoc-openapi-common:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- io.swagger.core.v3:swagger-core:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile (version managed from 2.3.2)
+[[1;34mINFO[m] |  |  |  |     |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[[1;34mINFO[m] |  |  |  |     +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[[1;34mINFO[m] |  |  |  |     +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.2.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |  |  |  |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  +- (org.yaml:snakeyaml:jar:1.30:compile - version managed from 1.31; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-annotations:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-models:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     \- (jakarta.validation:jakarta.validation-api:jar:2.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-webmvc:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.webjars:swagger-ui:jar:4.11.1:compile
+[[1;34mINFO[m] |  |  +- org.webjars:webjars-locator-core:jar:0.50:compile
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.github.classgraph:classgraph:jar:4.8.147:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-validation:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  \- org.hibernate.validator:hibernate-validator:jar:6.2.5.Final:compile
+[[1;34mINFO[m] |  |     +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[[1;34mINFO[m] |  |     +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile (version managed from 3.4.1.Final)
+[[1;34mINFO[m] |  |     \- com.fasterxml:classmate:jar:1.5.1:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-mail:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-context-support:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[[1;34mINFO[m] |  |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile (version managed from 1.2.1)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |  |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.tencentcloudapi:tencentcloud-sdk-java:jar:4.0.11:compile (version managed from 3.1.977)
+[[1;34mINFO[m] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.5.0:compile (version managed from 1.12.0)
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.5.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okhttp:okhttp:jar:2.5.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 1.6.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.google.code.gson:gson:jar:2.9.1:compile (version managed from 2.2.4)
+[[1;34mINFO[m] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile (version managed from 2.3.0)
+[[1;34mINFO[m] |  |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  \- com.squareup.okhttp:logging-interceptor:jar:2.7.5:compile
+[[1;34mINFO[m] |  |     \- (com.squareup.okhttp:okhttp:jar:2.7.5:compile - omitted for conflict with 2.5.0)
+[[1;34mINFO[m] |  +- com.aliyun:dysmsapi20170525:jar:2.0.24:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-util:jar:0.2.18:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:endpoint-util:jar:0.0.7:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-openapi:jar:0.2.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea-util:jar:0.2.14:compile - omitted for conflict with 0.2.18)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:credentials-java:jar:0.2.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.3:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  |  \- com.sun.xml.bind:jaxb-impl:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:openapiutil:jar:0.1.14:compile - omitted for conflict with 0.2.1)
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea:jar:1.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:alibabacloud-gateway-spi:jar:0.0.1:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.aliyun:tea:jar:1.1.14:compile - omitted for conflict with 1.2.0)
+[[1;34mINFO[m] |  |  |  |  \- (com.aliyun:credentials-java:jar:0.2.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:tea-xml:jar:0.1.5:compile
+[[1;34mINFO[m] |  |  |  |  \- org.dom4j:dom4j:jar:2.0.3:compile
+[[1;34mINFO[m] |  |  |  \- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:openapiutil:jar:0.2.1:compile
+[[1;34mINFO[m] |  |     +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  +- org.bouncycastle:bcprov-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |     \- (org.bouncycastle:bcprov-jdk15on:jar:1.70:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.10.1; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-cache:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-context-support:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.sf.ehcache:ehcache:jar:2.10.9.2:compile (version managed from 2.9.1)
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  \- com.tencentcloudapi:tencentcloud-sdk-java-common:jar:3.1.977:compile
+[[1;34mINFO[m] |     +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:okhttp:jar:4.11.0:compile
+[[1;34mINFO[m] |     |  +- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 3.2.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile (version managed from 1.6.20)
+[[1;34mINFO[m] |     |  |  +- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile - version managed from 1.9.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] |     |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile
+[[1;34mINFO[m] |     |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.6.21:compile
+[[1;34mINFO[m] |     |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |     |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 4.9.3; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.4.10; omitted for duplicate)
+[[1;34mINFO[m] |     \- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m] +- io.jsonwebtoken:jjwt:jar:0.7.0:compile
+[[1;34mINFO[m] |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile
+[[1;34mINFO[m] |     +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |     \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile
+[[1;34mINFO[m] \- org.springframework.security:spring-security-crypto:jar:5.7.6:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36mcom.tduck:tduck-wx-mp[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-wx-mp 0.0.1-SNAPSHOT                                [7/8][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-wx-mp[0;1m ---[m
+[[1;34mINFO[m] com.tduck:tduck-wx-mp:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.5.3; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[[1;34mINFO[m] |  |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework:spring-core:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- org.yaml:snakeyaml:jar:1.30:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile
+[[1;34mINFO[m] |  |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |  +- (org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-web:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework:spring-webmvc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     +- org.springframework:spring-aop:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- org.springframework:spring-context:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- org.springframework:spring-expression:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.mysql:mysql-connector-j:jar:8.0.32:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.18.24:compile
+[[1;34mINFO[m] |  +- com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  +- com.baomidou:mybatis-plus:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     +- com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[[1;34mINFO[m] |  |  |     |  \- org.mybatis:mybatis:jar:3.5.10:compile
+[[1;34mINFO[m] |  |  |     \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.8:compile (version managed from 2.5.3)
+[[1;34mINFO[m] |  |     +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[[1;34mINFO[m] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.springframework:spring-jdbc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        \- org.springframework:spring-tx:jar:5.3.25:compile
+[[1;34mINFO[m] |  |           +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |           \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.google.guava:guava:jar:30.1.1-jre:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[[1;34mINFO[m] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[[1;34mINFO[m] |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] |  +- cn.hutool:hutool-all:jar:5.8.16:compile
+[[1;34mINFO[m] |  +- org.springdoc:springdoc-openapi-ui:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  +- org.springdoc:springdoc-openapi-webmvc-core:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  +- org.springdoc:springdoc-openapi-common:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- io.swagger.core.v3:swagger-core:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile (version managed from 2.3.2)
+[[1;34mINFO[m] |  |  |  |     |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[[1;34mINFO[m] |  |  |  |     +- (org.apache.commons:commons-lang3:jar:3.12.0:compile - version managed from 3.10; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.2.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |  |  |  |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  +- (org.yaml:snakeyaml:jar:1.30:compile - version managed from 1.31; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-annotations:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-models:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     \- (jakarta.validation:jakarta.validation-api:jar:2.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-webmvc:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.webjars:swagger-ui:jar:4.11.1:compile
+[[1;34mINFO[m] |  |  +- org.webjars:webjars-locator-core:jar:0.50:compile
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  \- io.github.classgraph:classgraph:jar:4.8.147:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-validation:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  \- org.hibernate.validator:hibernate-validator:jar:6.2.5.Final:compile
+[[1;34mINFO[m] |  |     +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[[1;34mINFO[m] |  |     +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile (version managed from 3.4.1.Final)
+[[1;34mINFO[m] |  |     \- com.fasterxml:classmate:jar:1.5.1:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-mail:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-context-support:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[[1;34mINFO[m] |  |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile (version managed from 1.2.1)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |  |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.tencentcloudapi:tencentcloud-sdk-java:jar:4.0.11:compile (version managed from 3.1.977)
+[[1;34mINFO[m] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.5.0:compile (version managed from 1.12.0)
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.5.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okhttp:okhttp:jar:2.5.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 1.6.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.google.code.gson:gson:jar:2.9.1:compile (version managed from 2.2.4)
+[[1;34mINFO[m] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile (version managed from 2.3.0)
+[[1;34mINFO[m] |  |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  \- com.squareup.okhttp:logging-interceptor:jar:2.7.5:compile
+[[1;34mINFO[m] |  |     \- (com.squareup.okhttp:okhttp:jar:2.7.5:compile - omitted for conflict with 2.5.0)
+[[1;34mINFO[m] |  +- com.aliyun:dysmsapi20170525:jar:2.0.24:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-util:jar:0.2.18:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:endpoint-util:jar:0.0.7:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-openapi:jar:0.2.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea-util:jar:0.2.14:compile - omitted for conflict with 0.2.18)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:credentials-java:jar:0.2.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.3:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  |  \- com.sun.xml.bind:jaxb-impl:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:openapiutil:jar:0.1.14:compile - omitted for conflict with 0.2.1)
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea:jar:1.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:alibabacloud-gateway-spi:jar:0.0.1:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.aliyun:tea:jar:1.1.14:compile - omitted for conflict with 1.2.0)
+[[1;34mINFO[m] |  |  |  |  \- (com.aliyun:credentials-java:jar:0.2.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:tea-xml:jar:0.1.5:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.dom4j:dom4j:jar:2.0.3:compile - omitted for conflict with 2.1.3)
+[[1;34mINFO[m] |  |  |  \- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:openapiutil:jar:0.2.1:compile
+[[1;34mINFO[m] |  |     +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  +- org.bouncycastle:bcprov-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |     \- (org.bouncycastle:bcprov-jdk15on:jar:1.70:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.10; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.10.1; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-cache:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-context-support:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.sf.ehcache:ehcache:jar:2.10.9.2:compile (version managed from 2.9.1)
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  \- com.tencentcloudapi:tencentcloud-sdk-java-common:jar:3.1.977:compile
+[[1;34mINFO[m] |     +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:okhttp:jar:4.11.0:compile
+[[1;34mINFO[m] |     |  +- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 3.2.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile (version managed from 1.6.20)
+[[1;34mINFO[m] |     |  |  +- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile - version managed from 1.9.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] |     |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile
+[[1;34mINFO[m] |     |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.6.21:compile
+[[1;34mINFO[m] |     |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |     |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 4.9.3; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.4.10; omitted for duplicate)
+[[1;34mINFO[m] |     \- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m] \- com.github.binarywang:weixin-java-mp:jar:4.1.0:compile
+[[1;34mINFO[m]    \- com.github.binarywang:weixin-java-common:jar:4.1.0:compile
+[[1;34mINFO[m]       +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m]       +- com.thoughtworks.xstream:xstream:jar:1.4.17:compile
+[[1;34mINFO[m]       |  \- io.github.x-stream:mxparser:jar:1.2.1:compile
+[[1;34mINFO[m]       |     \- xmlpull:xmlpull:jar:1.1.3.1:compile
+[[1;34mINFO[m]       +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile (version managed from 4.5)
+[[1;34mINFO[m]       |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile
+[[1;34mINFO[m]       |  \- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m]       +- org.apache.httpcomponents:httpmime:jar:4.5.14:compile (version managed from 4.5)
+[[1;34mINFO[m]       |  \- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5; omitted for duplicate)
+[[1;34mINFO[m]       +- org.slf4j:jcl-over-slf4j:jar:1.7.36:compile (version managed from 1.7.30)
+[[1;34mINFO[m]       |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m]       +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.0; omitted for duplicate)
+[[1;34mINFO[m]       +- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m]       +- commons-io:commons-io:jar:2.9.0:compile (version managed from 2.7)
+[[1;34mINFO[m]       +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[[1;34mINFO[m]       +- (com.google.guava:guava:jar:30.1.1-jre:compile - version managed from 29.0-jre; omitted for duplicate)
+[[1;34mINFO[m]       \- org.dom4j:dom4j:jar:2.1.3:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36mcom.tduck:tduck-api[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding tduck-api 0.0.1-SNAPSHOT                                  [8/8][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/pl/project13/maven/git-commit-id-plugin/2.2.5/git-commit-id-plugin-2.2.5.pom
+Downloaded from public: https://maven.aliyun.com/nexus/content/groups/public/pl/project13/maven/git-commit-id-plugin/2.2.5/git-commit-id-plugin-2.2.5.pom (0 B at 0 B/s)
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/pl/project13/maven/git-commit-id-plugin/2.2.5/git-commit-id-plugin-2.2.5.jar
+Downloaded from public: https://maven.aliyun.com/nexus/content/groups/public/pl/project13/maven/git-commit-id-plugin/2.2.5/git-commit-id-plugin-2.2.5.jar (0 B at 0 B/s)
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/com/tduck/tduck-form/0.0.1-SNAPSHOT/maven-metadata.xml
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/com/tduck/tduck-account/0.0.1-SNAPSHOT/maven-metadata.xml
+Downloading from public: https://maven.aliyun.com/nexus/content/groups/public/com/tduck/tduck-wx-mp/0.0.1-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mtduck-api[0;1m ---[m
+[[1;34mINFO[m] com.tduck:tduck-api:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.0.4.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.33; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.17.2:compile - version managed from 2.14.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[[1;34mINFO[m] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.30:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile
+[[1;34mINFO[m] |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile
+[[1;34mINFO[m] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:compile
+[[1;34mINFO[m] |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-web:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-webmvc:jar:5.3.25:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-aop:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-context:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- org.springframework:spring-expression:jar:5.3.25:compile
+[[1;34mINFO[m] |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-test:jar:2.7.8:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-test:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-test:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.jayway.jsonpath:json-path:jar:2.7.0:compile
+[[1;34mINFO[m] |  |  +- net.minidev:json-smart:jar:2.4.8:compile (version managed from 2.4.7)
+[[1;34mINFO[m] |  |  |  \- net.minidev:accessors-smart:jar:2.4.8:compile
+[[1;34mINFO[m] |  |  |     \- org.ow2.asm:asm:jar:9.1:compile
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile
+[[1;34mINFO[m] |  |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[[1;34mINFO[m] |  +- org.assertj:assertj-core:jar:3.22.0:compile
+[[1;34mINFO[m] |  +- org.hamcrest:hamcrest:jar:2.2:compile
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter:jar:5.8.2:compile
+[[1;34mINFO[m] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.8.2:compile
+[[1;34mINFO[m] |  |  |  +- org.opentest4j:opentest4j:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.8.2:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:compile
+[[1;34mINFO[m] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.8.2:compile
+[[1;34mINFO[m] |  |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:runtime
+[[1;34mINFO[m] |  |     +- org.junit.platform:junit-platform-engine:jar:1.8.2:runtime
+[[1;34mINFO[m] |  |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.junit.platform:junit-platform-commons:jar:1.8.2:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.mockito:mockito-core:jar:4.5.1:compile
+[[1;34mINFO[m] |  |  +- net.bytebuddy:byte-buddy:jar:1.12.22:compile (version managed from 1.12.9)
+[[1;34mINFO[m] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.12.22:compile (version managed from 1.12.9)
+[[1;34mINFO[m] |  |  \- org.objenesis:objenesis:jar:3.2:runtime
+[[1;34mINFO[m] |  +- org.mockito:mockito-junit-jupiter:jar:4.5.1:compile
+[[1;34mINFO[m] |  |  +- (org.mockito:mockito-core:jar:4.5.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.skyscreamer:jsonassert:jar:1.5.1:compile
+[[1;34mINFO[m] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-core:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-test:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.xmlunit:xmlunit-core:jar:2.9.1:compile
+[[1;34mINFO[m] +- commons-io:commons-io:jar:2.9.0:compile
+[[1;34mINFO[m] +- com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.mysql:mysql-connector-j:jar:8.0.32:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.18.24:compile
+[[1;34mINFO[m] |  +- com.baomidou:mybatis-plus-boot-starter:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  +- com.baomidou:mybatis-plus:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |  \- com.baomidou:mybatis-plus-extension:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     +- com.baomidou:mybatis-plus-core:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.5.3:compile
+[[1;34mINFO[m] |  |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.4:compile
+[[1;34mINFO[m] |  |  |     |  \- org.mybatis:mybatis:jar:3.5.10:compile
+[[1;34mINFO[m] |  |  |     \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.5.3; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.8:compile (version managed from 2.5.3)
+[[1;34mINFO[m] |  |     +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[[1;34mINFO[m] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- org.springframework:spring-jdbc:jar:5.3.25:compile
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |        \- (org.springframework:spring-tx:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.google.guava:guava:jar:30.1.1-jre:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[[1;34mINFO[m] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[[1;34mINFO[m] |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] |  +- cn.hutool:hutool-all:jar:5.8.16:compile
+[[1;34mINFO[m] |  +- org.springdoc:springdoc-openapi-ui:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  +- org.springdoc:springdoc-openapi-webmvc-core:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  +- org.springdoc:springdoc-openapi-common:jar:1.6.9:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile - version managed from 2.7.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.springframework:spring-web:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- io.swagger.core.v3:swagger-core:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- (jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile - version managed from 2.3.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (org.apache.commons:commons-lang3:jar:3.12.0:compile - version managed from 3.10; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.2.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.13.4:compile (version managed from 2.13.2)
+[[1;34mINFO[m] |  |  |  |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  +- (org.yaml:snakeyaml:jar:1.30:compile - version managed from 1.31; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-annotations:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     +- io.swagger.core.v3:swagger-models:jar:2.2.0:compile
+[[1;34mINFO[m] |  |  |  |     |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.2; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     \- (jakarta.validation:jakarta.validation-api:jar:2.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-webmvc:jar:5.3.25:compile - version managed from 5.3.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.webjars:swagger-ui:jar:4.11.1:compile
+[[1;34mINFO[m] |  |  +- org.webjars:webjars-locator-core:jar:0.50:compile
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.github.classgraph:classgraph:jar:4.8.147:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-validation:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.hibernate.validator:hibernate-validator:jar:6.2.5.Final:compile
+[[1;34mINFO[m] |  |     +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[[1;34mINFO[m] |  |     +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile (version managed from 3.4.1.Final)
+[[1;34mINFO[m] |  |     \- com.fasterxml:classmate:jar:1.5.1:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-mail:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework:spring-context-support:jar:5.3.25:compile
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[[1;34mINFO[m] |  |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile (version managed from 1.2.1)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |  |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.tencentcloudapi:tencentcloud-sdk-java:jar:4.0.11:compile (version managed from 3.1.977)
+[[1;34mINFO[m] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.5.0:compile (version managed from 1.12.0)
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.5.0:compile
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile
+[[1;34mINFO[m] |  |  +- com.squareup.okhttp:okhttp:jar:2.5.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 1.6.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.google.code.gson:gson:jar:2.9.1:compile (version managed from 2.2.4)
+[[1;34mINFO[m] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile (version managed from 2.3.0)
+[[1;34mINFO[m] |  |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  \- com.squareup.okhttp:logging-interceptor:jar:2.7.5:compile
+[[1;34mINFO[m] |  |     \- (com.squareup.okhttp:okhttp:jar:2.7.5:compile - omitted for conflict with 2.5.0)
+[[1;34mINFO[m] |  +- com.aliyun:dysmsapi20170525:jar:2.0.24:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-util:jar:0.2.18:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:endpoint-util:jar:0.0.7:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:tea:jar:1.2.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.12.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.9.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:tea-openapi:jar:0.2.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea-util:jar:0.2.14:compile - omitted for conflict with 0.2.18)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:credentials-java:jar:0.2.4:compile
+[[1;34mINFO[m] |  |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.3:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  |  \- com.sun.xml.bind:jaxb-impl:jar:2.3.0:compile
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:openapiutil:jar:0.1.14:compile - omitted for conflict with 0.2.1)
+[[1;34mINFO[m] |  |  |  +- (com.aliyun:tea:jar:1.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:alibabacloud-gateway-spi:jar:0.0.1:compile
+[[1;34mINFO[m] |  |  |  |  +- (com.aliyun:tea:jar:1.1.14:compile - omitted for conflict with 1.2.0)
+[[1;34mINFO[m] |  |  |  |  \- (com.aliyun:credentials-java:jar:0.2.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.aliyun:tea-xml:jar:0.1.5:compile
+[[1;34mINFO[m] |  |  |  |  \- (org.dom4j:dom4j:jar:2.0.3:compile - omitted for conflict with 2.1.3)
+[[1;34mINFO[m] |  |  |  \- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:openapiutil:jar:0.2.1:compile
+[[1;34mINFO[m] |  |     +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  +- org.bouncycastle:bcprov-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[[1;34mINFO[m] |  |     |     \- (org.bouncycastle:bcprov-jdk15on:jar:1.70:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.10.1; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-cache:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-context-support:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- net.sf.ehcache:ehcache:jar:2.10.9.2:compile (version managed from 2.9.1)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[[1;34mINFO[m] |  \- com.tencentcloudapi:tencentcloud-sdk-java-common:jar:3.1.977:compile
+[[1;34mINFO[m] |     +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:okhttp:jar:4.11.0:compile
+[[1;34mINFO[m] |     |  +- (com.squareup.okio:okio:jar:3.5.0:compile - version managed from 3.2.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile (version managed from 1.6.20)
+[[1;34mINFO[m] |     |  |  +- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.6.21:compile - version managed from 1.9.0; omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m] |     |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile
+[[1;34mINFO[m] |     |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.6.21:compile
+[[1;34mINFO[m] |     |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.6.21:compile - version managed from 1.6.20; omitted for duplicate)
+[[1;34mINFO[m] |     +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.9; omitted for duplicate)
+[[1;34mINFO[m] |     +- com.squareup.okhttp3:logging-interceptor:jar:4.9.3:compile (version managed from 3.12.13)
+[[1;34mINFO[m] |     |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 4.9.3; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.6.21:compile - version managed from 1.4.10; omitted for duplicate)
+[[1;34mINFO[m] |     \- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m] +- com.tduck:tduck-form:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.tduck:tduck-storage:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.poi:poi:jar:5.1.0:compile
+[[1;34mINFO[m] |  |  +- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] |  |  +- (org.apache.commons:commons-collections4:jar:4.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[[1;34mINFO[m] |  |  +- (commons-io:commons-io:jar:2.9.0:compile - version managed from 2.11.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.zaxxer:SparseBitSet:jar:1.2:compile
+[[1;34mINFO[m] |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.17.2:compile - version managed from 2.14.1; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.poi:poi-ooxml:jar:5.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-data-mongodb:jar:2.7.8:compile
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.mongodb:mongodb-driver-sync:jar:4.6.1:compile
+[[1;34mINFO[m] |  |  |  +- org.mongodb:bson:jar:4.6.1:compile
+[[1;34mINFO[m] |  |  |  \- org.mongodb:mongodb-driver-core:jar:4.6.1:compile
+[[1;34mINFO[m] |  |  |     +- (org.mongodb:bson:jar:4.6.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- org.mongodb:bson-record-codec:jar:4.6.1:runtime
+[[1;34mINFO[m] |  |  |        \- (org.mongodb:bson:jar:4.6.1:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.springframework.data:spring-data-mongodb:jar:3.4.7:compile
+[[1;34mINFO[m] |  |     +- org.springframework:spring-tx:jar:5.3.25:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- org.springframework.data:spring-data-commons:jar:2.7.7:compile
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (org.mongodb:mongodb-driver-core:jar:4.6.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.tduck:tduck-webhook:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.tduck:tduck-account:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.jsonwebtoken:jjwt:jar:0.7.0:compile
+[[1;34mINFO[m] |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.8.2; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework.security:spring-security-crypto:jar:5.7.6:compile
+[[1;34mINFO[m] +- com.tduck:tduck-storage:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (org.springframework.boot:spring-boot-starter-web:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.aliyun.oss:aliyun-sdk-oss:jar:3.12.0:compile
+[[1;34mINFO[m] |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile (version managed from 4.4.1)
+[[1;34mINFO[m] |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile (version managed from 4.4.13)
+[[1;34mINFO[m] |  |  |  \- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.jdom:jdom2:jar:2.0.6.1:compile (version managed from 2.0.6)
+[[1;34mINFO[m] |  |  +- org.codehaus.jettison:jettison:jar:1.1:compile
+[[1;34mINFO[m] |  |  |  \- stax:stax-api:jar:1.0.1:compile
+[[1;34mINFO[m] |  |  +- com.aliyun:aliyun-java-sdk-core:jar:4.5.10:compile
+[[1;34mINFO[m] |  |  |  +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.6; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5.12; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.httpcomponents:httpcore:jar:4.4.16:compile - version managed from 4.4.13; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:compile - version managed from 2.3.0; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.jacoco:org.jacoco.agent:jar:runtime:0.8.5:compile - omitted for conflict with 0.8.4)
+[[1;34mINFO[m] |  |  |  +- (org.ini4j:ini4j:jar:0.5.4:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- io.opentracing:opentracing-api:jar:0.33.0:compile
+[[1;34mINFO[m] |  |  |  \- io.opentracing:opentracing-util:jar:0.33.0:compile
+[[1;34mINFO[m] |  |  |     +- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- io.opentracing:opentracing-noop:jar:0.33.0:compile
+[[1;34mINFO[m] |  |  |        \- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.aliyun:aliyun-java-sdk-ram:jar:3.1.0:compile
+[[1;34mINFO[m] |  |  |  \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.aliyun:aliyun-java-sdk-kms:jar:2.11.0:compile
+[[1;34mINFO[m] |  |     \- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.qiniu:qiniu-java-sdk:jar:7.11.0:compile
+[[1;34mINFO[m] |  |  +- (org.projectlombok:lombok:jar:1.18.24:runtime - version managed from 1.18.22; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.squareup.okhttp3:okhttp:jar:4.11.0:runtime - version managed from 3.14.4; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.google.code.gson:gson:jar:2.9.1:runtime - version managed from 2.8.5; omitted for duplicate)
+[[1;34mINFO[m] |  +- com.upyun:java-sdk:jar:4.2.2:compile
+[[1;34mINFO[m] |  |  +- junit:junit:jar:4.13.2:compile (version managed from 4.13.1)
+[[1;34mINFO[m] |  |  |  \- org.hamcrest:hamcrest-core:jar:2.2:compile (version managed from 1.3)
+[[1;34mINFO[m] |  |  |     \- (org.hamcrest:hamcrest:jar:2.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.json:json:jar:20160212:compile
+[[1;34mINFO[m] |  |  \- (com.squareup.okhttp3:okhttp:jar:4.11.0:compile - version managed from 3.14.9; omitted for duplicate)
+[[1;34mINFO[m] |  \- com.amazonaws:aws-java-sdk-s3:jar:1.12.400:compile
+[[1;34mINFO[m] |     +- com.amazonaws:aws-java-sdk-kms:jar:1.12.400:compile
+[[1;34mINFO[m] |     |  +- (com.amazonaws:aws-java-sdk-core:jar:1.12.400:compile - omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (com.amazonaws:jmespath-java:jar:1.12.400:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- com.amazonaws:aws-java-sdk-core:jar:1.12.400:compile
+[[1;34mINFO[m] |     |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[[1;34mINFO[m] |     |  +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.11; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5.13; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- software.amazon.ion:ion-java:jar:1.0.2:compile
+[[1;34mINFO[m] |     |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.12.7.1; omitted for duplicate)
+[[1;34mINFO[m] |     |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-cbor:jar:2.13.4:compile (version managed from 2.12.6)
+[[1;34mINFO[m] |     |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[[1;34mINFO[m] |     |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.1; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- joda-time:joda-time:jar:2.8.1:compile
+[[1;34mINFO[m] |     \- com.amazonaws:jmespath-java:jar:1.12.400:compile
+[[1;34mINFO[m] |        \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.12.7.1; omitted for duplicate)
+[[1;34mINFO[m] +- com.tduck:tduck-webhook:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework.retry:spring-retry:jar:1.3.4:compile
+[[1;34mINFO[m] +- com.tduck:tduck-wx-mp:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (com.tduck:tduck-common:jar:0.0.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.github.binarywang:weixin-java-mp:jar:4.1.0:compile
+[[1;34mINFO[m] |     \- com.github.binarywang:weixin-java-common:jar:4.1.0:compile
+[[1;34mINFO[m] |        +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |        +- com.thoughtworks.xstream:xstream:jar:1.4.17:compile
+[[1;34mINFO[m] |        |  \- io.github.x-stream:mxparser:jar:1.2.1:compile
+[[1;34mINFO[m] |        |     \- xmlpull:xmlpull:jar:1.1.3.1:compile
+[[1;34mINFO[m] |        +- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5; omitted for duplicate)
+[[1;34mINFO[m] |        +- org.apache.httpcomponents:httpmime:jar:4.5.14:compile (version managed from 4.5)
+[[1;34mINFO[m] |        |  \- (org.apache.httpcomponents:httpclient:jar:4.5.14:compile - version managed from 4.5; omitted for duplicate)
+[[1;34mINFO[m] |        +- org.slf4j:jcl-over-slf4j:jar:1.7.36:compile (version managed from 1.7.30)
+[[1;34mINFO[m] |        |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[[1;34mINFO[m] |        +- (com.google.code.gson:gson:jar:2.9.1:compile - version managed from 2.8.0; omitted for duplicate)
+[[1;34mINFO[m] |        +- (commons-codec:commons-codec:jar:1.15:compile - version managed from 1.10; omitted for duplicate)
+[[1;34mINFO[m] |        +- (commons-io:commons-io:jar:2.9.0:compile - version managed from 2.7; omitted for duplicate)
+[[1;34mINFO[m] |        +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[[1;34mINFO[m] |        +- (com.google.guava:guava:jar:30.1.1-jre:compile - version managed from 29.0-jre; omitted for duplicate)
+[[1;34mINFO[m] |        \- org.dom4j:dom4j:jar:2.1.3:compile
+[[1;34mINFO[m] +- com.anji-plus:spring-boot-starter-captcha:jar:1.2.8:compile
+[[1;34mINFO[m] |  +- com.anji-plus:captcha:jar:1.2.8:compile
+[[1;34mINFO[m] |  \- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[[1;34mINFO[m] |     \- (org.springframework.boot:spring-boot:jar:2.7.8:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.alibaba:fastjson:jar:2.0.26:compile
+[[1;34mINFO[m] |  \- com.alibaba.fastjson2:fastjson2-extension:jar:2.0.26:compile
+[[1;34mINFO[m] |     \- com.alibaba.fastjson2:fastjson2:jar:2.0.26:compile
+[[1;34mINFO[m] \- org.apache.poi:poi-ooxml:jar:5.1.0:compile
+[[1;34mINFO[m]    +- (org.apache.poi:poi:jar:5.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.poi:poi-ooxml-lite:jar:5.1.0:compile
+[[1;34mINFO[m]    |  \- (org.apache.xmlbeans:xmlbeans:jar:5.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- org.apache.xmlbeans:xmlbeans:jar:5.0.2:compile
+[[1;34mINFO[m]    |  +- (org.apache.logging.log4j:log4j-api:jar:2.17.2:compile - version managed from 2.14.1; omitted for duplicate)
+[[1;34mINFO[m]    |  \- xml-apis:xml-apis:jar:1.4.01:compile
+[[1;34mINFO[m]    +- org.apache.commons:commons-compress:jar:1.21:compile
+[[1;34mINFO[m]    +- (commons-io:commons-io:jar:2.9.0:compile - version managed from 2.11.0; omitted for duplicate)
+[[1;34mINFO[m]    +- com.github.virtuald:curvesapi:jar:1.06:compile
+[[1;34mINFO[m]    +- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile
+[[1;34mINFO[m]    \- org.apache.commons:commons-collections4:jar:4.4:compile
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for tduck-platform 0.0.1-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] tduck-platform ..................................... [1;32mSUCCESS[m [  0.388 s]
+[[1;34mINFO[m] tduck-common ....................................... [1;32mSUCCESS[m [  2.546 s]
+[[1;34mINFO[m] tduck-storage ...................................... [1;32mSUCCESS[m [  1.220 s]
+[[1;34mINFO[m] tduck-webhook ...................................... [1;32mSUCCESS[m [  0.078 s]
+[[1;34mINFO[m] tduck-form ......................................... [1;32mSUCCESS[m [  0.810 s]
+[[1;34mINFO[m] tduck-account ...................................... [1;32mSUCCESS[m [  0.069 s]
+[[1;34mINFO[m] tduck-wx-mp ........................................ [1;32mSUCCESS[m [  0.104 s]
+[[1;34mINFO[m] tduck-api .......................................... [1;32mSUCCESS[m [  1.305 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  6.739 s
+[[1;34mINFO[m] Finished at: 2024-10-23T18:12:32Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

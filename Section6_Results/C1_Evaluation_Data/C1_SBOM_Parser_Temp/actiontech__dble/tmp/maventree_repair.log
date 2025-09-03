@@ -1,0 +1,200 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.actiontech:dble >-------------------------
+[INFO] Building dble-server 9.9.9.9
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The POM for com.alibaba:druid:jar:1.2.6 is invalid, transitive dependencies (if any) will not be available, enable debug logging for more details
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-core/maven-metadata.xml
+Downloading from jenkins: https://repo.jenkins-ci.org/releases/io/grpc/grpc-core/maven-metadata.xml
+Downloading from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-core/maven-metadata.xml
+Progress (1): 3.5/5.7 kB
+Progress (1): 5.7 kB    
+                    
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-core/maven-metadata.xml (5.7 kB at 7.0 kB/s)
+Progress (1): 2.7/5.7 kB
+Progress (1): 5.5/5.7 kB
+Progress (1): 5.7 kB    
+                    
+Downloaded from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-core/maven-metadata.xml (5.7 kB at 86 B/s)
+Downloading from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-api/maven-metadata.xml
+Downloading from jenkins: https://repo.jenkins-ci.org/releases/io/grpc/grpc-api/maven-metadata.xml
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-api/maven-metadata.xml
+Progress (1): 2.7/4.1 kB
+Progress (1): 4.1 kB    
+Progress (2): 4.1 kB | 3.5/4.1 kB
+Progress (2): 4.1 kB | 4.1 kB    
+                             
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-api/maven-metadata.xml (4.1 kB at 6.7 kB/s)
+Downloaded from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-api/maven-metadata.xml (4.1 kB at 5.8 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ dble ---
+[WARNING] Invalid POM for com.alibaba:druid:jar:1.2.6, transitive dependencies (if any) will not be available, enable debug logging for more details
+[INFO] artifact io.grpc:grpc-core: checking for updates from repo1
+[INFO] artifact io.grpc:grpc-core: checking for updates from jenkins
+[INFO] artifact io.grpc:grpc-core: checking for updates from alimaven
+[INFO] artifact io.grpc:grpc-api: checking for updates from repo1
+[INFO] artifact io.grpc:grpc-api: checking for updates from jenkins
+[INFO] artifact io.grpc:grpc-api: checking for updates from alimaven
+[INFO] artifact io.grpc:grpc-api: checking for updates from aliyunmaven
+[INFO] com.actiontech:dble:jar:9.9.9.9
+[INFO] +- org.iq80.leveldb:leveldb:jar:0.7:compile
+[INFO] |  +- (org.iq80.leveldb:leveldb-api:jar:0.7:compile - omitted for duplicate)
+[INFO] |  \- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 29.0-jre)
+[INFO] +- org.iq80.leveldb:leveldb-api:jar:0.7:compile
+[INFO] +- com.google.guava:guava:jar:29.0-jre:compile
+[INFO] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  +- org.checkerframework:checker-qual:jar:2.11.1:compile
+[INFO] |  +- com.google.errorprone:error_prone_annotations:jar:2.3.4:compile
+[INFO] |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] +- com.alibaba:druid:jar:1.2.6:compile
+[INFO] +- org.quartz-scheduler:quartz:jar:2.3.2:compile
+[INFO] +- net.sf.ehcache:ehcache-core:jar:2.6.11:compile
+[INFO] +- org.mapdb:mapdb:jar:1.0.7:compile
+[INFO] +- org.rocksdb:rocksdbjni:jar:5.14.2:compile
+[INFO] +- de.ruedigermoeller:fst:jar:2.57:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile
+[INFO] |  +- org.javassist:javassist:jar:3.21.0-GA:compile
+[INFO] |  \- org.objenesis:objenesis:jar:2.5.1:compile
+[INFO] +- junit:junit:jar:4.13.1:provided
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:provided
+[INFO] +- com.lmax:disruptor:jar:3.3.6:compile
+[INFO] +- org.apache.logging.log4j:log4j-slf4j-impl:jar:2.18.0:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.18.0:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-core:jar:2.18.0:runtime - omitted for duplicate)
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.18.0:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.18.0:compile - omitted for duplicate)
+[INFO] +- org.apache.logging.log4j:log4j-1.2-api:jar:2.18.0:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.18.0:compile - omitted for duplicate)
+[INFO] +- com.univocity:univocity-parsers:jar:2.8.3:compile
+[INFO] +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] +- io.grpc:grpc-netty:jar:1.53.0:compile
+[INFO] |  +- io.grpc:grpc-core:jar:1.53.0:compile
+[INFO] |  |  +- (io.grpc:grpc-api:jar:1.53.0:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.code.gson:gson:jar:2.9.0:runtime - omitted for conflict with 2.8.9)
+[INFO] |  |  +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |  +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.21:runtime
+[INFO] |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.14.0:runtime - omitted for conflict with 2.3.4)
+[INFO] |  |  +- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[INFO] |  |  \- (io.perfmark:perfmark-api:jar:0.25.0:runtime - omitted for duplicate)
+[INFO] |  +- io.netty:netty-codec-http2:jar:4.1.79.Final:compile
+[INFO] |  |  +- io.netty:netty-common:jar:4.1.79.Final:compile
+[INFO] |  |  +- io.netty:netty-buffer:jar:4.1.79.Final:compile
+[INFO] |  |  |  \- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  +- io.netty:netty-transport:jar:4.1.79.Final:compile
+[INFO] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  \- io.netty:netty-resolver:jar:4.1.79.Final:compile
+[INFO] |  |  |     \- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  +- io.netty:netty-codec:jar:4.1.79.Final:compile
+[INFO] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  \- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  +- io.netty:netty-handler:jar:4.1.79.Final:compile
+[INFO] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  +- (io.netty:netty-resolver:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  +- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.79.Final:compile
+[INFO] |  |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  |  \- (io.netty:netty-codec:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |  \- io.netty:netty-codec-http:jar:4.1.79.Final:compile
+[INFO] |  |     +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |     +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |     +- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |     +- (io.netty:netty-codec:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  |     \- (io.netty:netty-handler:jar:4.1.79.Final:compile - omitted for duplicate)
+[INFO] |  +- io.netty:netty-handler-proxy:jar:4.1.79.Final:runtime
+[INFO] |  |  +- (io.netty:netty-common:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  +- (io.netty:netty-transport:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  +- (io.netty:netty-codec:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  +- io.netty:netty-codec-socks:jar:4.1.79.Final:runtime
+[INFO] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  |  +- (io.netty:netty-transport:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  |  \- (io.netty:netty-codec:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  |  \- (io.netty:netty-codec-http:jar:4.1.79.Final:runtime - omitted for duplicate)
+[INFO] |  +- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[INFO] |  +- (com.google.errorprone:error_prone_annotations:jar:2.14.0:runtime - omitted for conflict with 2.3.4)
+[INFO] |  +- io.perfmark:perfmark-api:jar:0.25.0:runtime
+[INFO] |  \- (io.netty:netty-transport-native-unix-common:jar:4.1.79.Final:compile - scope updated from runtime; omitted for duplicate)
+[INFO] +- io.grpc:grpc-protobuf:jar:1.53.0:compile
+[INFO] |  +- io.grpc:grpc-api:jar:1.53.0:compile
+[INFO] |  |  +- io.grpc:grpc-context:jar:1.53.0:compile
+[INFO] |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.14.0:compile - omitted for conflict with 2.3.4)
+[INFO] |  |  \- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[INFO] |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  +- (com.google.protobuf:protobuf-java:jar:3.21.7:compile - omitted for conflict with 3.16.3)
+[INFO] |  +- com.google.api.grpc:proto-google-common-protos:jar:2.9.0:compile
+[INFO] |  |  \- (com.google.protobuf:protobuf-java:jar:3.21.1:compile - omitted for conflict with 3.21.7)
+[INFO] |  +- io.grpc:grpc-protobuf-lite:jar:1.53.0:compile
+[INFO] |  |  +- (io.grpc:grpc-api:jar:1.53.0:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[INFO] |  \- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[INFO] +- io.grpc:grpc-stub:jar:1.53.0:compile
+[INFO] |  +- (io.grpc:grpc-api:jar:1.53.0:compile - omitted for duplicate)
+[INFO] |  +- (com.google.guava:guava:jar:31.1-android:compile - omitted for conflict with 29.0-jre)
+[INFO] |  \- (com.google.errorprone:error_prone_annotations:jar:2.14.0:runtime - omitted for conflict with 2.3.4)
+[INFO] +- com.google.protobuf:protobuf-java:jar:3.16.3:compile
+[INFO] +- org.dom4j:dom4j:jar:2.1.3:compile
+[INFO] +- org.apache.curator:curator-framework:jar:4.2.0:compile
+[INFO] |  \- org.apache.curator:curator-client:jar:4.2.0:compile
+[INFO] |     +- (com.google.guava:guava:jar:27.0.1-jre:compile - omitted for conflict with 29.0-jre)
+[INFO] |     \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[INFO] +- org.apache.curator:curator-recipes:jar:4.2.0:compile
+[INFO] |  \- (org.apache.curator:curator-framework:jar:4.2.0:compile - omitted for duplicate)
+[INFO] +- org.apache.curator:curator-test:jar:2.11.0:test
+[INFO] |  +- (org.javassist:javassist:jar:3.18.1-GA:test - omitted for conflict with 3.21.0-GA)
+[INFO] |  +- org.apache.commons:commons-math:jar:2.2:test
+[INFO] |  \- (com.google.guava:guava:jar:16.0.1:test - omitted for conflict with 29.0-jre)
+[INFO] +- org.apache.zookeeper:zookeeper:jar:3.4.12:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[INFO] |  +- jline:jline:jar:0.9.94:compile
+[INFO] |  +- org.apache.yetus:audience-annotations:jar:0.5.0:compile
+[INFO] |  \- io.netty:netty:jar:3.10.6.Final:compile
+[INFO] +- joda-time:joda-time:jar:2.9.3:compile
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  +- (org.hamcrest:hamcrest-core:jar:1.1:test - omitted for conflict with 1.3)
+[INFO] |  \- (org.objenesis:objenesis:jar:1.0:test - omitted for conflict with 2.5.1)
+[INFO] +- commons-lang:commons-lang:jar:2.6:compile
+[INFO] +- com.sun.tools.btrace:btrace-client:jar:1.2:provided
+[INFO] \- io.jaegertracing:jaeger-client:jar:1.1.0:compile
+[INFO]    +- io.jaegertracing:jaeger-thrift:jar:1.1.0:compile
+[INFO]    |  +- (io.jaegertracing:jaeger-core:jar:1.1.0:compile - omitted for duplicate)
+[INFO]    |  +- (org.slf4j:slf4j-api:jar:1.7.28:compile - omitted for conflict with 1.7.25)
+[INFO]    |  +- org.apache.thrift:libthrift:jar:0.13.0:compile
+[INFO]    |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[INFO]    |  |  \- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[INFO]    |  \- com.squareup.okhttp3:okhttp:jar:4.2.2:compile
+[INFO]    |     +- com.squareup.okio:okio:jar:2.2.2:compile
+[INFO]    |     |  +- (com.squareup.okio:okio:jar:2.2.2:compile - omitted for cycle)
+[INFO]    |     |  +- (com.squareup.okio:okio:jar:2.2.2:compile - omitted for duplicate)
+[INFO]    |     |  \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.2.60:runtime - omitted for conflict with 1.3.50)
+[INFO]    |     \- org.jetbrains.kotlin:kotlin-stdlib:jar:1.3.50:compile
+[INFO]    |        +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.3.50:compile
+[INFO]    |        \- org.jetbrains:annotations:jar:13.0:compile
+[INFO]    +- io.jaegertracing:jaeger-core:jar:1.1.0:compile
+[INFO]    |  +- io.opentracing:opentracing-api:jar:0.33.0:compile
+[INFO]    |  +- io.opentracing:opentracing-util:jar:0.33.0:compile
+[INFO]    |  |  +- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[INFO]    |  |  \- io.opentracing:opentracing-noop:jar:0.33.0:compile
+[INFO]    |  |     \- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[INFO]    |  +- (com.google.code.gson:gson:jar:2.8.6:compile - omitted for conflict with 2.8.9)
+[INFO]    |  \- (org.slf4j:slf4j-api:jar:1.7.28:compile - omitted for conflict with 1.7.25)
+[INFO]    \- io.jaegertracing:jaeger-tracerresolver:jar:1.1.0:compile
+[INFO]       +- (io.jaegertracing:jaeger-core:jar:1.1.0:compile - omitted for duplicate)
+[INFO]       \- io.opentracing.contrib:opentracing-tracerresolver:jar:0.1.8:compile
+[INFO]          \- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:16 min
+[INFO] Finished at: 2024-10-23T18:48:27Z
+[INFO] ------------------------------------------------------------------------

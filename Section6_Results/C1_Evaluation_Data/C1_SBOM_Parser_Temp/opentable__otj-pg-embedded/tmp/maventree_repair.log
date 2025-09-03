@@ -1,0 +1,71 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.opentable.components:otj-pg-embedded >--------------
+[INFO] Building otj-pg-embedded 1.1.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.0:tree (default-cli) @ otj-pg-embedded ---
+[INFO] com.opentable.components:otj-pg-embedded:jar:1.1.1-SNAPSHOT
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] +- org.apache.commons:commons-lang3:jar:3.14.0:compile
+[INFO] +- org.apache.commons:commons-compress:jar:1.26.0:runtime (scope not updated to compile)
+[INFO] |  +- commons-io:commons-io:jar:2.15.1:runtime
+[INFO] |  \- (org.apache.commons:commons-lang3:jar:3.14.0:runtime - omitted for duplicate)
+[INFO] +- org.flywaydb:flyway-core:jar:10.10.0:compile
+[INFO] |  +- (com.fasterxml.jackson.dataformat:jackson-dataformat-toml:jar:2.15.2:compile - version managed from 2.15.2; omitted for duplicate)
+[INFO] |  \- com.google.code.gson:gson:jar:2.10.1:compile
+[INFO] +- org.flywaydb:flyway-database-postgresql:jar:10.10.0:runtime
+[INFO] |  \- (org.flywaydb:flyway-core:jar:10.10.0:runtime - omitted for duplicate)
+[INFO] +- com.fasterxml.jackson.dataformat:jackson-dataformat-toml:jar:2.15.2:runtime (scope not updated to compile)
+[INFO] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.15.2:runtime (version managed from 2.15.2)
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.15.2:compile (version managed from 2.15.2)
+[INFO] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.15.2:runtime - version managed from 2.15.2; omitted for duplicate)
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.15.2:runtime (version managed from 2.15.2)
+[INFO] +- org.liquibase:liquibase-core:jar:4.23.1:compile
+[INFO] |  +- com.opencsv:opencsv:jar:5.7.1:compile
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.12.0:compile - omitted for conflict with 3.14.0)
+[INFO] |  |  +- (org.apache.commons:commons-text:jar:1.10.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-collections4:jar:4.4:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.12.0:compile - omitted for conflict with 3.14.0)
+[INFO] |  +- org.apache.commons:commons-text:jar:1.10.0:compile
+[INFO] |  |  \- (org.apache.commons:commons-lang3:jar:3.12.0:compile - omitted for conflict with 3.14.0)
+[INFO] |  +- org.apache.commons:commons-collections4:jar:4.4:compile
+[INFO] |  +- org.yaml:snakeyaml:jar:2.0:compile
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile
+[INFO] |  |  \- (javax.activation:javax.activation-api:jar:1.2.0:compile - omitted for duplicate)
+[INFO] |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[INFO] +- org.postgresql:postgresql:jar:42.7.3:compile
+[INFO] |  \- org.checkerframework:checker-qual:jar:3.42.0:runtime
+[INFO] +- org.testcontainers:postgresql:jar:1.19.8:compile
+[INFO] |  \- org.testcontainers:jdbc:jar:1.19.8:compile
+[INFO] |     \- org.testcontainers:database-commons:jar:1.19.8:compile
+[INFO] |        \- (org.testcontainers:testcontainers:jar:1.19.8:compile - version managed from 1.19.8; omitted for duplicate)
+[INFO] +- org.testcontainers:testcontainers:jar:1.19.8:compile
+[INFO] |  +- (junit:junit:jar:4.13.2:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-compress:jar:1.24.0:compile - omitted for conflict with 1.26.0)
+[INFO] |  +- org.rnorth.duct-tape:duct-tape:jar:1.0.8:compile
+[INFO] |  |  \- org.jetbrains:annotations:jar:17.0.0:compile
+[INFO] |  +- com.github.docker-java:docker-java-api:jar:3.3.6:compile
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.15.2:compile - version managed from 2.10.3; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.30:compile - omitted for conflict with 1.7.36)
+[INFO] |  \- com.github.docker-java:docker-java-transport-zerodep:jar:3.3.6:compile
+[INFO] |     +- com.github.docker-java:docker-java-transport:jar:3.3.6:compile
+[INFO] |     +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[INFO] |     \- net.java.dev.jna:jna:jar:5.13.0:compile
+[INFO] +- junit:junit:jar:4.13.2:provided (scope not updated to compile)
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:provided
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.8.2:provided
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:provided
+[INFO] |  +- org.junit.platform:junit-platform-commons:jar:1.8.2:provided
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:provided
+[INFO] \- org.slf4j:slf4j-simple:jar:1.7.36:test
+[INFO]    \- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for duplicate)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.588 s
+[INFO] Finished at: 2024-10-23T14:22:59Z
+[INFO] ------------------------------------------------------------------------

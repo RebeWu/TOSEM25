@@ -1,0 +1,84 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] muon                                                               [pom]
+[INFO] muon-jediterm                                                      [jar]
+[INFO] muon-app                                                           [jar]
+[INFO] 
+[INFO] -----------------------------< muon:muon >------------------------------
+[INFO] Building muon 0.0.1-SNAPSHOT                                       [1/3]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ muon ---
+[INFO] muon:muon:pom:0.0.1-SNAPSHOT
+[INFO] 
+[INFO] --------------------< muon-jediterm:muon-jediterm >---------------------
+[INFO] Building muon-jediterm 0.0.1-SNAPSHOT                              [2/3]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ muon-jediterm ---
+[INFO] muon-jediterm:muon-jediterm:jar:0.0.1-SNAPSHOT
+[INFO] +- junit:junit:jar:3.8.1:test
+[INFO] \- org.apache.logging.log4j:log4j-1.2-api:jar:2.13.0:compile
+[INFO]    \- org.apache.logging.log4j:log4j-api:jar:2.13.0:compile
+[INFO] 
+[INFO] -------------------------< muon-app:muon-app >--------------------------
+[INFO] Building muon-app 0.0.1-SNAPSHOT                                   [3/3]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from personal: https://subhra74.github.io/extra-jars/muon-jediterm/muon-jediterm/0.0.1-SNAPSHOT/maven-metadata.xml
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/muon-jediterm/muon-jediterm/0.0.1-SNAPSHOT/maven-metadata.xml
+Downloading from jcenter: https://jcenter.bintray.com/muon-jediterm/muon-jediterm/0.0.1-SNAPSHOT/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ muon-app ---
+[INFO] muon-app:muon-app:jar:0.0.1-SNAPSHOT
+[INFO] +- muon-jediterm:muon-jediterm:jar:0.0.1-SNAPSHOT:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-1.2-api:jar:2.13.0:compile - omitted for duplicate)
+[INFO] +- junit:junit:jar:3.8.1:test
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.13.0:compile
+[INFO] |  \- org.apache.logging.log4j:log4j-api:jar:2.13.0:compile
+[INFO] +- org.apache.logging.log4j:log4j-1.2-api:jar:2.13.0:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.13.0:compile - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.30:compile
+[INFO] +- com.fifesoft:rsyntaxtextarea:jar:2.6.1:compile
+[INFO] +- commons-net:commons-net:jar:3.6:compile
+[INFO] +- com.shinyhut:vernacular:jar:1.6:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.10.1:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.10.1:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.10.1:compile
+[INFO] +- com.fifesoft:rstaui:jar:3.0.6:compile
+[INFO] |  +- (com.fifesoft:rsyntaxtextarea:jar:3.0.8:compile - omitted for conflict with 2.6.1)
+[INFO] |  \- com.fifesoft:autocomplete:jar:3.0.5:compile
+[INFO] |     \- (com.fifesoft:rsyntaxtextarea:jar:3.0.8:compile - omitted for conflict with 2.6.1)
+[INFO] +- org.bouncycastle:bcprov-jdk15on:jar:1.64:compile
+[INFO] +- commons-io:commons-io:jar:2.6:compile
+[INFO] +- org.tukaani:xz:jar:1.8:compile
+[INFO] +- org.jvnet.com4j:com4j:jar:2.1:compile
+[INFO] +- net.java.dev.jna:jna:jar:5.5.0:compile
+[INFO] +- net.java.dev.jna:jna-platform:jar:5.5.0:compile
+[INFO] |  \- (net.java.dev.jna:jna:jar:5.5.0:compile - omitted for duplicate)
+[INFO] +- net.i2p.crypto:eddsa:jar:0.3.0:compile
+[INFO] +- com.hierynomus:sshj:jar:0.28.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.7:runtime - omitted for conflict with 1.7.30)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.65:runtime - omitted for conflict with 1.64)
+[INFO] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.65:runtime
+[INFO] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.65:runtime - omitted for conflict with 1.64)
+[INFO] |  +- com.jcraft:jzlib:jar:1.1.3:runtime
+[INFO] |  \- (net.i2p.crypto:eddsa:jar:0.3.0:runtime - omitted for duplicate)
+[INFO] +- com.jcraft:jsch:jar:0.1.54:compile
+[INFO] \- com.github.markusbernhardt:proxy-vole:jar:1.0.1:compile
+[INFO]    +- org.ini4j:ini4j:jar:0.5.4:compile
+[INFO]    +- (net.java.dev.jna:jna:jar:4.2.2:compile - omitted for conflict with 5.5.0)
+[INFO]    \- (net.java.dev.jna:jna-platform:jar:4.2.2:compile - omitted for conflict with 5.5.0)
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for muon 0.0.1-SNAPSHOT:
+[INFO] 
+[INFO] muon ............................................... SUCCESS [  0.546 s]
+[INFO] muon-jediterm ...................................... SUCCESS [  0.079 s]
+[INFO] muon-app ........................................... SUCCESS [04:24 min]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  04:25 min
+[INFO] Finished at: 2024-10-24T08:14:10Z
+[INFO] ------------------------------------------------------------------------

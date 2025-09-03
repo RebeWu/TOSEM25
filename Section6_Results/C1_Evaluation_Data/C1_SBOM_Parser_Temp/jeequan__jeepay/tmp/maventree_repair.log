@@ -1,0 +1,907 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-z-codegen:jar:1.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 58, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-core:jar:2.4.0
+[WARNING] 'version' contains an expression but should be a constant. @ com.jeequan:jeepay-core:${isys.version}, /home/dataset/build1/jeequan__jeepay/jeepay-core/pom.xml, line 9, column 12
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-service:jar:2.4.0
+[WARNING] 'version' contains an expression but should be a constant. @ com.jeequan:jeepay-service:${isys.version}, /home/dataset/build1/jeequan__jeepay/jeepay-service/pom.xml, line 9, column 12
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-manager:jar:2.4.0
+[WARNING] 'version' contains an expression but should be a constant. @ com.jeequan:jeepay-manager:${isys.version}, /home/dataset/build1/jeequan__jeepay/jeepay-manager/pom.xml, line 9, column 14
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-merchant:jar:2.4.0
+[WARNING] 'version' contains an expression but should be a constant. @ com.jeequan:jeepay-merchant:${isys.version}, /home/dataset/build1/jeequan__jeepay/jeepay-merchant/pom.xml, line 9, column 14
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-payment:jar:2.4.0
+[WARNING] 'version' contains an expression but should be a constant. @ com.jeequan:jeepay-payment:${isys.version}, /home/dataset/build1/jeequan__jeepay/jeepay-payment/pom.xml, line 9, column 14
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-components-oss:jar:2.4.0
+[WARNING] 'version' contains an expression but should be a constant. @ com.jeequan:jeepay-components-oss:${isys.version}, /home/dataset/build1/jeequan__jeepay/jeepay-components/jeepay-components-oss/pom.xml, line 9, column 12
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.jeequan:jeepay-components-mq:jar:2.4.0
+[WARNING] 'version' contains an expression but should be a constant. @ com.jeequan:jeepay-components-mq:${isys.version}, /home/dataset/build1/jeequan__jeepay/jeepay-components/jeepay-components-mq/pom.xml, line 9, column 12
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] jeepay-z-codegen                                                   [jar]
+[INFO] jeepay                                                             [pom]
+[INFO] jeepay-core                                                        [jar]
+[INFO] jeepay-service                                                     [jar]
+[INFO] jeepay-components                                                  [pom]
+[INFO] jeepay-components-oss                                              [jar]
+[INFO] jeepay-components-mq                                               [jar]
+[INFO] jeepay-manager                                                     [jar]
+[INFO] jeepay-merchant                                                    [jar]
+[INFO] jeepay-payment                                                     [jar]
+[INFO] 
+[INFO] --------------------< com.jeequan:jeepay-z-codegen >--------------------
+[INFO] Building jeepay-z-codegen 1.0-SNAPSHOT                            [1/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jeepay-z-codegen ---
+[INFO] com.jeequan:jeepay-z-codegen:jar:1.0-SNAPSHOT
+[INFO] +- mysql:mysql-connector-java:jar:8.0.28:compile
+[INFO] |  \- com.google.protobuf:protobuf-java:jar:3.11.4:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.22:compile
+[INFO] +- org.springframework:spring-context:jar:4.3.10.RELEASE:compile
+[INFO] |  +- org.springframework:spring-aop:jar:4.3.10.RELEASE:compile
+[INFO] |  |  +- (org.springframework:spring-beans:jar:4.3.10.RELEASE:compile - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:4.3.10.RELEASE:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-beans:jar:4.3.10.RELEASE:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:4.3.10.RELEASE:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-core:jar:4.3.10.RELEASE:compile
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  \- org.springframework:spring-expression:jar:4.3.10.RELEASE:compile
+[INFO] |     \- (org.springframework:spring-core:jar:4.3.10.RELEASE:compile - omitted for duplicate)
+[INFO] +- com.baomidou:mybatis-plus-generator:jar:3.3.0:compile
+[INFO] |  \- com.baomidou:mybatis-plus-extension:jar:3.3.0:compile
+[INFO] |     +- com.baomidou:mybatis-plus-core:jar:3.3.0:compile
+[INFO] |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.3.0:compile
+[INFO] |     |  |  \- (org.mybatis:mybatis:jar:3.5.3:compile - omitted for duplicate)
+[INFO] |     |  +- com.github.jsqlparser:jsqlparser:jar:3.1:compile
+[INFO] |     |  \- org.mybatis:mybatis:jar:3.5.3:compile
+[INFO] |     \- org.mybatis:mybatis-spring:jar:2.0.3:compile
+[INFO] \- org.apache.velocity:velocity-engine-core:jar:2.3:compile
+[INFO]    +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO]    \- org.slf4j:slf4j-api:jar:1.7.30:compile
+[INFO] 
+[INFO] -------------------------< com.jeequan:jeepay >-------------------------
+[INFO] Building jeepay Final                                             [2/10]
+[INFO] --------------------------------[ pom ]---------------------------------
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/flywaydb/flyway-maven-plugin/7.1.1/flyway-maven-plugin-7.1.1.pom
+Progress (1): 3.6/4.5 kB
+Progress (1): 4.5 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/flywaydb/flyway-maven-plugin/7.1.1/flyway-maven-plugin-7.1.1.pom (4.5 kB at 5.4 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/flywaydb/flyway-parent/7.1.1/flyway-parent-7.1.1.pom
+Progress (1): 3.6/30 kB
+Progress (1): 7.7/30 kB
+Progress (1): 12/30 kB 
+Progress (1): 16/30 kB
+Progress (1): 20/30 kB
+Progress (1): 24/30 kB
+Progress (1): 28/30 kB
+Progress (1): 30 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/flywaydb/flyway-parent/7.1.1/flyway-parent-7.1.1.pom (30 kB at 37 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/flywaydb/flyway-maven-plugin/7.1.1/flyway-maven-plugin-7.1.1.jar
+Progress (1): 3.6/115 kB
+Progress (1): 7.7/115 kB
+Progress (1): 12/115 kB 
+Progress (1): 16/115 kB
+Progress (1): 20/115 kB
+Progress (1): 24/115 kB
+Progress (1): 28/115 kB
+Progress (1): 32/115 kB
+Progress (1): 36/115 kB
+Progress (1): 40/115 kB
+Progress (1): 45/115 kB
+Progress (1): 49/115 kB
+Progress (1): 53/115 kB
+Progress (1): 57/115 kB
+Progress (1): 61/115 kB
+Progress (1): 65/115 kB
+Progress (1): 69/115 kB
+Progress (1): 73/115 kB
+Progress (1): 77/115 kB
+Progress (1): 81/115 kB
+Progress (1): 86/115 kB
+Progress (1): 90/115 kB
+Progress (1): 94/115 kB
+Progress (1): 98/115 kB
+Progress (1): 102/115 kB
+Progress (1): 106/115 kB
+Progress (1): 110/115 kB
+Progress (1): 114/115 kB
+Progress (1): 115 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/flywaydb/flyway-maven-plugin/7.1.1/flyway-maven-plugin-7.1.1.jar (115 kB at 129 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.13/johnzon-maven-plugin-1.2.13.pom
+Progress (1): 3.6/4.0 kB
+Progress (1): 4.0 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.13/johnzon-maven-plugin-1.2.13.pom (4.0 kB at 6.8 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.13/johnzon-maven-plugin-1.2.13.jar
+Progress (1): 3.6/30 kB
+Progress (1): 7.7/30 kB
+Progress (1): 12/30 kB 
+Progress (1): 16/30 kB
+Progress (1): 20/30 kB
+Progress (1): 24/30 kB
+Progress (1): 28/30 kB
+Progress (1): 30 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.13/johnzon-maven-plugin-1.2.13.jar (30 kB at 94 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/jooq/jooq-codegen-maven/3.14.11/jooq-codegen-maven-3.14.11.pom
+Progress (1): 3.4 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/jooq/jooq-codegen-maven/3.14.11/jooq-codegen-maven-3.14.11.pom (3.4 kB at 4.9 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/jooq/jooq-parent/3.14.11/jooq-parent-3.14.11.pom
+Progress (1): 3.6/26 kB
+Progress (1): 7.7/26 kB
+Progress (1): 12/26 kB 
+Progress (1): 16/26 kB
+Progress (1): 20/26 kB
+Progress (1): 24/26 kB
+Progress (1): 26 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/jooq/jooq-parent/3.14.11/jooq-parent-3.14.11.pom (26 kB at 30 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/jooq/jooq-codegen-maven/3.14.11/jooq-codegen-maven-3.14.11.jar
+Progress (1): 3.6/17 kB
+Progress (1): 7.7/17 kB
+Progress (1): 12/17 kB 
+Progress (1): 16/17 kB
+Progress (1): 17 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/jooq/jooq-codegen-maven/3.14.11/jooq-codegen-maven-3.14.11.jar (17 kB at 46 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/kotlin/kotlin-maven-plugin/1.4.32/kotlin-maven-plugin-1.4.32.pom
+Progress (1): 3.6/5.9 kB
+Progress (1): 5.9 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/kotlin/kotlin-maven-plugin/1.4.32/kotlin-maven-plugin-1.4.32.pom (5.9 kB at 20 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/kotlin/kotlin-project/1.4.32/kotlin-project-1.4.32.pom
+Progress (1): 3.6/10 kB
+Progress (1): 7.7/10 kB
+Progress (1): 10 kB    
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/kotlin/kotlin-project/1.4.32/kotlin-project-1.4.32.pom (10 kB at 28 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/kotlin/kotlin-maven-plugin/1.4.32/kotlin-maven-plugin-1.4.32.jar
+Progress (1): 3.6/80 kB
+Progress (1): 7.7/80 kB
+Progress (1): 12/80 kB 
+Progress (1): 16/80 kB
+Progress (1): 20/80 kB
+Progress (1): 24/80 kB
+Progress (1): 28/80 kB
+Progress (1): 32/80 kB
+Progress (1): 36/80 kB
+Progress (1): 40/80 kB
+Progress (1): 45/80 kB
+Progress (1): 49/80 kB
+Progress (1): 53/80 kB
+Progress (1): 57/80 kB
+Progress (1): 61/80 kB
+Progress (1): 65/80 kB
+Progress (1): 69/80 kB
+Progress (1): 73/80 kB
+Progress (1): 77/80 kB
+Progress (1): 80 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/kotlin/kotlin-maven-plugin/1.4.32/kotlin-maven-plugin-1.4.32.jar (80 kB at 216 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/liquibase/liquibase-maven-plugin/3.10.3/liquibase-maven-plugin-3.10.3.pom
+Progress (1): 3.2 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/liquibase/liquibase-maven-plugin/3.10.3/liquibase-maven-plugin-3.10.3.pom (3.2 kB at 14 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/liquibase/liquibase-maven-plugin/3.10.3/liquibase-maven-plugin-3.10.3.jar
+Progress (1): 3.6/92 kB
+Progress (1): 7.7/92 kB
+Progress (1): 12/92 kB 
+Progress (1): 16/92 kB
+Progress (1): 20/92 kB
+Progress (1): 24/92 kB
+Progress (1): 28/92 kB
+Progress (1): 32/92 kB
+Progress (1): 36/92 kB
+Progress (1): 40/92 kB
+Progress (1): 45/92 kB
+Progress (1): 49/92 kB
+Progress (1): 53/92 kB
+Progress (1): 57/92 kB
+Progress (1): 61/92 kB
+Progress (1): 65/92 kB
+Progress (1): 69/92 kB
+Progress (1): 73/92 kB
+Progress (1): 77/92 kB
+Progress (1): 81/92 kB
+Progress (1): 86/92 kB
+Progress (1): 90/92 kB
+Progress (1): 92 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/liquibase/liquibase-maven-plugin/3.10.3/liquibase-maven-plugin-3.10.3.jar (92 kB at 283 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay:pom:Final
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] ----------------------< com.jeequan:jeepay-core >-----------------------
+[INFO] Building jeepay-core 2.4.0                                        [3/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-core ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-core:jar:2.4.0
+[INFO] +- org.springframework:spring-context:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-aop:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-beans:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-core:jar:5.3.8:provided
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.3.8:provided
+[INFO] |  \- org.springframework:spring-expression:jar:5.3.8:provided
+[INFO] +- org.springframework.boot:spring-boot-starter-data-redis:jar:2.4.8:provided
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.4.8:provided
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:2.4.8:provided
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.4.8:provided
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:provided
+[INFO] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:provided
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:provided
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:provided
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.31:provided
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:provided
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.27:provided
+[INFO] |  +- org.springframework.data:spring-data-redis:jar:2.4.10:provided
+[INFO] |  |  +- org.springframework.data:spring-data-keyvalue:jar:2.4.10:provided
+[INFO] |  |  |  \- org.springframework.data:spring-data-commons:jar:2.4.10:provided
+[INFO] |  |  +- org.springframework:spring-tx:jar:5.3.8:provided
+[INFO] |  |  +- org.springframework:spring-oxm:jar:5.3.8:provided
+[INFO] |  |  +- org.springframework:spring-context-support:jar:5.3.8:provided
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:1.7.31:provided
+[INFO] |  \- io.lettuce:lettuce-core:jar:6.0.6.RELEASE:provided
+[INFO] |     +- io.netty:netty-common:jar:4.1.65.Final:provided
+[INFO] |     +- io.netty:netty-handler:jar:4.1.65.Final:provided
+[INFO] |     |  +- io.netty:netty-resolver:jar:4.1.65.Final:provided
+[INFO] |     |  +- io.netty:netty-buffer:jar:4.1.65.Final:provided
+[INFO] |     |  \- io.netty:netty-codec:jar:4.1.65.Final:provided
+[INFO] |     +- io.netty:netty-transport:jar:4.1.65.Final:provided
+[INFO] |     \- io.projectreactor:reactor-core:jar:3.4.7:provided
+[INFO] |        \- org.reactivestreams:reactive-streams:jar:1.0.3:provided
+[INFO] +- org.springframework:spring-webmvc:jar:5.3.8:provided
+[INFO] |  \- org.springframework:spring-web:jar:5.3.8:provided
+[INFO] +- javax.servlet:javax.servlet-api:jar:4.0.1:provided
+[INFO] +- com.baomidou:mybatis-plus-boot-starter:jar:3.4.2:provided
+[INFO] |  +- com.baomidou:mybatis-plus:jar:3.4.2:provided
+[INFO] |  |  \- com.baomidou:mybatis-plus-extension:jar:3.4.2:provided
+[INFO] |  |     +- com.baomidou:mybatis-plus-core:jar:3.4.2:provided
+[INFO] |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.4.2:provided
+[INFO] |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.0:provided
+[INFO] |  |     |  \- org.mybatis:mybatis:jar:3.5.6:provided
+[INFO] |  |     \- org.mybatis:mybatis-spring:jar:2.0.5:provided
+[INFO] |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.4.8:provided
+[INFO] |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.4.8:provided
+[INFO] |     +- com.zaxxer:HikariCP:jar:3.4.5:provided
+[INFO] |     \- org.springframework:spring-jdbc:jar:5.3.8:provided
+[INFO] +- io.jsonwebtoken:jjwt:jar:0.9.1:provided
+[INFO] |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.11.4:provided
+[INFO] |     +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.4:provided
+[INFO] |     \- com.fasterxml.jackson.core:jackson-core:jar:2.11.4:provided
+[INFO] +- org.springframework.security:spring-security-core:jar:5.4.7:provided
+[INFO] +- com.alibaba:fastjson:jar:1.2.83:compile
+[INFO] +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO] +- javax.xml.bind:jaxb-api:jar:2.3.0:compile
+[INFO] +- io.swagger:swagger-annotations:jar:1.6.6:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] ---------------------< com.jeequan:jeepay-service >---------------------
+[INFO] Building jeepay-service 2.4.0                                     [4/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The POM for com.alibaba:druid:jar:1.2.6 is invalid, transitive dependencies (if any) will not be available, enable debug logging for more details
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-service ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-service:jar:2.4.0
+[INFO] +- com.jeequan:jeepay-core:jar:2.4.0:compile
+[INFO] |  +- com.alibaba:fastjson:jar:1.2.83:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.0:compile
+[INFO] |  \- io.swagger:swagger-annotations:jar:1.6.6:compile
+[INFO] +- mysql:mysql-connector-java:jar:8.0.28:compile
+[INFO] +- com.alibaba:druid-spring-boot-starter:jar:1.2.6:compile
+[INFO] |  +- com.alibaba:druid:jar:1.2.6:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.31:compile
+[INFO] |  \- org.springframework.boot:spring-boot-autoconfigure:jar:2.4.8:compile
+[INFO] |     \- org.springframework.boot:spring-boot:jar:2.4.8:compile
+[INFO] +- com.baomidou:mybatis-plus-boot-starter:jar:3.4.2:compile
+[INFO] |  +- com.baomidou:mybatis-plus:jar:3.4.2:compile
+[INFO] |  |  \- com.baomidou:mybatis-plus-extension:jar:3.4.2:compile
+[INFO] |  |     +- com.baomidou:mybatis-plus-core:jar:3.4.2:compile
+[INFO] |  |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.4.2:compile
+[INFO] |  |     |  +- com.github.jsqlparser:jsqlparser:jar:4.0:compile
+[INFO] |  |     |  \- org.mybatis:mybatis:jar:3.5.6:compile
+[INFO] |  |     \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[INFO] |  \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.4.8:compile
+[INFO] |     +- org.springframework.boot:spring-boot-starter:jar:2.4.8:compile
+[INFO] |     |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.4.8:compile
+[INFO] |     |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[INFO] |     |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[INFO] |     |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[INFO] |     |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[INFO] |     |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.31:compile
+[INFO] |     |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |     |  \- org.yaml:snakeyaml:jar:1.27:compile
+[INFO] |     +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[INFO] |     \- org.springframework:spring-jdbc:jar:5.3.8:compile
+[INFO] |        \- org.springframework:spring-tx:jar:5.3.8:compile
+[INFO] +- org.springframework.security:spring-security-core:jar:5.4.7:provided
+[INFO] |  +- org.springframework:spring-aop:jar:5.3.8:compile
+[INFO] |  +- org.springframework:spring-beans:jar:5.3.8:compile
+[INFO] |  +- org.springframework:spring-context:jar:5.3.8:compile
+[INFO] |  +- org.springframework:spring-core:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.3.8:compile
+[INFO] |  \- org.springframework:spring-expression:jar:5.3.8:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] -------------------< com.jeequan:jeepay-components >--------------------
+[INFO] Building jeepay-components Final                                  [5/10]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-components ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-components:pom:Final
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] -----------------< com.jeequan:jeepay-components-oss >------------------
+[INFO] Building jeepay-components-oss 2.4.0                              [6/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-components-oss ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-components-oss:jar:2.4.0
+[INFO] +- com.jeequan:jeepay-core:jar:2.4.0:compile
+[INFO] |  +- com.alibaba:fastjson:jar:1.2.83:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.0:compile
+[INFO] |  \- io.swagger:swagger-annotations:jar:1.6.6:compile
+[INFO] +- org.springframework:spring-webmvc:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-aop:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-beans:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-context:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-core:jar:5.3.8:provided
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.3.8:provided
+[INFO] |  +- org.springframework:spring-expression:jar:5.3.8:provided
+[INFO] |  \- org.springframework:spring-web:jar:5.3.8:provided
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.31:compile
+[INFO] +- org.springframework.boot:spring-boot:jar:2.4.8:provided
+[INFO] +- org.springframework.boot:spring-boot-autoconfigure:jar:2.4.8:provided
+[INFO] +- javax.annotation:javax.annotation-api:jar:1.3.2:provided
+[INFO] +- com.aliyun.oss:aliyun-sdk-oss:jar:3.13.0:provided
+[INFO] |  +- org.apache.httpcomponents:httpclient:jar:4.5.13:provided
+[INFO] |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.14:provided
+[INFO] |  |  \- commons-codec:commons-codec:jar:1.15:provided
+[INFO] |  +- org.jdom:jdom2:jar:2.0.6:provided
+[INFO] |  +- org.codehaus.jettison:jettison:jar:1.1:provided
+[INFO] |  |  \- stax:stax-api:jar:1.0.1:provided
+[INFO] |  +- com.aliyun:aliyun-java-sdk-core:jar:4.5.10:provided
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.7:provided
+[INFO] |  |  +- commons-logging:commons-logging:jar:1.2:provided
+[INFO] |  |  +- org.jacoco:org.jacoco.agent:jar:runtime:0.8.5:provided
+[INFO] |  |  +- org.ini4j:ini4j:jar:0.5.4:provided
+[INFO] |  |  +- io.opentracing:opentracing-api:jar:0.33.0:provided
+[INFO] |  |  \- io.opentracing:opentracing-util:jar:0.33.0:provided
+[INFO] |  |     \- io.opentracing:opentracing-noop:jar:0.33.0:provided
+[INFO] |  +- com.aliyun:aliyun-java-sdk-ram:jar:3.1.0:provided
+[INFO] |  \- com.aliyun:aliyun-java-sdk-kms:jar:2.11.0:provided
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] ------------------< com.jeequan:jeepay-components-mq >------------------
+[INFO] Building jeepay-components-mq 2.4.0                               [7/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-components-mq ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-components-mq:jar:2.4.0
+[INFO] +- com.jeequan:jeepay-core:jar:2.4.0:compile
+[INFO] |  +- com.alibaba:fastjson:jar:1.2.83:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.0:compile
+[INFO] |  \- io.swagger:swagger-annotations:jar:1.6.6:compile
+[INFO] +- javax.annotation:javax.annotation-api:jar:1.3.2:provided
+[INFO] +- org.springframework.boot:spring-boot-starter-activemq:jar:2.4.8:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.4.8:compile
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[INFO] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.31:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  +- org.springframework:spring-core:jar:5.3.8:compile
+[INFO] |  |  |  \- org.springframework:spring-jcl:jar:5.3.8:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.27:compile
+[INFO] |  +- org.springframework:spring-jms:jar:5.3.8:compile
+[INFO] |  |  +- org.springframework:spring-beans:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-tx:jar:5.3.8:compile
+[INFO] |  +- org.apache.activemq:activemq-broker:jar:5.16.2:compile
+[INFO] |  |  +- org.apache.activemq:activemq-openwire-legacy:jar:5.16.2:compile
+[INFO] |  |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.11.4:compile
+[INFO] |  |     +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.4:compile
+[INFO] |  |     \- com.fasterxml.jackson.core:jackson-core:jar:2.11.4:compile
+[INFO] |  \- jakarta.jms:jakarta.jms-api:jar:2.0.3:compile
+[INFO] +- org.apache.activemq:activemq-pool:jar:5.16.2:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.31:compile
+[INFO] |  +- org.apache.activemq:activemq-jms-pool:jar:5.16.2:compile
+[INFO] |  |  \- org.apache.geronimo.specs:geronimo-jms_1.1_spec:jar:1.1.1:compile
+[INFO] |  +- org.apache.activemq:activemq-client:jar:5.16.2:compile
+[INFO] |  |  +- org.fusesource.hawtbuf:hawtbuf:jar:1.11:compile
+[INFO] |  |  \- org.apache.geronimo.specs:geronimo-j2ee-management_1.1_spec:jar:1.0.1:compile
+[INFO] |  +- org.apache.geronimo.specs:geronimo-jta_1.1_spec:jar:1.1.1:compile
+[INFO] |  \- org.apache.commons:commons-pool2:jar:2.9.0:compile
+[INFO] +- org.messaginghub:pooled-jms:jar:1.2.2:compile
+[INFO] |  \- org.apache.geronimo.specs:geronimo-jms_2.0_spec:jar:1.0-alpha-2:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-amqp:jar:2.4.8:provided
+[INFO] |  +- org.springframework:spring-messaging:jar:5.3.8:compile
+[INFO] |  \- org.springframework.amqp:spring-rabbit:jar:2.3.9:provided
+[INFO] |     +- org.springframework.amqp:spring-amqp:jar:2.3.9:provided
+[INFO] |     |  \- org.springframework.retry:spring-retry:jar:1.3.1:provided
+[INFO] |     +- com.rabbitmq:amqp-client:jar:5.10.0:provided
+[INFO] |     \- org.springframework:spring-context:jar:5.3.8:compile
+[INFO] |        \- org.springframework:spring-expression:jar:5.3.8:compile
+[INFO] +- org.apache.rocketmq:rocketmq-spring-boot-starter:jar:2.2.0:provided
+[INFO] |  +- org.apache.rocketmq:rocketmq-spring-boot:jar:2.2.0:provided
+[INFO] |  |  +- org.apache.rocketmq:rocketmq-client:jar:4.8.0:provided
+[INFO] |  |  |  \- org.apache.rocketmq:rocketmq-common:jar:4.8.0:provided
+[INFO] |  |  +- org.apache.rocketmq:rocketmq-acl:jar:4.8.0:provided
+[INFO] |  |  |  +- org.apache.rocketmq:rocketmq-remoting:jar:4.8.0:provided
+[INFO] |  |  |  |  +- io.netty:netty-all:jar:4.1.65.Final:provided
+[INFO] |  |  |  |  \- io.netty:netty-tcnative-boringssl-static:jar:2.0.40.Final:provided
+[INFO] |  |  |  +- org.apache.rocketmq:rocketmq-logging:jar:4.8.0:provided
+[INFO] |  |  |  +- org.apache.rocketmq:rocketmq-srvutil:jar:4.8.0:provided
+[INFO] |  |  |  |  \- commons-cli:commons-cli:jar:1.2:provided
+[INFO] |  |  |  +- commons-codec:commons-codec:jar:1.15:provided
+[INFO] |  |  |  \- commons-validator:commons-validator:jar:1.6:provided
+[INFO] |  |  |     +- commons-beanutils:commons-beanutils:jar:1.9.2:provided
+[INFO] |  |  |     +- commons-digester:commons-digester:jar:1.8.1:provided
+[INFO] |  |  |     +- commons-logging:commons-logging:jar:1.2:provided
+[INFO] |  |  |     \- commons-collections:commons-collections:jar:3.2.2:provided
+[INFO] |  |  \- org.springframework:spring-aop:jar:5.3.8:compile
+[INFO] |  \- org.springframework.boot:spring-boot-starter-validation:jar:2.4.8:provided
+[INFO] |     +- org.glassfish:jakarta.el:jar:3.0.3:provided
+[INFO] |     \- org.hibernate.validator:hibernate-validator:jar:6.1.7.Final:provided
+[INFO] |        +- jakarta.validation:jakarta.validation-api:jar:2.0.2:provided
+[INFO] |        +- org.jboss.logging:jboss-logging:jar:3.4.2.Final:provided
+[INFO] |        \- com.fasterxml:classmate:jar:1.5.1:provided
+[INFO] +- com.aliyun.openservices:ons-client:jar:1.8.8.1.Final:provided
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] ---------------------< com.jeequan:jeepay-manager >---------------------
+[INFO] Building jeepay-manager 2.4.0                                     [8/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-manager ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-manager:jar:2.4.0
+[INFO] +- com.jeequan:jeepay-service:jar:2.4.0:compile
+[INFO] |  +- com.jeequan:jeepay-core:jar:2.4.0:compile
+[INFO] |  |  +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.0:compile
+[INFO] |  |  \- io.swagger:swagger-annotations:jar:1.6.6:compile
+[INFO] |  +- mysql:mysql-connector-java:jar:8.0.28:compile
+[INFO] |  +- com.alibaba:druid-spring-boot-starter:jar:1.2.6:compile
+[INFO] |  |  +- com.alibaba:druid:jar:1.2.6:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-autoconfigure:jar:2.4.8:compile
+[INFO] |  \- com.baomidou:mybatis-plus-boot-starter:jar:3.4.2:compile
+[INFO] |     +- com.baomidou:mybatis-plus:jar:3.4.2:compile
+[INFO] |     |  \- com.baomidou:mybatis-plus-extension:jar:3.4.2:compile
+[INFO] |     |     +- com.baomidou:mybatis-plus-core:jar:3.4.2:compile
+[INFO] |     |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.4.2:compile
+[INFO] |     |     |  +- com.github.jsqlparser:jsqlparser:jar:4.0:compile
+[INFO] |     |     |  \- org.mybatis:mybatis:jar:3.5.6:compile
+[INFO] |     |     \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[INFO] |     \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.4.8:compile
+[INFO] |        +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[INFO] |        \- org.springframework:spring-jdbc:jar:5.3.8:compile
+[INFO] +- com.jeequan:jeepay-components-oss:jar:2.4.0:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.31:compile
+[INFO] +- com.jeequan:jeepay-components-mq:jar:2.4.0:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-activemq:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework:spring-jms:jar:5.3.8:compile
+[INFO] |  |  |  \- org.springframework:spring-messaging:jar:5.3.8:compile
+[INFO] |  |  +- org.apache.activemq:activemq-broker:jar:5.16.2:compile
+[INFO] |  |  |  \- org.apache.activemq:activemq-openwire-legacy:jar:5.16.2:compile
+[INFO] |  |  \- jakarta.jms:jakarta.jms-api:jar:2.0.3:compile
+[INFO] |  +- org.apache.activemq:activemq-pool:jar:5.16.2:compile
+[INFO] |  |  +- org.apache.activemq:activemq-jms-pool:jar:5.16.2:compile
+[INFO] |  |  |  \- org.apache.geronimo.specs:geronimo-jms_1.1_spec:jar:1.1.1:compile
+[INFO] |  |  +- org.apache.activemq:activemq-client:jar:5.16.2:compile
+[INFO] |  |  |  +- org.fusesource.hawtbuf:hawtbuf:jar:1.11:compile
+[INFO] |  |  |  \- org.apache.geronimo.specs:geronimo-j2ee-management_1.1_spec:jar:1.0.1:compile
+[INFO] |  |  +- org.apache.geronimo.specs:geronimo-jta_1.1_spec:jar:1.1.1:compile
+[INFO] |  |  \- org.apache.commons:commons-pool2:jar:2.9.0:compile
+[INFO] |  \- org.messaginghub:pooled-jms:jar:1.2.2:compile
+[INFO] |     \- org.apache.geronimo.specs:geronimo-jms_2.0_spec:jar:1.0-alpha-2:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.4.8:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.4.8:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.31:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  +- org.springframework:spring-core:jar:5.3.8:compile
+[INFO] |  |  |  \- org.springframework:spring-jcl:jar:5.3.8:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.27:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.4.8:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.4.8:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.48:compile
+[INFO] |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.48:compile
+[INFO] |  +- org.springframework:spring-web:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-beans:jar:5.3.8:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.3.8:compile
+[INFO] |     +- org.springframework:spring-context:jar:5.3.8:compile
+[INFO] |     \- org.springframework:spring-expression:jar:5.3.8:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-security:jar:2.4.8:compile
+[INFO] |  +- org.springframework:spring-aop:jar:5.3.8:compile
+[INFO] |  +- org.springframework.security:spring-security-config:jar:5.4.7:compile
+[INFO] |  |  \- org.springframework.security:spring-security-core:jar:5.4.7:compile
+[INFO] |  \- org.springframework.security:spring-security-web:jar:5.4.7:compile
+[INFO] +- io.jsonwebtoken:jjwt:jar:0.9.1:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.11.4:compile
+[INFO] |     +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.4:compile
+[INFO] |     \- com.fasterxml.jackson.core:jackson-core:jar:2.11.4:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-aop:jar:2.4.8:compile
+[INFO] |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-freemarker:jar:2.4.8:compile
+[INFO] |  +- org.freemarker:freemarker:jar:2.3.31:compile
+[INFO] |  \- org.springframework:spring-context-support:jar:5.3.8:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-data-redis:jar:2.4.8:compile
+[INFO] |  +- org.springframework.data:spring-data-redis:jar:2.4.10:compile
+[INFO] |  |  +- org.springframework.data:spring-data-keyvalue:jar:2.4.10:compile
+[INFO] |  |  |  \- org.springframework.data:spring-data-commons:jar:2.4.10:compile
+[INFO] |  |  +- org.springframework:spring-tx:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-oxm:jar:5.3.8:compile
+[INFO] |  \- io.lettuce:lettuce-core:jar:6.0.6.RELEASE:compile
+[INFO] |     +- io.netty:netty-common:jar:4.1.65.Final:compile
+[INFO] |     +- io.netty:netty-handler:jar:4.1.65.Final:compile
+[INFO] |     |  +- io.netty:netty-resolver:jar:4.1.65.Final:compile
+[INFO] |     |  +- io.netty:netty-buffer:jar:4.1.65.Final:compile
+[INFO] |     |  \- io.netty:netty-codec:jar:4.1.65.Final:compile
+[INFO] |     +- io.netty:netty-transport:jar:4.1.65.Final:compile
+[INFO] |     \- io.projectreactor:reactor-core:jar:3.4.7:compile
+[INFO] |        \- org.reactivestreams:reactive-streams:jar:1.0.3:compile
+[INFO] +- com.jeequan:jeepay-sdk-java:jar:1.3.0:compile
+[INFO] |  +- com.alibaba:fastjson:jar:1.2.83:compile
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[INFO] |     \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[INFO] +- com.github.xiaoymin:knife4j-openapi2-spring-boot-starter:jar:4.1.0:compile
+[INFO] |  +- com.github.xiaoymin:knife4j-core:jar:4.1.0:compile
+[INFO] |  +- com.github.xiaoymin:knife4j-openapi2-ui:jar:4.1.0:compile
+[INFO] |  +- org.javassist:javassist:jar:3.25.0-GA:compile
+[INFO] |  +- io.springfox:springfox-swagger2:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-spi:jar:2.10.5:compile
+[INFO] |  |  |  \- io.springfox:springfox-core:jar:2.10.5:compile
+[INFO] |  |  |     \- net.bytebuddy:byte-buddy:jar:1.10.22:compile
+[INFO] |  |  +- io.springfox:springfox-schema:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-swagger-common:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-spring-web:jar:2.10.5:compile
+[INFO] |  |  |  \- io.github.classgraph:classgraph:jar:4.1.7:compile
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.5.1:compile
+[INFO] |  |  +- org.springframework.plugin:spring-plugin-core:jar:2.0.0.RELEASE:compile
+[INFO] |  |  +- org.springframework.plugin:spring-plugin-metadata:jar:2.0.0.RELEASE:compile
+[INFO] |  |  \- org.mapstruct:mapstruct:jar:1.3.1.Final:compile
+[INFO] |  +- io.swagger:swagger-models:jar:1.6.6:compile
+[INFO] |  +- io.springfox:springfox-bean-validators:jar:2.10.5:compile
+[INFO] |  \- io.springfox:springfox-spring-webmvc:jar:2.10.5:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] --------------------< com.jeequan:jeepay-merchant >---------------------
+[INFO] Building jeepay-merchant 2.4.0                                    [9/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-merchant ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-merchant:jar:2.4.0
+[INFO] +- com.jeequan:jeepay-service:jar:2.4.0:compile
+[INFO] |  +- com.jeequan:jeepay-core:jar:2.4.0:compile
+[INFO] |  |  +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.0:compile
+[INFO] |  |  \- io.swagger:swagger-annotations:jar:1.6.6:compile
+[INFO] |  +- mysql:mysql-connector-java:jar:8.0.28:compile
+[INFO] |  +- com.alibaba:druid-spring-boot-starter:jar:1.2.6:compile
+[INFO] |  |  +- com.alibaba:druid:jar:1.2.6:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-autoconfigure:jar:2.4.8:compile
+[INFO] |  \- com.baomidou:mybatis-plus-boot-starter:jar:3.4.2:compile
+[INFO] |     +- com.baomidou:mybatis-plus:jar:3.4.2:compile
+[INFO] |     |  \- com.baomidou:mybatis-plus-extension:jar:3.4.2:compile
+[INFO] |     |     +- com.baomidou:mybatis-plus-core:jar:3.4.2:compile
+[INFO] |     |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.4.2:compile
+[INFO] |     |     |  +- com.github.jsqlparser:jsqlparser:jar:4.0:compile
+[INFO] |     |     |  \- org.mybatis:mybatis:jar:3.5.6:compile
+[INFO] |     |     \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[INFO] |     \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.4.8:compile
+[INFO] |        +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[INFO] |        \- org.springframework:spring-jdbc:jar:5.3.8:compile
+[INFO] +- com.jeequan:jeepay-components-oss:jar:2.4.0:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.31:compile
+[INFO] +- com.jeequan:jeepay-components-mq:jar:2.4.0:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-activemq:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework:spring-jms:jar:5.3.8:compile
+[INFO] |  |  |  \- org.springframework:spring-messaging:jar:5.3.8:compile
+[INFO] |  |  +- org.apache.activemq:activemq-broker:jar:5.16.2:compile
+[INFO] |  |  |  \- org.apache.activemq:activemq-openwire-legacy:jar:5.16.2:compile
+[INFO] |  |  \- jakarta.jms:jakarta.jms-api:jar:2.0.3:compile
+[INFO] |  +- org.apache.activemq:activemq-pool:jar:5.16.2:compile
+[INFO] |  |  +- org.apache.activemq:activemq-jms-pool:jar:5.16.2:compile
+[INFO] |  |  |  \- org.apache.geronimo.specs:geronimo-jms_1.1_spec:jar:1.1.1:compile
+[INFO] |  |  +- org.apache.activemq:activemq-client:jar:5.16.2:compile
+[INFO] |  |  |  +- org.fusesource.hawtbuf:hawtbuf:jar:1.11:compile
+[INFO] |  |  |  \- org.apache.geronimo.specs:geronimo-j2ee-management_1.1_spec:jar:1.0.1:compile
+[INFO] |  |  +- org.apache.geronimo.specs:geronimo-jta_1.1_spec:jar:1.1.1:compile
+[INFO] |  |  \- org.apache.commons:commons-pool2:jar:2.9.0:compile
+[INFO] |  \- org.messaginghub:pooled-jms:jar:1.2.2:compile
+[INFO] |     \- org.apache.geronimo.specs:geronimo-jms_2.0_spec:jar:1.0-alpha-2:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.4.8:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.4.8:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.31:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.27:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.4.8:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.4.8:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.48:compile
+[INFO] |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.48:compile
+[INFO] |  +- org.springframework:spring-web:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-beans:jar:5.3.8:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.3.8:compile
+[INFO] |     \- org.springframework:spring-expression:jar:5.3.8:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-security:jar:2.4.8:compile
+[INFO] |  +- org.springframework:spring-aop:jar:5.3.8:compile
+[INFO] |  +- org.springframework.security:spring-security-config:jar:5.4.7:compile
+[INFO] |  |  \- org.springframework.security:spring-security-core:jar:5.4.7:compile
+[INFO] |  \- org.springframework.security:spring-security-web:jar:5.4.7:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-aop:jar:2.4.8:compile
+[INFO] |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[INFO] +- io.jsonwebtoken:jjwt:jar:0.9.1:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.11.4:compile
+[INFO] |     +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.4:compile
+[INFO] |     \- com.fasterxml.jackson.core:jackson-core:jar:2.11.4:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-freemarker:jar:2.4.8:compile
+[INFO] |  +- org.freemarker:freemarker:jar:2.3.31:compile
+[INFO] |  \- org.springframework:spring-context-support:jar:5.3.8:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-data-redis:jar:2.4.8:compile
+[INFO] |  +- org.springframework.data:spring-data-redis:jar:2.4.10:compile
+[INFO] |  |  +- org.springframework.data:spring-data-keyvalue:jar:2.4.10:compile
+[INFO] |  |  |  \- org.springframework.data:spring-data-commons:jar:2.4.10:compile
+[INFO] |  |  +- org.springframework:spring-tx:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-oxm:jar:5.3.8:compile
+[INFO] |  \- io.lettuce:lettuce-core:jar:6.0.6.RELEASE:compile
+[INFO] |     +- io.netty:netty-common:jar:4.1.65.Final:compile
+[INFO] |     +- io.netty:netty-handler:jar:4.1.65.Final:compile
+[INFO] |     |  +- io.netty:netty-resolver:jar:4.1.65.Final:compile
+[INFO] |     |  +- io.netty:netty-buffer:jar:4.1.65.Final:compile
+[INFO] |     |  \- io.netty:netty-codec:jar:4.1.65.Final:compile
+[INFO] |     +- io.netty:netty-transport:jar:4.1.65.Final:compile
+[INFO] |     \- io.projectreactor:reactor-core:jar:3.4.7:compile
+[INFO] |        \- org.reactivestreams:reactive-streams:jar:1.0.3:compile
+[INFO] +- com.jeequan:jeepay-sdk-java:jar:1.3.0:compile
+[INFO] |  +- com.alibaba:fastjson:jar:1.2.83:compile
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[INFO] |     \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[INFO] +- org.springframework:spring-websocket:jar:5.3.8:compile
+[INFO] |  +- org.springframework:spring-context:jar:5.3.8:compile
+[INFO] |  \- org.springframework:spring-core:jar:5.3.8:compile
+[INFO] |     \- org.springframework:spring-jcl:jar:5.3.8:compile
+[INFO] +- com.github.xiaoymin:knife4j-openapi2-spring-boot-starter:jar:4.1.0:compile
+[INFO] |  +- com.github.xiaoymin:knife4j-core:jar:4.1.0:compile
+[INFO] |  +- com.github.xiaoymin:knife4j-openapi2-ui:jar:4.1.0:compile
+[INFO] |  +- org.javassist:javassist:jar:3.25.0-GA:compile
+[INFO] |  +- io.springfox:springfox-swagger2:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-spi:jar:2.10.5:compile
+[INFO] |  |  |  \- io.springfox:springfox-core:jar:2.10.5:compile
+[INFO] |  |  |     \- net.bytebuddy:byte-buddy:jar:1.10.22:compile
+[INFO] |  |  +- io.springfox:springfox-schema:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-swagger-common:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-spring-web:jar:2.10.5:compile
+[INFO] |  |  |  \- io.github.classgraph:classgraph:jar:4.1.7:compile
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.5.1:compile
+[INFO] |  |  +- org.springframework.plugin:spring-plugin-core:jar:2.0.0.RELEASE:compile
+[INFO] |  |  +- org.springframework.plugin:spring-plugin-metadata:jar:2.0.0.RELEASE:compile
+[INFO] |  |  \- org.mapstruct:mapstruct:jar:1.3.1.Final:compile
+[INFO] |  +- io.swagger:swagger-models:jar:1.6.6:compile
+[INFO] |  +- io.springfox:springfox-bean-validators:jar:2.10.5:compile
+[INFO] |  \- io.springfox:springfox-spring-webmvc:jar:2.10.5:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] 
+[INFO] ---------------------< com.jeequan:jeepay-payment >---------------------
+[INFO] Building jeepay-payment 2.4.0                                    [10/10]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ jeepay-payment ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.jeequan:jeepay-payment:jar:2.4.0
+[INFO] +- com.jeequan:jeepay-service:jar:2.4.0:compile
+[INFO] |  +- com.jeequan:jeepay-core:jar:2.4.0:compile
+[INFO] |  |  +- javax.xml.bind:jaxb-api:jar:2.3.0:compile
+[INFO] |  |  \- io.swagger:swagger-annotations:jar:1.6.6:compile
+[INFO] |  +- mysql:mysql-connector-java:jar:8.0.28:compile
+[INFO] |  +- com.alibaba:druid-spring-boot-starter:jar:1.2.6:compile
+[INFO] |  |  +- com.alibaba:druid:jar:1.2.6:compile
+[INFO] |  |  \- org.springframework.boot:spring-boot-autoconfigure:jar:2.4.8:compile
+[INFO] |  \- com.baomidou:mybatis-plus-boot-starter:jar:3.4.2:compile
+[INFO] |     +- com.baomidou:mybatis-plus:jar:3.4.2:compile
+[INFO] |     |  \- com.baomidou:mybatis-plus-extension:jar:3.4.2:compile
+[INFO] |     |     +- com.baomidou:mybatis-plus-core:jar:3.4.2:compile
+[INFO] |     |     |  +- com.baomidou:mybatis-plus-annotation:jar:3.4.2:compile
+[INFO] |     |     |  +- com.github.jsqlparser:jsqlparser:jar:4.0:compile
+[INFO] |     |     |  \- org.mybatis:mybatis:jar:3.5.6:compile
+[INFO] |     |     \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[INFO] |     \- org.springframework.boot:spring-boot-starter-jdbc:jar:2.4.8:compile
+[INFO] |        +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[INFO] |        \- org.springframework:spring-jdbc:jar:5.3.8:compile
+[INFO] +- com.jeequan:jeepay-components-oss:jar:2.4.0:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.31:compile
+[INFO] +- com.jeequan:jeepay-components-mq:jar:2.4.0:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-activemq:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework:spring-jms:jar:5.3.8:compile
+[INFO] |  |  |  \- org.springframework:spring-messaging:jar:5.3.8:compile
+[INFO] |  |  +- org.apache.activemq:activemq-broker:jar:5.16.2:compile
+[INFO] |  |  |  +- org.apache.activemq:activemq-openwire-legacy:jar:5.16.2:compile
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.11.4:compile
+[INFO] |  |  |     \- com.fasterxml.jackson.core:jackson-core:jar:2.11.4:compile
+[INFO] |  |  \- jakarta.jms:jakarta.jms-api:jar:2.0.3:compile
+[INFO] |  +- org.apache.activemq:activemq-pool:jar:5.16.2:compile
+[INFO] |  |  +- org.apache.activemq:activemq-jms-pool:jar:5.16.2:compile
+[INFO] |  |  |  \- org.apache.geronimo.specs:geronimo-jms_1.1_spec:jar:1.1.1:compile
+[INFO] |  |  +- org.apache.activemq:activemq-client:jar:5.16.2:compile
+[INFO] |  |  |  +- org.fusesource.hawtbuf:hawtbuf:jar:1.11:compile
+[INFO] |  |  |  \- org.apache.geronimo.specs:geronimo-j2ee-management_1.1_spec:jar:1.0.1:compile
+[INFO] |  |  +- org.apache.geronimo.specs:geronimo-jta_1.1_spec:jar:1.1.1:compile
+[INFO] |  |  \- org.apache.commons:commons-pool2:jar:2.9.0:compile
+[INFO] |  \- org.messaginghub:pooled-jms:jar:1.2.2:compile
+[INFO] |     \- org.apache.geronimo.specs:geronimo-jms_2.0_spec:jar:1.0-alpha-2:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.4.8:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:2.4.8:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.4.8:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.31:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  +- org.springframework:spring-core:jar:5.3.8:compile
+[INFO] |  |  |  \- org.springframework:spring-jcl:jar:5.3.8:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.27:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.4.8:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.4.8:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.48:compile
+[INFO] |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.48:compile
+[INFO] |  +- org.springframework:spring-web:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-beans:jar:5.3.8:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.3.8:compile
+[INFO] |     +- org.springframework:spring-aop:jar:5.3.8:compile
+[INFO] |     +- org.springframework:spring-context:jar:5.3.8:compile
+[INFO] |     \- org.springframework:spring-expression:jar:5.3.8:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-freemarker:jar:2.4.8:compile
+[INFO] |  +- org.freemarker:freemarker:jar:2.3.31:compile
+[INFO] |  \- org.springframework:spring-context-support:jar:5.3.8:compile
+[INFO] +- org.hibernate.validator:hibernate-validator:jar:6.1.7.Final:compile
+[INFO] |  +- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.4.2.Final:compile
+[INFO] |  \- com.fasterxml:classmate:jar:1.5.1:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-data-redis:jar:2.4.8:compile
+[INFO] |  +- org.springframework.data:spring-data-redis:jar:2.4.10:compile
+[INFO] |  |  +- org.springframework.data:spring-data-keyvalue:jar:2.4.10:compile
+[INFO] |  |  |  \- org.springframework.data:spring-data-commons:jar:2.4.10:compile
+[INFO] |  |  +- org.springframework:spring-tx:jar:5.3.8:compile
+[INFO] |  |  \- org.springframework:spring-oxm:jar:5.3.8:compile
+[INFO] |  \- io.lettuce:lettuce-core:jar:6.0.6.RELEASE:compile
+[INFO] |     +- io.netty:netty-common:jar:4.1.65.Final:compile
+[INFO] |     +- io.netty:netty-handler:jar:4.1.65.Final:compile
+[INFO] |     |  +- io.netty:netty-resolver:jar:4.1.65.Final:compile
+[INFO] |     |  +- io.netty:netty-buffer:jar:4.1.65.Final:compile
+[INFO] |     |  \- io.netty:netty-codec:jar:4.1.65.Final:compile
+[INFO] |     +- io.netty:netty-transport:jar:4.1.65.Final:compile
+[INFO] |     \- io.projectreactor:reactor-core:jar:3.4.7:compile
+[INFO] |        \- org.reactivestreams:reactive-streams:jar:1.0.3:compile
+[INFO] +- com.github.binarywang:weixin-java-pay:jar:4.6.0:compile
+[INFO] |  +- com.github.binarywang:weixin-java-common:jar:4.6.0:compile
+[INFO] |  |  +- com.thoughtworks.xstream:xstream:jar:1.4.20:compile
+[INFO] |  |  |  \- io.github.x-stream:mxparser:jar:1.2.2:compile
+[INFO] |  |  |     \- xmlpull:xmlpull:jar:1.1.3.1:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.13:compile
+[INFO] |  |  |  \- org.apache.httpcomponents:httpcore:jar:4.4.14:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpmime:jar:4.5.13:compile
+[INFO] |  |  +- org.slf4j:jcl-over-slf4j:jar:1.7.31:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] |  |  +- commons-io:commons-io:jar:2.7:compile
+[INFO] |  |  +- com.google.guava:guava:jar:32.1.2-jre:compile
+[INFO] |  |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  |  +- org.checkerframework:checker-qual:jar:3.33.0:compile
+[INFO] |  |  |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[INFO] |  |  |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[INFO] |  |  \- org.dom4j:dom4j:jar:2.1.3:compile
+[INFO] |  +- com.github.binarywang:qrcode-utils:jar:1.3:compile
+[INFO] |  +- org.jodd:jodd-util:jar:6.1.0:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.11:compile
+[INFO] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.70:compile
+[INFO] |  |  \- org.bouncycastle:bcutil-jdk15on:jar:1.70:compile
+[INFO] |  \- com.google.code.gson:gson:jar:2.8.7:compile
+[INFO] +- com.github.binarywang:weixin-java-mp:jar:4.6.0:compile
+[INFO] +- com.google.zxing:core:jar:3.1.0:compile
+[INFO] +- com.google.zxing:javase:jar:3.1.0:compile
+[INFO] +- com.alipay.sdk:alipay-sdk-java:jar:4.38.61.ALL:compile
+[INFO] |  +- commons-logging:commons-logging:jar:1.1.1:compile
+[INFO] |  +- com.alibaba:fastjson:jar:1.2.83:compile
+[INFO] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.62:compile
+[INFO] |  +- dom4j:dom4j:jar:1.6.1:compile
+[INFO] |  |  \- xml-apis:xml-apis:jar:1.0.b2:compile
+[INFO] |  \- com.squareup.okhttp3:okhttp:jar:3.14.9:compile
+[INFO] |     \- com.squareup.okio:okio:jar:1.17.2:compile
+[INFO] +- com.paypal.sdk:checkout-sdk:jar:1.0.5:compile
+[INFO] |  \- com.paypal:paypalhttp:jar:1.0.3:compile
+[INFO] +- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[INFO] +- com.jeequan:jeepay-sdk-java:jar:pls-1.3.0:compile
+[INFO] |  \- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[INFO] |     \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[INFO] +- com.github.xiaoymin:knife4j-openapi2-spring-boot-starter:jar:4.1.0:compile
+[INFO] |  +- com.github.xiaoymin:knife4j-core:jar:4.1.0:compile
+[INFO] |  +- com.github.xiaoymin:knife4j-openapi2-ui:jar:4.1.0:compile
+[INFO] |  +- org.javassist:javassist:jar:3.25.0-GA:compile
+[INFO] |  +- io.springfox:springfox-swagger2:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-spi:jar:2.10.5:compile
+[INFO] |  |  |  \- io.springfox:springfox-core:jar:2.10.5:compile
+[INFO] |  |  |     \- net.bytebuddy:byte-buddy:jar:1.10.22:compile
+[INFO] |  |  +- io.springfox:springfox-schema:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-swagger-common:jar:2.10.5:compile
+[INFO] |  |  +- io.springfox:springfox-spring-web:jar:2.10.5:compile
+[INFO] |  |  |  \- io.github.classgraph:classgraph:jar:4.1.7:compile
+[INFO] |  |  +- org.springframework.plugin:spring-plugin-core:jar:2.0.0.RELEASE:compile
+[INFO] |  |  +- org.springframework.plugin:spring-plugin-metadata:jar:2.0.0.RELEASE:compile
+[INFO] |  |  \- org.mapstruct:mapstruct:jar:1.3.1.Final:compile
+[INFO] |  +- io.swagger:swagger-models:jar:1.6.6:compile
+[INFO] |  |  \- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.4:compile
+[INFO] |  +- io.springfox:springfox-bean-validators:jar:2.10.5:compile
+[INFO] |  \- io.springfox:springfox-spring-webmvc:jar:2.10.5:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.20:provided (optional) 
+[INFO] \- cn.hutool:hutool-all:jar:5.8.26:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] jeepay-z-codegen 1.0-SNAPSHOT ...................... SUCCESS [  0.494 s]
+[INFO] jeepay Final ....................................... SUCCESS [  7.659 s]
+[INFO] jeepay-core 2.4.0 .................................. SUCCESS [  0.167 s]
+[INFO] jeepay-service 2.4.0 ............................... SUCCESS [  0.039 s]
+[INFO] jeepay-components Final ............................ SUCCESS [  0.007 s]
+[INFO] jeepay-components-oss 2.4.0 ........................ SUCCESS [  0.046 s]
+[INFO] jeepay-components-mq 2.4.0 ......................... SUCCESS [  0.165 s]
+[INFO] jeepay-manager 2.4.0 ............................... SUCCESS [  0.140 s]
+[INFO] jeepay-merchant 2.4.0 .............................. SUCCESS [  0.043 s]
+[INFO] jeepay-payment 2.4.0 ............................... SUCCESS [  0.101 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.187 s
+[INFO] Finished at: 2024-10-23T13:48:08Z
+[INFO] ------------------------------------------------------------------------

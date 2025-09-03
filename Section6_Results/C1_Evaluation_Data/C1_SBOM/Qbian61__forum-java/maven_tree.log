@@ -1,0 +1,584 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for pub.developers:forum-infrastructure:jar:0.0.1-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.version' for javax.mail:mail:jar is either LATEST or RELEASE (both of them are being deprecated) @ line 38, column 22
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] forum-java                                                         [pom]
+[[1;34mINFO[m] forum-api                                                          [jar]
+[[1;34mINFO[m] forum-common                                                       [jar]
+[[1;34mINFO[m] forum-domain                                                       [jar]
+[[1;34mINFO[m] forum-app                                                          [jar]
+[[1;34mINFO[m] forum-facade                                                       [jar]
+[[1;34mINFO[m] forum-portal                                                       [jar]
+[[1;34mINFO[m] forum-infrastructure                                               [jar]
+[[1;34mINFO[m] forum-starter                                                      [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36mpub.developers:forum-java[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding forum-java 0.0.1-SNAPSHOT                                 [1/9][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-java[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-java:pom:0.0.1-SNAPSHOT
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mpub.developers:forum-api[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding forum-api 0.0.1-SNAPSHOT                                  [2/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-api[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-api:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m] \- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    +- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    \- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]       \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mpub.developers:forum-common[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding forum-common 0.0.1-SNAPSHOT                               [3/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-common[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-common:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[[1;34mINFO[m] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[[1;34mINFO[m] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  |  \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.2:compile
+[[1;34mINFO[m] |  \- io.micrometer:micrometer-core:jar:1.5.4:compile
+[[1;34mINFO[m] |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[[1;34mINFO[m] |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[[1;34mINFO[m] +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.1.3:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[[1;34mINFO[m] |  |  |  \- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-jdbc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |     \- org.springframework:spring-tx:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.1.3:compile
+[[1;34mINFO[m] |  +- org.mybatis:mybatis:jar:3.5.5:compile
+[[1;34mINFO[m] |  \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-web:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.2:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.37:compile
+[[1;34mINFO[m] |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[[1;34mINFO[m] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.37:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-webmvc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-context:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     \- org.springframework:spring-expression:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[[1;34mINFO[m] +- com.alibaba:fastjson:jar:1.2.69:compile
+[[1;34mINFO[m] +- org.apache.directory.studio:org.apache.commons.codec:jar:1.8:compile
+[[1;34mINFO[m] |  \- commons-codec:commons-codec:jar:1.14:compile
+[[1;34mINFO[m] +- com.google.guava:guava:jar:15.0:compile
+[[1;34mINFO[m] \- org.apache.httpcomponents:httpclient:jar:4.5.12:compile
+[[1;34mINFO[m]    \- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mpub.developers:forum-domain[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding forum-domain 0.0.1-SNAPSHOT                               [4/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-domain[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-domain:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] \- pub.developers:forum-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]    +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m]    +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  +- org.springframework.boot:spring-boot-starter:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- org.springframework.boot:spring-boot:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m]    |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m]    |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[[1;34mINFO[m]    |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[[1;34mINFO[m]    |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[[1;34mINFO[m]    |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m]    |  |  +- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |  |  |  \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[[1;34mINFO[m]    |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.11.2:compile
+[[1;34mINFO[m]    |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.2:compile
+[[1;34mINFO[m]    |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.11.2:compile
+[[1;34mINFO[m]    |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.2:compile
+[[1;34mINFO[m]    |  \- io.micrometer:micrometer-core:jar:1.5.4:compile
+[[1;34mINFO[m]    |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[[1;34mINFO[m]    |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[[1;34mINFO[m]    +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.1.3:compile
+[[1;34mINFO[m]    |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[[1;34mINFO[m]    |  |  |  \- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m]    |  |  \- org.springframework:spring-jdbc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |  |     \- org.springframework:spring-tx:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.1.3:compile
+[[1;34mINFO[m]    |  +- org.mybatis:mybatis:jar:3.5.5:compile
+[[1;34mINFO[m]    |  \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[[1;34mINFO[m]    +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  +- org.springframework:spring-aop:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |  |  \- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[[1;34mINFO[m]    +- org.springframework.boot:spring-boot-starter-web:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.2:compile
+[[1;34mINFO[m]    |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.2:compile
+[[1;34mINFO[m]    |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.37:compile
+[[1;34mINFO[m]    |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[[1;34mINFO[m]    |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.37:compile
+[[1;34mINFO[m]    |  +- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |  \- org.springframework:spring-webmvc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |     +- org.springframework:spring-context:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    |     \- org.springframework:spring-expression:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[[1;34mINFO[m]    +- com.alibaba:fastjson:jar:1.2.69:compile
+[[1;34mINFO[m]    +- org.apache.directory.studio:org.apache.commons.codec:jar:1.8:compile
+[[1;34mINFO[m]    |  \- commons-codec:commons-codec:jar:1.14:compile
+[[1;34mINFO[m]    +- com.google.guava:guava:jar:15.0:compile
+[[1;34mINFO[m]    \- org.apache.httpcomponents:httpclient:jar:4.5.12:compile
+[[1;34mINFO[m]       \- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mpub.developers:forum-app[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding forum-app 0.0.1-SNAPSHOT                                  [5/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-app[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-app:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- pub.developers:forum-api:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     \- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |        \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] \- pub.developers:forum-domain:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]    \- pub.developers:forum-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]       +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  +- org.springframework.boot:spring-boot-starter:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- org.springframework.boot:spring-boot:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m]       |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m]       |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[[1;34mINFO[m]       |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[[1;34mINFO[m]       |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[[1;34mINFO[m]       |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m]       |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[[1;34mINFO[m]       |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.11.2:compile
+[[1;34mINFO[m]       |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.2:compile
+[[1;34mINFO[m]       |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.11.2:compile
+[[1;34mINFO[m]       |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.2:compile
+[[1;34mINFO[m]       |  \- io.micrometer:micrometer-core:jar:1.5.4:compile
+[[1;34mINFO[m]       |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[[1;34mINFO[m]       |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[[1;34mINFO[m]       +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.1.3:compile
+[[1;34mINFO[m]       |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[[1;34mINFO[m]       |  |  |  \- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m]       |  |  \- org.springframework:spring-jdbc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]       |  |     \- org.springframework:spring-tx:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]       |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.1.3:compile
+[[1;34mINFO[m]       |  +- org.mybatis:mybatis:jar:3.5.5:compile
+[[1;34mINFO[m]       |  \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[[1;34mINFO[m]       +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  +- org.springframework:spring-aop:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]       |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[[1;34mINFO[m]       +- org.springframework.boot:spring-boot-starter-web:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.2:compile
+[[1;34mINFO[m]       |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.2:compile
+[[1;34mINFO[m]       |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]       |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.37:compile
+[[1;34mINFO[m]       |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[[1;34mINFO[m]       |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.37:compile
+[[1;34mINFO[m]       |  \- org.springframework:spring-webmvc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]       |     +- org.springframework:spring-context:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]       |     \- org.springframework:spring-expression:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]       +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[[1;34mINFO[m]       +- com.alibaba:fastjson:jar:1.2.69:compile
+[[1;34mINFO[m]       +- org.apache.directory.studio:org.apache.commons.codec:jar:1.8:compile
+[[1;34mINFO[m]       |  \- commons-codec:commons-codec:jar:1.14:compile
+[[1;34mINFO[m]       +- com.google.guava:guava:jar:15.0:compile
+[[1;34mINFO[m]       \- org.apache.httpcomponents:httpclient:jar:4.5.12:compile
+[[1;34mINFO[m]          \- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mpub.developers:forum-facade[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding forum-facade 0.0.1-SNAPSHOT                               [6/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-facade[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-facade:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- pub.developers:forum-api:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     \- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |        \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] \- pub.developers:forum-app:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]    \- pub.developers:forum-domain:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]       \- pub.developers:forum-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]          +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  +- org.springframework.boot:spring-boot-starter:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- org.springframework.boot:spring-boot:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m]          |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m]          |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[[1;34mINFO[m]          |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[[1;34mINFO[m]          |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[[1;34mINFO[m]          |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m]          |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[[1;34mINFO[m]          |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.11.2:compile
+[[1;34mINFO[m]          |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.2:compile
+[[1;34mINFO[m]          |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.11.2:compile
+[[1;34mINFO[m]          |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.2:compile
+[[1;34mINFO[m]          |  \- io.micrometer:micrometer-core:jar:1.5.4:compile
+[[1;34mINFO[m]          |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[[1;34mINFO[m]          |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[[1;34mINFO[m]          +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.1.3:compile
+[[1;34mINFO[m]          |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[[1;34mINFO[m]          |  |  |  \- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m]          |  |  \- org.springframework:spring-jdbc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]          |  |     \- org.springframework:spring-tx:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]          |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.1.3:compile
+[[1;34mINFO[m]          |  +- org.mybatis:mybatis:jar:3.5.5:compile
+[[1;34mINFO[m]          |  \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[[1;34mINFO[m]          +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  +- org.springframework:spring-aop:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]          |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[[1;34mINFO[m]          +- org.springframework.boot:spring-boot-starter-web:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.2:compile
+[[1;34mINFO[m]          |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.2:compile
+[[1;34mINFO[m]          |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]          |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.37:compile
+[[1;34mINFO[m]          |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[[1;34mINFO[m]          |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.37:compile
+[[1;34mINFO[m]          |  \- org.springframework:spring-webmvc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]          |     +- org.springframework:spring-context:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]          |     \- org.springframework:spring-expression:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]          +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[[1;34mINFO[m]          +- com.alibaba:fastjson:jar:1.2.69:compile
+[[1;34mINFO[m]          +- org.apache.directory.studio:org.apache.commons.codec:jar:1.8:compile
+[[1;34mINFO[m]          |  \- commons-codec:commons-codec:jar:1.14:compile
+[[1;34mINFO[m]          +- com.google.guava:guava:jar:15.0:compile
+[[1;34mINFO[m]          \- org.apache.httpcomponents:httpclient:jar:4.5.12:compile
+[[1;34mINFO[m]             \- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mpub.developers:forum-portal[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding forum-portal 0.0.1-SNAPSHOT                               [7/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-portal[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-portal:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- pub.developers:forum-api:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     +- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     \- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |        \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] +- pub.developers:forum-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  \- io.micrometer:micrometer-core:jar:1.5.4:compile
+[[1;34mINFO[m] |  |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[[1;34mINFO[m] |  |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[[1;34mINFO[m] |  +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.1.3:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[[1;34mINFO[m] |  |  |  \- org.springframework:spring-jdbc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  |     \- org.springframework:spring-tx:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.1.3:compile
+[[1;34mINFO[m] |  |  +- org.mybatis:mybatis:jar:3.5.5:compile
+[[1;34mINFO[m] |  |  \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework:spring-aop:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-web:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.37:compile
+[[1;34mINFO[m] |  |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[[1;34mINFO[m] |  |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.37:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-webmvc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |     \- org.springframework:spring-expression:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[[1;34mINFO[m] |  +- com.alibaba:fastjson:jar:1.2.69:compile
+[[1;34mINFO[m] |  +- org.apache.directory.studio:org.apache.commons.codec:jar:1.8:compile
+[[1;34mINFO[m] |  |  \- commons-codec:commons-codec:jar:1.14:compile
+[[1;34mINFO[m] |  +- com.google.guava:guava:jar:15.0:compile
+[[1;34mINFO[m] |  \- org.apache.httpcomponents:httpclient:jar:4.5.12:compile
+[[1;34mINFO[m] |     \- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[[1;34mINFO[m] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[[1;34mINFO[m] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[[1;34mINFO[m] |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.11.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf:jar:3.0.11.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |  \- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m] |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] +- org.jsoup:jsoup:jar:1.11.3:compile
+[[1;34mINFO[m] \- org.springframework.boot:spring-boot-devtools:jar:2.3.3.RELEASE:runtime (optional) 
+[[1;34mINFO[m]    +- org.springframework.boot:spring-boot:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m]    |  \- org.springframework:spring-context:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m]    \- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------< [0;36mpub.developers:forum-infrastructure[0;1m >-----------------[m
+[[1;34mINFO[m] [1mBuilding forum-infrastructure 0.0.1-SNAPSHOT                       [8/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/javax/mail/mail/maven-metadata.xml
+Progress (1): 847 B                   Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/javax/mail/mail/maven-metadata.xml (847 B at 1.1 kB/s)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-infrastructure[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-infrastructure:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- pub.developers:forum-domain:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  \- pub.developers:forum-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |     +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m] |     +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  +- org.springframework.boot:spring-boot-starter:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  +- org.springframework.boot:spring-boot:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m] |     |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m] |     |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[[1;34mINFO[m] |     |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[[1;34mINFO[m] |     |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[[1;34mINFO[m] |     |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |     |  |  +- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |  |  |  \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[[1;34mINFO[m] |     |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.2:compile
+[[1;34mINFO[m] |     |  \- io.micrometer:micrometer-core:jar:1.5.4:compile
+[[1;34mINFO[m] |     |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[[1;34mINFO[m] |     |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[[1;34mINFO[m] |     +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.1.3:compile
+[[1;34mINFO[m] |     |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[[1;34mINFO[m] |     |  |  \- org.springframework:spring-jdbc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |  |     \- org.springframework:spring-tx:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.1.3:compile
+[[1;34mINFO[m] |     |  +- org.mybatis:mybatis:jar:3.5.5:compile
+[[1;34mINFO[m] |     |  \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[[1;34mINFO[m] |     +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  +- org.springframework:spring-aop:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |  |  \- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[[1;34mINFO[m] |     +- org.springframework.boot:spring-boot-starter-web:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.2:compile
+[[1;34mINFO[m] |     |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.2:compile
+[[1;34mINFO[m] |     |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |     |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.37:compile
+[[1;34mINFO[m] |     |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[[1;34mINFO[m] |     |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.37:compile
+[[1;34mINFO[m] |     |  +- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |  \- org.springframework:spring-webmvc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |     +- org.springframework:spring-context:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     |     \- org.springframework:spring-expression:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |     +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[[1;34mINFO[m] |     +- com.alibaba:fastjson:jar:1.2.69:compile
+[[1;34mINFO[m] |     +- org.apache.directory.studio:org.apache.commons.codec:jar:1.8:compile
+[[1;34mINFO[m] |     |  \- commons-codec:commons-codec:jar:1.14:compile
+[[1;34mINFO[m] |     +- com.google.guava:guava:jar:15.0:compile
+[[1;34mINFO[m] |     \- org.apache.httpcomponents:httpclient:jar:4.5.12:compile
+[[1;34mINFO[m] |        \- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[[1;34mINFO[m] +- mysql:mysql-connector-java:jar:8.0.21:compile
+[[1;34mINFO[m] +- com.github.pagehelper:pagehelper:jar:5.1.8:compile
+[[1;34mINFO[m] |  \- com.github.jsqlparser:jsqlparser:jar:1.2:compile
+[[1;34mINFO[m] +- com.corundumstudio.socketio:netty-socketio:jar:1.7.7:compile
+[[1;34mINFO[m] |  +- io.netty:netty-buffer:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-common:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-transport:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  |  \- io.netty:netty-resolver:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-handler:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-codec-http:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-codec:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-epoll:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  |  \- io.netty:netty-transport-native-unix-common:jar:4.1.51.Final:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.11.2:compile
+[[1;34mINFO[m] |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.11.2:compile
+[[1;34mINFO[m] |     \- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.2:compile
+[[1;34mINFO[m] +- javax.mail:mail:jar:1.5.0-b01:compile
+[[1;34mINFO[m] |  \- javax.activation:activation:jar:1.1:compile
+[[1;34mINFO[m] +- com.sun.mail:javax.mail:jar:1.6.2:compile
+[[1;34mINFO[m] \- com.qiniu:qiniu-java-sdk:jar:7.4.0:compile
+[[1;34mINFO[m]    +- com.squareup.okhttp3:okhttp:jar:3.14.9:runtime
+[[1;34mINFO[m]    |  \- com.squareup.okio:okio:jar:1.17.2:runtime
+[[1;34mINFO[m]    \- com.google.code.gson:gson:jar:2.8.6:runtime
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mpub.developers:forum-starter[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding forum-starter 0.0.1-SNAPSHOT                              [9/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.1.2:tree[m [1m(default-cli)[m @ [36mforum-starter[0;1m ---[m
+[[1;34mINFO[m] Verbose not supported since maven-dependency-plugin 3.0
+[[1;34mINFO[m] pub.developers:forum-starter:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- pub.developers:forum-facade:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- pub.developers:forum-api:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  |  +- org.projectlombok:lombok:jar:1.16.10:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-web:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |     +- org.springframework:spring-beans:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |     \- org.springframework:spring-core:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |        \- org.springframework:spring-jcl:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  \- pub.developers:forum-app:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] +- pub.developers:forum-portal:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- pub.developers:forum-common:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  \- io.micrometer:micrometer-core:jar:1.5.4:compile
+[[1;34mINFO[m] |  |  |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[[1;34mINFO[m] |  |  |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[[1;34mINFO[m] |  |  +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.1.3:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[[1;34mINFO[m] |  |  |  |  \- org.springframework:spring-jdbc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |     \- org.springframework:spring-tx:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.1.3:compile
+[[1;34mINFO[m] |  |  |  +- org.mybatis:mybatis:jar:3.5.5:compile
+[[1;34mINFO[m] |  |  |  \- org.mybatis:mybatis-spring:jar:2.0.5:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework:spring-aop:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-web:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.2:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.37:compile
+[[1;34mINFO[m] |  |  |  |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[[1;34mINFO[m] |  |  |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.37:compile
+[[1;34mINFO[m] |  |  |  \- org.springframework:spring-webmvc:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  |     +- org.springframework:spring-context:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  |     \- org.springframework:spring-expression:jar:5.2.8.RELEASE:compile
+[[1;34mINFO[m] |  |  +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[[1;34mINFO[m] |  |  +- com.alibaba:fastjson:jar:1.2.69:compile
+[[1;34mINFO[m] |  |  +- org.apache.directory.studio:org.apache.commons.codec:jar:1.8:compile
+[[1;34mINFO[m] |  |  |  \- commons-codec:commons-codec:jar:1.14:compile
+[[1;34mINFO[m] |  |  +- com.google.guava:guava:jar:15.0:compile
+[[1;34mINFO[m] |  |  \- org.apache.httpcomponents:httpclient:jar:4.5.12:compile
+[[1;34mINFO[m] |  |     \- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.3.RELEASE:compile
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m] |  |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m] |  |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[[1;34mINFO[m] |  |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[[1;34mINFO[m] |  |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[[1;34mINFO[m] |  |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[[1;34mINFO[m] |  |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[[1;34mINFO[m] |  |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.11.RELEASE:compile
+[[1;34mINFO[m] |  |  |  \- org.thymeleaf:thymeleaf:jar:3.0.11.RELEASE:compile
+[[1;34mINFO[m] |  |  |     +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[[1;34mINFO[m] |  |  |     \- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[[1;34mINFO[m] |  \- org.jsoup:jsoup:jar:1.11.3:compile
+[[1;34mINFO[m] \- pub.developers:forum-infrastructure:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]    +- pub.developers:forum-domain:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m]    +- mysql:mysql-connector-java:jar:8.0.21:compile
+[[1;34mINFO[m]    +- com.github.pagehelper:pagehelper:jar:5.1.8:compile
+[[1;34mINFO[m]    |  \- com.github.jsqlparser:jsqlparser:jar:1.2:compile
+[[1;34mINFO[m]    +- com.corundumstudio.socketio:netty-socketio:jar:1.7.7:compile
+[[1;34mINFO[m]    |  +- io.netty:netty-buffer:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  +- io.netty:netty-common:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  +- io.netty:netty-transport:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  |  \- io.netty:netty-resolver:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  +- io.netty:netty-handler:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  +- io.netty:netty-codec-http:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  +- io.netty:netty-codec:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  +- io.netty:netty-transport-native-epoll:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  |  \- io.netty:netty-transport-native-unix-common:jar:4.1.51.Final:compile
+[[1;34mINFO[m]    |  +- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m]    |  +- com.fasterxml.jackson.core:jackson-core:jar:2.11.2:compile
+[[1;34mINFO[m]    |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.11.2:compile
+[[1;34mINFO[m]    |     \- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.2:compile
+[[1;34mINFO[m]    +- javax.mail:mail:jar:1.5.0-b01:compile
+[[1;34mINFO[m]    |  \- javax.activation:activation:jar:1.1:compile
+[[1;34mINFO[m]    +- com.sun.mail:javax.mail:jar:1.6.2:compile
+[[1;34mINFO[m]    \- com.qiniu:qiniu-java-sdk:jar:7.4.0:compile
+[[1;34mINFO[m]       +- com.squareup.okhttp3:okhttp:jar:3.14.9:runtime
+[[1;34mINFO[m]       |  \- com.squareup.okio:okio:jar:1.17.2:runtime
+[[1;34mINFO[m]       \- com.google.code.gson:gson:jar:2.8.6:runtime
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for forum-java 0.0.1-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] forum-java ......................................... [1;32mSUCCESS[m [  0.459 s]
+[[1;34mINFO[m] forum-api .......................................... [1;32mSUCCESS[m [  0.038 s]
+[[1;34mINFO[m] forum-common ....................................... [1;32mSUCCESS[m [  0.126 s]
+[[1;34mINFO[m] forum-domain ....................................... [1;32mSUCCESS[m [  0.030 s]
+[[1;34mINFO[m] forum-app .......................................... [1;32mSUCCESS[m [  0.030 s]
+[[1;34mINFO[m] forum-facade ....................................... [1;32mSUCCESS[m [  0.029 s]
+[[1;34mINFO[m] forum-portal ....................................... [1;32mSUCCESS[m [  0.036 s]
+[[1;34mINFO[m] forum-infrastructure ............................... [1;32mSUCCESS[m [  1.059 s]
+[[1;34mINFO[m] forum-starter ...................................... [1;32mSUCCESS[m [  0.038 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  2.146 s
+[[1;34mINFO[m] Finished at: 2024-10-24T11:39:58Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

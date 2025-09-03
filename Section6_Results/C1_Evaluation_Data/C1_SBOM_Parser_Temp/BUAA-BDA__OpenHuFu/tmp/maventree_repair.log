@@ -1,0 +1,1557 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Detecting the operating system and CPU architecture
+[INFO] ------------------------------------------------------------------------
+[INFO] os.detected.name: linux
+[INFO] os.detected.arch: x86_64
+[INFO] os.detected.bitness: 64
+[INFO] os.detected.version: 5.15
+[INFO] os.detected.version.major: 5
+[INFO] os.detected.version.minor: 15
+[INFO] os.detected.release: debian
+[INFO] os.detected.release.version: 11
+[INFO] os.detected.release.like.debian: true
+[INFO] os.detected.classifier: linux-x86_64
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] openhufu                                                           [pom]
+[INFO] openhufu-common                                                    [jar]
+[INFO] openhufu-proto                                                     [jar]
+[INFO] openhufu-data                                                      [jar]
+[INFO] openhufu-plan                                                      [jar]
+[INFO] openhufu-rpc                                                       [jar]
+[INFO] openhufu-udf                                                       [pom]
+[INFO] openhufu-spatial-udf                                               [jar]
+[INFO] openhufu-core                                                      [jar]
+[INFO] openhufu-mpc                                                       [jar]
+[INFO] openhufu-owner                                                     [jar]
+[INFO] openhufu-adapter                                                   [pom]
+[INFO] openhufu-adapter-csv                                               [jar]
+[INFO] openhufu-adapter-postgis                                           [jar]
+[INFO] openhufu-user                                                      [jar]
+[INFO] openhufu-benchmark                                                 [jar]
+[INFO] openhufu-dp                                                        [jar]
+[INFO] 
+[INFO] --------------------< com.hufudb.openhufu:openhufu >--------------------
+[INFO] Building openhufu 1.0.0-SNAPSHOT                                  [1/17]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu ---
+[INFO] com.hufudb.openhufu:openhufu:pom:1.0.0-SNAPSHOT
+[INFO] 
+[INFO] ----------------< com.hufudb.openhufu:openhufu-common >-----------------
+[INFO] Building openhufu-common 1.0.0-SNAPSHOT                           [2/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-common ---
+[INFO] com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT
+[INFO] +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] +- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] -----------------< com.hufudb.openhufu:openhufu-proto >-----------------
+[INFO] Building openhufu-proto 1.0.0-SNAPSHOT                            [3/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-proto ---
+[INFO] com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT
+[INFO] +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |     +- com.google.code.gson:gson:jar:2.8.9:runtime
+[INFO] |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] +- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.checkerframework:checker-qual:jar:3.5.0:compile
+[INFO] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:compile
+[INFO] |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] +- io.grpc:grpc-testing:jar:1.43.2:test
+[INFO] |  +- (io.grpc:grpc-core:jar:1.43.2:test - omitted for duplicate)
+[INFO] |  +- (io.grpc:grpc-stub:jar:1.43.2:test - omitted for duplicate)
+[INFO] |  +- (junit:junit:jar:4.13.1:test - version managed from 4.12; omitted for duplicate)
+[INFO] |  +- io.opencensus:opencensus-api:jar:0.28.0:test
+[INFO] |  |  \- (io.grpc:grpc-context:jar:1.43.2:test - version managed from 1.27.2; omitted for duplicate)
+[INFO] |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] +- org.apache.tomcat:annotations-api:jar:6.0.53:provided
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] -----------------< com.hufudb.openhufu:openhufu-data >------------------
+[INFO] Building openhufu-data 1.0.0-SNAPSHOT                             [4/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-data ---
+[INFO] com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT
+[INFO] +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |     +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |     |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |     |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |     |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |     |  +- org.checkerframework:checker-qual:jar:3.5.0:compile
+[INFO] |     |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:compile
+[INFO] |     |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- org.mockito:mockito-core:jar:3.4.0:test
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.10.10:test
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.10:test
+[INFO] |  \- org.objenesis:objenesis:jar:2.6:test
+[INFO] +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] \- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO]    +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO]    +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO]    +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO]    \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] 
+[INFO] -----------------< com.hufudb.openhufu:openhufu-plan >------------------
+[INFO] Building openhufu-plan 1.0.0-SNAPSHOT                             [5/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-plan ---
+[INFO] com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] |  +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] |  \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |     +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |     |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |     |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |     |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |     |  +- org.checkerframework:checker-qual:jar:3.5.0:compile
+[INFO] |     |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:compile
+[INFO] |     |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] ------------------< com.hufudb.openhufu:openhufu-rpc >------------------
+[INFO] Building openhufu-rpc 1.0.0-SNAPSHOT                              [6/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-rpc ---
+[INFO] com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |     +- com.google.code.gson:gson:jar:2.8.9:runtime
+[INFO] |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |     +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |     |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |     |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |     |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |     |  +- org.checkerframework:checker-qual:jar:3.5.0:compile
+[INFO] |     |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:compile
+[INFO] |     |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] +- io.grpc:grpc-testing:jar:1.43.2:test
+[INFO] |  +- (io.grpc:grpc-core:jar:1.43.2:runtime - scope updated from test; omitted for duplicate)
+[INFO] |  +- (io.grpc:grpc-stub:jar:1.43.2:test - omitted for duplicate)
+[INFO] |  +- (junit:junit:jar:4.13.1:test - version managed from 4.12; omitted for duplicate)
+[INFO] |  +- io.opencensus:opencensus-api:jar:0.28.0:test
+[INFO] |  |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] ------------------< com.hufudb.openhufu:openhufu-udf >------------------
+[INFO] Building openhufu-udf 1.0.0-SNAPSHOT                              [7/17]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-udf ---
+[INFO] com.hufudb.openhufu:openhufu-udf:pom:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:provided
+[INFO] |  |  |  +- org.slf4j:slf4j-api:jar:1.7.32:provided
+[INFO] |  |  |  \- log4j:log4j:jar:1.2.17:provided
+[INFO] |  |  +- org.aspectj:aspectjrt:jar:1.9.7:provided
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:provided
+[INFO] |  |  |  +- com.google.guava:guava:jar:30.0-jre:provided (version managed from 30.1.1-android)
+[INFO] |  |  |  |  +- com.google.guava:failureaccess:jar:1.0.1:provided
+[INFO] |  |  |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- org.checkerframework:checker-qual:jar:3.5.0:provided
+[INFO] |  |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.3.4:provided - omitted for conflict with 2.9.0)
+[INFO] |  |  |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:provided
+[INFO] |  |  |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:provided
+[INFO] |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:provided
+[INFO] |  |  |  \- io.grpc:grpc-core:jar:1.43.2:provided
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:provided - omitted for duplicate)
+[INFO] |  |  |     +- com.google.android:annotations:jar:4.1.1.4:provided
+[INFO] |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:provided
+[INFO] |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:provided - omitted for duplicate)
+[INFO] |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:provided
+[INFO] |  |  |  +- io.grpc:grpc-api:jar:1.43.2:provided
+[INFO] |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:provided
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:provided
+[INFO] |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:provided
+[INFO] |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:provided - omitted for conflict with 3.19.2)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:provided
+[INFO] |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- io.grpc:grpc-stub:jar:1.43.2:provided
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.9:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.jts:jts-core:jar:1.19.0:provided
+[INFO] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile (scope managed from provided)
+[INFO] |  |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  \- org.apache.commons:commons-lang3:jar:3.8:provided
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] --------------< com.hufudb.openhufu:openhufu-spatial-udf >--------------
+[INFO] Building openhufu-spatial-udf 1.0.0-SNAPSHOT                      [8/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-spatial-udf ---
+[INFO] com.hufudb.openhufu:openhufu-spatial-udf:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:provided
+[INFO] |  |  |  +- org.slf4j:slf4j-api:jar:1.7.32:provided
+[INFO] |  |  |  \- log4j:log4j:jar:1.2.17:provided
+[INFO] |  |  +- org.aspectj:aspectjrt:jar:1.9.7:provided
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:provided
+[INFO] |  |  |  +- com.google.guava:guava:jar:30.0-jre:provided (version managed from 30.1.1-android)
+[INFO] |  |  |  |  +- com.google.guava:failureaccess:jar:1.0.1:provided
+[INFO] |  |  |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- org.checkerframework:checker-qual:jar:3.5.0:provided
+[INFO] |  |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.3.4:provided - omitted for conflict with 2.9.0)
+[INFO] |  |  |  |  \- com.google.j2objc:j2objc-annotations:jar:1.3:provided
+[INFO] |  |  |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:provided
+[INFO] |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:provided
+[INFO] |  |  |  \- io.grpc:grpc-core:jar:1.43.2:provided
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:provided - omitted for duplicate)
+[INFO] |  |  |     +- com.google.android:annotations:jar:4.1.1.4:provided
+[INFO] |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:provided
+[INFO] |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:provided - omitted for duplicate)
+[INFO] |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:provided
+[INFO] |  |  |  +- io.grpc:grpc-api:jar:1.43.2:provided
+[INFO] |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:provided
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:provided
+[INFO] |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:provided
+[INFO] |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:provided - omitted for conflict with 3.19.2)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:provided
+[INFO] |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- io.grpc:grpc-stub:jar:1.43.2:provided
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.9:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.jts:jts-core:jar:1.19.0:provided
+[INFO] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile (scope managed from provided)
+[INFO] |  |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  \- org.apache.commons:commons-lang3:jar:3.8:provided
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] -----------------< com.hufudb.openhufu:openhufu-core >------------------
+[INFO] Building openhufu-core 1.0.0-SNAPSHOT                             [9/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-core ---
+[INFO] com.hufudb.openhufu:openhufu-core:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.protobuf:protobuf-java:jar:3.19.2:compile - omitted for conflict with 3.21.9)
+[INFO] |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |     +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (com.google.code.gson:gson:jar:2.8.9:compile - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  |  +- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - scope managed from runtime; omitted for duplicate)
+[INFO] |  |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] |  \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] +- com.hufudb.openhufu:openhufu-spatial-udf:jar:1.0.0-SNAPSHOT:compile
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] +- org.immutables:value:jar:2.8.8:compile
+[INFO] +- org.apache.calcite:calcite-core:jar:1.34.0:compile
+[INFO] |  +- org.apache.calcite:calcite-linq4j:jar:1.34.0:compile
+[INFO] |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.checkerframework:checker-qual:jar:3.12.0:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 31.1-jre; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  \- (org.apache.calcite.avatica:avatica-core:jar:1.23.0:runtime - omitted for duplicate)
+[INFO] |  +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] |  +- org.locationtech.jts.io:jts-io-common:jar:1.19.0:compile
+[INFO] |  |  +- com.googlecode.json-simple:json-simple:jar:1.1.1:compile
+[INFO] |  |  \- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  +- org.locationtech.proj4j:proj4j:jar:1.2.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile
+[INFO] |  +- com.google.errorprone:error_prone_annotations:jar:2.11.0:compile
+[INFO] |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  +- org.apache.calcite.avatica:avatica-core:jar:1.23.0:compile
+[INFO] |  |  +- org.apache.calcite.avatica:avatica-metrics:jar:1.23.0:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile
+[INFO] |  |  +- com.google.protobuf:protobuf-java:jar:3.21.9:compile
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- org.apache.httpcomponents.client5:httpclient5:jar:5.1.3:runtime
+[INFO] |  |  |  +- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.httpcomponents.core5:httpcore5-h2:jar:5.1.3:runtime
+[INFO] |  |  |  |  \- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  \- (commons-codec:commons-codec:jar:1.15:runtime - omitted for duplicate)
+[INFO] |  |  +- org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.2:compile
+[INFO] |  +- org.checkerframework:checker-qual:jar:3.12.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.33:compile - omitted for conflict with 1.7.32)
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.14.1:runtime
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:runtime - omitted for duplicate)
+[INFO] |  |  +- org.yaml:snakeyaml:jar:1.33:runtime
+[INFO] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- com.google.uzaygezen:uzaygezen-core:jar:0.2:runtime
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.7.0:runtime
+[INFO] |  |  +- net.minidev:json-smart:jar:2.4.7:runtime
+[INFO] |  |  |  \- net.minidev:accessors-smart:jar:2.4.7:runtime
+[INFO] |  |  |     \- org.ow2.asm:asm:jar:9.1:runtime
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.33:runtime - omitted for conflict with 1.7.32)
+[INFO] |  +- com.yahoo.datasketches:sketches-core:jar:0.9.0:runtime
+[INFO] |  |  \- com.yahoo.datasketches:memory:jar:0.9.0:runtime
+[INFO] |  +- (commons-codec:commons-codec:jar:1.13:runtime - omitted for conflict with 1.15)
+[INFO] |  +- net.hydromatic:aggdesigner-algorithm:jar:6.0:runtime
+[INFO] |  |  +- commons-lang:commons-lang:jar:2.4:runtime
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.1.3:runtime
+[INFO] |  +- org.apache.commons:commons-dbcp2:jar:2.6.0:runtime
+[INFO] |  |  +- org.apache.commons:commons-pool2:jar:2.6.1:runtime
+[INFO] |  |  \- (commons-logging:commons-logging:jar:1.2:runtime - omitted for conflict with 1.1.3)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] |  +- commons-io:commons-io:jar:2.11.0:runtime
+[INFO] |  +- org.codehaus.janino:commons-compiler:jar:3.1.8:runtime
+[INFO] |  \- org.codehaus.janino:janino:jar:3.1.8:runtime
+[INFO] |     \- (org.codehaus.janino:commons-compiler:jar:3.1.8:runtime - omitted for duplicate)
+[INFO] +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  +- (org.checkerframework:checker-qual:jar:3.5.0:compile - omitted for conflict with 3.12.0)
+[INFO] |  +- (com.google.errorprone:error_prone_annotations:jar:2.3.4:compile - omitted for conflict with 2.11.0)
+[INFO] |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] ------------------< com.hufudb.openhufu:openhufu-mpc >------------------
+[INFO] Building openhufu-mpc 1.0.0-SNAPSHOT                             [10/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-mpc ---
+[INFO] com.hufudb.openhufu:openhufu-mpc:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |     +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |  |     |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  |     |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  |     |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |     |  +- org.checkerframework:checker-qual:jar:3.5.0:compile
+[INFO] |  |     |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:compile
+[INFO] |  |     |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] |  \- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO] |     +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |     +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |     +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] |     \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] +- io.grpc:grpc-testing:jar:1.43.2:test
+[INFO] |  +- (io.grpc:grpc-core:jar:1.43.2:runtime - scope updated from test; omitted for duplicate)
+[INFO] |  +- (io.grpc:grpc-stub:jar:1.43.2:compile - scope updated from test; omitted for duplicate)
+[INFO] |  +- (junit:junit:jar:4.13.1:test - version managed from 4.12; omitted for duplicate)
+[INFO] |  +- io.opencensus:opencensus-api:jar:0.28.0:test
+[INFO] |  |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] +- org.mockito:mockito-core:jar:3.4.0:test
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.10.10:test
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.10:test
+[INFO] |  \- org.objenesis:objenesis:jar:2.6:test
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] -----------------< com.hufudb.openhufu:openhufu-owner >-----------------
+[INFO] Building openhufu-owner 1.0.0-SNAPSHOT                           [11/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-owner ---
+[INFO] com.hufudb.openhufu:openhufu-owner:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] |  +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] |  \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |     +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-core:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-spatial-udf:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] |  +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] |  +- org.immutables:value:jar:2.8.8:compile
+[INFO] |  +- org.apache.calcite:calcite-core:jar:1.34.0:compile
+[INFO] |  |  +- org.apache.calcite:calcite-linq4j:jar:1.34.0:compile
+[INFO] |  |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.checkerframework:checker-qual:jar:3.12.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.calcite.avatica:avatica-core:jar:1.23.0:runtime - omitted for duplicate)
+[INFO] |  |  +- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.jts.io:jts-io-common:jar:1.19.0:compile
+[INFO] |  |  |  +- com.googlecode.json-simple:json-simple:jar:1.1.1:compile
+[INFO] |  |  |  \- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.proj4j:proj4j:jar:1.2.2:compile
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile
+[INFO] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.11.0:compile
+[INFO] |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  +- org.apache.calcite.avatica:avatica-core:jar:1.23.0:compile
+[INFO] |  |  |  +- org.apache.calcite.avatica:avatica-metrics:jar:1.23.0:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile
+[INFO] |  |  |  +- (com.google.protobuf:protobuf-java:jar:3.21.9:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.httpcomponents.client5:httpclient5:jar:5.1.3:runtime
+[INFO] |  |  |  |  +- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5-h2:jar:5.1.3:runtime
+[INFO] |  |  |  |  |  \- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  \- (commons-codec:commons-codec:jar:1.15:runtime - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  +- org.apiguardian:apiguardian-api:jar:1.1.2:compile
+[INFO] |  |  +- org.checkerframework:checker-qual:jar:3.12.0:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.33:compile - omitted for conflict with 1.7.32)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.14.1:runtime
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:runtime - omitted for duplicate)
+[INFO] |  |  |  +- (org.yaml:snakeyaml:jar:1.33:runtime - omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- com.google.uzaygezen:uzaygezen-core:jar:0.2:runtime
+[INFO] |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  +- com.jayway.jsonpath:json-path:jar:2.7.0:runtime
+[INFO] |  |  |  +- net.minidev:json-smart:jar:2.4.7:runtime
+[INFO] |  |  |  |  \- net.minidev:accessors-smart:jar:2.4.7:runtime
+[INFO] |  |  |  |     \- org.ow2.asm:asm:jar:9.1:runtime
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.33:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  +- com.yahoo.datasketches:sketches-core:jar:0.9.0:runtime
+[INFO] |  |  |  \- com.yahoo.datasketches:memory:jar:0.9.0:runtime
+[INFO] |  |  +- (commons-codec:commons-codec:jar:1.13:runtime - omitted for conflict with 1.15)
+[INFO] |  |  +- net.hydromatic:aggdesigner-algorithm:jar:6.0:runtime
+[INFO] |  |  |  +- commons-lang:commons-lang:jar:2.4:runtime
+[INFO] |  |  |  \- commons-logging:commons-logging:jar:1.1.3:runtime
+[INFO] |  |  +- org.apache.commons:commons-dbcp2:jar:2.6.0:runtime
+[INFO] |  |  |  +- org.apache.commons:commons-pool2:jar:2.6.1:runtime
+[INFO] |  |  |  \- (commons-logging:commons-logging:jar:1.2:runtime - omitted for conflict with 1.1.3)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - scope managed from runtime; omitted for duplicate)
+[INFO] |  |  +- commons-io:commons-io:jar:2.11.0:runtime
+[INFO] |  |  +- org.codehaus.janino:commons-compiler:jar:3.1.8:runtime
+[INFO] |  |  \- org.codehaus.janino:janino:jar:3.1.8:runtime
+[INFO] |  |     \- (org.codehaus.janino:commons-compiler:jar:3.1.8:runtime - omitted for duplicate)
+[INFO] |  \- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |     +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |     +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |     +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |     +- (org.checkerframework:checker-qual:jar:3.5.0:compile - omitted for conflict with 3.12.0)
+[INFO] |     +- (com.google.errorprone:error_prone_annotations:jar:2.3.4:compile - omitted for conflict with 2.11.0)
+[INFO] |     \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] +- com.hufudb.openhufu:openhufu-mpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - version managed from 3.1; omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (com.google.code.gson:gson:jar:2.8.9:compile - omitted for duplicate)
+[INFO] |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - version managed from 3.1; omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.6.1:compile (scope managed from runtime)
+[INFO] |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.mockito:mockito-core:jar:3.4.0:test
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.10.10:test
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.10:test
+[INFO] |  \- org.objenesis:objenesis:jar:2.6:test
+[INFO] +- io.grpc:grpc-testing:jar:1.43.2:test
+[INFO] |  +- (io.grpc:grpc-core:jar:1.43.2:runtime - scope updated from test; omitted for duplicate)
+[INFO] |  +- (io.grpc:grpc-stub:jar:1.43.2:compile - scope updated from test; omitted for duplicate)
+[INFO] |  +- (junit:junit:jar:4.13.1:test - version managed from 4.12; omitted for duplicate)
+[INFO] |  +- io.opencensus:opencensus-api:jar:0.28.0:test
+[INFO] |  |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] +- org.yaml:snakeyaml:jar:1.33:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] \- commons-cli:commons-cli:jar:1.4:compile
+[INFO] 
+[INFO] ----------------< com.hufudb.openhufu:openhufu-adapter >----------------
+[INFO] Building openhufu-adapter 1.0.0-SNAPSHOT                         [12/17]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-adapter ---
+[INFO] com.hufudb.openhufu:openhufu-adapter:pom:1.0.0-SNAPSHOT
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] --------------< com.hufudb.openhufu:openhufu-adapter-csv >--------------
+[INFO] Building openhufu-adapter-csv 1.0.0-SNAPSHOT                     [13/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-adapter-csv ---
+[INFO] com.hufudb.openhufu:openhufu-adapter-csv:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-owner:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- org.apache.commons:commons-lang3:jar:3.8:provided
+[INFO] |  |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:provided
+[INFO] |  |  |  +- org.slf4j:slf4j-api:jar:1.7.32:provided
+[INFO] |  |  |  \- log4j:log4j:jar:1.2.17:provided
+[INFO] |  |  +- org.aspectj:aspectjrt:jar:1.9.7:provided
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:provided
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for conflict with 2.11.0)
+[INFO] |  |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:provided
+[INFO] |  |  |  |  \- io.grpc:grpc-core:jar:1.43.2:provided
+[INFO] |  |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:provided - omitted for duplicate)
+[INFO] |  |  |  |     +- com.google.android:annotations:jar:4.1.1.4:provided
+[INFO] |  |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:provided
+[INFO] |  |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:provided
+[INFO] |  |  |  |  +- io.grpc:grpc-api:jar:1.43.2:provided
+[INFO] |  |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:provided
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:provided
+[INFO] |  |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:provided
+[INFO] |  |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:provided - omitted for conflict with 3.19.2)
+[INFO] |  |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:provided
+[INFO] |  |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- io.grpc:grpc-stub:jar:1.43.2:provided
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-core:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-spatial-udf:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.15:provided
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.9:provided
+[INFO] |  |  +- org.immutables:value:jar:2.8.8:provided
+[INFO] |  |  +- org.apache.calcite:calcite-core:jar:1.34.0:provided
+[INFO] |  |  |  +- org.apache.calcite:calcite-linq4j:jar:1.34.0:provided
+[INFO] |  |  |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.checkerframework:checker-qual:jar:3.12.0:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.calcite.avatica:avatica-core:jar:1.23.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- (org.locationtech.jts:jts-core:jar:1.19.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.locationtech.jts.io:jts-io-common:jar:1.19.0:provided
+[INFO] |  |  |  |  +- com.googlecode.json-simple:json-simple:jar:1.1.1:provided
+[INFO] |  |  |  |  \- (org.locationtech.jts:jts-core:jar:1.19.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.locationtech.proj4j:proj4j:jar:1.2.2:provided
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:provided
+[INFO] |  |  |  +- com.google.errorprone:error_prone_annotations:jar:2.11.0:provided
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.calcite.avatica:avatica-core:jar:1.23.0:provided
+[INFO] |  |  |  |  +- org.apache.calcite.avatica:avatica-metrics:jar:1.23.0:provided
+[INFO] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.protobuf:protobuf-java:jar:3.21.9:provided - omitted for conflict with 3.19.2)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.client5:httpclient5:jar:5.1.3:provided
+[INFO] |  |  |  |  |  +- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5-h2:jar:5.1.3:provided
+[INFO] |  |  |  |  |  |  \- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  |  \- (commons-codec:commons-codec:jar:1.15:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:provided
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- org.apiguardian:apiguardian-api:jar:1.1.2:provided
+[INFO] |  |  |  +- org.checkerframework:checker-qual:jar:3.12.0:provided
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.33:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:provided
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.14.1:provided
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.yaml:snakeyaml:jar:1.33:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  +- com.google.uzaygezen:uzaygezen-core:jar:0.2:provided
+[INFO] |  |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  |  +- com.jayway.jsonpath:json-path:jar:2.7.0:provided
+[INFO] |  |  |  |  +- net.minidev:json-smart:jar:2.4.7:provided
+[INFO] |  |  |  |  |  \- net.minidev:accessors-smart:jar:2.4.7:provided
+[INFO] |  |  |  |  |     \- org.ow2.asm:asm:jar:9.1:provided
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.33:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- com.yahoo.datasketches:sketches-core:jar:0.9.0:provided
+[INFO] |  |  |  |  \- com.yahoo.datasketches:memory:jar:0.9.0:provided
+[INFO] |  |  |  +- (commons-codec:commons-codec:jar:1.13:provided - omitted for conflict with 1.15)
+[INFO] |  |  |  +- net.hydromatic:aggdesigner-algorithm:jar:6.0:provided
+[INFO] |  |  |  |  +- commons-lang:commons-lang:jar:2.4:provided
+[INFO] |  |  |  |  \- commons-logging:commons-logging:jar:1.1.3:provided
+[INFO] |  |  |  +- org.apache.commons:commons-dbcp2:jar:2.6.0:provided
+[INFO] |  |  |  |  +- org.apache.commons:commons-pool2:jar:2.6.1:provided
+[INFO] |  |  |  |  \- (commons-logging:commons-logging:jar:1.2:provided - omitted for conflict with 1.1.3)
+[INFO] |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - scope managed from provided; omitted for duplicate)
+[INFO] |  |  |  +- commons-io:commons-io:jar:2.11.0:provided
+[INFO] |  |  |  +- org.codehaus.janino:commons-compiler:jar:3.1.8:provided
+[INFO] |  |  |  \- org.codehaus.janino:janino:jar:3.1.8:provided
+[INFO] |  |  |     \- (org.codehaus.janino:commons-compiler:jar:3.1.8:provided - omitted for duplicate)
+[INFO] |  |  \- com.google.guava:guava:jar:30.0-jre:provided
+[INFO] |  |     +- com.google.guava:failureaccess:jar:1.0.1:provided
+[INFO] |  |     +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |  |     +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |  |     +- (org.checkerframework:checker-qual:jar:3.5.0:provided - omitted for conflict with 3.12.0)
+[INFO] |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.3.4:provided - omitted for conflict with 2.11.0)
+[INFO] |  |     \- com.google.j2objc:j2objc-annotations:jar:1.3:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-mpc:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.google.code.gson:gson:jar:2.8.9:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.jts:jts-core:jar:1.19.0:provided
+[INFO] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile (scope managed from provided)
+[INFO] |  |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  +- org.yaml:snakeyaml:jar:1.33:provided
+[INFO] |  \- commons-cli:commons-cli:jar:1.4:provided
+[INFO] +- org.apache.commons:commons-csv:jar:1.9.0:compile
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] ------------< com.hufudb.openhufu:openhufu-adapter-postgis >------------
+[INFO] Building openhufu-adapter-postgis 1.0.0-SNAPSHOT                 [14/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-adapter-postgis ---
+[INFO] com.hufudb.openhufu:openhufu-adapter-postgis:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-owner:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- org.apache.commons:commons-lang3:jar:3.8:provided
+[INFO] |  |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:provided
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.32:provided - omitted for conflict with 1.7.30)
+[INFO] |  |  |  \- log4j:log4j:jar:1.2.17:provided
+[INFO] |  |  +- org.aspectj:aspectjrt:jar:1.9.7:provided
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:provided
+[INFO] |  +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:provided
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for conflict with 2.11.0)
+[INFO] |  |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:provided
+[INFO] |  |  |  |  \- io.grpc:grpc-core:jar:1.43.2:provided
+[INFO] |  |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:provided - omitted for duplicate)
+[INFO] |  |  |  |     +- com.google.android:annotations:jar:4.1.1.4:provided
+[INFO] |  |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:provided
+[INFO] |  |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:provided
+[INFO] |  |  |  |  +- io.grpc:grpc-api:jar:1.43.2:provided
+[INFO] |  |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:provided
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:provided
+[INFO] |  |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:provided
+[INFO] |  |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:provided - omitted for conflict with 3.19.2)
+[INFO] |  |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:provided
+[INFO] |  |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- io.grpc:grpc-stub:jar:1.43.2:provided
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:provided - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-core:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-spatial-udf:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - omitted for duplicate)
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.15:provided
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.9:provided
+[INFO] |  |  +- org.immutables:value:jar:2.8.8:provided
+[INFO] |  |  +- org.apache.calcite:calcite-core:jar:1.34.0:provided
+[INFO] |  |  |  +- org.apache.calcite:calcite-linq4j:jar:1.34.0:provided
+[INFO] |  |  |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.checkerframework:checker-qual:jar:3.12.0:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.calcite.avatica:avatica-core:jar:1.23.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- (org.locationtech.jts:jts-core:jar:1.19.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.locationtech.jts.io:jts-io-common:jar:1.19.0:provided
+[INFO] |  |  |  |  +- com.googlecode.json-simple:json-simple:jar:1.1.1:provided
+[INFO] |  |  |  |  \- (org.locationtech.jts:jts-core:jar:1.19.0:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.locationtech.proj4j:proj4j:jar:1.2.2:provided
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:provided
+[INFO] |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.11.0:provided - omitted for conflict with 2.3.4)
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.calcite.avatica:avatica-core:jar:1.23.0:provided
+[INFO] |  |  |  |  +- org.apache.calcite.avatica:avatica-metrics:jar:1.23.0:provided
+[INFO] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.protobuf:protobuf-java:jar:3.21.9:provided - omitted for conflict with 3.19.2)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.client5:httpclient5:jar:5.1.3:provided
+[INFO] |  |  |  |  |  +- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5-h2:jar:5.1.3:provided
+[INFO] |  |  |  |  |  |  \- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:provided - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  |  \- (commons-codec:commons-codec:jar:1.15:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:provided
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- org.apiguardian:apiguardian-api:jar:1.1.2:provided
+[INFO] |  |  |  +- (org.checkerframework:checker-qual:jar:3.12.0:provided - omitted for conflict with 3.31.0)
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.33:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:provided
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.14.1:provided
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.yaml:snakeyaml:jar:1.33:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:provided - omitted for duplicate)
+[INFO] |  |  |  +- com.google.uzaygezen:uzaygezen-core:jar:0.2:provided
+[INFO] |  |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  |  +- com.jayway.jsonpath:json-path:jar:2.7.0:provided
+[INFO] |  |  |  |  +- net.minidev:json-smart:jar:2.4.7:provided
+[INFO] |  |  |  |  |  \- net.minidev:accessors-smart:jar:2.4.7:provided
+[INFO] |  |  |  |  |     \- org.ow2.asm:asm:jar:9.1:provided
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.33:provided - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- com.yahoo.datasketches:sketches-core:jar:0.9.0:provided
+[INFO] |  |  |  |  \- com.yahoo.datasketches:memory:jar:0.9.0:provided
+[INFO] |  |  |  +- (commons-codec:commons-codec:jar:1.13:provided - omitted for conflict with 1.15)
+[INFO] |  |  |  +- net.hydromatic:aggdesigner-algorithm:jar:6.0:provided
+[INFO] |  |  |  |  +- commons-lang:commons-lang:jar:2.4:provided
+[INFO] |  |  |  |  \- commons-logging:commons-logging:jar:1.1.3:provided
+[INFO] |  |  |  +- org.apache.commons:commons-dbcp2:jar:2.6.0:provided
+[INFO] |  |  |  |  +- org.apache.commons:commons-pool2:jar:2.6.1:provided
+[INFO] |  |  |  |  \- (commons-logging:commons-logging:jar:1.2:provided - omitted for conflict with 1.1.3)
+[INFO] |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - scope managed from provided; omitted for duplicate)
+[INFO] |  |  |  +- commons-io:commons-io:jar:2.11.0:provided
+[INFO] |  |  |  +- org.codehaus.janino:commons-compiler:jar:3.1.8:provided
+[INFO] |  |  |  \- org.codehaus.janino:janino:jar:3.1.8:provided
+[INFO] |  |  |     \- (org.codehaus.janino:commons-compiler:jar:3.1.8:provided - omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:30.0-jre:provided - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-mpc:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:provided
+[INFO] |  |  +- (com.google.code.gson:gson:jar:2.8.9:provided - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:provided - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:provided - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.jts:jts-core:jar:1.19.0:provided
+[INFO] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile (scope managed from provided)
+[INFO] |  |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:provided - omitted for duplicate)
+[INFO] |  +- org.yaml:snakeyaml:jar:1.33:provided
+[INFO] |  \- commons-cli:commons-cli:jar:1.4:provided
+[INFO] +- org.postgresql:postgresql:jar:42.6.0:compile
+[INFO] |  \- (org.checkerframework:checker-qual:jar:3.31.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] +- net.postgis:postgis-jdbc:jar:2.5.0:compile
+[INFO] |  +- net.postgis:postgis-geometry:jar:2.5.0:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.30:compile - omitted for duplicate)
+[INFO] |  +- (org.postgresql:postgresql:jar:42.6.0:compile - version managed from 42.2.11; omitted for duplicate)
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.30:compile
+[INFO] +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  +- org.checkerframework:checker-qual:jar:3.31.0:compile
+[INFO] |  +- com.google.errorprone:error_prone_annotations:jar:2.3.4:compile
+[INFO] |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] -----------------< com.hufudb.openhufu:openhufu-user >------------------
+[INFO] Building openhufu-user 1.0.0-SNAPSHOT                            [15/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-user ---
+[INFO] com.hufudb.openhufu:openhufu-user:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-core:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |  |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.protobuf:protobuf-java:jar:3.19.2:compile - omitted for conflict with 3.21.9)
+[INFO] |  |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  |  +- (com.google.code.gson:gson:jar:2.8.9:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - scope managed from runtime; omitted for duplicate)
+[INFO] |  |  |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  |  +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-spatial-udf:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] |  +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] |  +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] |  +- org.immutables:value:jar:2.8.8:compile
+[INFO] |  +- org.apache.calcite:calcite-core:jar:1.34.0:compile
+[INFO] |  |  +- org.apache.calcite:calcite-linq4j:jar:1.34.0:compile
+[INFO] |  |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.checkerframework:checker-qual:jar:3.12.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 31.1-jre; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.calcite.avatica:avatica-core:jar:1.23.0:runtime - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] |  |  +- org.locationtech.jts.io:jts-io-common:jar:1.19.0:compile
+[INFO] |  |  |  +- com.googlecode.json-simple:json-simple:jar:1.1.1:compile
+[INFO] |  |  |  \- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.proj4j:proj4j:jar:1.2.2:compile
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile
+[INFO] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.11.0:compile
+[INFO] |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  +- org.apache.calcite.avatica:avatica-core:jar:1.23.0:compile
+[INFO] |  |  |  +- org.apache.calcite.avatica:avatica-metrics:jar:1.23.0:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile
+[INFO] |  |  |  +- com.google.protobuf:protobuf-java:jar:3.21.9:compile
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.httpcomponents.client5:httpclient5:jar:5.1.3:runtime
+[INFO] |  |  |  |  +- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5-h2:jar:5.1.3:runtime
+[INFO] |  |  |  |  |  \- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  \- (commons-codec:commons-codec:jar:1.15:runtime - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  +- org.apiguardian:apiguardian-api:jar:1.1.2:compile
+[INFO] |  |  +- org.checkerframework:checker-qual:jar:3.12.0:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.33:compile - omitted for conflict with 1.7.32)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.14.1:runtime
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:runtime - omitted for duplicate)
+[INFO] |  |  |  +- org.yaml:snakeyaml:jar:1.33:runtime
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- com.google.uzaygezen:uzaygezen-core:jar:0.2:runtime
+[INFO] |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  +- com.jayway.jsonpath:json-path:jar:2.7.0:runtime
+[INFO] |  |  |  +- net.minidev:json-smart:jar:2.4.7:runtime
+[INFO] |  |  |  |  \- net.minidev:accessors-smart:jar:2.4.7:runtime
+[INFO] |  |  |  |     \- org.ow2.asm:asm:jar:9.1:runtime
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.33:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  +- com.yahoo.datasketches:sketches-core:jar:0.9.0:runtime
+[INFO] |  |  |  \- com.yahoo.datasketches:memory:jar:0.9.0:runtime
+[INFO] |  |  +- (commons-codec:commons-codec:jar:1.13:runtime - omitted for conflict with 1.15)
+[INFO] |  |  +- net.hydromatic:aggdesigner-algorithm:jar:6.0:runtime
+[INFO] |  |  |  +- commons-lang:commons-lang:jar:2.4:runtime
+[INFO] |  |  |  \- commons-logging:commons-logging:jar:1.1.3:runtime
+[INFO] |  |  +- org.apache.commons:commons-dbcp2:jar:2.6.0:runtime
+[INFO] |  |  |  +- org.apache.commons:commons-pool2:jar:2.6.1:runtime
+[INFO] |  |  |  \- (commons-logging:commons-logging:jar:1.2:runtime - omitted for conflict with 1.1.3)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] |  |  +- commons-io:commons-io:jar:2.11.0:runtime
+[INFO] |  |  +- org.codehaus.janino:commons-compiler:jar:3.1.8:runtime
+[INFO] |  |  \- org.codehaus.janino:janino:jar:3.1.8:runtime
+[INFO] |  |     \- (org.codehaus.janino:commons-compiler:jar:3.1.8:runtime - omitted for duplicate)
+[INFO] |  \- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |     +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |     +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |     +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |     +- (org.checkerframework:checker-qual:jar:3.5.0:compile - omitted for conflict with 3.12.0)
+[INFO] |     +- (com.google.errorprone:error_prone_annotations:jar:2.3.4:compile - omitted for conflict with 2.11.0)
+[INFO] |     \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] +- sqlline:sqlline:jar:1.12.0:compile
+[INFO] |  +- org.jline:jline-terminal:jar:3.21.0:compile
+[INFO] |  +- org.jline:jline-reader:jar:3.21.0:compile
+[INFO] |  |  \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  +- org.jline:jline-terminal-jansi:jar:3.21.0:compile
+[INFO] |  |  +- org.fusesource.jansi:jansi:jar:2.4.0:compile
+[INFO] |  |  \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  +- org.jline:jline-terminal-jna:jar:3.21.0:compile
+[INFO] |  |  +- net.java.dev.jna:jna:jar:5.9.0:compile
+[INFO] |  |  \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  +- org.jline:jline-builtins:jar:3.21.0:compile
+[INFO] |  |  +- (org.jline:jline-reader:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  |  \- org.jline:jline-style:jar:3.21.0:compile
+[INFO] |  |     \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  \- org.jline:jline-console:jar:3.21.0:compile
+[INFO] |     +- (org.jline:jline-builtins:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |     \- (org.jline:jline-style:jar:3.21.0:compile - omitted for duplicate)
+[INFO] +- net.sourceforge.javacsv:javacsv:jar:2.0:test
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] \- commons-cli:commons-cli:jar:1.4:compile
+[INFO] 
+[INFO] ---------------< com.hufudb.openhufu:openhufu-benchmark >---------------
+[INFO] Building openhufu-benchmark 1.0.0-SNAPSHOT                       [16/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-benchmark ---
+[INFO] com.hufudb.openhufu:openhufu-benchmark:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-owner:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] |  |  +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  |  |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  |  |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] |  |  +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |  |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-core:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-plan:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- com.hufudb.openhufu:openhufu-spatial-udf:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] |  |  +- org.immutables:value:jar:2.8.8:compile
+[INFO] |  |  +- org.apache.calcite:calcite-core:jar:1.34.0:compile
+[INFO] |  |  |  +- org.apache.calcite:calcite-linq4j:jar:1.34.0:compile
+[INFO] |  |  |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.checkerframework:checker-qual:jar:3.12.0:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 31.1-jre; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.calcite.avatica:avatica-core:jar:1.23.0:runtime - omitted for duplicate)
+[INFO] |  |  |  +- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.locationtech.jts.io:jts-io-common:jar:1.19.0:compile
+[INFO] |  |  |  |  +- com.googlecode.json-simple:json-simple:jar:1.1.1:compile
+[INFO] |  |  |  |  \- (org.locationtech.jts:jts-core:jar:1.19.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.locationtech.proj4j:proj4j:jar:1.2.2:compile
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile
+[INFO] |  |  |  +- com.google.errorprone:error_prone_annotations:jar:2.11.0:compile
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.calcite.avatica:avatica-core:jar:1.23.0:compile
+[INFO] |  |  |  |  +- org.apache.calcite.avatica:avatica-metrics:jar:1.23.0:compile
+[INFO] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile
+[INFO] |  |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.14.1:compile - omitted for duplicate)
+[INFO] |  |  |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile
+[INFO] |  |  |  |  +- (com.google.protobuf:protobuf-java:jar:3.21.9:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.client5:httpclient5:jar:5.1.3:runtime
+[INFO] |  |  |  |  |  +- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5-h2:jar:5.1.3:runtime
+[INFO] |  |  |  |  |  |  \- (org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime - omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  |  |  \- (commons-codec:commons-codec:jar:1.15:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents.core5:httpcore5:jar:5.1.3:runtime
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- org.apiguardian:apiguardian-api:jar:1.1.2:compile
+[INFO] |  |  |  +- org.checkerframework:checker-qual:jar:3.12.0:compile
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.33:compile - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.14.1:runtime
+[INFO] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:runtime - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.yaml:snakeyaml:jar:1.33:runtime - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.1:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- com.google.uzaygezen:uzaygezen-core:jar:0.2:runtime
+[INFO] |  |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 14.0-rc1; omitted for duplicate)
+[INFO] |  |  |  +- com.jayway.jsonpath:json-path:jar:2.7.0:runtime
+[INFO] |  |  |  |  +- net.minidev:json-smart:jar:2.4.7:runtime
+[INFO] |  |  |  |  |  \- net.minidev:accessors-smart:jar:2.4.7:runtime
+[INFO] |  |  |  |  |     \- org.ow2.asm:asm:jar:9.1:runtime
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.33:runtime - omitted for conflict with 1.7.32)
+[INFO] |  |  |  +- com.yahoo.datasketches:sketches-core:jar:0.9.0:runtime
+[INFO] |  |  |  |  \- com.yahoo.datasketches:memory:jar:0.9.0:runtime
+[INFO] |  |  |  +- (commons-codec:commons-codec:jar:1.13:runtime - omitted for conflict with 1.15)
+[INFO] |  |  |  +- net.hydromatic:aggdesigner-algorithm:jar:6.0:runtime
+[INFO] |  |  |  |  +- commons-lang:commons-lang:jar:2.4:runtime
+[INFO] |  |  |  |  \- commons-logging:commons-logging:jar:1.1.3:runtime
+[INFO] |  |  |  +- org.apache.commons:commons-dbcp2:jar:2.6.0:runtime
+[INFO] |  |  |  |  +- org.apache.commons:commons-pool2:jar:2.6.1:runtime
+[INFO] |  |  |  |  \- (commons-logging:commons-logging:jar:1.2:runtime - omitted for conflict with 1.1.3)
+[INFO] |  |  |  +- (org.apache.commons:commons-lang3:jar:3.8:runtime - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - scope managed from runtime; omitted for duplicate)
+[INFO] |  |  |  +- commons-io:commons-io:jar:2.11.0:runtime
+[INFO] |  |  |  +- org.codehaus.janino:commons-compiler:jar:3.1.8:runtime
+[INFO] |  |  |  \- org.codehaus.janino:janino:jar:3.1.8:runtime
+[INFO] |  |  |     \- (org.codehaus.janino:commons-compiler:jar:3.1.8:runtime - omitted for duplicate)
+[INFO] |  |  \- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |  |     +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  |     +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  |     +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |     +- (org.checkerframework:checker-qual:jar:3.5.0:compile - omitted for conflict with 3.12.0)
+[INFO] |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.3.4:compile - omitted for conflict with 2.11.0)
+[INFO] |  |     \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-mpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (com.google.code.gson:gson:jar:2.8.9:compile - omitted for duplicate)
+[INFO] |  |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - version managed from 3.1; omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  |  +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] |  |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - version managed from 3.2; scope managed from runtime; omitted for duplicate)
+[INFO] |  |  \- (com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- org.yaml:snakeyaml:jar:1.33:compile
+[INFO] |  \- commons-cli:commons-cli:jar:1.4:compile
+[INFO] +- com.hufudb.openhufu:openhufu-user:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-core:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- sqlline:sqlline:jar:1.12.0:compile
+[INFO] |  |  +- org.jline:jline-terminal:jar:3.21.0:compile
+[INFO] |  |  +- org.jline:jline-reader:jar:3.21.0:compile
+[INFO] |  |  |  \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.jline:jline-terminal-jansi:jar:3.21.0:compile
+[INFO] |  |  |  +- org.fusesource.jansi:jansi:jar:2.4.0:compile
+[INFO] |  |  |  \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.jline:jline-terminal-jna:jar:3.21.0:compile
+[INFO] |  |  |  +- net.java.dev.jna:jna:jar:5.9.0:compile
+[INFO] |  |  |  \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.jline:jline-builtins:jar:3.21.0:compile
+[INFO] |  |  |  +- (org.jline:jline-reader:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  |  |  \- org.jline:jline-style:jar:3.21.0:compile
+[INFO] |  |  |     \- (org.jline:jline-terminal:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  |  \- org.jline:jline-console:jar:3.21.0:compile
+[INFO] |  |     +- (org.jline:jline-builtins:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  |     \- (org.jline:jline-style:jar:3.21.0:compile - omitted for duplicate)
+[INFO] |  \- (commons-cli:commons-cli:jar:1.4:compile - omitted for duplicate)
+[INFO] +- org.openjdk.jmh:jmh-core:jar:1.23:compile
+[INFO] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:compile
+[INFO] |  \- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.23:provided
+[INFO] |  \- (org.openjdk.jmh:jmh-core:jar:1.23:provided - omitted for duplicate)
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] \- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[INFO] 
+[INFO] ------------------< com.hufudb.openhufu:openhufu-dp >-------------------
+[INFO] Building openhufu-dp 1.0.0-SNAPSHOT                              [17/17]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openhufu-dp ---
+[INFO] com.hufudb.openhufu:openhufu-dp:jar:1.0.0-SNAPSHOT
+[INFO] +- com.hufudb.openhufu:openhufu-rpc:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- io.grpc:grpc-netty-shaded:jar:1.43.2:runtime
+[INFO] |  |  |  +- (com.google.guava:guava:jar:30.0-jre:compile - version managed from 30.1.1-android; scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  |  |  +- io.perfmark:perfmark-api:jar:0.23.0:runtime
+[INFO] |  |  |  \- io.grpc:grpc-core:jar:1.43.2:runtime
+[INFO] |  |  |     +- (io.grpc:grpc-api:jar:1.43.2:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.code.gson:gson:jar:2.8.9:runtime - omitted for duplicate)
+[INFO] |  |  |     +- com.google.android:annotations:jar:4.1.1.4:runtime
+[INFO] |  |  |     +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.19:runtime
+[INFO] |  |  |     +- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |     +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |     \- (io.perfmark:perfmark-api:jar:0.23.0:runtime - omitted for duplicate)
+[INFO] |  |  +- io.grpc:grpc-protobuf:jar:1.43.2:compile
+[INFO] |  |  |  +- io.grpc:grpc-api:jar:1.43.2:compile
+[INFO] |  |  |  |  +- io.grpc:grpc-context:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:runtime - omitted for duplicate)
+[INFO] |  |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  |  +- com.google.protobuf:protobuf-java:jar:3.19.2:compile
+[INFO] |  |  |  +- com.google.api.grpc:proto-google-common-protos:jar:2.0.1:compile
+[INFO] |  |  |  |  \- (com.google.protobuf:protobuf-java:jar:3.13.0:compile - omitted for conflict with 3.19.2)
+[INFO] |  |  |  +- io.grpc:grpc-protobuf-lite:jar:1.43.2:compile
+[INFO] |  |  |  |  +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[INFO] |  |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  |  \- (com.google.guava:guava:jar:30.0-jre:runtime - version managed from 30.1.1-android; omitted for duplicate)
+[INFO] |  |  \- io.grpc:grpc-stub:jar:1.43.2:compile
+[INFO] |  |     +- (io.grpc:grpc-api:jar:1.43.2:compile - omitted for duplicate)
+[INFO] |  |     +- com.google.guava:guava:jar:30.0-jre:compile
+[INFO] |  |     |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  |     |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  |     |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  |     |  +- org.checkerframework:checker-qual:jar:3.5.0:compile
+[INFO] |  |     |  +- com.google.errorprone:error_prone_annotations:jar:2.9.0:compile
+[INFO] |  |     |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |  |     \- (com.google.errorprone:error_prone_annotations:jar:2.9.0:compile - scope updated from runtime; omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.8:compile
+[INFO] |  \- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] +- com.hufudb.openhufu:openhufu-data:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] |  +- (com.hufudb.openhufu:openhufu-proto:jar:1.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |  +- org.locationtech.jts:jts-core:jar:1.19.0:compile
+[INFO] |  +- (org.apache.commons:commons-math3:jar:3.6.1:compile - omitted for duplicate)
+[INFO] |  \- com.hufudb.openhufu:openhufu-common:jar:1.0.0-SNAPSHOT:compile
+[INFO] |     +- (org.apache.commons:commons-lang3:jar:3.8:compile - omitted for duplicate)
+[INFO] |     +- (org.slf4j:slf4j-log4j12:jar:1.7.32:compile - omitted for duplicate)
+[INFO] |     +- org.aspectj:aspectjrt:jar:1.9.7:compile
+[INFO] |     \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.32:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- log4j:log4j:jar:1.2.17:compile
+[INFO] +- io.grpc:grpc-testing:jar:1.43.2:test
+[INFO] |  +- (io.grpc:grpc-core:jar:1.43.2:runtime - scope updated from test; omitted for duplicate)
+[INFO] |  +- (io.grpc:grpc-stub:jar:1.43.2:compile - scope updated from test; omitted for duplicate)
+[INFO] |  +- (junit:junit:jar:4.13.1:test - version managed from 4.12; omitted for duplicate)
+[INFO] |  +- io.opencensus:opencensus-api:jar:0.28.0:test
+[INFO] |  |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] |  \- (io.grpc:grpc-context:jar:1.43.2:compile - version managed from 1.27.2; scope updated from test; omitted for duplicate)
+[INFO] +- org.mockito:mockito-core:jar:3.4.0:test
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.10.10:test
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.10:test
+[INFO] |  \- org.objenesis:objenesis:jar:2.6:test
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] \- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for openhufu 1.0.0-SNAPSHOT:
+[INFO] 
+[INFO] openhufu ........................................... SUCCESS [  0.460 s]
+[INFO] openhufu-common .................................... SUCCESS [  0.066 s]
+[INFO] openhufu-proto ..................................... SUCCESS [  0.206 s]
+[INFO] openhufu-data ...................................... SUCCESS [  0.092 s]
+[INFO] openhufu-plan ...................................... SUCCESS [  0.024 s]
+[INFO] openhufu-rpc ....................................... SUCCESS [  0.021 s]
+[INFO] openhufu-udf ....................................... SUCCESS [  0.080 s]
+[INFO] openhufu-spatial-udf ............................... SUCCESS [  0.156 s]
+[INFO] openhufu-core ...................................... SUCCESS [  0.341 s]
+[INFO] openhufu-mpc ....................................... SUCCESS [  0.047 s]
+[INFO] openhufu-owner ..................................... SUCCESS [  0.062 s]
+[INFO] openhufu-adapter ................................... SUCCESS [  0.004 s]
+[INFO] openhufu-adapter-csv ............................... SUCCESS [  0.181 s]
+[INFO] openhufu-adapter-postgis ........................... SUCCESS [  0.064 s]
+[INFO] openhufu-user ...................................... SUCCESS [  0.088 s]
+[INFO] openhufu-benchmark ................................. SUCCESS [  0.117 s]
+[INFO] openhufu-dp ........................................ SUCCESS [  0.021 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.400 s
+[INFO] Finished at: 2024-10-23T12:53:16Z
+[INFO] ------------------------------------------------------------------------

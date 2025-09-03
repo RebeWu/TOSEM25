@@ -1,0 +1,209 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:1fa3b6ca-c5a0-4303-a608-dfce19c52883",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T13:03:24+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "ed13b14d-bc4c-4f49-8884-fa0c354929cc",
+      "type": "application",
+      "name": "/home/dataset/rebuild2/DiUS__java-faker",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "4e11a9e0-f6e6-4aac-bc90-2a027b6bb205",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.javafaker/javafaker@1.0.3-SNAPSHOT",
+      "type": "library",
+      "name": "com.github.javafaker:javafaker",
+      "version": "1.0.3-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.javafaker/javafaker@1.0.3-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.javafaker:javafaker:1.0.3-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.mifmif/generex@1.0.2",
+      "type": "library",
+      "name": "com.github.mifmif:generex",
+      "version": "1.0.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.mifmif/generex@1.0.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.mifmif:generex:1.0.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+      "type": "library",
+      "name": "dk.brics.automaton:automaton",
+      "version": "1.11-8",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "dk.brics.automaton:automaton:1.11-8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.5",
+      "type": "library",
+      "name": "org.apache.commons:commons-lang3",
+      "version": "3.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-lang3:3.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@1.26",
+      "type": "library",
+      "name": "org.yaml:snakeyaml",
+      "version": "1.26",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.yaml/snakeyaml@1.26",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.yaml:snakeyaml:1.26"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "4e11a9e0-f6e6-4aac-bc90-2a027b6bb205",
+      "dependsOn": [
+        "pkg:maven/com.github.javafaker/javafaker@1.0.3-SNAPSHOT",
+        "pkg:maven/com.github.mifmif/generex@1.0.2",
+        "pkg:maven/org.apache.commons/commons-lang3@3.5",
+        "pkg:maven/org.yaml/snakeyaml@1.26"
+      ]
+    },
+    {
+      "ref": "ed13b14d-bc4c-4f49-8884-fa0c354929cc",
+      "dependsOn": [
+        "4e11a9e0-f6e6-4aac-bc90-2a027b6bb205"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.javafaker/javafaker@1.0.3-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.github.mifmif/generex@1.0.2",
+        "pkg:maven/org.apache.commons/commons-lang3@3.5",
+        "pkg:maven/org.yaml/snakeyaml@1.26"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.mifmif/generex@1.0.2",
+      "dependsOn": [
+        "pkg:maven/dk.brics.automaton/automaton@1.11-8"
+      ]
+    },
+    {
+      "ref": "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.yaml/snakeyaml@1.26",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

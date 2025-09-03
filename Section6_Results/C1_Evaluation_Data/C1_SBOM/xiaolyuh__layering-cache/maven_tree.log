@@ -1,0 +1,295 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] layering-cache                                                     [pom]
+[[1;34mINFO[m] layering-cache-core                                                [jar]
+[[1;34mINFO[m] layering-cache-aspectj                                             [jar]
+[[1;34mINFO[m] layering-cache-starter                                             [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------< [0;36mcom.github.xiaolyuh:layering-cache[0;1m >-----------------[m
+[[1;34mINFO[m] [1mBuilding layering-cache 3.5.0                                      [1/4][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mlayering-cache[0;1m ---[m
+[[1;34mINFO[m] com.github.xiaolyuh:layering-cache:pom:3.5.0
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------< [0;36mcom.github.xiaolyuh:layering-cache-core[0;1m >---------------[m
+[[1;34mINFO[m] [1mBuilding layering-cache-core 3.5.0                                 [2/4][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mlayering-cache-core[0;1m ---[m
+[[1;34mINFO[m] com.github.xiaolyuh:layering-cache-core:jar:3.5.0
+[[1;34mINFO[m] +- com.github.ben-manes.caffeine:caffeine:jar:2.6.2:compile
+[[1;34mINFO[m] +- io.lettuce:lettuce-core:jar:6.3.2.RELEASE:compile
+[[1;34mINFO[m] |  +- io.netty:netty-common:jar:4.1.107.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-handler:jar:4.1.107.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-resolver:jar:4.1.107.Final:compile
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-buffer:jar:4.1.107.Final:compile
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.107.Final:compile
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-transport:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-codec:jar:4.1.107.Final:compile
+[[1;34mINFO[m] |  |     +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-buffer:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (io.netty:netty-transport:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport:jar:4.1.107.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-resolver:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- io.projectreactor:reactor-core:jar:3.6.4:compile
+[[1;34mINFO[m] |     \- org.reactivestreams:reactive-streams:jar:1.0.4:compile
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[[1;34mINFO[m] +- com.alibaba:fastjson:jar:1.2.78:compile
+[[1;34mINFO[m] +- com.esotericsoftware:kryo-shaded:jar:3.0.3:compile
+[[1;34mINFO[m] |  +- com.esotericsoftware:minlog:jar:1.3.0:compile
+[[1;34mINFO[m] |  \- org.objenesis:objenesis:jar:2.1:compile
+[[1;34mINFO[m] +- io.protostuff:protostuff-core:jar:1.7.2:compile
+[[1;34mINFO[m] |  \- io.protostuff:protostuff-api:jar:1.7.2:compile
+[[1;34mINFO[m] +- com.fasterxml.jackson.core:jackson-databind:jar:2.9.9:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.9.0:compile
+[[1;34mINFO[m] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.9.9:compile
+[[1;34mINFO[m] +- io.protostuff:protostuff-runtime:jar:1.7.2:compile
+[[1;34mINFO[m] |  +- (io.protostuff:protostuff-api:jar:1.7.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- io.protostuff:protostuff-collectionschema:jar:1.7.2:compile
+[[1;34mINFO[m] |     \- (io.protostuff:protostuff-api:jar:1.7.2:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-test:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-context:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:test
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.3:test
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.11.1:test
+[[1;34mINFO[m] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.11.1:test
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.25:test
+[[1;34mINFO[m] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- javax.annotation:javax.annotation-api:jar:1.3.2:test
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.23:test
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-test:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  \- (org.springframework.boot:spring-boot:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-test:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework.boot:spring-boot-autoconfigure:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.jayway.jsonpath:json-path:jar:2.4.0:test
+[[1;34mINFO[m] |  |  +- net.minidev:json-smart:jar:2.3:test
+[[1;34mINFO[m] |  |  |  \- net.minidev:accessors-smart:jar:1.2:test
+[[1;34mINFO[m] |  |  |     \- org.ow2.asm:asm:jar:5.0.4:test
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- junit:junit:jar:4.12:test
+[[1;34mINFO[m] |  |  \- (org.hamcrest:hamcrest-core:jar:1.3:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.assertj:assertj-core:jar:3.11.1:test
+[[1;34mINFO[m] |  +- org.mockito:mockito-core:jar:2.23.4:test
+[[1;34mINFO[m] |  |  +- net.bytebuddy:byte-buddy:jar:1.9.3:test
+[[1;34mINFO[m] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.9.3:test
+[[1;34mINFO[m] |  |  \- (org.objenesis:objenesis:jar:2.6:test - omitted for conflict with 2.1)
+[[1;34mINFO[m] |  +- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] |  +- org.hamcrest:hamcrest-library:jar:1.3:test
+[[1;34mINFO[m] |  |  \- (org.hamcrest:hamcrest-core:jar:1.3:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.skyscreamer:jsonassert:jar:1.5.0:test
+[[1;34mINFO[m] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-test:jar:5.1.3.RELEASE:test
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.xmlunit:xmlunit-core:jar:2.6.2:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.25:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:test
+[[1;34mINFO[m] \- org.projectlombok:lombok:jar:1.18.12:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------< [0;36mcom.github.xiaolyuh:layering-cache-aspectj[0;1m >-------------[m
+[[1;34mINFO[m] [1mBuilding layering-cache-aspectj 3.5.0                              [3/4][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mlayering-cache-aspectj[0;1m ---[m
+[[1;34mINFO[m] com.github.xiaolyuh:layering-cache-aspectj:jar:3.5.0
+[[1;34mINFO[m] +- com.github.xiaolyuh:layering-cache-core:jar:3.5.0:compile
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[[1;34mINFO[m] +- com.github.ben-manes.caffeine:caffeine:jar:2.6.2:compile
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] +- org.springframework:spring-aop:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-beans:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  +- (org.springframework:spring-aop:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.aspectj:aspectjweaver:jar:1.9.2:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-starter-test:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-starter:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.springframework:spring-context:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:test
+[[1;34mINFO[m] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.3:test
+[[1;34mINFO[m] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.11.1:test
+[[1;34mINFO[m] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.11.1:test
+[[1;34mINFO[m] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.25:test
+[[1;34mINFO[m] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- javax.annotation:javax.annotation-api:jar:1.3.2:test
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.yaml:snakeyaml:jar:1.23:test
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-test:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  \- (org.springframework.boot:spring-boot:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.1.1.RELEASE:test
+[[1;34mINFO[m] |  |  +- (org.springframework.boot:spring-boot-test:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework.boot:spring-boot-autoconfigure:jar:2.1.1.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.jayway.jsonpath:json-path:jar:2.4.0:test
+[[1;34mINFO[m] |  |  +- net.minidev:json-smart:jar:2.3:test
+[[1;34mINFO[m] |  |  |  \- net.minidev:accessors-smart:jar:1.2:test
+[[1;34mINFO[m] |  |  |     \- org.ow2.asm:asm:jar:5.0.4:test
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- junit:junit:jar:4.12:test
+[[1;34mINFO[m] |  |  \- (org.hamcrest:hamcrest-core:jar:1.3:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.assertj:assertj-core:jar:3.11.1:test
+[[1;34mINFO[m] |  +- org.mockito:mockito-core:jar:2.23.4:test
+[[1;34mINFO[m] |  |  +- net.bytebuddy:byte-buddy:jar:1.9.3:test
+[[1;34mINFO[m] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.9.3:test
+[[1;34mINFO[m] |  |  \- (org.objenesis:objenesis:jar:2.6:test - omitted for conflict with 2.1)
+[[1;34mINFO[m] |  +- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] |  +- org.hamcrest:hamcrest-library:jar:1.3:test
+[[1;34mINFO[m] |  |  \- (org.hamcrest:hamcrest-core:jar:1.3:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.skyscreamer:jsonassert:jar:1.5.0:test
+[[1;34mINFO[m] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-test:jar:5.1.3.RELEASE:test
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.xmlunit:xmlunit-core:jar:2.6.2:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.25:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:test
+[[1;34mINFO[m] +- com.alibaba:fastjson:jar:1.2.78:test
+[[1;34mINFO[m] +- com.esotericsoftware:kryo-shaded:jar:3.0.3:test
+[[1;34mINFO[m] |  +- com.esotericsoftware:minlog:jar:1.3.0:test
+[[1;34mINFO[m] |  \- org.objenesis:objenesis:jar:2.1:test
+[[1;34mINFO[m] +- io.protostuff:protostuff-core:jar:1.7.2:test
+[[1;34mINFO[m] |  \- io.protostuff:protostuff-api:jar:1.7.2:test
+[[1;34mINFO[m] +- io.protostuff:protostuff-runtime:jar:1.7.2:test
+[[1;34mINFO[m] |  +- (io.protostuff:protostuff-api:jar:1.7.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- io.protostuff:protostuff-collectionschema:jar:1.7.2:test
+[[1;34mINFO[m] |     \- (io.protostuff:protostuff-api:jar:1.7.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- io.lettuce:lettuce-core:jar:6.3.2.RELEASE:test
+[[1;34mINFO[m] |  +- io.netty:netty-common:jar:4.1.107.Final:test
+[[1;34mINFO[m] |  +- io.netty:netty-handler:jar:4.1.107.Final:test
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-resolver:jar:4.1.107.Final:test
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-common:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-buffer:jar:4.1.107.Final:test
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-common:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.107.Final:test
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-transport:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-codec:jar:4.1.107.Final:test
+[[1;34mINFO[m] |  |     +- (io.netty:netty-common:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-buffer:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (io.netty:netty-transport:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport:jar:4.1.107.Final:test
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-resolver:jar:4.1.107.Final:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- io.projectreactor:reactor-core:jar:3.6.4:test
+[[1;34mINFO[m] |     \- org.reactivestreams:reactive-streams:jar:1.0.4:test
+[[1;34mINFO[m] \- com.fasterxml.jackson.core:jackson-databind:jar:2.9.9:test
+[[1;34mINFO[m]    +- com.fasterxml.jackson.core:jackson-annotations:jar:2.9.0:test
+[[1;34mINFO[m]    \- com.fasterxml.jackson.core:jackson-core:jar:2.9.9:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------< [0;36mcom.github.xiaolyuh:layering-cache-starter[0;1m >-------------[m
+[[1;34mINFO[m] [1mBuilding layering-cache-starter 3.5.0                              [4/4][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mlayering-cache-starter[0;1m ---[m
+[[1;34mINFO[m] com.github.xiaolyuh:layering-cache-starter:jar:3.5.0
+[[1;34mINFO[m] +- com.github.xiaolyuh:layering-cache-aspectj:jar:3.5.0:compile
+[[1;34mINFO[m] |  +- com.github.xiaolyuh:layering-cache-core:jar:3.5.0:compile
+[[1;34mINFO[m] |  \- (com.github.ben-manes.caffeine:caffeine:jar:2.6.2:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[[1;34mINFO[m] +- com.github.ben-manes.caffeine:caffeine:jar:2.6.2:compile
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] +- org.springframework:spring-aop:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-beans:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |  +- (org.springframework:spring-aop:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.1.3.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.aspectj:aspectjweaver:jar:1.9.2:compile
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-autoconfigure:jar:2.1.1.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework.boot:spring-boot:jar:2.1.1.RELEASE:compile
+[[1;34mINFO[m] |     +- (org.springframework:spring-core:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-context:jar:5.1.3.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.12:provided
+[[1;34mINFO[m] +- org.springframework.boot:spring-boot-configuration-processor:jar:2.1.1.RELEASE:compile
+[[1;34mINFO[m] \- io.lettuce:lettuce-core:jar:6.3.2.RELEASE:compile
+[[1;34mINFO[m]    +- io.netty:netty-common:jar:4.1.107.Final:compile
+[[1;34mINFO[m]    +- io.netty:netty-handler:jar:4.1.107.Final:compile
+[[1;34mINFO[m]    |  +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- io.netty:netty-resolver:jar:4.1.107.Final:compile
+[[1;34mINFO[m]    |  |  \- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- io.netty:netty-buffer:jar:4.1.107.Final:compile
+[[1;34mINFO[m]    |  |  \- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (io.netty:netty-transport:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- io.netty:netty-transport-native-unix-common:jar:4.1.107.Final:compile
+[[1;34mINFO[m]    |  |  +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  +- (io.netty:netty-buffer:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- (io.netty:netty-transport:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- io.netty:netty-codec:jar:4.1.107.Final:compile
+[[1;34mINFO[m]    |     +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |     +- (io.netty:netty-buffer:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |     \- (io.netty:netty-transport:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    +- io.netty:netty-transport:jar:4.1.107.Final:compile
+[[1;34mINFO[m]    |  +- (io.netty:netty-common:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (io.netty:netty-buffer:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (io.netty:netty-resolver:jar:4.1.107.Final:compile - omitted for duplicate)
+[[1;34mINFO[m]    \- io.projectreactor:reactor-core:jar:3.6.4:compile
+[[1;34mINFO[m]       \- org.reactivestreams:reactive-streams:jar:1.0.4:compile
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for layering-cache 3.5.0:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] layering-cache ..................................... [1;32mSUCCESS[m [  0.405 s]
+[[1;34mINFO[m] layering-cache-core ................................ [1;32mSUCCESS[m [  0.468 s]
+[[1;34mINFO[m] layering-cache-aspectj ............................. [1;32mSUCCESS[m [  0.101 s]
+[[1;34mINFO[m] layering-cache-starter ............................. [1;32mSUCCESS[m [  0.064 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  1.226 s
+[[1;34mINFO[m] Finished at: 2024-10-23T12:48:10Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

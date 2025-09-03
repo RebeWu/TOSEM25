@@ -1,0 +1,633 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:6e308454-11f9-4c0d-8d10-1182e94dfba2",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T14:19:07+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "bb36a158-8fcf-4371-8210-9b7657e11b72",
+      "type": "application",
+      "name": "/home/dataset/build1/oshi__oshi",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "159d5c87-df98-49f7-8371-9d85427fb8ab",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "18009ee7-3f4d-442c-8610-7d8e4bc7f382",
+      "type": "application",
+      "name": "oshi-core/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "da7f313e-5ca9-494e-a35f-fa9805ad9119",
+      "type": "application",
+      "name": "oshi-demo/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e18d4c5e-b981-4c90-846c-c0d063336231",
+      "type": "application",
+      "name": "oshi-core-java11/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ef8fb9c9-6e93-4d0c-8e1f-1b6b2bdc1be6",
+      "type": "application",
+      "name": "oshi-dist/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-annotations",
+      "version": "2.17.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-annotations:2.17.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-core",
+      "version": "2.17.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-core:2.17.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.17.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-databind:2.17.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT",
+      "type": "library",
+      "name": "com.github.oshi:oshi-core-java11",
+      "version": "6.6.4-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "SPDX-License-Identifier: MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.oshi:oshi-core-java11:6.6.4-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+      "type": "library",
+      "name": "com.github.oshi:oshi-core",
+      "version": "6.6.4-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "SPDX-License-Identifier: MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.oshi:oshi-core:6.6.4-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+      "type": "library",
+      "name": "com.github.oshi:oshi-demo",
+      "version": "6.6.4-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "SPDX-License-Identifier: MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.oshi:oshi-demo:6.6.4-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT",
+      "type": "library",
+      "name": "com.github.oshi:oshi-dist",
+      "version": "6.6.4-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "SPDX-License-Identifier: MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.oshi:oshi-dist:6.6.4-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-parent@6.6.4-SNAPSHOT",
+      "type": "library",
+      "name": "com.github.oshi:oshi-parent",
+      "version": "6.6.4-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "SPDX-License-Identifier: MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-parent@6.6.4-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.oshi:oshi-parent:6.6.4-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+      "type": "library",
+      "name": "net.java.dev.jna:jna-jpms",
+      "version": "5.14.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        },
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.java.dev.jna:jna-jpms:5.14.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+      "type": "library",
+      "name": "net.java.dev.jna:jna-platform-jpms",
+      "version": "5.14.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        },
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.java.dev.jna:jna-platform-jpms:5.14.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+      "type": "library",
+      "name": "net.java.dev.jna:jna-platform",
+      "version": "5.14.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        },
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.java.dev.jna:jna-platform:5.14.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna@5.14.0",
+      "type": "library",
+      "name": "net.java.dev.jna:jna",
+      "version": "5.14.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        },
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna@5.14.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.java.dev.jna:jna:5.14.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.jfree/jfreechart@1.5.5",
+      "type": "library",
+      "name": "org.jfree:jfreechart",
+      "version": "1.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public Licence"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jfree/jfreechart@1.5.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.jfree:jfreechart:1.5.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "type": "library",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.16",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:2.0.16"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+      "type": "library",
+      "name": "org.slf4j:slf4j-simple",
+      "version": "2.0.16",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-simple:2.0.16"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "159d5c87-df98-49f7-8371-9d85427fb8ab",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-parent@6.6.4-SNAPSHOT",
+        "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+        "pkg:maven/org.jfree/jfreechart@1.5.5",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16"
+      ]
+    },
+    {
+      "ref": "18009ee7-3f4d-442c-8610-7d8e4bc7f382",
+      "dependsOn": [
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+        "pkg:maven/net.java.dev.jna/jna@5.14.0",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16"
+      ]
+    },
+    {
+      "ref": "bb36a158-8fcf-4371-8210-9b7657e11b72",
+      "dependsOn": [
+        "159d5c87-df98-49f7-8371-9d85427fb8ab",
+        "18009ee7-3f4d-442c-8610-7d8e4bc7f382",
+        "da7f313e-5ca9-494e-a35f-fa9805ad9119",
+        "e18d4c5e-b981-4c90-846c-c0d063336231",
+        "ef8fb9c9-6e93-4d0c-8e1f-1b6b2bdc1be6"
+      ]
+    },
+    {
+      "ref": "da7f313e-5ca9-494e-a35f-fa9805ad9119",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+        "pkg:maven/org.jfree/jfreechart@1.5.5",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16"
+      ]
+    },
+    {
+      "ref": "e18d4c5e-b981-4c90-846c-c0d063336231",
+      "dependsOn": [
+        "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT",
+        "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+        "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16"
+      ]
+    },
+    {
+      "ref": "ef8fb9c9-6e93-4d0c-8e1f-1b6b2bdc1be6",
+      "dependsOn": [
+        "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+        "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+        "pkg:maven/net.java.dev.jna/jna@5.14.0",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "pkg:maven/org.jfree/jfreechart@1.5.5",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-parent@6.6.4-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna@5.14.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna@5.14.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jfree/jfreechart@1.5.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

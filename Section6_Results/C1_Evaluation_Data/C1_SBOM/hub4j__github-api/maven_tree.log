@@ -1,0 +1,120 @@
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 1 modules...
+[INFO] Installing Nexus Staging features:
+[INFO]   ... total of 1 executions of maven-deploy-plugin replaced with nexus-staging-maven-plugin
+Downloading from repo.jenkins-ci.org: https://repo.jenkins-ci.org/public/org/apache/maven/plugins/maven-project-info-reports-plugin/3.6.2/maven-project-info-reports-plugin-3.6.2.pom
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-project-info-reports-plugin/3.6.2/maven-project-info-reports-plugin-3.6.2.pom
+Progress (1): 3.6/18 kBProgress (1): 7.7/18 kBProgress (1): 12/18 kB Progress (1): 16/18 kBProgress (1): 18 kB                      Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-project-info-reports-plugin/3.6.2/maven-project-info-reports-plugin-3.6.2.pom (18 kB at 36 kB/s)
+Downloading from repo.jenkins-ci.org: https://repo.jenkins-ci.org/public/org/apache/maven/plugins/maven-project-info-reports-plugin/3.6.2/maven-project-info-reports-plugin-3.6.2.jar
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-project-info-reports-plugin/3.6.2/maven-project-info-reports-plugin-3.6.2.jar
+Progress (1): 3.6/294 kBProgress (1): 7.7/294 kBProgress (1): 12/294 kB Progress (1): 16/294 kBProgress (1): 20/294 kBProgress (1): 24/294 kBProgress (1): 28/294 kBProgress (1): 32/294 kBProgress (1): 36/294 kBProgress (1): 40/294 kBProgress (1): 45/294 kBProgress (1): 49/294 kBProgress (1): 53/294 kBProgress (1): 57/294 kBProgress (1): 61/294 kBProgress (1): 65/294 kBProgress (1): 69/294 kBProgress (1): 73/294 kBProgress (1): 77/294 kBProgress (1): 81/294 kBProgress (1): 86/294 kBProgress (1): 90/294 kBProgress (1): 94/294 kBProgress (1): 98/294 kBProgress (1): 102/294 kBProgress (1): 106/294 kBProgress (1): 110/294 kBProgress (1): 114/294 kBProgress (1): 118/294 kBProgress (1): 122/294 kBProgress (1): 126/294 kBProgress (1): 131/294 kBProgress (1): 135/294 kBProgress (1): 139/294 kBProgress (1): 143/294 kBProgress (1): 147/294 kBProgress (1): 151/294 kBProgress (1): 155/294 kBProgress (1): 159/294 kBProgress (1): 163/294 kBProgress (1): 167/294 kBProgress (1): 172/294 kBProgress (1): 176/294 kBProgress (1): 180/294 kBProgress (1): 184/294 kBProgress (1): 188/294 kBProgress (1): 192/294 kBProgress (1): 196/294 kBProgress (1): 200/294 kBProgress (1): 204/294 kBProgress (1): 208/294 kBProgress (1): 212/294 kBProgress (1): 217/294 kBProgress (1): 221/294 kBProgress (1): 225/294 kBProgress (1): 229/294 kBProgress (1): 233/294 kBProgress (1): 237/294 kBProgress (1): 241/294 kBProgress (1): 245/294 kBProgress (1): 249/294 kBProgress (1): 253/294 kBProgress (1): 258/294 kBProgress (1): 262/294 kBProgress (1): 266/294 kBProgress (1): 270/294 kBProgress (1): 274/294 kBProgress (1): 278/294 kBProgress (1): 282/294 kBProgress (1): 286/294 kBProgress (1): 290/294 kBProgress (1): 294/294 kBProgress (1): 294 kB                        Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-project-info-reports-plugin/3.6.2/maven-project-info-reports-plugin-3.6.2.jar (294 kB at 818 kB/s)
+[INFO] 
+[INFO] -----------------------< org.kohsuke:github-api >-----------------------
+[INFO] Building GitHub API for Java 1.325-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ github-api ---
+[INFO] org.kohsuke:github-api:jar:1.325-SNAPSHOT
+[INFO] +- org.apache.commons:commons-lang3:jar:3.14.0:compile
+[INFO] +- com.tngtech.archunit:archunit:jar:1.3.0:test
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.12:test
+[INFO] +- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] +- org.hamcrest:hamcrest-core:jar:2.2:test
+[INFO] |  \- (org.hamcrest:hamcrest:jar:2.2:test - omitted for duplicate)
+[INFO] +- org.hamcrest:hamcrest-library:jar:2.2:test
+[INFO] |  \- (org.hamcrest:hamcrest-core:jar:2.2:test - omitted for duplicate)
+[INFO] +- com.github.npathai:hamcrest-optional:jar:2.0.0:test
+[INFO] |  \- (org.hamcrest:hamcrest-core:jar:1.3:test - omitted for conflict with 2.2)
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- (org.hamcrest:hamcrest-core:jar:1.3:test - omitted for conflict with 2.2)
+[INFO] +- org.awaitility:awaitility:jar:4.2.1:test
+[INFO] |  \- (org.hamcrest:hamcrest:jar:2.1:test - omitted for conflict with 2.2)
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:compile
+[INFO] +- commons-io:commons-io:jar:2.8.0:compile
+[INFO] +- com.infradna.tool:bridge-method-annotation:jar:1.29:compile
+[INFO] |  \- org.jenkins-ci:annotation-indexer:jar:1.17:compile
+[INFO] +- commons-fileupload:commons-fileupload:jar:1.5:test
+[INFO] |  \- (commons-io:commons-io:jar:2.11.0:test - omitted for conflict with 2.8.0)
+[INFO] +- commons-discovery:commons-discovery:jar:0.5:test
+[INFO] |  \- commons-logging:commons-logging:jar:1.1.1:test
+[INFO] +- org.kohsuke.stapler:stapler:jar:1.263:test
+[INFO] |  +- javax.annotation:javax.annotation-api:jar:1.2:test
+[INFO] |  +- (commons-discovery:commons-discovery:jar:0.4:test - omitted for conflict with 0.5)
+[INFO] |  +- commons-beanutils:commons-beanutils:jar:1.9.4:test
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.2:test - omitted for conflict with 1.1.1)
+[INFO] |  |  \- commons-collections:commons-collections:jar:3.2.2:test
+[INFO] |  +- (commons-io:commons-io:jar:2.4:test - omitted for conflict with 2.8.0)
+[INFO] |  +- (commons-logging:commons-logging:jar:1.2:test - omitted for conflict with 1.1.1)
+[INFO] |  +- commons-codec:commons-codec:jar:1.9:test
+[INFO] |  +- org.jvnet.localizer:localizer:jar:1.7:test
+[INFO] |  +- org.kohsuke.stapler:json-lib:jar:2.4-jenkins-2:test
+[INFO] |  |  +- (commons-beanutils:commons-beanutils:jar:1.8.0:test - omitted for conflict with 1.9.4)
+[INFO] |  |  +- (commons-collections:commons-collections:jar:3.2.1:test - omitted for conflict with 3.2.2)
+[INFO] |  |  +- commons-lang:commons-lang:jar:2.5:test
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.1.1:test - omitted for duplicate)
+[INFO] |  |  \- net.sf.ezmorph:ezmorph:jar:1.0.6:test
+[INFO] |  |     \- (commons-lang:commons-lang:jar:2.3:test - omitted for conflict with 2.5)
+[INFO] |  +- org.jvnet:tiger-types:jar:2.2:test
+[INFO] |  +- com.google.guava:guava:jar:11.0.1:test
+[INFO] |  |  \- (com.google.code.findbugs:jsr305:jar:1.3.9:test - omitted for conflict with 2.0.1)
+[INFO] |  +- org.kohsuke:asm5:jar:5.0.1:test
+[INFO] |  +- (commons-fileupload:commons-fileupload:jar:1.4:test - omitted for conflict with 1.5)
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:2.0.1:test
+[INFO] |  +- com.jcraft:jzlib:jar:1.1.3:test
+[INFO] |  \- (com.github.spotbugs:spotbugs-annotations:jar:3.1.12:test - omitted for conflict with 4.8.6)
+[INFO] +- org.kohsuke.stapler:stapler-jetty:jar:1.1:test
+[INFO] |  +- (org.kohsuke.stapler:stapler:jar:1.177:test - omitted for conflict with 1.263)
+[INFO] |  \- org.eclipse.jetty:jetty-servlet:jar:7.5.4.v20111024:test
+[INFO] |     \- org.eclipse.jetty:jetty-security:jar:7.5.4.v20111024:test
+[INFO] |        \- org.eclipse.jetty:jetty-server:jar:7.5.4.v20111024:test
+[INFO] |           +- javax.servlet:servlet-api:jar:2.5:test
+[INFO] |           +- org.eclipse.jetty:jetty-continuation:jar:7.5.4.v20111024:test
+[INFO] |           \- org.eclipse.jetty:jetty-http:jar:7.5.4.v20111024:test
+[INFO] |              \- org.eclipse.jetty:jetty-io:jar:7.5.4.v20111024:test
+[INFO] |                 \- org.eclipse.jetty:jetty-util:jar:7.5.4.v20111024:test
+[INFO] +- org.eclipse.jgit:org.eclipse.jgit:jar:6.7.0.202309050840-r:test
+[INFO] |  +- com.googlecode.javaewah:JavaEWAH:jar:1.2.3:test
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.12)
+[INFO] |  \- (commons-codec:commons-codec:jar:1.16.0:test - omitted for conflict with 1.9)
+[INFO] +- io.jsonwebtoken:jjwt-api:jar:0.12.6:compile
+[INFO] +- io.jsonwebtoken:jjwt-impl:jar:0.12.6:compile
+[INFO] |  \- (io.jsonwebtoken:jjwt-api:jar:0.12.6:compile - omitted for duplicate)
+[INFO] +- io.jsonwebtoken:jjwt-jackson:jar:0.12.6:compile
+[INFO] |  +- (io.jsonwebtoken:jjwt-api:jar:0.12.6:compile - omitted for duplicate)
+[INFO] |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:compile - version managed from 2.12.7.1; omitted for duplicate)
+[INFO] +- com.squareup.okio:okio:jar:3.9.0:compile
+[INFO] |  \- com.squareup.okio:okio-jvm:jar:3.9.0:compile
+[INFO] |     \- org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.21:compile
+[INFO] |        \- org.jetbrains:annotations:jar:13.0:compile
+[INFO] +- com.squareup.okhttp3:okhttp:jar:4.12.0:compile
+[INFO] |  +- (com.squareup.okio:okio:jar:3.6.0:compile - omitted for conflict with 3.9.0)
+[INFO] |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.8.21:compile
+[INFO] |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:compile - omitted for conflict with 1.9.21)
+[INFO] |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.8.21:compile
+[INFO] |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:compile - omitted for conflict with 1.9.21)
+[INFO] +- com.squareup.okhttp3:okhttp-urlconnection:jar:3.12.3:compile
+[INFO] |  \- (com.squareup.okhttp3:okhttp:jar:3.12.3:compile - omitted for conflict with 4.12.0)
+[INFO] +- com.squareup.okhttp:okhttp-urlconnection:jar:2.7.5:compile
+[INFO] |  \- com.squareup.okhttp:okhttp:jar:2.7.5:compile
+[INFO] |     \- (com.squareup.okio:okio:jar:1.6.0:compile - omitted for conflict with 3.9.0)
+[INFO] +- org.kohsuke:wordnet-random-name:jar:1.6:test
+[INFO] +- org.mockito:mockito-core:jar:4.11.0:test
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.12.19:test
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.12.19:test
+[INFO] |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] +- com.github.spotbugs:spotbugs-annotations:jar:4.8.6:provided
+[INFO] |  \- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for conflict with 2.0.1)
+[INFO] +- com.github.tomakehurst:wiremock-jre8-standalone:jar:2.35.2:test
+[INFO] +- com.google.code.gson:gson:jar:2.11.0:test
+[INFO] |  \- com.google.errorprone:error_prone_annotations:jar:2.27.0:test
+[INFO] \- org.slf4j:slf4j-simple:jar:2.0.13:test
+[INFO]    \- (org.slf4j:slf4j-api:jar:2.0.13:test - omitted for conflict with 2.0.12)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.779 s
+[INFO] Finished at: 2024-10-23T16:23:46Z
+[INFO] ------------------------------------------------------------------------

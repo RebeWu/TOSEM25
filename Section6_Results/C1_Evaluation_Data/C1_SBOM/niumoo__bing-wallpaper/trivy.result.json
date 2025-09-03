@@ -1,0 +1,172 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:79d658f7-ea7d-47dc-9925-33fb0e2e4da1",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T16:44:22+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "de875da3-8680-4a9f-99f0-70e0d944b765",
+      "type": "application",
+      "name": "/home/dataset/build1/niumoo__bing-wallpaper",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "918e31ec-2b32-4714-be24-72bd569059fb",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.alibaba.fastjson2/fastjson2-extension@2.0.47",
+      "type": "library",
+      "name": "com.alibaba.fastjson2:fastjson2-extension",
+      "version": "2.0.47",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.fastjson2/fastjson2-extension@2.0.47",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.alibaba.fastjson2:fastjson2-extension:2.0.47"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.alibaba.fastjson2/fastjson2@2.0.47",
+      "type": "library",
+      "name": "com.alibaba.fastjson2:fastjson2",
+      "version": "2.0.47",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.fastjson2/fastjson2@2.0.47",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.alibaba.fastjson2:fastjson2:2.0.47"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.alibaba/fastjson@2.0.47",
+      "type": "library",
+      "name": "com.alibaba:fastjson",
+      "version": "2.0.47",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba/fastjson@2.0.47",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.alibaba:fastjson:2.0.47"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.wdbyte/bing-wallpaper@1.0-SNAPSHOT",
+      "type": "library",
+      "name": "com.wdbyte:bing-wallpaper",
+      "version": "1.0-SNAPSHOT",
+      "purl": "pkg:maven/com.wdbyte/bing-wallpaper@1.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.wdbyte:bing-wallpaper:1.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "918e31ec-2b32-4714-be24-72bd569059fb",
+      "dependsOn": [
+        "pkg:maven/com.alibaba/fastjson@2.0.47",
+        "pkg:maven/com.wdbyte/bing-wallpaper@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "de875da3-8680-4a9f-99f0-70e0d944b765",
+      "dependsOn": [
+        "918e31ec-2b32-4714-be24-72bd569059fb"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.fastjson2/fastjson2-extension@2.0.47",
+      "dependsOn": [
+        "pkg:maven/com.alibaba.fastjson2/fastjson2@2.0.47"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.fastjson2/fastjson2@2.0.47",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.alibaba/fastjson@2.0.47",
+      "dependsOn": [
+        "pkg:maven/com.alibaba.fastjson2/fastjson2-extension@2.0.47"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.wdbyte/bing-wallpaper@1.0-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.alibaba/fastjson@2.0.47"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

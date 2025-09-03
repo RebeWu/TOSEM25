@@ -1,0 +1,2760 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:eab5c66d-20d6-4c80-b7fb-577cdf85fc38",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T12:41:59.432Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "org.awaitility",
+      "name": "awaitility-parent",
+      "version": "4.2.3-SNAPSHOT",
+      "description": "A Java DSL for synchronizing asynchronous operations",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.awaitility/awaitility-parent@4.2.3-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/awaitility/awaitility"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": ""
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://groups.google.com/group/awaitility/topics"
+        },
+        {
+          "type": "vcs",
+          "url": "http://github.com/awaitility/awaitility/tree/master"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/org.awaitility/awaitility-parent@4.2.3-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "org.awaitility",
+      "name": "awaitility-test-support",
+      "version": "4.2.3-SNAPSHOT",
+      "description": "Contains shared classes that is used for test purposes",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "org.awaitility",
+      "name": "awaitility",
+      "version": "4.2.3-SNAPSHOT",
+      "description": "A Java DSL for synchronizing asynchronous operations",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest",
+      "version": "2.1",
+      "description": "Core API and libraries of hamcrest matcher framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a139bcc7cb0c2eff7e9f9733a58d5bdd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9420ba32c29217b54eebd26ff7f9234d31c3fbb2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ba93b2e3a562322ba432f0a1b53addcc55cb188253319a020ed77f824e692050"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "13f22e9ec1598bf9105342b8db314ff0b687bd1ca939895f4f8039621d7882d9bc90ce763a79a0663230e806278c819966a8751f665f18b5ffd8dec8d1718709"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9c4b8e558604d341c10c698b4db2b635ff6a1a9cc135eb6a97d7cc96064ad4671aff7690b0b5c09381585e2a51656801"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest@2.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest@2.1?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.2",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d98a9a02a99a9acd22d7653cbcc1f31f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a31b9950f929a7e5a600d89787ef40e42a8a8e2392e210d0c0f45b3572937670a18a524f1815508cd1152cd1eaa7275cb7430ba45c053be365c83c231bccd3f0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9f85c56a77c699eb87630b9e8224068a34c296bcd9aadb52248dd4665036f5bf1048fe75e5cb590b59e7855ca716acae"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.2?type=jar"
+    },
+    {
+      "group": "org.awaitility",
+      "name": "awaitility-scala",
+      "version": "4.2.3-SNAPSHOT",
+      "description": "Simplifies Awaitility usage from Scala",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.awaitility/awaitility-scala@4.2.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.awaitility/awaitility-scala@4.2.3-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "LAMP/EPFL",
+      "group": "org.scala-lang",
+      "name": "scala-library",
+      "version": "2.13.13",
+      "description": "Standard library for the Scala Programming Language",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0bc6519134e1851efd2816c776b9f775"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3b1434403ddb147b8030f98f246153e4ce622c78"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b58b223f9b59f88d04c9dc9ec26f4b463e93e6f296de5663dbd710a7dfce2743"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d1f282134c800e372e253c3b8a0361339ff0e30e9fdda9baea4af3829c149604287c2c9a1d552a92f77fc88090e386477e69dd02ee306d3c29906892fbe96aad"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "577fa9bd85b00b5cda5c53a2feec5f9792839fbe999eeebfeda702102f4b66ff4a6e0113996effe947c9d76c5c76c464"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.scala-lang/scala-library@2.13.13?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.scala-lang/scala-library@2.13.13?type=jar"
+    },
+    {
+      "group": "org.awaitility",
+      "name": "awaitility-groovy",
+      "version": "4.2.3-SNAPSHOT",
+      "description": "Simplifies Awaitility usage from Groovy",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.awaitility/awaitility-groovy@4.2.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.awaitility/awaitility-groovy@4.2.3-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "940d085fe501344be5d29f84c1da9110"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "936e0efd6860e846fd2cc4b5ed9e1c153210c957"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "96c650051f44cb6cdaff9d389d06eb881966d1c13d0067f69b39022cda926112"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ceda7f9403a89aa9db909c726097d9ad3194220657d0e8e689deb312b23413718a42aeadba43e469922b5e1854d9239d6f5c10f1808c55ce846566dced3eb65a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ae05b70c66aec0579c2923e4a00c36a7982122f56de841c92a6c69953ed677143ff489f688585c70569243dfd9e5283b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+    },
+    {
+      "group": "org.spockframework",
+      "name": "spock-core",
+      "version": "2.4-M2-groovy-4.0",
+      "description": "Spock is a testing and specification framework for Java and Groovy applications. What makes it stand out from the crowd is its beautiful and highly expressive specification language. Thanks to its JUnit runner, Spock is compatible with most IDEs, build tools, and continuous integration servers. Spock is inspired from JUnit, jMock, RSpec, Groovy, Scala, Vulcans, and other fascinating life forms.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0fd58f1157a41365d2c4bd8a8e9d8cfe"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6b0d8cb36e3d44035633000638d6c525c60a09f8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c6baaa2529dc101d3bf7806a8bcbbe36450867b78b2affcb0fd1438976ef79cf"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d5053a5515bbcdb0834588ca48e64e5335df742aecb98c5eb04f75be11ab84467805dccaa90ab64a62eeb055dbd6deaa24ca589265ab1eff0e69c8dd3496a8d5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fe807be6262fdddfae9a18d198b47b9f40593b523619967b6048a55d0d8ed221c420ae5f17487ecce2aaf0e927cff90b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.spockframework/spock-core@2.4-M2-groovy-4.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.spockframework/spock-core@2.4-M2-groovy-4.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-engine",
+      "version": "1.10.2",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0bab6a13692441a957234370baae15f0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d53bb4e0ce7f211a498705783440614bfaf0df2e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "905cba9b4998ccc29d1239085a7fb1fe0e28024d7526152356d810edec0a49a3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5ca468aff73099673266e4e1431189023b0a660292f4f6c101dc4b03b8ab3643392731aa55455bf3a5079331a563dacda0c6b3cf3df64563ca6e0201af609e27"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7e883fc0a9cd5f3d6a792f26a43eddbe1e8e6583cedfba48690679ca43bf46482967c6e5a91c9b32f8904eaa54b7b759"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-engine@1.10.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.10.2?type=jar"
+    },
+    {
+      "group": "org.opentest4j",
+      "name": "opentest4j",
+      "version": "1.3.0",
+      "description": "Open Test Alliance for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "03c404f727531f3fd3b4c73997899327"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "78fc698a7871bb50305e3657893c10500595f043348d875f57bc39ca4a6a51eda3967b7c8c8a7ec3e8f85f2171bca4aa98823e912e416e87e81c6ba5b70a37c3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "10398b6998c9202a0731e2e19ae1c3f9d8a83582c2663fe7bdda15794ee6fa816727dbd8f7c7164bd5395ee1cfe7c97e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-commons",
+      "version": "1.10.2",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ae199049daca42c359e64974009025c5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3197154a1f0c88da46c47a9ca27611ac7ec5d797"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b56a5ec000a479df4973b18bba24c98fe0db8faa14c8907d3ef451d8c71fd8ae"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "aa739ee21b91fd4476aa5f9ad975f83cd440b6fbac71c8cc15816e3924710c0d70838465ee22a1b7390c2bae42ef1809868fa7ae0169b75f437cd95baac539d1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0963ac9cf11f6312a807b4068dacd66cab7f6378445b4dc2cfd62b62dd7afe609fe389aff4fd2006cdcc564670e849af"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-commons@1.10.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.10.2?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.2",
+      "description": "@API Guardian",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8c7de3f82037fa4a2e8be2a2f13092af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7ccd0e7019f1a997de39d66dc0ad4efe150428fdd7f4c743c93884f1602a3e90135ad34baea96d5b6d925ad6c0c8487c8e78304f0a089a12383d4a62e2c9a61"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ae11cfedcee7da43a506a67946ddc8a7a2622284a924ba78f74541e9a22db6868a15f5d84edb91a541e38afded734ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+    },
+    {
+      "group": "io.leangen.geantyref",
+      "name": "geantyref",
+      "version": "1.3.15",
+      "description": "Generic type reflection library with support for AnnotatedType",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "724a6925325ec8a0ff4f7510b6f41652"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1c9a807a35a02c57dae5e6fa13197e6c735bd721"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6907affedb63ab3e77c7cd988141f3293cbd847ff3df58eec1e48c7d2990fb89"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "90bd66cbd8c0b4ef41073abb492bcca7ebedaebfca5dbce4270d30f62e9251ed63a6653f1577552de796364b770d323e0561925e686d5a4a0156b42e1fd8f490"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b8a17a0410b52534a16bf713723013679e6d53dfa64854f0b4e58f91ac1950146cb1f975c68fb0cf656bcb95cc573150"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.leangen.geantyref/geantyref@1.3.15?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.leangen.geantyref/geantyref@1.3.15?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy-json",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0a7a3248f6d14ae88362c9442ba08728"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0d55391a021daf01f594637fc6845f80ea40c5c6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a0664f7a721852c8b6642f4f2a8c17d2eb5bfb80f299f565354ca5fc6d2912c0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "105450a9933c35debb0202b9ab6dd5ce4f8cafb21e350407753bbaaeb7cd649076694b65ea007dc74507a923f10a8c511932782e03135e2ef0d192d8a683fee5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "53fbbcba41c410b5b4f3d82ad4366fbbd7fe2e38d369eef013606a29027d804b9e4cb00e7ee99f83a0dca63d1d811560"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy-json@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy-json@4.0.19?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy-nio",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f4eba6c1ba05aa7c4419693d3ff3fbda"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8624575fb6517585ae233c70adba718324312dc7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0c0a74ded708771466bbf73df5840d424f7982e6777c9e206dc36a908bca17fb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a647a0d711e53e3ae3089190b9bffe64a307ba4079de88ec0e30b53a4b05e7d87e31169e1747a7f8a4c3183c801f3aa1b152233b825352dc929f13f962cec56d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "70a4cbeece19c91d169348ae03aefa09d20008339ae491fc62fce101061c53f7c54b0709f72b8fe0c8756e75b632bfbb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy-nio@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy-nio@4.0.19?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy-macro",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "10c14027b20310b04a4f52c6d4aed167"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a22e7855d56dcbe1e30495aec8e66ef0d54eb5d0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60cbb93dfd0c4471e3417c0688be41acfc7ec641d00c69b5ada19bd310d65d54"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e23aa8007e90aa63d2f2d3b71e352d0224c96fde02225b54609d0afe20810599127f276a931455960ea63098eed51992cbb8ef7446dc29554c18bb52c3cf1374"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5b7acef6233124aa26b8ceafb2d45fe21860d49ef56c623099315cf5aa3decdc0ed095c2ed2bdca7b1a474068ef8674e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy-macro@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy-macro@4.0.19?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy-templates",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "16306353d026e664892cb62b83e83c5b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8a95bd84e024085011f306d5f66b4b84f09d8fe5"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "19b7713d175dc8ff5f8950ce3f40f42041501d9fa4573e2bbd1ad459f0536476"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5c26b8a53103c7234779bc25d3171e1922fd39e34771d192bb5abb05116c7d3e5536d1c3c0b97041457a645153a7e2f546ef004767b7f5af855fb0f29428bcd0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0e246d24cedf02bf15843388cf4ff4e5bbfe045a117cdea7e721ab92e280560b4614ca0684bdfd59fd818de27539765a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy-templates@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy-templates@4.0.19?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy-test",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "37bd87d72479cacf2b6d6bbe4d0f3615"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "efbb8217cae98b1ed638e7cd5749abae881fa558"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9ea8f710b08d5d64c4f5080507451a952263145a3b6679ca6e3251656ea5e3cd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e4fb1fb55a86bc6df131e6ca1ba6686c0bb84f1c006aa3d7ebe010bd307444fad297dd62a42b86b65585a21860c084d7219afdcbfb06d6de41beb0b17ce6af2b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "919329764e496c86584454e62013018bdb6adb804b02ab7e0258374c008d55fcfc48721aa4af843c3f1e0267c1482028"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy-test@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy-test@4.0.19?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy-sql",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8889377c5cdd4aa8d8a6f1ac320b4ec2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "274a0d374f6b7f085840adcdf403b96e3d9ae9c8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b09e96c1ddfde8ad403d645a48ff86157a17f7f51cb15038c5e0e3f4dafa66fc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d26d586f7c7edba1ca28dad9d92745edc0f32cb2b9b89d0a7b3cc8eca0851246a3655a3c8321f6011b80a441c2e8b16a475a0315cb64ebe23b66c6ba27529610"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2fd7ff0fc84eb2b50f5b166b221b13c74a30d2aac6292dd340a73137f9ceb1523f84c5e49e42cf142717e610bb84ebad"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy-sql@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy-sql@4.0.19?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.groovy",
+      "name": "groovy-xml",
+      "version": "4.0.19",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5950f692679881536cf54f66c2986a0d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2f1b0e8e4abff87f23bc782eea8b42319e93ac43"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cd33d4051b7413b2f9bb1687f970e4b3dd3144a5a51802308802b17b996364c0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9175a02504edb71d8becdba4d3b6006ba9c6ef76b43bde7876063bb7546d471c7375bc094c3a2eae0b0515b8648538c43effe6726a20519f893e5914359cba0e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "45bc1169adc0586a2438564b3168b4c1f7c2d70500fe84e171e6dcf776f5d28fde61d285a63f71655e54b6528203271c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.groovy/groovy-xml@4.0.19?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.groovy/groovy-xml@4.0.19?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.geronimo.specs",
+      "name": "geronimo-atinject_1.0_spec",
+      "version": "1.0",
+      "description": "Apache Geronimo implementation of the JSR-330 Dependency Injection Spec API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "00264e719b0c01987bd2614afc8ef7b8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a8ff150c4c035785c408df5b25f133a6a003e946"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6b81c2ed08305f0ba4e5dc04574884407c9a17c6a164a80f94ac5414643f01e4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0128ca0a066d81904406e684f58578b328469229b02be7bf1ff6ac8d0bd38773313a9f14d16ab57fbcd889fb166ba5450817943687b9572e77838071025656b9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c2aec46ae0b6271945ec47be4af05881d9497743fddd84db20579f47684c41499e3dc710db452dec50d0e9cd869ccaf5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.geronimo.specs/geronimo-atinject_1.0_spec@1.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.geronimo.specs/geronimo-atinject_1.0_spec@1.0?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.exam",
+      "name": "pax-exam-junit4",
+      "version": "4.13.4",
+      "description": "Pax Exam Integration testing framework for Modern Java Platforms.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "17ef1e6ce517df5b37a678c0e057ea59"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5c9fb5c395017142d4a5c45a38b449dc379ab10a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "df5a273f278d398017b8d797e1a98aad58937192ae9c510db352cfbb75b6347d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "21d8fbb4ff3f59b8dfe2471dcc084e2ac7231571e91877b3d6dea9e822e9657eaae87a602887bbea0c3b12a0a60b1b0d8543161543341615d1d4bdc78dca2554"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "33d9e32345bfe434a7f602a6a65c91083641423182eb47d4699c002351eeb254fb441f8fa6cc78ea879fdcc8f5d43744"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.exam/pax-exam-junit4@4.13.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-junit4@4.13.4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.exam",
+      "name": "pax-exam-spi",
+      "version": "4.13.4",
+      "description": "Pax Exam Integration testing framework for Modern Java Platforms.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a5311860f40a167fe1a7a07b5d578d10"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0ebebce21a9556b5b5c1d87e683ed7021246222f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b1f4b6113f9e174de98c6e46969e18a97b6e4367e15747821e961b98777cfb81"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b38b50365ad0250624b521928cbe8c03330380ea0f269777fba8fa1227b7447f344a7934cb46c45d34850faea05439045d221473e66fae0cca8444d8393b9a47"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "94efc08c32a7a9d2b476a816a2f8413927e2ed8850479835f2ae6115c488f0484f694fcbf353a7b7a7238f292c879be5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.exam/pax-exam-spi@4.13.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-spi@4.13.4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.tinybundles",
+      "name": "tinybundles",
+      "version": "2.1.1",
+      "description": "Tiny Bundles is a library to create and modify adhoc bundles and other OSGi resources using fluent Java API.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f3bf340e60efaae466f3cf05a5d7a510"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d894c29d13f0d7a9094793c25a0a7723b9537c0b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8b8a2213a72e096a9a5f2c1013457cd9cc366c5997e1c356e336f09e91b08258"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c31bdadb12ea49c04fe760a4d2f536a70f09efaefbe10c48b91a99cdca0a6fd6b4e1518875478b27146e0709fb1c581695bc91d80a96eff8788692a48e704bab"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1b6a4f4c0255f364dd5270d1072cc76f15c0b62167da9d12eeb5ba36100725740d86e17a3672061bf05d1687916b0b4e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.tinybundles/tinybundles@2.1.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.tinybundles/tinybundles@2.1.1?type=jar"
+    },
+    {
+      "publisher": "aQute SARL",
+      "group": "biz.aQute.bnd",
+      "name": "bndlib",
+      "version": "2.4.0",
+      "description": "The bndlib project is a general library to be used with OSGi bundles. It contains lots of cool functionality that calculates dependencies, etc.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ef69c57dc138808237d3aa3e0798bf7a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "de13867e8e5d1f9d6b5ab5cbb16b6cfdbffdc6d2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "72cc2b957f79a947e10b07e2e2236cb5de40677d4ab82ac33224586a743a3f84"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d1ee8d67b333a92d51b5b221a4f6a1024fe2d9a4aed52c4f7be51aa3c871e20e70840b76ac2e67f7e4d1f96b92a98980f7e64023d2ab0a394d1819ee8d8d841e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fb44e0800db9c0486f6084c793ad9c1e674d3a6c14116a9af11d49edbf4035438f1ab771c0dfeea415a5746df7e6e70f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache Software License 2.0",
+            "url": "http://www.opensource.org/licenses/apache2.0.php"
+          }
+        }
+      ],
+      "purl": "pkg:maven/biz.aQute.bnd/bndlib@2.4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/biz.aQute.bnd/bndlib@2.4.0?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-lang",
+      "version": "1.5.1",
+      "description": "OPS4J Base - Utilities/Extensions related to java.lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3db9cc6750a4187a60239faa6a82697f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e9b72250e97d403fd08e5deb5936680afe7524a7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "095f44a513ebf63e8b3c587d2c8e73ec075fcb9e4b6cde736e641511ac63bd88"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5c12e3a0215fe4a19de4246e2656a827204eeaacb27e2edfea243abfddefcbfe97aeaab5d53089d7ecc7b260c65123c97003d070e4ac4aafe35ba16b36c226a0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4d32cea9e3e52c69a0f5797081ce0efec0a95a80c59c466eeacce2a900b399b5e35c34edefb15d0a1cd04e677cc969c2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.exam",
+      "name": "pax-exam-inject",
+      "version": "4.13.4",
+      "description": "Pax Exam Integration testing framework for Modern Java Platforms.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "eb578345b9d049787ed7ff2eb95e8408"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5ebf0bf93870fe74756fa284be95daa8e70b2fcd"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7919a840b0bddf820abaea39c74cc2f7aad9bfbdc8dcf1eb14182a0def48b824"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9e85a0f6ab7027b7417930d519550397acb2d83f334164faaa2a7874a08d163bb47f249dc2976d6a71d4d66e2b74bc2a8f09fb8be69b3dadcb5eb7cbb832d649"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7315e7d0a1a288cc9b84a17be9b762acaac6c8dba5124fecceecb4c4161cece06d6c46e2c199ec5215ea115e47f01c3b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.exam/pax-exam-inject@4.13.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-inject@4.13.4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.exam",
+      "name": "pax-exam-container-forked",
+      "version": "4.13.4",
+      "description": "Pax Exam Integration testing framework for Modern Java Platforms.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "249813fb2c848ac13806dfba9ea300eb"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "005efec02a08ce0689bedf188f877b2f32afdc9d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3044f396a8477420a4664cb3572c23c8c7ee170d7ac4fcfcab891d240381b899"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4853c2479337ac02d88c13468b07f3a3ad1739a60b95534748657e69f275c1698dd3328c799e9a6c8aee743092ff4098d8f1a1dd888417d955965ae076a1e29f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f4c4db888fe00866aa0a2ca268049d05463034bf5ed61eadfe886124f2e9fb8d8f305a408b6d8a43cbf567cbd830532e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.exam/pax-exam-container-forked@4.13.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-container-forked@4.13.4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.exam",
+      "name": "pax-exam",
+      "version": "4.13.4",
+      "description": "Pax Exam Integration testing framework for Modern Java Platforms.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "87e7fd30cd93ee690110460745d2faa7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "12789653a9d13af610567af83b4e3a83aca79471"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2aab400b6042c9e2b3c61bbd5c8a5245d9670db79f8ed9bd5b60b9e45f2b098d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e91bde05313c63696dc969c1d698aefa6678866ec2a08f318456bc3aeecc723a05f6721dd3f1fc883fd63e0f3012cd4f52885090ed415f1914fbbe7cb835a448"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "815dea18678e8a820bb41331b24f418e67afb3c4ae0042fc41104f9796a194b5b32bc34ad0e8f6a1ad0fe2bcc51153e8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.exam/pax-exam@4.13.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ops4j.pax.exam/pax-exam@4.13.4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-store",
+      "version": "1.5.1",
+      "description": "OPS4J Base -Store",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e9dd4821221646e810e60c2ebc4096c3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a97dab44900ace1918b5764b5b8894601edbb86c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d0448aa19d28df0159362d8643030c0adf86a18ac85da9b797ab0a137bc63d84"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f96fea46a0ea0682a6e81c0beae0903f35b2850d7f9fc7dd486c9ca41e14da5364c9833b8c9b76ef630f1da07c61702c6204f5be643b7fdd50ce8a94eee63d9c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "277505bec9bb854f3dc056164f329c87ff366cd0a574d3a557ec0b775ad058b429e16ad20e76b2cc87fc0d3836c639ab"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-store@1.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-store@1.5.1?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-util-property",
+      "version": "1.5.1",
+      "description": "OPS4J Base - Utilities/Extensions related to sytem/configuration properties.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f02955a01370d5d9c06d3e33aa8a91a5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "43689baff554fed107ca4e8aac6ceec2a55182ed"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d6333bc4b4b3ed9555451e6b6b9f605c0d4309c35f95dcf549ccb81c1b10e1a1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "57a884355bd71458c79ddca206705a7b4abf376ac21db93dfebd72cf9009b52ea87aca1c80468379bcf5241d82d4b91f468898c7533c99228e954732de560916"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b525cc5755334f5b60da005db85f5295fa751f4a789cba83cbd6eddb24e44c1c7fa8a6f96c598f87cce8eb79618b75fd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-util-property@1.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-util-property@1.5.1?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-exec",
+      "version": "1.5.1",
+      "description": "Utility classes and extensions to be used in OPS4J projects.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a064e0b9e03ae5129327debdfee1c9c4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bba33b1407b62eec8a0d675bd10132f06028b69b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "16bc72d8c3f73468251a7ab1e1627fcff67d33762d1778b220bc096567afecd8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "71e2b6448e08ea6e78b754135081629242d2de1f9c2aa99996ad7f1f7def0dc70e8540e84b9f984800509ab05d8823be2fc24293e92628642e37e1b883d48c05"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ac8259123497342bc098442ae2bcf72f73fa91eb65e6355d1cfa9465ba3ff21d502b6b1ba7f585293c97ffde3ef572e8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-exec@1.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-exec@1.5.1?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-net",
+      "version": "1.5.1",
+      "description": "OPS4J Base - Utilities/Extensions related to java.net.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "073d49450827a9d02350b491eb58fc6d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "97b0c872a588e79899cff9269dc4f409a51bddf0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b3217e55f402ac459a2bff69e11476d30c190c095ade1f740baa697b90b6aaa0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9c8581e8016adff1c253dd230529243ba3ee1e670b0dd2312564d0cd33fdcd396f425f8d001c63d9d056c8e464854ebbf8754ffd0d40ae779c7a95bf4b289fcb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fa67f981cd28703c24b0bd5a8a33e489f4e1ceabeee2d4404e1df12afbb5eb3920e714aca37aa9724fa6aa5e8faa01ae"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-net@1.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-net@1.5.1?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-io",
+      "version": "1.5.1",
+      "description": "OPS4J Base - Utilities/Extensions related to java.io.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4fc53b90037030d9b7a58b5e61b56c9e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "55df47b479ed31aba2f352cc6f81ec73e595a464"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b67fad8351012dd0fa18dc171e79a73f67c4558184869a16602487d2be31ca50"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "54f64394bdba3b6e105d309177b3094019a5b0423f08ead2266833021ad1166dbed0af4359b5f1a286d8d8ed51c410f3325f7af9e7fccffb61948005ae4ef688"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "801d7d3a16906bacb3b61dd02ac0042b595efc0674a2f27295617041264f0c744e59a5da59f3eb44e8e6a9efed9dc6db"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-io@1.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-io@1.5.1?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-spi",
+      "version": "1.5.1",
+      "description": "Utility classes and extensions to be used in OPS4J projects.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "86e86be825b8e1d4da1d310faa6f91b3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "59eeb80706f4aa5b37501e0b102d7325ba75c5df"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "42a05f19917dc633126c1c56cd33af811fe17480470d9db5019e6a186b56084f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5661051354dc2ad3500bee4aebd1b7d00dfd8c7bbbd75398076d87f43c2a281e8f663504aafb592746acb9e99b6daeecaf1c9fa706267af8f3488f829707ad78"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4d981b03ba62710278cb29924f196b61692372774d16de0f7c3523e99b5391ee04179f9213b898039c99189e9c85cb6b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-spi@1.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-spi@1.5.1?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.swissbox",
+      "name": "pax-swissbox-tracker",
+      "version": "1.8.3",
+      "description": "OPS4J Pax Swissbox - Utilities related to service tracking. Detailed information to be found at http://wiki.ops4j.org/confluence/x/OQRN.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c87f15e3a100f16d1dfd0365b1d51785"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fbeec952ff17a11091074ee437739402fd9ae247"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6586e9f856e8983872d1c92c1f2e0bc7970e423caa0bfd15a1acd903abb7b281"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6704fa87562c218adbb555a06f446feb59354f3d75fba35d850c3c95dee44be4a3198f3af4945f4251e5578622286c4883dbb5f92bf65fd816ff1889561e8f70"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a36e350bc678473db0f6c764fd726b4c1e0920a8e179d0b9f0bb32cdac0d8b64bf13ec0d07fdf9b194e46cf311b140dd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-tracker@1.8.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-tracker@1.8.3?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.swissbox",
+      "name": "pax-swissbox-lifecycle",
+      "version": "1.8.3",
+      "description": "OPS4J Pax Swissbox - Utilities related to lifecycle. Detailed information to be found at http://wiki.ops4j.org/confluence/x/NgRN.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "46111ef827e58dd5d5957441dbd93bdc"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "30d1428c4c64f89c7445ef65ae2d0b551451f0b7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5985c2e190e25bd83bdd2cb9c880cbc971338b4ebc3615d5492d47bf85bcaf68"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b33f836c44059b2e5857b2e4dbad1f89dfeacdac964065d7a799dbc531e6a1cdecfd9758602850d35f76d3f6de50f61133ce7a5cfebde6c1f2e1d742336b2035"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f87dcf1921d70741989a791fa50dbe5ff55dec08132a3fa066db71d15c9c0a35b9ec8d8e136949506b304edcbdffb955"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-lifecycle@1.8.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-lifecycle@1.8.3?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.8.0-beta4",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e8147675316a5bc78d1ba5d8cdb9e578"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "83b0359d847ee053d745be7ec0d8e9e8a44304b4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "602b712329c84b4a83c40464f4fdfd0fe4238c53ef397139a867064739dbf4e0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "255cab5bf744fc38d9c39625a50913ee3dae1abc47945362e63d58b029053f9b669d1f0d5a5ec89abf294fa25fbe92feb0a249060f74b3d40213646554ee5c35"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a6d0bcc22458d0ffc136ea690fba48e019c76244ae1ce38ae3911c19890194f0eded27a52b2365388d60470df9cd1742"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.exam",
+      "name": "pax-exam-link-mvn",
+      "version": "4.13.4",
+      "description": "Pax Exam Integration testing framework for Modern Java Platforms.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d27e9967f537f5969e0890cc38833547"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c5f3276f795e2214c5800c69a02c8246e71b3dd1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b8d4bf7ee5092fb7615171cb206ee5cfe2d6a5a6e51c811be8f654c7e7a96a6a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ad0b242a5b4d6f8078ec0690974a061aafdb89eaf74025d216b1201f89caed6f61bccffc0fae54bf1f6e160eac8cef293e87f12cb6c40b348fc4265ccbdca1d3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "98b27c0d04d86d1e9197199a4cbca479c5adde286c07e89ba8ec08dafde6e528fe7cc90cf719607b0c927ccbc9f2b1c5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.exam/pax-exam-link-mvn@4.13.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-link-mvn@4.13.4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.url",
+      "name": "pax-url-aether",
+      "version": "2.6.2",
+      "description": "OPS4J Pax Url - mvn: protocol handler",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c41f2feaf872e54d2f66f1d20e3fdc07"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a84a5a6d32122d5dba2684ab1c9322ca2bf10ddb"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8e5f3e123e0c3ed5493dc375fcfa4c6f40f86ac75a25f84d9a190b6f3faa41ae"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fd4998d56f9e71baf7738fd623c7f3e68b7b4c3fe8bd9a712861d49b56a0ab235a62d132644b541a08be57370faf1817329d780c389a878c20ed420eb40b3ad5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4791bb3af92290a74070ac68e543a945532f0ab79f71d947e101eb4398ecaf1afd1f064a3a65dfdc3bf2d381e0dfe747"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.url/pax-url-aether@2.6.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.url/pax-url-aether@2.6.2?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.url",
+      "name": "pax-url-aether-support",
+      "version": "2.6.2",
+      "description": "OPS4J Pax Url - mvn: protocol handler - support library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "492d46aeea926440cb23784ae4f88aa5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bafe604c72fc1d1059bd731738fc9f3c5ba6b5a8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8869dc88ede5aab28c90dd2ba48c9e26774377137009aabe4b3b1302cc32e608"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "01c4403d1af9e93b446783eb60762f34335651ac86b2a121c397e7f6998e75a425a6ccb6b8b18e96ec0e97e39eb842e332176a9dd804c0ec6db669c54cf0220c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "823b944dcdca989f2873525d1b1e7b04cfa3940439e8361154f47d3a33d86c6b1a647dde77779448f46dc210b1555c9a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.url/pax-url-aether-support@2.6.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.url/pax-url-aether-support@2.6.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven.resolver",
+      "name": "maven-resolver-impl",
+      "version": "1.3.1",
+      "description": "An implementation of the repository system.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5d0ad2029c76f474429af0e965535181"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "200e0386412e9317f9be5e3c00a18eda673e6f6d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "aaa41b53ed4fcc13b3d719d85f45b0fba21ee026dd4b625dd82210a28ee8e2fe"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e1c52488562b5cf36595381faf18a7ecb19219b8ad69c3ba3d2c31efe8cacc4a76fa9baf950992a8b83f023cd4ba183b338ec2c873a8ba000a2583394aea332d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8a32887c9afc0bdb06673c3948b8c497d1461b0c227dbc86a1c53fd69b25f293e416cd09c51330380c7d7209237b8aff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-impl@1.3.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-impl@1.3.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven.resolver",
+      "name": "maven-resolver-api",
+      "version": "1.3.1",
+      "description": "The application programming interface for the repository system.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4a58399aad0f803f823267f9450a5782"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4a8cb0bf19651f6869353609065bb893bb033ef6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6be437d670dffa24bac4187bc1567c34fab04fc569836f8b45b9d79cbfd493ea"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c26c4d3662d87586a25aea414876fbb57d9fe2e29b475167070a79716b9f4227d891251447d408d09f68b19d32c1bc2c0e9e6b0e6cce10c2fa5729410350d1c0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "07cd4a13957c849ae960285915d3f18366266f5ffe247a108cb3d4e87173efc255494b62a402cc78c23a4e669e9815d1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.3.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.3.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven.resolver",
+      "name": "maven-resolver-spi",
+      "version": "1.3.1",
+      "description": "The service provider interface for repository system implementations and repository connectors.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "37f9fc8698b2c023f50258280c1aeefc"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7780f1f8ce061c3c8131d5cd91ad04e52c887091"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d4d15a6d473d78608412818c091b3c01d37bdf4f0e453156a19724af843a03ea"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2045cf72887281e360e40628129da20c7c9169753050d5aa5d6bf38cf09557105520dccad944117be47b8da68c2439c13b60ef5103bd2d15aba1990a2d79912d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "86e6a91dc69dcd8ec5b8064f929f5b8d0b292f209f42cc5d951a295a6168eff5f492a764f8bb779aba330d2cdfd758cb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-spi@1.3.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-spi@1.3.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.maven.resolver",
+      "name": "maven-resolver-util",
+      "version": "1.3.1",
+      "description": "A collection of utility classes to ease usage of the repository system.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "39a6a7632de69d5fd2e5810d5d7cf92e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "caf7691a5a0373e948bbb00b23b52ef4cbceee71"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a7c2d81cd7d6df38e2997bf09507e0bca6fa85dfb635de4bf28a7c501cb574f4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "47d73e02aa25635fb4a02a91f5da16d9b6a706a89a69e9b6d594fbfe48f3e0a02a011f74c68e781d6a0533f4d6f7a999360b6697939089b44a899e24fa3bfb0b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8815e2c1d0bfaf36303f1ae6f89f6b61f53650a630b3a29d429ca20690a5dbe2fdbb34a03661d9578b43975ed4b0849d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-util@1.3.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-util@1.3.1?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "jcl-over-slf4j",
+      "version": "1.8.0-beta4",
+      "description": "JCL 1.2 implemented over SLF4J",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b334d2d0814f84d4e3dd17b850e203a7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "162e18a415beef4eddd1b9bd00cf8129cfdb8b0d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "bbedda96c38b431b6a9e4e3ec5eb94e6c759695fd3b755d10e89affb558037bd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c51f26858179d4c3fecc137bd2673c5b5a37ccd7745eba5cf10e0a19c8c9cff18130ff8680c8bcd56068c571b863e287f547a211477fd094389ca003b4849e53"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "531ded4c3cf334f178b3f127e5a3fa3b6fdce02a64fc998471fc78da59fb1f7a4510e6a0ab92fb798e73ba5bd19a1d5b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/jcl-over-slf4j@1.8.0-beta4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/jcl-over-slf4j@1.8.0-beta4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.url",
+      "name": "pax-url-link",
+      "version": "2.6.2",
+      "description": "OPS4J Pax Url - link: protocol handler",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6feabdba36ad6e80bc1dbbbaf8514229"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "52f63064e785bdcace3d17994491c559e9207d97"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d02742e955b7374e5d92a4a65088662b1bfb60d56421d3742f834b54a39fca14"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "09b88fb57c44d20baf8aafc36123d1341d6a9cd3aefaa890f73064ccd6006c3e0a29d22a539944c39fe11ba63e1a6b03f75264e628ef28dec144c666155cba6f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d2d5d2ace384b3394fa437a3801c0a51c2ca3d406667e2348c0f0681a394fdd6dffcc042b5e92684f7a9bf1e0b82f8be"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.url/pax-url-link@2.6.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.url/pax-url-link@2.6.2?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.url",
+      "name": "pax-url-commons",
+      "version": "2.6.2",
+      "description": "OPS4J Pax Shared - Shared classes between protocol handlers.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "979028340b5e04d89c47209812e82ad4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e930f7100f074d4c221aa2a205dabba953ae100e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cc6206b299f39f69d305e245c67d3c46d983052ea59a2574f8ecb14dc4d18295"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2ac0ae61f9886661bf1ad40249472d7f665d705e0f9fcd1d1d10bbebd09ca09da810316ef401148f388dbb8ae76b0db3fda9f962e120ac958b4bd8b2c276107f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "01e3bc24c229372464d065d8549a6dce0559aeca2b5adb783b61e89c699c876715c15029b026f27340a2d58012b64f38"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.url/pax-url-commons@2.6.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.url/pax-url-commons@2.6.2?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.swissbox",
+      "name": "pax-swissbox-property",
+      "version": "1.8.3",
+      "description": "OPS4J Pax Swissbox - Utilities related to properties in osgi. Detailed information to be found at http://wiki.ops4j.org/confluence/x/OARN.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "112eb62c3a57433e0a10361aab504d33"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bb95cc4f782ec9e2dbe0995bf05340427411349a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "38f3a63ed97d14be6f9a72ffe37dbe59052a44017debb2cb90f90a59311ccaf4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "394ada22286bb1bd6f38292d4f390ce16d47a01187acd69f2c32498b2636a5bfdcf2c435fca277e60b3489caffd6cf1c4019a272655a96a4594bf9a3155fedbd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dda053ef61dabe439825e08efd4cbbff878e28f9e3e52f3d10aecc9be7be2ad7edfa0a34a4aa7a4c6d482f2cf59fda73"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-property@1.8.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-property@1.8.3?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.url",
+      "name": "pax-url-classpath",
+      "version": "2.6.2",
+      "description": "OPS4J Pax Url - classpath: protocol handler",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2a7092b29d93d10bac3136a370e5abc4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0fa076d0cc216909d1567c474e6f966b4daf65d4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "57d3dbf293783c704916d512fcf5258b85048f232d4d95b56607eb4bd39a29f3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9c50e2e3473c233ca571a26dabcfc88a457ed3c02b100015283492b9b00b73533f003f3a157af394815271e076cf847f58fc9e4b3e7acaf7164ff1127b0a7931"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c669e08892934762b967b5d58c29775909632d8532ae3375b68ebe8df36d93a7ccc67bc526ce9f780ffabcafc5b54411"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.url/pax-url-classpath@2.6.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.url/pax-url-classpath@2.6.2?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.swissbox",
+      "name": "pax-swissbox-optional-jcl",
+      "version": "1.8.3",
+      "description": "OPS4J Pax Swissbox - Optional Apache Commons Logging. Detailed information to be found at http://wiki.ops4j.org/confluence/x/NwRN.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9ffd05edce4441efe61897675340ac49"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c73f5181173f04f542d67430031713b29dc8ce27"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e6dc8717ce062657017be6ecdcc20110284059c2e7dcc086a82eb9a3e6460fb3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1be0dda36707a1d0b3972c6598ce1d5d236edd225f39f06a4c6cbed1bbc412700037b46f9a026538a1bc9f7aaeada8014ab64944906b5b565259c3f77a654b89"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "43a9d307789e12b49aa5d742d57026c78e8a0ba0fa9eb63b62a053527f9ac2116d3eeced15de9a057e8f1762004fd4da"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-optional-jcl@1.8.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-optional-jcl@1.8.3?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.felix",
+      "name": "org.apache.felix.framework",
+      "version": "5.6.4",
+      "description": "Apache Felix is a community effort to implement the OSGi Framework and Service platform and other interesting OSGi-related technologies.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "376f5f7bbfdfa9627b4de10d06d2bf1b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7a45fa53e8b2493c3186b676d87c6a13e5c08ea6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b81f96eee671db13fc3a7edad9163d495f69593f3c478e2e7a1650d79c125b9d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "83f22edd091b1b9b356ebc92af725c04df46554b3a0d5a39b5c1c834d22f3602c77b7a5b3c429edb12111222deefe9fc82d3dfc29d8c0c8349ea2b8a247c8e00"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ec5e98f96090cbf7f06e7720ebbbc5fdc3e1eaf9224fa72d82cde1ea80e91c656c311056a35766b1dc438c562c2846fd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.felix/org.apache.felix.framework@5.6.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.felix/org.apache.felix.framework@5.6.4?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.pax.swissbox",
+      "name": "pax-swissbox-framework",
+      "version": "1.8.3",
+      "description": "OPS4J Pax Swissbox - Utilities for OSGi World. Detailed information to be found at http://team.ops4j.org/wiki/display/PAXSB/.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b6cabc498e272fca167f8a3aae048fc4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "47f924fd37897181476da382583b275d6aa482c8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "be4f80eb0f2ce502ff4695b97778b5052abf4d3e3dadcacdc64b54774e38721a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f033ae952a27db795f0d399c36004f7ed058eafe3de98c578c6765e51c5d8ba5549c8b7152a75d0cec2864286a994cb3847661acc3bff121c85efecd5dd29ace"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "467d4ce552bf2ae4f471039f0ed75fcd787ebad42285da31f7695214c3f9ab51eb770625f4d6357171f53705b93e094e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-framework@1.8.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-framework@1.8.3?type=jar"
+    },
+    {
+      "publisher": "OPS4J - Open Participation Software for Java",
+      "group": "org.ops4j.base",
+      "name": "ops4j-base-monitors",
+      "version": "1.5.0",
+      "description": "OPS4J Base - Utilities/Extensions related to monitoring.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a3aeb86f71f4e0e557b4e1035734deee"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5057dad1ed213c16d5320a11d955523020de73f3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "20125dd92787133c1d2e49e885f05cb01bd08ddbbaa113710226a7ad2c49a48c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "62727715079143a78315493080e451ecde17b69f14f7833fcf03354ecf46f8a624a26444abeb8325ec810324867360b8c8c445993fb519c3740e152734f32396"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6023c344f062308201873296cf17045e249d1a2b56aecec2ee4aa33572f16933007b9509eee01cc85eb2854226314499"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ALv2",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ops4j.base/ops4j-base-monitors@1.5.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ops4j.base/ops4j-base-monitors@1.5.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-jdk14",
+      "version": "1.8.0-beta4",
+      "description": "SLF4J JDK14 Binding",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "db14c3753eacc6a4faeafd0c9e168a6e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f87385b75367c3bf35c546b13b80b333731daa9e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a3058cffb7a6774a87242c9ed86501271b50c9c7f290c85c4c37e8e7ec99b599"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "68fc8ef427a5295ea939142817e62463fd4ce7553b8ccd0722ed6ce99ca4f588aef0b0dbda1aec254d42c21370310a9561e05b7a68dd80103fad05901e3be597"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "885c7d8bc1efc45cf49744b28182ddedc4ccc4fc126fdf493ac69589a482f27b1667104ffa28f3b9eee7bc2f8b506d59"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-jdk14@1.8.0-beta4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-jdk14@1.8.0-beta4?type=jar"
+    },
+    {
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib",
+      "version": "1.9.22",
+      "description": "Kotlin Standard Library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c06551ea547417a446386c6ccb198894"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d6c44cd08d8f3f9bece8101216dbe6553365c6e3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6abe146c27864138b874ccccfe5f534e3eb923c99a1b7b5d45494ee5694f3e0a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c4ba900639a20a98bc4596c81ac8d70319e5891c28c6cfb2ddcfa841517b32d6e46f7b948fcf04c4270911e0d79888fbff43e9815900b359d286be2ec09e3d3a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "36f4024bdbb1de2da796eecdec30c2e5f7e1e72bdba36e75202a760b25ab78ef9e30fd4e5cea13ce5c3e7b3f933677e5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.22?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.22?type=jar"
+    },
+    {
+      "group": "org.jetbrains",
+      "name": "annotations",
+      "version": "13.0",
+      "description": "A set of annotations used for code inspection support and code documentation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f4fb462172517b46b6cd90003508515a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "919f0dfe192fb4e063e7dacadee7f8bb9a2672a9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5622d0ffe410e7272e2bb9fae1006caedeb86d0c62d2d9f3929a3b3cdcdef1963218fcf0cede82e95ef9f4da3ed4a173fa055ee6e4038886376181e0423e02ff"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6bcde3a6e471d416522e6288474bc4f9115e2e8abf8ce5d300829bee4aa98dff73be7d8c6f0607f3d6d423c7f5abbf90"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jetbrains/annotations@13.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jetbrains/annotations@13.0?type=jar"
+    },
+    {
+      "publisher": "AssertJ",
+      "group": "org.assertj",
+      "name": "assertj-core",
+      "version": "3.21.0",
+      "description": "Rich and fluent assertions for testing for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2f43a70e3f58ab98e1c6c14a9f38b59b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "27a14d6d22c4e3d58f799fb2a5ca8eaf53e6942a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "04bf8242755dac66999ebabce8e6eb89ad3dcd9b64abf0e95e0d2409cf608516"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "267159038fede801adbe3714e80470cbaeb0f498dd6e6c8ce9d19e9078e468eee7317c78bf6775cd43b9b2a9fb83abbfa6c8cc3c7554c0c1acf6a8a2c61d7970"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cc03c0db16f269758814e038d6a59f5af15b13ba820332251a946966a321a3280c7deeda65ade364138097ad86ce9a53"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.assertj/assertj-core@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.assertj/assertj-core@3.21.0?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.awaitility/awaitility-parent@4.2.3-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/org.awaitility/awaitility-groovy@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.awaitility/awaitility-scala@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.hamcrest/hamcrest@2.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest@2.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.awaitility/awaitility-scala@4.2.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.hamcrest/hamcrest@2.1?type=jar",
+        "pkg:maven/org.scala-lang/scala-library@2.13.13?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.scala-lang/scala-library@2.13.13?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.awaitility/awaitility-groovy@4.2.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.apache.groovy/groovy-json@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy-macro@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy-nio@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy-sql@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy-templates@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy-test@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy-xml@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar",
+        "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.spockframework/spock-core@2.4-M2-groovy-4.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.spockframework/spock-core@2.4-M2-groovy-4.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.leangen.geantyref/geantyref@1.3.15?type=jar",
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar",
+        "pkg:maven/org.hamcrest/hamcrest@2.1?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.10.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.10.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.10.2?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.10.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.leangen.geantyref/geantyref@1.3.15?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy-json@4.0.19?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy-nio@4.0.19?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy-macro@4.0.19?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy-templates@4.0.19?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.groovy/groovy-xml@4.0.19?type=jar",
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy-xml@4.0.19?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy-test@4.0.19?type=jar",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.groovy/groovy-sql@4.0.19?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.groovy/groovy@4.0.19?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.awaitility/awaitility-osgi-test@4.2.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.felix/org.apache.felix.framework@5.6.4?type=jar",
+        "pkg:maven/org.apache.geronimo.specs/geronimo-atinject_1.0_spec@1.0?type=jar",
+        "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam-container-forked@4.13.4?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam-inject@4.13.4?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam-junit4@4.13.4?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam-link-mvn@4.13.4?type=jar",
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-framework@1.8.3?type=jar",
+        "pkg:maven/org.slf4j/slf4j-jdk14@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.geronimo.specs/geronimo-atinject_1.0_spec@1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-junit4@4.13.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam-spi@4.13.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-spi@4.13.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-spi@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam@4.13.4?type=jar",
+        "pkg:maven/org.ops4j.pax.tinybundles/tinybundles@2.1.1?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.exam/pax-exam@4.13.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-exec@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-io@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-store@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-util-property@1.5.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-exec@1.5.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-io@1.5.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-monitors@1.5.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-monitors@1.5.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-store@1.5.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-util-property@1.5.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-spi@1.5.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.tinybundles/tinybundles@2.1.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/biz.aQute.bnd/bndlib@2.4.0?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-store@1.5.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/biz.aQute.bnd/bndlib@2.4.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-inject@4.13.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-framework@1.8.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-framework@1.8.3?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-exec@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-io@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-monitors@1.5.0?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-net@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-spi@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-tracker@1.8.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-tracker@1.8.3?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-lifecycle@1.8.3?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-lifecycle@1.8.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.base/ops4j-base-net@1.5.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-monitors@1.5.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-container-forked@4.13.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-exec@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-io@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-net@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-spi@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam-spi@4.13.4?type=jar",
+        "pkg:maven/org.ops4j.pax.exam/pax-exam@4.13.4?type=jar",
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-framework@1.8.3?type=jar",
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-tracker@1.8.3?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.exam/pax-exam-link-mvn@4.13.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.pax.url/pax-url-aether@2.6.2?type=jar",
+        "pkg:maven/org.ops4j.pax.url/pax-url-classpath@2.6.2?type=jar",
+        "pkg:maven/org.ops4j.pax.url/pax-url-link@2.6.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.url/pax-url-aether@2.6.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.pax.url/pax-url-aether-support@2.6.2?type=jar",
+        "pkg:maven/org.slf4j/jcl-over-slf4j@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.url/pax-url-aether-support@2.6.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven.resolver/maven-resolver-impl@1.3.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-impl@1.3.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.3.1?type=jar",
+        "pkg:maven/org.apache.maven.resolver/maven-resolver-spi@1.3.1?type=jar",
+        "pkg:maven/org.apache.maven.resolver/maven-resolver-util@1.3.1?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.3.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-spi@1.3.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.3.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.maven.resolver/maven-resolver-util@1.3.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.3.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/jcl-over-slf4j@1.8.0-beta4?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.url/pax-url-link@2.6.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-util-property@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.url/pax-url-commons@2.6.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.url/pax-url-commons@2.6.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-property@1.8.3?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-property@1.8.3?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-util-property@1.5.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.url/pax-url-classpath@2.6.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.ops4j.base/ops4j-base-lang@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.base/ops4j-base-util-property@1.5.1?type=jar",
+        "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-optional-jcl@1.8.3?type=jar",
+        "pkg:maven/org.ops4j.pax.url/pax-url-commons@2.6.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ops4j.pax.swissbox/pax-swissbox-optional-jcl@1.8.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.felix/org.apache.felix.framework@5.6.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-jdk14@1.8.0-beta4?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.8.0-beta4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.awaitility/awaitility-kotlin@4.2.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.assertj/assertj-core@3.21.0?type=jar",
+        "pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.22?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.22?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.jetbrains/annotations@13.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jetbrains/annotations@13.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.assertj/assertj-core@3.21.0?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

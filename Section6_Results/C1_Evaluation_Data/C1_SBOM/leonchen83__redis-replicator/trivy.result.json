@@ -1,0 +1,119 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:21ddc4a7-eccc-46a3-8f88-4d64bca33dce",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T13:15:21+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "64ab6574-bf97-44c2-9c8d-fac2e1d7156a",
+      "type": "application",
+      "name": "/home/dataset/build2/leonchen83__redis-replicator",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "cff21e58-c536-41af-a2e8-102daeec5176",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.moilioncircle/redis-replicator@3.8.1",
+      "type": "library",
+      "name": "com.moilioncircle:redis-replicator",
+      "version": "3.8.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.moilioncircle/redis-replicator@3.8.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.moilioncircle:redis-replicator:3.8.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "type": "library",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:2.0.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "64ab6574-bf97-44c2-9c8d-fac2e1d7156a",
+      "dependsOn": [
+        "cff21e58-c536-41af-a2e8-102daeec5176"
+      ]
+    },
+    {
+      "ref": "cff21e58-c536-41af-a2e8-102daeec5176",
+      "dependsOn": [
+        "pkg:maven/com.moilioncircle/redis-replicator@3.8.1",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.moilioncircle/redis-replicator@3.8.1",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

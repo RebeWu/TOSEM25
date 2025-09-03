@@ -1,0 +1,466 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:e9243c16-e987-4407-b4a1-b220601d3dc5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T15:33:03+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "e0794ad5-97d5-4bd7-b767-e9bc7e5472fa",
+      "type": "application",
+      "name": "/home/dataset/build1/cglib__cglib",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "08bd3791-e22f-402c-9df2-b6ac5db09183",
+      "type": "application",
+      "name": "cglib/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "25f1953b-ee41-4c1f-8e8d-e93b69ac664a",
+      "type": "application",
+      "name": "cglib-nodep/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "46a97224-260f-4838-a99b-0aa292bca11c",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "c12810b8-366c-45c6-864f-331ee2dcd7d6",
+      "type": "application",
+      "name": "cglib-sample/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d56ceda6-a48a-4821-ae73-8cb3315b013d",
+      "type": "application",
+      "name": "cglib-integration-test/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e3441eb2-33b5-427d-82da-5ce7bbf611aa",
+      "type": "application",
+      "name": "cglib-jmh/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cglib/cglib-integration-test@3.3.1-SNAPSHOT",
+      "type": "library",
+      "name": "cglib:cglib-integration-test",
+      "version": "3.3.1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "ASF 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/cglib/cglib-integration-test@3.3.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cglib:cglib-integration-test:3.3.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cglib/cglib-jmh@3.3.1-SNAPSHOT",
+      "type": "library",
+      "name": "cglib:cglib-jmh",
+      "version": "3.3.1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "ASF 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/cglib/cglib-jmh@3.3.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cglib:cglib-jmh:3.3.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cglib/cglib-nodep@3.3.1-SNAPSHOT",
+      "type": "library",
+      "name": "cglib:cglib-nodep",
+      "version": "3.3.1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "ASF 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/cglib/cglib-nodep@3.3.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cglib:cglib-nodep:3.3.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cglib/cglib-parent@3.3.1-SNAPSHOT",
+      "type": "library",
+      "name": "cglib:cglib-parent",
+      "version": "3.3.1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "ASF 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/cglib/cglib-parent@3.3.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cglib:cglib-parent:3.3.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cglib/cglib-sample@3.3.1-SNAPSHOT",
+      "type": "library",
+      "name": "cglib:cglib-sample",
+      "version": "3.3.1-SNAPSHOT",
+      "purl": "pkg:maven/cglib/cglib-sample@3.3.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cglib:cglib-sample:3.3.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cglib/cglib@3.3.1-SNAPSHOT",
+      "type": "library",
+      "name": "cglib:cglib",
+      "version": "3.3.1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "ASF 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/cglib/cglib@3.3.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cglib:cglib:3.3.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+      "type": "library",
+      "name": "net.sf.jopt-simple:jopt-simple",
+      "version": "4.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.sf.jopt-simple:jopt-simple:4.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "type": "library",
+      "name": "org.apache.commons:commons-math3",
+      "version": "3.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-math3:3.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.21",
+      "type": "library",
+      "name": "org.openjdk.jmh:jmh-core",
+      "version": "1.21",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2"
+          }
+        },
+        {
+          "license": {
+            "name": "with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-core@1.21",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.jmh:jmh-core:1.21"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@7.1",
+      "type": "library",
+      "name": "org.ow2.asm:asm",
+      "version": "7.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@7.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm:7.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "08bd3791-e22f-402c-9df2-b6ac5db09183",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib@3.3.1-SNAPSHOT",
+        "pkg:maven/org.ow2.asm/asm@7.1"
+      ]
+    },
+    {
+      "ref": "25f1953b-ee41-4c1f-8e8d-e93b69ac664a",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib-nodep@3.3.1-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "46a97224-260f-4838-a99b-0aa292bca11c",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib-integration-test@3.3.1-SNAPSHOT",
+        "pkg:maven/cglib/cglib-jmh@3.3.1-SNAPSHOT",
+        "pkg:maven/cglib/cglib-nodep@3.3.1-SNAPSHOT",
+        "pkg:maven/cglib/cglib-parent@3.3.1-SNAPSHOT",
+        "pkg:maven/cglib/cglib-sample@3.3.1-SNAPSHOT",
+        "pkg:maven/cglib/cglib@3.3.1-SNAPSHOT",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.21",
+        "pkg:maven/org.ow2.asm/asm@7.1"
+      ]
+    },
+    {
+      "ref": "c12810b8-366c-45c6-864f-331ee2dcd7d6",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib-sample@3.3.1-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "d56ceda6-a48a-4821-ae73-8cb3315b013d",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib-integration-test@3.3.1-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "e0794ad5-97d5-4bd7-b767-e9bc7e5472fa",
+      "dependsOn": [
+        "08bd3791-e22f-402c-9df2-b6ac5db09183",
+        "25f1953b-ee41-4c1f-8e8d-e93b69ac664a",
+        "46a97224-260f-4838-a99b-0aa292bca11c",
+        "c12810b8-366c-45c6-864f-331ee2dcd7d6",
+        "d56ceda6-a48a-4821-ae73-8cb3315b013d",
+        "e3441eb2-33b5-427d-82da-5ce7bbf611aa"
+      ]
+    },
+    {
+      "ref": "e3441eb2-33b5-427d-82da-5ce7bbf611aa",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib-jmh@3.3.1-SNAPSHOT",
+        "pkg:maven/cglib/cglib-sample@3.3.1-SNAPSHOT",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.21"
+      ]
+    },
+    {
+      "ref": "pkg:maven/cglib/cglib-integration-test@3.3.1-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/cglib/cglib-jmh@3.3.1-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib-sample@3.3.1-SNAPSHOT",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.21"
+      ]
+    },
+    {
+      "ref": "pkg:maven/cglib/cglib-nodep@3.3.1-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/cglib/cglib-parent@3.3.1-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/cglib/cglib-sample@3.3.1-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/cglib/cglib@3.3.1-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm@7.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.21",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+        "pkg:maven/org.apache.commons/commons-math3@3.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@7.1",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

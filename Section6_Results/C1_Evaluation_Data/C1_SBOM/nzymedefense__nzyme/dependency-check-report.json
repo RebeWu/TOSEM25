@@ -1,0 +1,1336 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ],
+    "analysisExceptions" : [ {
+      "exception" : {
+        "message" : "org.owasp.dependencycheck.analyzer.exception.AnalysisException: Failed to read results from the NPM Audit API (NodeAuditAnalyzer); the analyzer is being disabled and may result in false negatives.",
+        "stackTrace" : [ "org.owasp.dependencycheck.analyzer.NodeAuditAnalyzer.analyzePackage(NodeAuditAnalyzer.java:198)", "org.owasp.dependencycheck.analyzer.NodeAuditAnalyzer.analyzeDependency(NodeAuditAnalyzer.java:146)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)", "org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)", "org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)", "java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)", "java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)", "java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)", "java.base/java.lang.Thread.run(Thread.java:840)" ],
+        "cause" : {
+          "message" : "java.net.SocketException: Connection reset",
+          "stackTrace" : [ "java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:328)", "java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)", "java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)", "java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)", "java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)", "java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:478)", "java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)", "java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)", "java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1510)", "java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1425)", "java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)", "java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)", "java.base/sun.net.www.protocol.https.HttpsClient.afterConnect(HttpsClient.java:589)", "java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:187)", "java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(HttpsURLConnectionImpl.java:142)", "org.owasp.dependencycheck.data.nodeaudit.NodeAuditSearch.submitPackage(NodeAuditSearch.java:169)", "org.owasp.dependencycheck.data.nodeaudit.NodeAuditSearch.submitPackage(NodeAuditSearch.java:133)", "org.owasp.dependencycheck.analyzer.NodeAuditAnalyzer.analyzePackage(NodeAuditAnalyzer.java:189)", "org.owasp.dependencycheck.analyzer.NodeAuditAnalyzer.analyzeDependency(NodeAuditAnalyzer.java:146)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)", "org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)", "org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)", "java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)", "java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)", "java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)", "java.base/java.lang.Thread.run(Thread.java:840)" ]
+        }
+      }
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "nzymedefense__nzyme",
+    "reportDate" : "2024-10-23T16:21:21.889391823Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "ApiRoutes.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/util/ApiRoutes.js",
+    "md5" : "da84c15abd3ee6294392faefab064382",
+    "sha1" : "0fed2658972194867f8c070d148a556fe20a5d48",
+    "sha256" : "5a3d3212edaa77edbd335a7fcb48692adf2dcfe8d7e3c1861def508cc201da95",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "App.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/App.js",
+    "md5" : "0255ef70215a40f34a16b8f6530fd826",
+    "sha1" : "ff346d01eff196eea12d43c56f674db9a74991bd",
+    "sha256" : "e219a9747ad2c32988f0d2285ebeff046aad9a6fde39617f16c6eebc03d48806",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "AuthenticationManagementService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/AuthenticationManagementService.js",
+    "md5" : "66fe3265015bfa9b85756860bc3afecf",
+    "sha1" : "60471c0824192fa1764961e16902e6c515028142",
+    "sha256" : "561289b816931d1b81f31925537629fd8c45ada49aa83f2cd1fd886b5ce2340d",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "AuthenticationService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/AuthenticationService.js",
+    "md5" : "de7ba2660daf2d8670aeec089c06bdc2",
+    "sha1" : "ddf3e9bd1a14fbb85f91b17f52da502fc43c0c0b",
+    "sha256" : "7377c85b9873be1f8daeb661618a8d1e5d42f990d7d0726cfcedf0918fd27477",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "BluetoothService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/BluetoothService.js",
+    "md5" : "e83d1d24bfe8fc03a6f5c0f538ab7896",
+    "sha1" : "ec37756936573c16e274302b808bde1a760328c4",
+    "sha256" : "832e0aa541b0f5e15c5d90f0e999f9aa02e96fdd10ee2c21df61901ca7a2e966",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "BluetoothTools.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/bluetooth/BluetoothTools.js",
+    "md5" : "a99a015d6b82f39dfc6c6480c9bfb9b4",
+    "sha1" : "da00b05025cf3557595e3f0744d08b2940c07b27",
+    "sha256" : "4b62c7cc5a9f197e2d6520a45da0d3ce8c5f96415d160c36fd2d14d7a0b8e9f8",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "CIDRValidator.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/shared/filtering/validators/CIDRValidator.js",
+    "md5" : "fa9b779ab547c5f5cfe4df77f1344093",
+    "sha1" : "de41b05ebb536aa2d07a20efd869d2aa6e425e22",
+    "sha256" : "5ca6a5b5e97d59c2a79981d9353fcfcb5eb8eafaad00e4df9290a9339d48ab1f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "ClusterService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/ClusterService.js",
+    "md5" : "381de26d0caee18c64ff63e8a3738df9",
+    "sha1" : "612d78dac9d07c4e9e1080650ead3186c29ef31d",
+    "sha256" : "837a4f1b7c5730d5e93f40fe90e7966e2188705582426a2ffcdd41e1a4cc6488",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "ConnectService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/ConnectService.js",
+    "md5" : "92c2c17e3a9d71ca206ac7c70bbad2c8",
+    "sha1" : "6c0d9eb4d837fa437dc06361d5a07805f3c3c96e",
+    "sha256" : "28fb655128a7cfc1bcd1ff376be9a9694919cd3f63515264938424f566f47ac0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "ContextService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/ContextService.js",
+    "md5" : "f61910bea2b6367a84ae32ce796023fc",
+    "sha1" : "3be99d788da9d28515b4c4646753cda1f8717b9c",
+    "sha256" : "b367fe1fa69b83fbd1ba9f077889d8170b4d1f47aaf4c8eb0d64e21c32ec5ff2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Control.FullScreen.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/lib/Control.FullScreen.js",
+    "md5" : "c441bd6728e9cc80e5a472746f925c21",
+    "sha1" : "66bd6074c71662dcabb6258988dc07573dad76de",
+    "sha256" : "f3a417fa1b741abc1cb9e58618277c5b7b0d4cdcb3ab5e062e26db0948a04a2b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "CryptoService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/CryptoService.js",
+    "md5" : "335f06e45293f3c37b6609eab515e4c5",
+    "sha1" : "a0f3d0065badcfa8bb4359e04ff300b4988c6b7a",
+    "sha256" : "0cd6d3b655809132f3ab36789f0bc1c0a35a9c33ab017d07009745ba2b204f62",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "DNSDataTypes.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/ethernet/dns/DNSDataTypes.js",
+    "md5" : "32a33d08b77c1ed483ec5b1cd611e491",
+    "sha1" : "0d1a8989edd0984e5e0b7e499d4138996f572234",
+    "sha256" : "82e594db5a59e80259e71cffa2691988df84b32a8e0944833b1009a3ac389745",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "DNSFilterFields.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/ethernet/dns/DNSFilterFields.js",
+    "md5" : "f801591f46867ba86f5be62e03235a73",
+    "sha1" : "96418436c7adac928856b61055b9b04365ef5e7f",
+    "sha256" : "d77bdb468dcdfadcb4c8607d53374ae71c18570b93937de9126d5cb9f4b3e3af",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "DNSHeadlineMenuItems.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/ethernet/dns/DNSHeadlineMenuItems.js",
+    "md5" : "8e30c0745e81a6b8455027efbb34b843",
+    "sha1" : "711f3d5f7faf48eeed14dd2dbaae38cf0bf6bafd",
+    "sha256" : "89c03c85610eb914fc9b84a1e18a15b6370bb7bd2a5e018cda88fcb7233e49de",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "DNSService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/ethernet/DNSService.js",
+    "md5" : "c1c61a07e30c00ff0a12cd0a8ea9e307",
+    "sha1" : "b243eefdbd5cce0ae35af4e42aadf912340f5017",
+    "sha256" : "cb17148eb8ee81e25d9ad315d8d47cf989016f2dfbf54a18335bbb9964c465c2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "DNSTypeValidator.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/shared/filtering/validators/DNSTypeValidator.js",
+    "md5" : "3e27c317d6a011c8c9633e064163bdd9",
+    "sha1" : "36ddaa2b443c41ca8922af1c2d0f251c751aedae",
+    "sha256" : "2511e2cb500323f3edb10df0d5a8a47793c81c1779a1e6e33ee1894b0cd5080a",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "DetectionAlertsService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/DetectionAlertsService.js",
+    "md5" : "0694ab4484b2185af6ef60dc0c154775",
+    "sha1" : "f9938f409d1958b84df1fe4753c9bd771ae746b2",
+    "sha256" : "02054139a1c01bd250c203465576d5db543632e197494d4a1171686df02554d6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Dot11HeadlineMenuItems.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/dot11/Dot11HeadlineMenuItems.js",
+    "md5" : "dd0d39b506bf664f14c78de023e911a3",
+    "sha1" : "2871ff331020db1539b14b3a014700e86341be8b",
+    "sha256" : "8f6a3b8d3ea2245ba68615a7665b0e00ec9fb1d32ce2c59e4c6c17d09d52228e",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Dot11Service.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/Dot11Service.js",
+    "md5" : "f0ed32572a7ad405b404daa33d06c9fd",
+    "sha1" : "637b242379ba65df5b7178293d56f3c0802ce1b8",
+    "sha256" : "71423a32be4d8e4d9813b028a58ac647f263cbcb25bbcb42c9561903880a7d04",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "EventActionsService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/EventActionsService.js",
+    "md5" : "7c53ed94c72205d5262338983603b725",
+    "sha1" : "75cd01fd49247780ec74a23203eab1697fd2c22e",
+    "sha256" : "441e742bff91436254dcdd850e3e07d09fd33399a9857ae55d86b96809f3608e",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "ExportTypes.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/widgets/histograms/ExportTypes.js",
+    "md5" : "3e734033a120ae2e7dc3d29112c9f474",
+    "sha1" : "281c6fd3a1977c8c1da34f85fd959a90af4df7f9",
+    "sha256" : "65125c6ed9812c506281a2c6f18ffd9b4a05f4b664d9ea6c3e6ebd02bfc99a33",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "HistogramModes.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/widgets/histograms/HistogramModes.js",
+    "md5" : "cc88b5644d290ae81c46616ed255c224",
+    "sha1" : "7f0e116bc3f0200bdd2d74e9cc694bbb08a1f862",
+    "sha256" : "ac41caac752a028146192b0f7bf3b2cbde8b0b9198df6efbb328a5d3a49bf18f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "IPAddressValidator.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/shared/filtering/validators/IPAddressValidator.js",
+    "md5" : "6e9fe7d1e7cff0fe00751720ca4d77b7",
+    "sha1" : "9fc9a08c6406995df965f37eb6ebb87473f7051c",
+    "sha256" : "0c04611f4432c0df1b5c0714ddd89b9174a2cd72fbda2ef8e4935bfd10a9877c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "IntegrationsService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/IntegrationsService.js",
+    "md5" : "bcb926438e2dc4caf43760742a914edd",
+    "sha1" : "bf3fd7a48bf783c7acaca61f0e0304e11fa145b7",
+    "sha256" : "ce8832fe211994c79c7bb654043d64fcc084feefa48a5b5d22f3bbf6c821c7b6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "MonitoringService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/MonitoringService.js",
+    "md5" : "3e8dd7af9fa9faf19dd8a506231fd316",
+    "sha1" : "458796234c5c19b0ad5516040f6cf8f4fd40896e",
+    "sha256" : "a9d010112c68ce0a2dd3b1e0324472284a254cd15146a87e59e31da92a24868b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "NumberNotNegativeValidator.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/shared/filtering/validators/NumberNotNegativeValidator.js",
+    "md5" : "9b9aa5f76309850ee826fb85fc3c4bc3",
+    "sha1" : "37064e35cff1c998cda079fb59fdd94176c7b947",
+    "sha256" : "545fa20d29e0252d985832afabfe8a3df53b63391ce2dab70ca12125038c6053",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "PingService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/PingService.js",
+    "md5" : "686629cecc277f50496e8717dd61b0d9",
+    "sha1" : "5302f75ae4a6c7aa6048f37f4f8949b7bdb33f01",
+    "sha256" : "e13e1d3d973adff19e8e6747f5262a5810a8e13782e63c305e4c09194b4ba1c8",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "PluginsService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/PluginsService.js",
+    "md5" : "932dc87f4ca8353f5003ff0ee0add001",
+    "sha1" : "b9c7fd26cde1212baa0e89ce02a3f07922565fd1",
+    "sha256" : "0f32338fb92bab0857638bf8905157571260d52de6bfc891a2f4501ee8d1180c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "PortNumberValidator.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/shared/filtering/validators/PortNumberValidator.js",
+    "md5" : "41ceb1f8cf5a7c56db4b075746678673",
+    "sha1" : "d7038d6a4d8dc4683e4fe80591bf560db3734372",
+    "sha256" : "c05b7855e03746274c9f72cd5cdd99a281627d3a43c11c2abe547d88b5356beb",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "RESTClient.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/util/RESTClient.js",
+    "md5" : "77209f5c864fc2006846f156fc7ebc9c",
+    "sha1" : "bfe9352698168a6366aab49a4db6b1e506146c35",
+    "sha256" : "6466d54e26388ee1a7c7bd1d9d8a103283d18ef6d23e6ab4001b411683e84166",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "RegistryService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/RegistryService.js",
+    "md5" : "8853112853b2f9812f0f3dfd0e6311b4",
+    "sha1" : "b028fc94195669e580f939d4fd8ce8b7bed1548c",
+    "sha256" : "c0c19e91a63ec36779b652487c8e21e9bd55253f54af1fcfab3a474816128fc1",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "RetroService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/RetroService.js",
+    "md5" : "18a7767689d1fd978347a7d77cd0ab91",
+    "sha1" : "69b40afefbdcea75b5ea44b5618bf6e09ac78cc4",
+    "sha256" : "a2a6b6588cf92d5063f4cd9e5b5c8dd9bb93feb9591085b4a1cb62a0a83727ab",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "SSHService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/ethernet/SSHService.js",
+    "md5" : "cf5edbc8e7751c492faa1e151f8a4474",
+    "sha1" : "ceda3e5a72e3f33f048d027bcfd2d06eee10bc70",
+    "sha256" : "7ca59546eb24ae74f005b5dc426512385aa210beed4af360f776e7cfa9824c57",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "SignalLegendHelper.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/widgets/charts/SignalLegendHelper.js",
+    "md5" : "83312dcc6233c1f0956b06cd9479c23c",
+    "sha1" : "c1bd2de17402baa13f23ccf70143860d2c19da81",
+    "sha256" : "6642946ca2dfa8a42e85374a757b45cee728acc3dee6f05ab52b3775318b5da8",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "SocksService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/ethernet/SocksService.js",
+    "md5" : "317dc38a3c2e0475ad3b5c5456ee187b",
+    "sha1" : "879eb9d4ae6b6580c5e2305193124fa87d64af33",
+    "sha256" : "7a3dcdd8ff1519551ee8f116f178d47c3a3566d325c2b7588a35218c05f46220",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Store.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/util/Store.js",
+    "md5" : "318aac2dec98daf7b5549a6411fb1ded",
+    "sha1" : "3949fed4874d8a796594e3d464bf8a467df60726",
+    "sha256" : "fcbf8891a1775fda214ea2b7a8b68b0c89292e7ce86c8d4d57bdf034aa186643",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "StringNotEmptyValidator.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/shared/filtering/validators/StringNotEmptyValidator.js",
+    "md5" : "437bc0bf90cba940fdbc492c3dc700cd",
+    "sha1" : "f7a0905cf89568f9aed926ae104307bad86e7c41",
+    "sha256" : "c9f2d661d53b13118796dd639ef18f3b270d23be2b485ff1157125f387e4e1f7",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "SystemService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/SystemService.js",
+    "md5" : "b2718ef29ae7be0e9da3a0731778388c",
+    "sha1" : "9ab17d6ad0613745dce247ebd67e1649877dfd69",
+    "sha256" : "260aab55d96999afe92179a23391b92f716691101d4faeab05afee3b956824f2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "TapsService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/TapsService.js",
+    "md5" : "12b029fd7a51efa433abdb1b3b0cd6c3",
+    "sha1" : "81d58f981d844083c0a356e19fd90a27dc39b43c",
+    "sha256" : "d76382e8bc85b49f7d154107dc3cdcbc3bb1842683e8c20673a720e808d2c6a4",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "TimeRange.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/components/shared/timerange/TimeRange.js",
+    "md5" : "b72bc948e9800c8ad76172b1c6a4e78f",
+    "sha1" : "7006cb1dc2165b62baf90c80c435661722bc86f6",
+    "sha256" : "cda721604798f670753f537a5de80ff7436b391086572193cd241c84ef1308eb",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Tools.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/util/Tools.js",
+    "md5" : "1f3d754f5435f377c3ec69a99418b29f",
+    "sha1" : "ce1a3e3edd9fd94a3f58058df69a7a0dfa76d747",
+    "sha256" : "13740afe0407445c1bc77f2471702606d9e2b0c3c03dce93dd65efa226bf7a89",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "UserProfileService.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/services/UserProfileService.js",
+    "md5" : "6d604210bdd0a517c82bfd2dc394cc54",
+    "sha1" : "2a2b0b6b955e1f0078f7522ab5400f3922dbccdc",
+    "sha256" : "42b228d4d425bc75b53d6bd4539e8cbcdf31f9333b4d30bc7571dd43008c9b43",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "app.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/src/main/resources/trackerwebhid/assets/app.js",
+    "md5" : "ea0f4b855eb54023678b50a20e3aa740",
+    "sha1" : "4b8fd7fc8394930aeabe67f13a7c6692eb7850c6",
+    "sha256" : "a8428c2ffef836fda7dcde27480eb7db7d20434913422616ba09eb7116e63081",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "axios.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/src/main/resources/trackerwebhid/assets/axios.js",
+    "md5" : "2ebf0d88e73a9c8d5e6d55a1a1ceca01",
+    "sha1" : "962359c8cd63a3f8436171ad46d97d9f29abac4d",
+    "sha256" : "2b26394aac8199778cd337d8046535b6ea9cb2dc698e4102029ca963e080e19f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "axios"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "axios"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.20.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:javascript/axios@0.20.0",
+      "confidence" : "HIGHEST",
+      "url" : "https://ossindex.sonatype.org/component/pkg:javascript/axios@0.20.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2021-3749",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 7.8,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "COMPLETE",
+        "severity" : "HIGH",
+        "version" : "2.0",
+        "exploitabilityScore" : "10.0",
+        "impactScore" : "6.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-400", "CWE-1333" ],
+      "description" : "axios is vulnerable to Inefficient Regular Expression Complexity",
+      "notes" : "",
+      "references" : [ {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/rfc5c478053ff808671aef170f3d9fc9d05cc1fab8fb64431edc66103%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://huntr.dev/bounties/1e8f07fc-c384-4ff9-8498-0690de2e8c31",
+        "name" : "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://www.oracle.com/security-alerts/cpujul2022.html",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/r4bf1b32983f50be00f9752214c1b53738b621be1c2b0dbd68c7f2391%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/r7324ecc35b8027a51cb6ed629490fcd3b2d7cf01c424746ed5744bf1%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/r216f0fd0a3833856d6a6a1fada488cadba45f447d87010024328ccf2%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/r3ae6d2654f92c5851bdb73b35e96b0e4e3da39f28ac7a1b15ae3aab8%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/r74d0b359408fff31f87445261f0ee13bdfcac7d66f6b8e846face321%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/ra15d63c54dc6474b29f72ae4324bcb03038758545b3ab800845de7a1%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/rfa094029c959da0f7c8cd7dc9c4e59d21b03457bf0cedf6c93e1bb0a%40%3Cdev.druid.apache.org%3E"
+      }, {
+        "source" : "info",
+        "url" : "https://security.snyk.io/vuln/SNYK-JS-AXIOS-1579269",
+        "name" : "https://security.snyk.io/vuln/SNYK-JS-AXIOS-1579269"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/rc263bfc5b53afcb7e849605478d73f5556eb0c00d1f912084e407289%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://lists.apache.org/thread.html/r075d464dce95cd13c03ff9384658edcccd5ab2983b82bfc72b62bb10%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "info",
+        "url" : "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-3749",
+        "name" : "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-3749"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security@huntr.dev",
+        "url" : "https://github.com/axios/axios/commit/5b457116e31db0e88fede6c428e969e87f290929",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*",
+          "versionEndIncluding" : "0.21.1"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:goldengate:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "21.1",
+          "versionEndExcluding" : "21.7.0.0.0"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:siemens:sinec_ins:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "1.0"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:siemens:sinec_ins:1.0:-:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:siemens:sinec_ins:1.0:sp1:*:*:*:*:*:*"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2023-45857",
+      "severity" : "MEDIUM",
+      "cvssv3" : {
+        "baseScore" : 6.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "REQUIRED",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "MEDIUM",
+        "exploitabilityScore" : "2.8",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-352" ],
+      "description" : "An issue discovered in Axios 1.5.1 inadvertently reveals the confidential XSRF-TOKEN stored in cookies by including it in the HTTP header X-XSRF-TOKEN for every request made to any host allowing attackers to view sensitive information.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "info",
+        "url" : "https://github.com/axios/axios/issues/6022",
+        "name" : "https://github.com/axios/axios/issues/6022"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/axios/axios/issues/6006",
+        "name" : "EXPLOIT,ISSUE_TRACKING"
+      }, {
+        "source" : "info",
+        "url" : "https://security.snyk.io/vuln/SNYK-JS-AXIOS-6032459",
+        "name" : "https://security.snyk.io/vuln/SNYK-JS-AXIOS-6032459"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/axios/axios/issues/6006",
+        "name" : "https://github.com/axios/axios/issues/6006"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/axios/axios/commit/96ee232bd3ee4de2e657333d4d2191cd389e14d0",
+        "name" : "https://github.com/axios/axios/commit/96ee232bd3ee4de2e657333d4d2191cd389e14d0"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/axios/axios/pull/6028",
+        "name" : "https://github.com/axios/axios/pull/6028"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/axios/axios/releases/tag/v1.6.0",
+        "name" : "https://github.com/axios/axios/releases/tag/v1.6.0"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/advisories/GHSA-wf5p-g6vw-rhxx",
+        "name" : "https://github.com/advisories/GHSA-wf5p-g6vw-rhxx"
+      }, {
+        "source" : "info",
+        "url" : "https://nvd.nist.gov/vuln/detail/CVE-2023-45857",
+        "name" : "https://nvd.nist.gov/vuln/detail/CVE-2023-45857"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:axios:axios:1.5.1:*:*:*:*:node.js:*:*"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2020-28168",
+      "severity" : "MEDIUM",
+      "cvssv2" : {
+        "score" : 4.3,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "MEDIUM",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "NONE",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "8.6",
+        "impactScore" : "2.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 5.9,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "MEDIUM",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-918" ],
+      "description" : "Axios NPM package 0.21.0 contains a Server-Side Request Forgery (SSRF) vulnerability where an attacker is able to bypass a proxy by providing a URL that responds with a redirect to a restricted host or IP address.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://lists.apache.org/thread.html/rdfd2901b8b697a3f6e2c9c6ecc688fd90d7f881937affb5144d61d6e%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/axios/axios/issues/3369",
+        "name" : "EXPLOIT,ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "info",
+        "url" : "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-28168",
+        "name" : "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-28168"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://lists.apache.org/thread.html/r25d53acd06f29244b8a103781b0339c5e7efee9099a4d52f0c230e4a%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://cert-portal.siemens.com/productcert/pdf/ssa-637483.pdf",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://lists.apache.org/thread.html/r954d80fd18e9dafef6e813963eb7e08c228151c2b6268ecd63b35d1f%40%3Ccommits.druid.apache.org%3E"
+      }, {
+        "source" : "info",
+        "url" : "https://security.snyk.io/vuln/SNYK-JS-AXIOS-1038255",
+        "name" : "https://security.snyk.io/vuln/SNYK-JS-AXIOS-1038255"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*",
+          "versionStartIncluding" : "0.19.0",
+          "versionEndIncluding" : "0.21.0"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:siemens:sinec_ins:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "1.0"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:siemens:sinec_ins:1.0:sp1:*:*:*:*:*:*"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "chart.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/src/main/resources/trackerwebhid/assets/chart.js",
+    "md5" : "b5c2301eb15826bf38c9bdcaa3bbe786",
+    "sha1" : "2a9dbc047084b139fd7bee26c1c14b8d1abc8952",
+    "sha256" : "478a6a70e615f25b7bb27c4c40efc749b5421513cc76b84014c1febebf608982",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "chart.js"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "chart.js"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.9.3"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:javascript/chart.js@2.9.3",
+      "confidence" : "HIGHEST",
+      "url" : "https://ossindex.sonatype.org/component/pkg:javascript/chart.js@2.9.3?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2020-7746",
+      "severity" : "CRITICAL",
+      "cvssv2" : {
+        "score" : 5.0,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "10.0",
+        "impactScore" : "2.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-1321" ],
+      "description" : "This affects the package chart.js before 2.9.4. The options parameter is not properly sanitized when it is processed. When the options are processed, the existing options (or the defaults options) are deeply merged with provided options. However, during this operation, the keys of the object being set are not checked, leading to a prototype pollution.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "report@snyk.io",
+        "url" : "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-1019375",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://snyk.io/vuln/SNYK-JS-CHARTJS-1018716",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBCHARTJS-1019376",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1019374",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/advisories/GHSA-h68q-55jf-x68w",
+        "name" : "https://github.com/advisories/GHSA-h68q-55jf-x68w"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://github.com/chartjs/Chart.js/pull/7920",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:chartjs:chart.js:*:*:*:*:*:node.js:*:*",
+          "versionEndExcluding" : "2.9.4"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "easy-button.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/lib/easy-button.js",
+    "md5" : "3158f09b956a833e43c1253d7caab940",
+    "sha1" : "32ffe2ad5833af74a88295ead18d86a93e743b06",
+    "sha256" : "e3a9e733e24d021c325f0e8df9f9da67315af51db47556bcbf499d06013d367f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/src/index.js",
+    "md5" : "ffa9b649a4bce39544d45f133fe05a39",
+    "sha1" : "d3204c85a7374472f7ec22051e8bf1223f506219",
+    "sha256" : "13b84cf389759507c96f670bdde8b190015cb7ce6eba7706bc251da0614eb6c3",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "leaflet-heat.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/lib/leaflet-heat.js",
+    "md5" : "7c49f3d195e12e0cfe039a517c02e349",
+    "sha1" : "9dc00539acfbb8066b98bf8eb7ec371fe2d2f300",
+    "sha256" : "eb952aae5806a1102729f291bab887dde783ace859819a354827a776e73e486a",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "leaflet-messagebox.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/lib/leaflet-messagebox.js",
+    "md5" : "cd68fa78e6d98a6fc8869ebaa89bd3a7",
+    "sha1" : "9f8a81a86abd9a3a9047150f0230b722a2106e3f",
+    "sha256" : "35568b2c98b50766fd1cae063e6a0181c51f88d1d71497eb0af95b303c70a01b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "leaflet-slider.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/lib/leaflet-slider.js",
+    "md5" : "f717f7c4d0821572512cbcc6d7b87eaf",
+    "sha1" : "e1e53a1dbef94d568753fda5f4140a7ec5a924ad",
+    "sha256" : "609f7aeb0cecfc419598a1c9b79868be27f5030247ad8c28707d6849a99f9c6f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "moment.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/src/main/resources/trackerwebhid/assets/moment.js",
+    "md5" : "65c7fbcf7bb7137d6af2efb94a5becbf",
+    "sha1" : "eb39ed921890fd074b6003d7f34fb7d44d00a1f9",
+    "sha256" : "7ea48127fc922eccbf80b25ae88b941a692e00ca266ed3c6631514f517669bef",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "moment.js"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "moment.js"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.29.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:javascript/moment.js@2.29.0",
+      "confidence" : "HIGHEST",
+      "url" : "https://ossindex.sonatype.org/component/pkg:javascript/moment.js@2.29.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2022-24785",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.0,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "NONE",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "10.0",
+        "impactScore" : "2.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-22", "CWE-27" ],
+      "description" : "Moment.js is a JavaScript date library for parsing, validating, manipulating, and formatting dates. A path traversal vulnerability impacts npm (server) users of Moment.js between versions 1.0.1 and 2.29.1, especially if a user-provided locale string is directly used to switch moment locale. This problem is patched in 2.29.2, and the patch can be applied to all affected versions. As a workaround, sanitize the user-provided locale name before passing it to Moment.js.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/6QIO6YNLTK2T7SPKDS4JEL45FANLNC2Q/"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://security.netapp.com/advisory/ntap-20220513-0006/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/moment/commit/4211bfc8f15746be4019bba557e29a7ba83d54c5",
+        "name" : "PATCH"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/moment/moment/security/advisories/GHSA-8hfj-j24r-96c4",
+        "name" : "https://github.com/moment/moment/security/advisories/GHSA-8hfj-j24r-96c4"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/moment/security/advisories/GHSA-8hfj-j24r-96c4",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://www.tenable.com/security/tns-2022-09",
+        "name" : "PATCH,RELEASE_NOTES,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.debian.org/debian-lts-announce/2023/01/msg00035.html",
+        "name" : "MAILING_LIST,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ORJX2LF6KMPIHP6B2P6KZIVKMLE3LVJ5/"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:momentjs:moment:*:*:*:*:*:node.js:*:*",
+          "versionStartIncluding" : "1.0.1",
+          "versionEndExcluding" : "2.29.2"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:momentjs:moment:*:*:*:*:*:nuget:*:*",
+          "versionStartIncluding" : "1.0.1",
+          "versionEndExcluding" : "2.29.2"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:active_iq:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:tenable:tenable.sc:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "5.21.0"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2022-31129",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.0,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "10.0",
+        "impactScore" : "2.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-400", "CWE-1333" ],
+      "description" : "moment is a JavaScript date library for parsing, validating, manipulating, and formatting dates. Affected versions of moment were found to use an inefficient parsing algorithm. Specifically using string-to-date parsing in moment (more specifically rfc2822 parsing, which is tried by default) has quadratic (N^2) complexity on specific inputs. Users may notice a noticeable slowdown is observed with inputs above 10k characters. Users who pass user-provided strings without sanity length checks to moment constructor are vulnerable to (Re)DoS attacks. The problem is patched in 2.29.4, the patch can be applied to all affected versions with minimal tweaking. Users are advised to upgrade. Users unable to upgrade should consider limiting date lengths accepted from user input.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/moment/commit/9a3b5894f3d5d602948ac8a02e4ee528a49ca3a3",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://huntr.dev/bounties/f0952b67-f2ff-44a9-a9cd-99e0a87cb633/",
+        "name" : "EXPLOIT,ISSUE_TRACKING,PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/6QIO6YNLTK2T7SPKDS4JEL45FANLNC2Q/"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/moment/moment/security/advisories/GHSA-wc69-rhjr-hc9g",
+        "name" : "https://github.com/moment/moment/security/advisories/GHSA-wc69-rhjr-hc9g"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/moment/security/advisories/GHSA-wc69-rhjr-hc9g",
+        "name" : "ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZMX5YHELQVCGKKQVFXIYOTBMN23YYSRO/"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://security.netapp.com/advisory/ntap-20221014-0003/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "info",
+        "url" : "https://security.snyk.io/vuln/SNYK-JS-MOMENT-2944238",
+        "name" : "https://security.snyk.io/vuln/SNYK-JS-MOMENT-2944238"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.debian.org/debian-lts-announce/2023/01/msg00035.html",
+        "name" : "MAILING_LIST,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ORJX2LF6KMPIHP6B2P6KZIVKMLE3LVJ5/"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/moment/pull/6015#issuecomment-1152961973",
+        "name" : "EXPLOIT,ISSUE_TRACKING,PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/IWY24RJA3SBJGA5N4CU4VBPHJPPPJL5O/"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:momentjs:moment:*:*:*:*:*:node.js:*:*",
+          "versionStartIncluding" : "2.18.0",
+          "versionEndExcluding" : "2.29.4"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:momentjs:moment:*:*:*:*:*:nuget:*:*",
+          "versionStartIncluding" : "2.18.0",
+          "versionEndExcluding" : "2.29.4"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2023-22467",
+      "severity" : "HIGH",
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-1333" ],
+      "description" : "Luxon is a library for working with dates and times in JavaScript. On the 1.x branch prior to 1.38.1, the 2.x branch prior to 2.5.2, and the 3.x branch on 3.2.1, Luxon's `DateTime.fromRFC2822() has quadratic (N^2) complexity on some specific inputs. This causes a noticeable slowdown for inputs with lengths above 10k characters. Users providing untrusted data to this method are therefore vulnerable to (Re)DoS attacks. This issue also appears in Moment as CVE-2022-31129. Versions 1.38.1, 2.5.2, and 3.2.1 contain patches for this issue. As a workaround, limit the length of the input.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/luxon/commit/5ab3bf64a10da929a437629cdb2f059bb83212bf",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/moment/pull/6015#issuecomment-1152961973",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/moment/security/advisories/GHSA-wc69-rhjr-hc9g",
+        "name" : "NOT_APPLICABLE,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "info",
+        "url" : "https://github.com/moment/moment/security/advisories/GHSA-wc69-rhjr-hc9g",
+        "name" : "https://github.com/moment/moment/security/advisories/GHSA-wc69-rhjr-hc9g"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/moment/luxon/security/advisories/GHSA-3xq5-wjfh-ppjc",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "info",
+        "url" : "https://security.snyk.io/vuln/SNYK-JS-MOMENT-2944238",
+        "name" : "https://security.snyk.io/vuln/SNYK-JS-MOMENT-2944238"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:momentjs:luxon:*:*:*:*:*:node.js:*:*",
+          "versionStartIncluding" : "1.0.0",
+          "versionEndExcluding" : "1.28.1"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:momentjs:luxon:*:*:*:*:*:node.js:*:*",
+          "versionStartIncluding" : "2.0.0",
+          "versionEndExcluding" : "2.5.2"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:momentjs:luxon:*:*:*:*:*:node.js:*:*",
+          "versionStartIncluding" : "3.0.0",
+          "versionEndExcluding" : "3.2.1"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "numeral.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/src/main/resources/trackerwebhid/assets/numeral.js",
+    "md5" : "9a47e71ab1b7f7dd9100b32acc36f8d5",
+    "sha1" : "26f6e589446163bb46e4eeeb3a50bc45951c86cd",
+    "sha256" : "2e51d5239ad46aeb9d33965c65a0fa8473c72ab03b09279f1c79ca82afbf0197",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "webpack.config.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/webpack.config.js",
+    "md5" : "3fcd015edc54b5ff1f8a4035791c7d0b",
+    "sha1" : "d2e27c5cb611ee4b29102571069ecee8d7186ef3",
+    "sha256" : "693a0c980c835a65b0944656e78861eb8e4e6e773a4ea7ac9b2eafdb73b9eedf",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "webpack.prod.js",
+    "filePath" : "/home/dataset/build2/nzymedefense__nzyme/web-interface/webpack.prod.js",
+    "md5" : "01bbb42ef60e581e32b660603b4619cd",
+    "sha1" : "c808977761706afbfed3eabe8b65a6eea546cf2a",
+    "sha256" : "e51e95fdfedd4a7cc486eb01ee65a51ed8ae5e0ca3bf1d1e5b45a0b700b44dc3",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  } ]
+}

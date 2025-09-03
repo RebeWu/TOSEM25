@@ -1,0 +1,980 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:4a907964-10fc-49b3-b219-46f76dc83149",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T10:37:51+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "b508643c-dff7-4f69-8b1b-7c74f7ef2d80",
+      "type": "application",
+      "name": "/home/dataset/rebuild2/wenweihu86__raft-java",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "0129d400-b3d6-42cc-8183-6b32e972d8a9",
+      "type": "application",
+      "name": "raft-java-example/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "47245f1d-9672-472e-9e09-4239c0e2f51e",
+      "type": "application",
+      "name": "raft-java-core/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8f05cf63-ce15-4206-ab2c-20852883a212",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "96d1a67f-60fe-4cf1-9199-f42e630a0f54",
+      "type": "application",
+      "name": "raft-java-admin/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cglib/cglib@3.2.5",
+      "type": "library",
+      "name": "cglib:cglib",
+      "version": "3.2.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "ASF 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/cglib/cglib@3.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cglib:cglib:3.2.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.baidu/brpc-java@2.5.9",
+      "type": "library",
+      "name": "com.baidu:brpc-java",
+      "version": "2.5.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.baidu/brpc-java@2.5.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.baidu:brpc-java:2.5.9"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.baidu/jprotobuf@1.11.11",
+      "type": "library",
+      "name": "com.baidu:jprotobuf",
+      "version": "1.11.11",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.baidu/jprotobuf@1.11.11",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.baidu:jprotobuf:1.11.11"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.dyuproject.protostuff/protostuff-api@1.0.7",
+      "type": "library",
+      "name": "com.dyuproject.protostuff:protostuff-api",
+      "version": "1.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.dyuproject.protostuff/protostuff-api@1.0.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.dyuproject.protostuff:protostuff-api:1.0.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.dyuproject.protostuff/protostuff-collectionschema@1.0.7",
+      "type": "library",
+      "name": "com.dyuproject.protostuff:protostuff-collectionschema",
+      "version": "1.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.dyuproject.protostuff/protostuff-collectionschema@1.0.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.dyuproject.protostuff:protostuff-collectionschema:1.0.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.dyuproject.protostuff/protostuff-core@1.0.7",
+      "type": "library",
+      "name": "com.dyuproject.protostuff:protostuff-core",
+      "version": "1.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.dyuproject.protostuff/protostuff-core@1.0.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.dyuproject.protostuff:protostuff-core:1.0.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.dyuproject.protostuff/protostuff-runtime@1.0.7",
+      "type": "library",
+      "name": "com.dyuproject.protostuff:protostuff-runtime",
+      "version": "1.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.dyuproject.protostuff/protostuff-runtime@1.0.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.dyuproject.protostuff:protostuff-runtime:1.0.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-admin@1.9.0",
+      "type": "library",
+      "name": "com.github.wenweihu86.raft:raft-java-admin",
+      "version": "1.9.0",
+      "purl": "pkg:maven/com.github.wenweihu86.raft/raft-java-admin@1.9.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.wenweihu86.raft:raft-java-admin:1.9.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+      "type": "library",
+      "name": "com.github.wenweihu86.raft:raft-java-core",
+      "version": "1.9.0",
+      "purl": "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.wenweihu86.raft:raft-java-core:1.9.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-example@1.9.0",
+      "type": "library",
+      "name": "com.github.wenweihu86.raft:raft-java-example",
+      "version": "1.9.0",
+      "purl": "pkg:maven/com.github.wenweihu86.raft/raft-java-example@1.9.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.wenweihu86.raft:raft-java-example:1.9.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-parent@1.9.0",
+      "type": "library",
+      "name": "com.github.wenweihu86.raft:raft-java-parent",
+      "version": "1.9.0",
+      "purl": "pkg:maven/com.github.wenweihu86.raft/raft-java-parent@1.9.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.wenweihu86.raft:raft-java-parent:1.9.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.code.gson/gson@2.8.5",
+      "type": "library",
+      "name": "com.google.code.gson:gson",
+      "version": "2.8.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.gson/gson@2.8.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.google.code.gson:gson:2.8.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.guava/guava@21.0",
+      "type": "library",
+      "name": "com.google.guava:guava",
+      "version": "21.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@21.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.google.guava:guava:21.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.protobuf/protobuf-java@2.5.0",
+      "type": "library",
+      "name": "com.google.protobuf:protobuf-java",
+      "version": "2.5.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "New BSD license"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.protobuf/protobuf-java@2.5.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.google.protobuf:protobuf-java:2.5.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.protobuf-java-format/protobuf-java-format@1.4",
+      "type": "library",
+      "name": "com.googlecode.protobuf-java-format:protobuf-java-format",
+      "version": "1.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "New BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.protobuf-java-format/protobuf-java-format@1.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.googlecode.protobuf-java-format:protobuf-java-format:1.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.squareup/protoparser@3.1.5",
+      "type": "library",
+      "name": "com.squareup:protoparser",
+      "version": "3.1.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup/protoparser@3.1.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.squareup:protoparser:3.1.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.5",
+      "type": "library",
+      "name": "commons-io:commons-io",
+      "version": "2.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-io/commons-io@2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "commons-io:commons-io:2.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.netty/netty-all@4.1.42.Final",
+      "type": "library",
+      "name": "io.netty:netty-all",
+      "version": "4.1.42.Final",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-all@4.1.42.Final",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.netty:netty-all:4.1.42.Final"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-collections4@4.1",
+      "type": "library",
+      "name": "org.apache.commons:commons-collections4",
+      "version": "4.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-collections4@4.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-collections4:4.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.5",
+      "type": "library",
+      "name": "org.apache.commons:commons-lang3",
+      "version": "3.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-lang3:3.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-pool2@2.4.2",
+      "type": "library",
+      "name": "org.apache.commons:commons-pool2",
+      "version": "2.4.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-pool2@2.4.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-pool2:2.4.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.9.1",
+      "type": "library",
+      "name": "org.apache.logging.log4j:log4j-api",
+      "version": "2.9.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.9.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.logging.log4j:log4j-api:2.9.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1",
+      "type": "library",
+      "name": "org.apache.logging.log4j:log4j-slf4j-impl",
+      "version": "2.9.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.logging.log4j:log4j-slf4j-impl:2.9.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.javassist/javassist@3.22.0-CR1",
+      "type": "library",
+      "name": "org.javassist:javassist",
+      "version": "3.22.0-CR1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL 1.1"
+          }
+        },
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        },
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.javassist/javassist@3.22.0-CR1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.javassist:javassist:3.22.0-CR1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@5.2",
+      "type": "library",
+      "name": "org.ow2.asm:asm",
+      "version": "5.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@5.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm:5.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.projectlombok/lombok@1.18.4",
+      "type": "library",
+      "name": "org.projectlombok:lombok",
+      "version": "1.18.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "The MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.projectlombok/lombok@1.18.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.projectlombok:lombok:1.18.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.rocksdb/rocksdbjni@5.1.4",
+      "type": "library",
+      "name": "org.rocksdb:rocksdbjni",
+      "version": "5.1.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.rocksdb/rocksdbjni@5.1.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.rocksdb:rocksdbjni:5.1.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25",
+      "type": "library",
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.25",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.25",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:1.7.25"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.7.2",
+      "type": "library",
+      "name": "org.xerial.snappy:snappy-java",
+      "version": "1.1.7.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.xerial.snappy/snappy-java@1.1.7.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.xerial.snappy:snappy-java:1.1.7.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "0129d400-b3d6-42cc-8183-6b32e972d8a9",
+      "dependsOn": [
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-example@1.9.0",
+        "pkg:maven/commons-io/commons-io@2.5",
+        "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1",
+        "pkg:maven/org.rocksdb/rocksdbjni@5.1.4"
+      ]
+    },
+    {
+      "ref": "47245f1d-9672-472e-9e09-4239c0e2f51e",
+      "dependsOn": [
+        "pkg:maven/com.baidu/brpc-java@2.5.9",
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+        "pkg:maven/com.google.guava/guava@21.0",
+        "pkg:maven/commons-io/commons-io@2.5",
+        "pkg:maven/org.apache.commons/commons-lang3@3.5",
+        "pkg:maven/org.projectlombok/lombok@1.18.4"
+      ]
+    },
+    {
+      "ref": "8f05cf63-ce15-4206-ab2c-20852883a212",
+      "dependsOn": [
+        "pkg:maven/com.baidu/brpc-java@2.5.9",
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-admin@1.9.0",
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-example@1.9.0",
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-parent@1.9.0",
+        "pkg:maven/com.google.guava/guava@21.0",
+        "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1",
+        "pkg:maven/org.rocksdb/rocksdbjni@5.1.4"
+      ]
+    },
+    {
+      "ref": "96d1a67f-60fe-4cf1-9199-f42e630a0f54",
+      "dependsOn": [
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-admin@1.9.0",
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+        "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1"
+      ]
+    },
+    {
+      "ref": "b508643c-dff7-4f69-8b1b-7c74f7ef2d80",
+      "dependsOn": [
+        "0129d400-b3d6-42cc-8183-6b32e972d8a9",
+        "47245f1d-9672-472e-9e09-4239c0e2f51e",
+        "8f05cf63-ce15-4206-ab2c-20852883a212",
+        "96d1a67f-60fe-4cf1-9199-f42e630a0f54"
+      ]
+    },
+    {
+      "ref": "pkg:maven/cglib/cglib@3.2.5",
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm@5.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.baidu/brpc-java@2.5.9",
+      "dependsOn": [
+        "pkg:maven/cglib/cglib@3.2.5",
+        "pkg:maven/com.baidu/jprotobuf@1.11.11",
+        "pkg:maven/com.dyuproject.protostuff/protostuff-api@1.0.7",
+        "pkg:maven/com.dyuproject.protostuff/protostuff-collectionschema@1.0.7",
+        "pkg:maven/com.dyuproject.protostuff/protostuff-core@1.0.7",
+        "pkg:maven/com.dyuproject.protostuff/protostuff-runtime@1.0.7",
+        "pkg:maven/com.google.code.gson/gson@2.8.5",
+        "pkg:maven/com.google.protobuf/protobuf-java@2.5.0",
+        "pkg:maven/com.googlecode.protobuf-java-format/protobuf-java-format@1.4",
+        "pkg:maven/io.netty/netty-all@4.1.42.Final",
+        "pkg:maven/org.apache.commons/commons-collections4@4.1",
+        "pkg:maven/org.apache.commons/commons-lang3@3.5",
+        "pkg:maven/org.apache.commons/commons-pool2@2.4.2",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25",
+        "pkg:maven/org.xerial.snappy/snappy-java@1.1.7.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.baidu/jprotobuf@1.11.11",
+      "dependsOn": [
+        "pkg:maven/com.google.protobuf/protobuf-java@2.5.0",
+        "pkg:maven/com.squareup/protoparser@3.1.5",
+        "pkg:maven/commons-io/commons-io@2.5",
+        "pkg:maven/org.javassist/javassist@3.22.0-CR1",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.dyuproject.protostuff/protostuff-api@1.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.dyuproject.protostuff/protostuff-collectionschema@1.0.7",
+      "dependsOn": [
+        "pkg:maven/com.dyuproject.protostuff/protostuff-api@1.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.dyuproject.protostuff/protostuff-core@1.0.7",
+      "dependsOn": [
+        "pkg:maven/com.dyuproject.protostuff/protostuff-api@1.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.dyuproject.protostuff/protostuff-runtime@1.0.7",
+      "dependsOn": [
+        "pkg:maven/com.dyuproject.protostuff/protostuff-api@1.0.7",
+        "pkg:maven/com.dyuproject.protostuff/protostuff-collectionschema@1.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-admin@1.9.0",
+      "dependsOn": [
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+        "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-example@1.9.0",
+      "dependsOn": [
+        "pkg:maven/com.github.wenweihu86.raft/raft-java-core@1.9.0",
+        "pkg:maven/commons-io/commons-io@2.5",
+        "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1",
+        "pkg:maven/org.rocksdb/rocksdbjni@5.1.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.wenweihu86.raft/raft-java-parent@1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.gson/gson@2.8.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@21.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.protobuf/protobuf-java@2.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.protobuf-java-format/protobuf-java-format@1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.squareup/protoparser@3.1.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-all@4.1.42.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-collections4@4.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-pool2@2.4.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.9.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.9.1",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.9.1",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.javassist/javassist@3.22.0-CR1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@5.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.projectlombok/lombok@1.18.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.rocksdb/rocksdbjni@5.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.7.2",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

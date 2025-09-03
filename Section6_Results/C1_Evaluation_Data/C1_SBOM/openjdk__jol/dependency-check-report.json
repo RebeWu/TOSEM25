@@ -1,0 +1,1942 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "openjdk__jol",
+    "reportDate" : "2024-10-23T17:55:26.352Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: net.sf.jopt-simple:jopt-simple:4.6)",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-benchmarks/target/benchmarks.jar/META-INF/maven/net.sf.jopt-simple/jopt-simple/pom.xml",
+    "md5" : "487131e7016567cd2760d0be137862b7",
+    "sha1" : "c6b45d57089efa973a68f3bdf8fc6b125fa532ee",
+    "sha256" : "692744a19473011539ebc1370a264b8af1c056e0ae21f5372aa9dd7d4b4e5a2b",
+    "description" : "A Java library for parsing command line options",
+    "license" : "The MIT License: http://www.opensource.org/licenses/mit-license.php",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "jol-cli.jar (shaded: net.sf.jopt-simple:jopt-simple:4.6)",
+      "filePath" : "/home/dataset/build2/openjdk__jol/jol-cli/target/jol-cli.jar/META-INF/maven/net.sf.jopt-simple/jopt-simple/pom.xml",
+      "sha256" : "692744a19473011539ebc1370a264b8af1c056e0ae21f5372aa9dd7d4b4e5a2b",
+      "sha1" : "c6b45d57089efa973a68f3bdf8fc6b125fa532ee",
+      "md5" : "487131e7016567cd2760d0be137862b7",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jopt-simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "pholser@alumni.rice.edu"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pholser"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Paul Holser"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.sf.jopt-simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JOpt Simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://pholser.github.com/jopt-simple"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jopt-simple"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "pholser@alumni.rice.edu"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pholser"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Paul Holser"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.sf.jopt-simple"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JOpt Simple"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://pholser.github.com/jopt-simple"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "4.6"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: org.apache.commons:commons-math3:3.2)",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-benchmarks/target/benchmarks.jar/META-INF/maven/org.apache.commons/commons-math3/pom.xml",
+    "md5" : "3e7f64b0b79d9abc84b5ffc8d7694fd2",
+    "sha1" : "7828e6c3b4118e5a2f8350db99e60a2be2e3ce29",
+    "sha256" : "2cd0db7bce370c1404025cc013c11f8fd49f3f3c340a6d2dcf99d363d7948a69",
+    "description" : "The Math project is a library of lightweight, self-contained mathematics and statistics components addressing the most common practical problems not immediately available in the Java programming language or commons-lang.",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "commons-math3"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "achou at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "billbarker at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brentworden at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "celestin at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "dimpbx at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "erans at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "gregs at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "j3322ptm at yahoo dot de"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "luc at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mdiggory at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mikl at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "psteitz at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "rdonkin at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tn at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tobrien at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "achou"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "billbarker"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brentworden"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "celestin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "dimpbx"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "erans"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "gregs"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "luc"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mdiggory"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mikl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pietsch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "psteitz"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "rdonkin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tn"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tobrien"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Albert Davidson Chou"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Bill Barker"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brent Worden"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Dimitri Pourbaix"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Gilles Sadowski"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Greg Sterijevski"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "J. Pietschmann"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Luc Maisonobe"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mark Diggory"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mikkel Meyer Andersen"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Phil Steitz"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Robert Burrell Donkin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "S&#233;bastien Brisard"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Thomas Neidhart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Tim O'Brien"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.commons"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Commons Math"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "commons-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://commons.apache.org/proper/commons-math/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "commons-math3"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "achou at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "billbarker at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brentworden at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "celestin at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "dimpbx at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "erans at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "gregs at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "j3322ptm at yahoo dot de"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "luc at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mdiggory at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mikl at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "psteitz at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "rdonkin at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tn at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tobrien at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "achou"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "billbarker"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brentworden"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "celestin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "dimpbx"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "erans"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "gregs"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "luc"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mdiggory"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mikl"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pietsch"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "psteitz"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "rdonkin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tn"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tobrien"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Albert Davidson Chou"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Bill Barker"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brent Worden"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Dimitri Pourbaix"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Gilles Sadowski"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Greg Sterijevski"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "J. Pietschmann"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Luc Maisonobe"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mark Diggory"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mikkel Meyer Andersen"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Phil Steitz"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Robert Burrell Donkin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "S&#233;bastien Brisard"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Thomas Neidhart"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Tim O'Brien"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.commons"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Commons Math"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "commons-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://commons.apache.org/proper/commons-math/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-version",
+        "value" : "3.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "3.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.apache.commons/commons-math3@3.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: org.openjdk.jmh:jmh-core:1.25.2)",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-benchmarks/target/benchmarks.jar/META-INF/maven/org.openjdk.jmh/jmh-core/pom.xml",
+    "md5" : "bf8f92f1e1dd60c52bcb8301d346e455",
+    "sha1" : "0d0623cc1a38866eb5935f9d7cad4d9a510053de",
+    "sha256" : "d9e9b9ef9502c7b52bf794e227047e17b89d0f5aa87187306779eb07833ce129",
+    "description" : "\n        The jmh is a Java harness for building, running, and analysing\n        nano/micro/macro benchmarks written in Java and other languages\n        targeting the JVM.\n    ",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jmh-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jmh"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH Core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://openjdk.java.net/"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jmh-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom (hint)",
+        "name" : "organization name",
+        "value" : "sun"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jmh-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jmh"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH Core"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Oracle"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://openjdk.java.net/"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jmh-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.25.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-benchmarks/target/benchmarks.jar",
+    "md5" : "8f01cf4e1f5d831518ac33045ae8aeb8",
+    "sha1" : "76b65d19a72ffb737bb4f40f832ca78cca286afb",
+    "sha256" : "24093ef27d7ffd00779a02cd51ff6ed744e388f3fa41a0db20ae49304995a5a5",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "apache"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "commons"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "math3"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "commons"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "math3"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-benchmarks-0.18-SNAPSHOT-sources.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-benchmarks/target/jol-benchmarks-0.18-SNAPSHOT-sources.jar",
+    "md5" : "6147ba92e6ce57ec1d291c5348a72a19",
+    "sha1" : "82614d73816c1a69f241b8e41efdcc2074cac6c3",
+    "sha256" : "72070bb4742d734ebcf85afd4f91c5d2eecdf1294dd3c7c8d3111672bb2bcda0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-benchmarks"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-benchmarks"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-benchmarks"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.18.snapshot"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-benchmarks-0.18-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-benchmarks/target/jol-benchmarks-0.18-SNAPSHOT.jar",
+    "md5" : "e3cbcbaf630ed31942d88e7aa6584fa8",
+    "sha1" : "ab9d1062e79218b7fadc24523460424e28e3bb26",
+    "sha256" : "8e86b84476493ba28d1600b935cc65bcac4bf37684134cbebeb2cfec02a85ed0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jmh_generated"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jmh_generated"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.18-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-cli-0.18-SNAPSHOT-sources.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-cli/target/jol-cli-0.18-SNAPSHOT-sources.jar",
+    "md5" : "5da32226ef535587b6d431c32e772c69",
+    "sha1" : "2e9a6990860cce62a57224339815812a79add129",
+    "sha256" : "d2b7fa65921ba1d51b6ddbc9e87a9261499422633daa83ecf6049fd0a77f157f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-cli"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-cli"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-cli"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.18.snapshot"
+      } ]
+    },
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:cli_project:cli:0.18:snapshot:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2016-10538",
+      "severity" : "LOW",
+      "cvssv2" : {
+        "score" : 4.9,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "MEDIUM",
+        "authenticationr" : "SINGLE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "6.8",
+        "impactScore" : "4.9",
+        "userInteractionRequired" : "true"
+      },
+      "cvssv3" : {
+        "baseScore" : 3.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "LOW",
+        "userInteraction" : "REQUIRED",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "LOW",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "LOW",
+        "exploitabilityScore" : "2.1",
+        "impactScore" : "1.4",
+        "version" : "3.0"
+      },
+      "cwes" : [ "CWE-22", "CWE-362" ],
+      "description" : "The package `node-cli` before 1.0.0 insecurely uses the lock_file and log_file. Both of these are temporary, but it allows the starting user to overwrite any file they have access to.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "support@hackerone.com",
+        "url" : "https://nodesecurity.io/advisories/95",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "support@hackerone.com",
+        "url" : "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=809252",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "support@hackerone.com",
+        "url" : "https://github.com/node-js-libs/cli/issues/81",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:cli_project:cli:*:*:*:*:*:node.js:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "1.0.0"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-cli.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-cli/target/jol-cli.jar",
+    "md5" : "3b32e9ff7b3a3045f7877be3d1f336b3",
+    "sha1" : "dc0af20a9a7aa1c9eee58df4a3ab2f23ee8796e4",
+    "sha256" : "80dac70656b7f2d7b25c45bab712ac440132fbd9c35f4d2b7539dddf6708df90",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "jol-cli-0.18-SNAPSHOT.jar",
+      "filePath" : "/home/dataset/build2/openjdk__jol/jol-cli/target/jol-cli-0.18-SNAPSHOT.jar",
+      "sha256" : "58538e039068a0e100eb91b7699487ea82b23ef0281f34d927d301230addc35c",
+      "sha1" : "82ee37b81d0ba0e181eb8d389960f708da5a2a24",
+      "md5" : "1957a9d79df36c8c9d7a84d867f79710",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-cli"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-cli"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Commmand Line Interface"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-cli"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-cli"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Commmand Line Interface"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.18-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:line:line:0.18:snapshot:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2015-0897",
+      "severity" : "MEDIUM",
+      "cvssv3" : {
+        "baseScore" : 5.9,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "MEDIUM",
+        "exploitabilityScore" : "2.2",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-924" ],
+      "description" : "LINE for Android version 5.0.2 and earlier and LINE for iOS version 5.0.0 and earlier are vulnerable to MITM (man-in-the-middle) attack since the application allows non-SSL/TLS communications. As a result, any API may be invoked from a script injected by a MITM (man-in-the-middle) attacker.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "vultures@jpcert.or.jp",
+        "url" : "http://official-blog.line.me/ja/archives/24809761.html",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "vultures@jpcert.or.jp",
+        "url" : "https://jvn.jp/en/jp/JVN41281927/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:line:line:*:*:*:*:*:android:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndIncluding" : "5.0.2"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:line:line:*:*:*:*:*:iphone_os:*:*",
+          "versionEndIncluding" : "5.0.0"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-core-0.18-SNAPSHOT-sources.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-core/target/jol-core-0.18-SNAPSHOT-sources.jar",
+    "md5" : "d259bf601ee89ca1a02f172e698ef912",
+    "sha1" : "f2ff4d6d05c8eac21e6e3a9c9f59d1ced04f0d94",
+    "sha256" : "69883970ce6691495f2aa26ee6fd57df0da3a95a69da69c974b3e328dc0b8a27",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-core"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-core"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-core"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.18.snapshot"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-core-0.18-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-core/target/jol-core-0.18-SNAPSHOT.jar",
+    "md5" : "6883fcae2419139ea207df280816cc7b",
+    "sha1" : "fdfb901d57fb0d4823b90371b361475d12a7cd86",
+    "sha256" : "8ba69ac3eb5ff2bd2506eaa240dc34d76c0a45f1d3db076ff8f1d6b149f2bdff",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "jol-cli.jar (shaded: org.openjdk.jol:jol-core:0.18-SNAPSHOT)",
+      "filePath" : "/home/dataset/build2/openjdk__jol/jol-cli/target/jol-cli.jar/META-INF/maven/org.openjdk.jol/jol-core/pom.xml",
+      "sha256" : "8bebfed70c02dd82a6c48b9014280b1130b7ce900e115bd806c8a8cac5b7a373",
+      "sha1" : "cbfd745d8dabf9f11f8c85c27b82439e8e149f76",
+      "md5" : "04b735d329278ab6bcfe576492b9a8c5",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.18-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-samples-0.18-SNAPSHOT-sources.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-samples/target/jol-samples-0.18-SNAPSHOT-sources.jar",
+    "md5" : "6eb7310ad8667e966fcfdc5bb3a950c6",
+    "sha1" : "071265d0902e4ba90a6f582b2657ac9b02659a9d",
+    "sha256" : "901a1c680184852b568203bed9ca5b10a821f109429a011e3ccdd45facc424d7",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-samples"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-samples"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-samples"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.18.snapshot"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-samples-0.18-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-samples/target/jol-samples-0.18-SNAPSHOT.jar",
+    "md5" : "4827dfcced51082b1c21bae51efa36aa",
+    "sha1" : "c1e6f5903cd223d4eb76f653ed7be5774fe8a64b",
+    "sha256" : "ea9ed4e3077625844909e0f4b81cc88f8401e6d93122ea71206a9d3b174990bc",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-samples"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "samples"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "samples"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-samples"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Samples"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.18-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jol-samples.jar",
+    "filePath" : "/home/dataset/build2/openjdk__jol/jol-samples/target/jol-samples.jar",
+    "md5" : "939c85848c3a8d42073c1e85a55896f1",
+    "sha1" : "ce4fa23fa8ec1ba16b89871b7c5a11018beca5ea",
+    "sha256" : "b3423696ce3dcd13efa83dd11057d560c1a5e682e26a2cb96f3c6bec62c925b0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Samples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jol-samples"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "openjdk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "samples"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jol-samples"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jol"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Object Layout: Samples"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jol-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://maven.apache.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.18-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  } ]
+}

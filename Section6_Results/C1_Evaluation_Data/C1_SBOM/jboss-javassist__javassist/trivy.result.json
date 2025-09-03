@@ -1,0 +1,98 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:ba512da2-1b5a-4452-87ec-9eb6c9c9cf60",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T08:22:06+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "5773c21d-b543-45c7-ade8-13d66f3320d6",
+      "type": "application",
+      "name": "/home/dataset/rebuild2/jboss-javassist__javassist",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "86188c63-d63c-40f0-b7f3-504c1c9d6606",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.javassist/javassist@3.30.2-GA",
+      "type": "library",
+      "name": "org.javassist:javassist",
+      "version": "3.30.2-GA",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL 1.1"
+          }
+        },
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        },
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.javassist/javassist@3.30.2-GA",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.javassist:javassist:3.30.2-GA"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "5773c21d-b543-45c7-ade8-13d66f3320d6",
+      "dependsOn": [
+        "86188c63-d63c-40f0-b7f3-504c1c9d6606"
+      ]
+    },
+    {
+      "ref": "86188c63-d63c-40f0-b7f3-504c1c9d6606",
+      "dependsOn": [
+        "pkg:maven/org.javassist/javassist@3.30.2-GA"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.javassist/javassist@3.30.2-GA",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

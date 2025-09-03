@@ -1,0 +1,726 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] druid-parent                                                       [pom]
+[INFO] druid                                                              [jar]
+[INFO] druid-spring-boot-starter                                          [jar]
+[INFO] druid-wrapper                                                      [jar]
+[INFO] druid-demo-petclinic                                               [jar]
+[INFO] 
+[INFO] ----------------------< com.alibaba:druid-parent >----------------------
+[INFO] Building druid-parent 1.2.24-SNAPSHOT                              [1/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ druid-parent ---
+[INFO] com.alibaba:druid-parent:pom:1.2.24-SNAPSHOT
+[INFO] 
+[INFO] -------------------------< com.alibaba:druid >--------------------------
+[INFO] Building druid 1.2.24-SNAPSHOT                                     [2/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ druid ---
+[INFO] com.alibaba:druid:jar:1.2.24-SNAPSHOT
+[INFO] +- simple-jndi:simple-jndi:jar:0.11.4.1:provided
+[INFO] +- javax.transaction:jta:jar:1.1:provided
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.1.0:provided
+[INFO] +- commons-logging:commons-logging:jar:1.2:provided
+[INFO] +- jakarta.servlet:jakarta.servlet-api:jar:5.0.0:provided
+[INFO] +- org.springframework:spring-core:jar:4.3.20.RELEASE:provided
+[INFO] |  \- (commons-logging:commons-logging:jar:1.2:provided - omitted for duplicate)
+[INFO] +- org.springframework:spring-beans:jar:4.3.20.RELEASE:provided
+[INFO] |  \- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] +- org.springframework:spring-orm:jar:4.3.20.RELEASE:provided
+[INFO] |  +- (org.springframework:spring-beans:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-jdbc:jar:4.3.20.RELEASE:provided
+[INFO] |  |  +- (org.springframework:spring-beans:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-tx:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  \- org.springframework:spring-tx:jar:4.3.20.RELEASE:provided
+[INFO] |     +- (org.springframework:spring-beans:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] +- org.springframework:spring-webmvc:jar:4.3.20.RELEASE:provided
+[INFO] |  +- org.springframework:spring-aop:jar:4.3.20.RELEASE:provided
+[INFO] |  |  +- (org.springframework:spring-beans:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-beans:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-context:jar:4.3.20.RELEASE:provided
+[INFO] |  |  +- (org.springframework:spring-aop:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-beans:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-expression:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-expression:jar:4.3.20.RELEASE:provided
+[INFO] |  |  \- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |  \- org.springframework:spring-web:jar:4.3.20.RELEASE:provided
+[INFO] |     +- (org.springframework:spring-aop:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-beans:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-context:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-core:jar:4.3.20.RELEASE:provided - omitted for duplicate)
+[INFO] +- org.springframework:spring-ibatis:jar:2.0.8:provided
+[INFO] |  +- (commons-logging:commons-logging:jar:1.1:provided - omitted for conflict with 1.2)
+[INFO] |  +- (org.apache.ibatis:ibatis-sqlmap:jar:2.3.0:provided - omitted for conflict with 2.3.4.726)
+[INFO] |  +- (org.springframework:spring-beans:jar:2.0.8:provided - omitted for conflict with 4.3.20.RELEASE)
+[INFO] |  +- (org.springframework:spring-core:jar:2.0.8:provided - omitted for conflict with 4.3.20.RELEASE)
+[INFO] |  +- org.springframework:spring-dao:jar:2.0.8:provided
+[INFO] |  |  +- aopalliance:aopalliance:jar:1.0:provided
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.1:provided - omitted for conflict with 1.2)
+[INFO] |  |  +- (org.springframework:spring-beans:jar:2.0.8:provided - omitted for conflict with 4.3.20.RELEASE)
+[INFO] |  |  +- (org.springframework:spring-context:jar:2.0.8:provided - omitted for conflict with 4.3.20.RELEASE)
+[INFO] |  |  \- (org.springframework:spring-core:jar:2.0.8:provided - omitted for conflict with 4.3.20.RELEASE)
+[INFO] |  \- (org.springframework:spring-jdbc:jar:2.0.8:provided - omitted for conflict with 4.3.20.RELEASE)
+[INFO] +- org.mybatis:mybatis:jar:3.4.0:provided
+[INFO] +- org.mybatis:mybatis-spring:jar:1.3.0:provided
+[INFO] +- log4j:log4j:jar:1.2.17:provided
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.9:provided
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.9:provided
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.9:provided - omitted for duplicate)
+[INFO] |  \- (log4j:log4j:jar:1.2.17:provided - omitted for duplicate)
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.13.2:provided
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.17.0:provided
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.17.0:provided - omitted for conflict with 2.13.2)
+[INFO] +- com.mysql:mysql-connector-j:jar:8.0.33:provided
+[INFO] |  \- com.google.protobuf:protobuf-java:jar:3.21.9:provided
+[INFO] +- net.sourceforge.jtds:jtds:jar:1.3.0:provided
+[INFO] +- org.postgresql:postgresql:jar:42.2.18:provided
+[INFO] |  \- org.checkerframework:checker-qual:jar:3.5.0:provided
+[INFO] +- com.oracle.ojdbc:ojdbc8:jar:19.3.0.0:provided
+[INFO] |  +- com.oracle.ojdbc:ucp:jar:19.3.0.0:provided
+[INFO] |  +- com.oracle.ojdbc:oraclepki:jar:19.3.0.0:provided
+[INFO] |  +- com.oracle.ojdbc:osdt_cert:jar:19.3.0.0:provided
+[INFO] |  +- com.oracle.ojdbc:osdt_core:jar:19.3.0.0:provided
+[INFO] |  +- com.oracle.ojdbc:simplefan:jar:19.3.0.0:provided
+[INFO] |  |  \- (com.oracle.ojdbc:ons:jar:19.3.0.0:provided - omitted for duplicate)
+[INFO] |  \- com.oracle.ojdbc:ons:jar:19.3.0.0:provided
+[INFO] +- com.dameng:DmJdbcDriver18:jar:8.1.3.62:provided
+[INFO] +- org.apache.kylin:kylin-jdbc:jar:2.0.0:provided
+[INFO] |  +- org.apache.httpcomponents:httpclient:jar:4.2.5:provided
+[INFO] |  |  +- org.apache.httpcomponents:httpcore:jar:4.2.4:provided
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.1.1:provided - omitted for conflict with 1.2)
+[INFO] |  |  \- (commons-codec:commons-codec:jar:1.6:provided - omitted for conflict with 1.12)
+[INFO] |  +- org.apache.calcite.avatica:avatica-core:jar:1.9.0:provided
+[INFO] |  |  +- org.apache.calcite.avatica:avatica-metrics:jar:1.9.0:provided
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:provided - omitted for conflict with 1.7.9)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.6.3:provided - omitted for conflict with 2.10.0)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.6.3:provided - omitted for conflict with 2.10.0)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.6.3:provided - omitted for conflict with 2.10.0)
+[INFO] |  |  +- (com.google.protobuf:protobuf-java:jar:3.1.0:provided - omitted for conflict with 3.21.9)
+[INFO] |  |  +- (org.apache.httpcomponents:httpclient:jar:4.5.2:provided - omitted for conflict with 4.2.5)
+[INFO] |  |  +- (org.apache.httpcomponents:httpcore:jar:4.4.4:provided - omitted for conflict with 4.2.4)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:provided - omitted for conflict with 1.7.9)
+[INFO] |  +- org.slf4j:jcl-over-slf4j:jar:1.7.21:provided
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.21:provided - omitted for conflict with 1.7.9)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.21:provided - omitted for conflict with 1.7.9)
+[INFO] +- io.trino:trino-jdbc:jar:352:provided
+[INFO] +- org.quartz-scheduler:quartz:jar:2.3.2:provided
+[INFO] |  +- com.mchange:c3p0:jar:0.9.5.4:provided
+[INFO] |  |  \- (com.mchange:mchange-commons-java:jar:0.2.15:provided - omitted for duplicate)
+[INFO] |  +- com.mchange:mchange-commons-java:jar:0.2.15:provided
+[INFO] |  +- com.zaxxer:HikariCP-java7:jar:2.4.13:provided
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.21:provided - omitted for conflict with 1.7.9)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.7:provided - omitted for conflict with 1.7.9)
+[INFO] +- org.apache.ibatis:ibatis-sqlmap:jar:2.3.4.726:provided
+[INFO] +- com.h2database:h2:jar:1.4.199:provided
+[INFO] +- org.hibernate:hibernate-core:jar:5.6.9.Final:provided
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:provided
+[INFO] |  +- javax.persistence:javax.persistence-api:jar:2.2:provided
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.12.9:provided
+[INFO] |  +- antlr:antlr:jar:2.7.7:provided
+[INFO] |  +- org.jboss.spec.javax.transaction:jboss-transaction-api_1.2_spec:jar:1.1.1.Final:provided
+[INFO] |  +- org.jboss:jandex:jar:2.4.2.Final:provided
+[INFO] |  +- com.fasterxml:classmate:jar:1.5.1:provided
+[INFO] |  +- javax.activation:javax.activation-api:jar:1.2.0:provided
+[INFO] |  +- org.hibernate.common:hibernate-commons-annotations:jar:5.1.2.Final:provided
+[INFO] |  |  \- (org.jboss.logging:jboss-logging:jar:3.3.2.Final:provided - omitted for conflict with 3.4.3.Final)
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.1:provided
+[INFO] |  |  \- (javax.activation:javax.activation-api:jar:1.2.0:provided - omitted for duplicate)
+[INFO] |  \- org.glassfish.jaxb:jaxb-runtime:jar:2.3.1:provided
+[INFO] |     +- (javax.xml.bind:jaxb-api:jar:2.3.1:provided - omitted for duplicate)
+[INFO] |     +- org.glassfish.jaxb:txw2:jar:2.3.1:provided
+[INFO] |     +- com.sun.istack:istack-commons-runtime:jar:3.0.7:provided
+[INFO] |     +- org.jvnet.staxex:stax-ex:jar:1.8:provided
+[INFO] |     +- com.sun.xml.fastinfoset:FastInfoset:jar:1.2.15:provided
+[INFO] |     \- (javax.activation:javax.activation-api:jar:1.2.0:provided - omitted for duplicate)
+[INFO] +- org.hibernate:hibernate-c3p0:jar:5.6.9.Final:provided
+[INFO] |  +- (org.jboss.logging:jboss-logging:jar:3.4.3.Final:provided - omitted for duplicate)
+[INFO] |  +- (org.hibernate:hibernate-core:jar:5.6.9.Final:provided - omitted for duplicate)
+[INFO] |  \- (com.mchange:c3p0:jar:0.9.5.5:provided - omitted for conflict with 0.9.5.4)
+[INFO] +- com.aliyun.odps:odps-sdk-udf:jar:0.43.3-public:provided
+[INFO] |  +- com.aliyun.odps:odps-sdk-commons:jar:0.43.3-public:provided
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.2:provided - omitted for duplicate)
+[INFO] |  |  +- org.aspectj:aspectjrt:jar:1.8.9:provided
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.5:provided - omitted for conflict with 1.7.9)
+[INFO] |  \- com.google.code.gson:gson:jar:2.2.4:provided
+[INFO] +- org.apache.calcite:calcite-core:jar:1.26.0:provided
+[INFO] |  +- org.apache.calcite:calcite-linq4j:jar:1.26.0:provided
+[INFO] |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:provided - omitted for duplicate)
+[INFO] |  |  +- (com.google.guava:guava:jar:29.0-jre:provided - omitted for duplicate)
+[INFO] |  |  \- (org.apache.calcite.avatica:avatica-core:jar:1.17.0:provided - omitted for conflict with 1.9.0)
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.10.0:provided
+[INFO] |  +- (org.apache.calcite.avatica:avatica-core:jar:1.17.0:provided - omitted for conflict with 1.9.0)
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:provided
+[INFO] |  +- com.esri.geometry:esri-geometry-api:jar:2.2.0:provided
+[INFO] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.9.6:provided - omitted for conflict with 2.6.3)
+[INFO] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.10.0:provided
+[INFO] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.10.0:provided
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.10.0:provided - omitted for duplicate)
+[INFO] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.10.0:provided - omitted for duplicate)
+[INFO] |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.10.0:provided
+[INFO] |  |  +- org.yaml:snakeyaml:jar:1.24:provided
+[INFO] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.10.0:provided - omitted for duplicate)
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |  +- (com.google.guava:guava:jar:29.0-jre:provided - omitted for conflict with 30.1-jre)
+[INFO] |  +- com.google.uzaygezen:uzaygezen-core:jar:0.2:provided
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.1:provided - omitted for conflict with 3.8)
+[INFO] |  |  +- (com.google.guava:guava:jar:14.0-rc1:provided - omitted for conflict with 29.0-jre)
+[INFO] |  |  \- (log4j:log4j:jar:1.2.17:provided - omitted for duplicate)
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.4.0:provided
+[INFO] |  |  +- net.minidev:json-smart:jar:2.3:provided
+[INFO] |  |  |  \- net.minidev:accessors-smart:jar:1.2:provided
+[INFO] |  |  |     \- org.ow2.asm:asm:jar:5.0.4:provided
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.9)
+[INFO] |  +- com.yahoo.datasketches:sketches-core:jar:0.9.0:provided
+[INFO] |  |  \- com.yahoo.datasketches:memory:jar:0.9.0:provided
+[INFO] |  +- commons-codec:commons-codec:jar:1.12:provided
+[INFO] |  +- net.hydromatic:aggdesigner-algorithm:jar:6.0:provided
+[INFO] |  |  +- (commons-lang:commons-lang:jar:2.4:provided - omitted for conflict with 2.6)
+[INFO] |  |  \- (commons-logging:commons-logging:jar:1.1.3:provided - omitted for conflict with 1.2)
+[INFO] |  +- (org.apache.commons:commons-dbcp2:jar:2.6.0:provided - omitted for conflict with 2.5.0)
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.8:provided
+[INFO] |  +- commons-io:commons-io:jar:2.4:provided
+[INFO] |  +- org.codehaus.janino:commons-compiler:jar:3.0.11:provided
+[INFO] |  +- org.codehaus.janino:janino:jar:3.0.11:provided
+[INFO] |  |  \- (org.codehaus.janino:commons-compiler:jar:3.0.11:provided - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.9)
+[INFO] +- com.google.guava:guava:jar:30.1-jre:provided
+[INFO] |  +- com.google.guava:failureaccess:jar:1.0.1:provided
+[INFO] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:provided - omitted for duplicate)
+[INFO] |  +- (org.checkerframework:checker-qual:jar:3.5.0:provided - omitted for duplicate)
+[INFO] |  +- com.google.errorprone:error_prone_annotations:jar:2.3.4:provided
+[INFO] |  \- com.google.j2objc:j2objc-annotations:jar:1.3:provided
+[INFO] +- com.alibaba:dubbo:jar:2.5.3:provided
+[INFO] |  +- org.springframework:spring:jar:2.5.6.SEC03:provided
+[INFO] |  |  \- (commons-logging:commons-logging:jar:1.1.1:provided - omitted for conflict with 1.2)
+[INFO] |  +- org.javassist:javassist:jar:3.15.0-GA:provided
+[INFO] |  \- org.jboss.netty:netty:jar:3.2.5.Final:provided
+[INFO] +- org.apache.curator:curator-recipes:jar:4.2.0:provided
+[INFO] |  \- org.apache.curator:curator-framework:jar:4.2.0:provided
+[INFO] |     \- org.apache.curator:curator-client:jar:4.2.0:provided
+[INFO] |        +- (org.apache.zookeeper:zookeeper:jar:3.5.4-beta:provided - omitted for duplicate)
+[INFO] |        +- (com.google.guava:guava:jar:27.0.1-jre:provided - omitted for conflict with 30.1-jre)
+[INFO] |        \- (org.slf4j:slf4j-api:jar:1.7.25:provided - omitted for conflict with 1.7.9)
+[INFO] +- com.alibaba.fastjson2:fastjson2:jar:2.0.29:provided
+[INFO] +- ru.yandex.clickhouse:clickhouse-jdbc:jar:0.2.4:provided
+[INFO] |  +- (org.apache.httpcomponents:httpclient:jar:4.5.2:provided - omitted for conflict with 4.2.5)
+[INFO] |  +- org.apache.httpcomponents:httpmime:jar:4.5.2:provided
+[INFO] |  |  \- (org.apache.httpcomponents:httpclient:jar:4.5.2:provided - omitted for conflict with 4.2.5)
+[INFO] |  +- net.jpountz.lz4:lz4:jar:1.3.0:provided
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.7.3:provided - omitted for conflict with 2.10.0)
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.7.3:provided - omitted for conflict with 2.10.0)
+[INFO] |  +- (com.google.guava:guava:jar:19.0:provided - omitted for conflict with 30.1-jre)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.21:provided - omitted for conflict with 1.7.9)
+[INFO] |  \- (javax.xml.bind:jaxb-api:jar:2.3.0:provided - omitted for conflict with 2.3.1)
+[INFO] +- org.springframework:spring-test:jar:4.3.20.RELEASE:test
+[INFO] |  \- (org.springframework:spring-core:jar:4.3.20.RELEASE:test - omitted for duplicate)
+[INFO] +- com.aliyun.odps:odps-jdbc:jar:3.4.2:test
+[INFO] |  +- com.aliyun.odps:odps-sdk-core:jar:shaded:0.43.3-public:test
+[INFO] |  |  +- (com.aliyun.odps:odps-sdk-commons:jar:0.43.3-public:test - omitted for duplicate)
+[INFO] |  |  +- (commons-codec:commons-codec:jar:1.9:test - omitted for conflict with 1.12)
+[INFO] |  |  +- org.codehaus.jackson:jackson-mapper-asl:jar:1.9.13:test
+[INFO] |  |  |  \- org.codehaus.jackson:jackson-core-asl:jar:1.9.13:test
+[INFO] |  |  +- (org.antlr:antlr4:jar:4.11.1:test - omitted for duplicate)
+[INFO] |  |  +- (com.google.guava:guava:jar:15.0:test - omitted for conflict with 30.1-jre)
+[INFO] |  |  +- (com.google.code.gson:gson:jar:2.2.4:test - omitted for duplicate)
+[INFO] |  |  +- net.sourceforge.javacsv:javacsv:jar:2.0:test
+[INFO] |  |  +- org.xerial.snappy:snappy-java:jar:1.1.1.6:test
+[INFO] |  |  +- org.lz4:lz4-pure-java:jar:1.8.0:test
+[INFO] |  |  +- (commons-io:commons-io:jar:2.4:test - omitted for duplicate)
+[INFO] |  |  +- javax.mail:mail:jar:1.4.7:test
+[INFO] |  |  |  \- javax.activation:activation:jar:1.1:test
+[INFO] |  |  +- (commons-lang:commons-lang:jar:2.6:test - omitted for conflict with 2.4)
+[INFO] |  |  +- stax:stax-api:jar:1.0.1:test
+[INFO] |  |  +- stax:stax:jar:1.2.0:test
+[INFO] |  |  |  \- (stax:stax-api:jar:1.0.1:test - omitted for duplicate)
+[INFO] |  |  +- xpp3:xpp3:jar:1.1.3.3:test
+[INFO] |  |  +- org.apache.arrow:arrow-vector:jar:4.0.0:test
+[INFO] |  |  |  +- org.apache.arrow:arrow-format:jar:4.0.0:test
+[INFO] |  |  |  |  \- (com.google.flatbuffers:flatbuffers-java:jar:1.12.0:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.arrow:arrow-memory-core:jar:4.0.0:test
+[INFO] |  |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for conflict with 1.7.9)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.11.4:test - omitted for conflict with 2.10.0)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.11.4:test - omitted for conflict with 2.10.0)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.4:test - omitted for conflict with 2.10.0)
+[INFO] |  |  |  +- (commons-codec:commons-codec:jar:1.10:test - omitted for conflict with 1.12)
+[INFO] |  |  |  +- io.netty:netty-common:jar:4.1.48.Final:test
+[INFO] |  |  |  +- com.google.flatbuffers:flatbuffers-java:jar:1.12.0:test
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for conflict with 1.7.9)
+[INFO] |  |  \- io.netty:netty-all:jar:4.1.51.Final:test
+[INFO] |  +- (com.google.code.gson:gson:jar:2.2.4:test - omitted for duplicate)
+[INFO] |  +- commons-lang:commons-lang:jar:2.6:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.5:test - omitted for conflict with 1.7.9)
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- org.apache.derby:derby:jar:10.12.1.1:test
+[INFO] +- commons-dbcp:commons-dbcp:jar:1.4:test
+[INFO] |  \- commons-pool:commons-pool:jar:1.5.4:test
+[INFO] +- org.apache.commons:commons-dbcp2:jar:2.5.0:test
+[INFO] |  +- org.apache.commons:commons-pool2:jar:2.6.0:test
+[INFO] |  \- (commons-logging:commons-logging:jar:1.2:test - omitted for duplicate)
+[INFO] +- com.jolbox:bonecp:jar:0.8.0.RELEASE:test
+[INFO] |  +- (com.google.guava:guava:jar:15.0:test - omitted for conflict with 30.1-jre)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.2:test - omitted for conflict with 1.7.9)
+[INFO] +- com.jolbox:bonecp-spring:jar:0.8.0.RELEASE:test
+[INFO] |  +- (com.jolbox:bonecp:jar:0.8.0.RELEASE:test - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.2:test - omitted for conflict with 1.7.9)
+[INFO] +- c3p0:c3p0:jar:0.9.1.2:test
+[INFO] +- org.apache.tomcat:tomcat-jdbc:jar:8.0.32:test
+[INFO] |  \- org.apache.tomcat:tomcat-juli:jar:8.0.32:test
+[INFO] +- org.nutz:nutz:jar:1.r.55:test
+[INFO] +- org.javasimon:javasimon-spring:jar:4.1.1:test
+[INFO] |  \- org.javasimon:javasimon-core:jar:4.1.1:test
+[INFO] +- org.javasimon:javasimon-jdbc41:jar:4.1.1:test
+[INFO] |  \- (org.javasimon:javasimon-core:jar:4.1.1:test - omitted for duplicate)
+[INFO] +- org.javasimon:javasimon-javaee:jar:4.1.1:test
+[INFO] |  \- (org.javasimon:javasimon-core:jar:4.1.1:test - omitted for duplicate)
+[INFO] +- org.apache.calcite:calcite-druid:jar:1.26.0:test
+[INFO] |  +- (org.apache.calcite:calcite-core:jar:1.26.0:test - omitted for duplicate)
+[INFO] |  +- (org.apache.calcite:calcite-linq4j:jar:1.26.0:test - omitted for duplicate)
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.10.0:test - omitted for duplicate)
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.10.0:test - omitted for duplicate)
+[INFO] |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:test - omitted for duplicate)
+[INFO] |  +- (com.google.guava:guava:jar:29.0-jre:test - omitted for conflict with 30.1-jre)
+[INFO] |  +- joda-time:joda-time:jar:2.8.1:test
+[INFO] |  +- (org.apache.calcite.avatica:avatica-core:jar:1.17.0:test - omitted for conflict with 1.9.0)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.8:test - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for conflict with 1.7.9)
+[INFO] +- commons-dbutils:commons-dbutils:jar:1.6:test
+[INFO] +- org.antlr:antlr4:jar:4.11.1:test
+[INFO] |  +- org.antlr:antlr4-runtime:jar:4.11.1:test
+[INFO] |  +- org.antlr:antlr-runtime:jar:3.5.3:test
+[INFO] |  +- org.antlr:ST4:jar:4.3.4:test
+[INFO] |  |  \- (org.antlr:antlr-runtime:jar:3.5.3:test - omitted for duplicate)
+[INFO] |  +- org.abego.treelayout:org.abego.treelayout.core:jar:1.0.3:test
+[INFO] |  +- org.glassfish:javax.json:jar:1.1.4:test
+[INFO] |  \- com.ibm.icu:icu4j:jar:71.1:test
+[INFO] +- org.openjdk.jmh:jmh-core:jar:1.37:test
+[INFO] |  +- net.sf.jopt-simple:jopt-simple:jar:5.0.4:test
+[INFO] |  \- org.apache.commons:commons-math3:jar:3.6.1:test
+[INFO] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.37:test
+[INFO] |  \- (org.openjdk.jmh:jmh-core:jar:1.37:test - omitted for duplicate)
+[INFO] +- org.mariadb.jdbc:mariadb-java-client:jar:2.4.0:test
+[INFO] +- org.apache.curator:curator-test:jar:4.2.0:test
+[INFO] |  +- org.apache.zookeeper:zookeeper:jar:3.5.4-beta:test
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for conflict with 1.7.9)
+[INFO] |  |  +- commons-cli:commons-cli:jar:1.2:test
+[INFO] |  |  +- (log4j:log4j:jar:1.2.17:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.yetus:audience-annotations:jar:0.5.0:test
+[INFO] |  |  \- io.netty:netty:jar:3.10.6.Final:test
+[INFO] |  \- (com.google.guava:guava:jar:27.0.1-jre:test - omitted for conflict with 30.1-jre)
+[INFO] \- com.github.housepower:clickhouse-native-jdbc-shaded:jar:2.5.6:provided
+[INFO] 
+[INFO] ---------------< com.alibaba:druid-spring-boot-starter >----------------
+[INFO] Building druid-spring-boot-starter 1.2.24-SNAPSHOT                 [3/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ druid-spring-boot-starter ---
+[INFO] com.alibaba:druid-spring-boot-starter:jar:1.2.24-SNAPSHOT
+[INFO] +- com.alibaba:druid:jar:1.2.24-SNAPSHOT:compile
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.9:compile
+[INFO] |  \- org.springframework.boot:spring-boot:jar:2.7.9:compile
+[INFO] |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |     \- org.springframework:spring-context:jar:5.3.25:compile
+[INFO] |        +- org.springframework:spring-aop:jar:5.3.25:compile
+[INFO] |        |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |        |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |        +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |        +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |        \- org.springframework:spring-expression:jar:5.3.25:compile
+[INFO] |           \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] +- org.springframework:spring-jdbc:jar:5.3.25:compile
+[INFO] |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-core:jar:5.3.25:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[INFO] |  \- org.springframework:spring-tx:jar:5.3.25:compile
+[INFO] |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] +- org.springframework.boot:spring-boot-configuration-processor:jar:2.7.9:compile
+[INFO] +- org.glassfish.jaxb:jaxb-runtime:jar:2.3.2:compile
+[INFO] |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile (version managed from 2.3.2)
+[INFO] |  |  \- (jakarta.activation:jakarta.activation-api:jar:1.2.2:compile - version managed from 1.2.1; omitted for duplicate)
+[INFO] |  +- org.glassfish.jaxb:txw2:jar:2.3.8:compile (version managed from 2.3.2)
+[INFO] |  +- com.sun.istack:istack-commons-runtime:jar:3.0.8:compile
+[INFO] |  |  \- (jakarta.activation:jakarta.activation-api:jar:1.2.2:compile - version managed from 1.2.1; omitted for duplicate)
+[INFO] |  +- org.jvnet.staxex:stax-ex:jar:1.8.1:compile
+[INFO] |  |  +- (jakarta.activation:jakarta.activation-api:jar:1.2.2:compile - version managed from 1.2.1; omitted for duplicate)
+[INFO] |  |  \- (jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile - version managed from 2.3.2; omitted for duplicate)
+[INFO] |  +- com.sun.xml.fastinfoset:FastInfoset:jar:1.2.16:compile
+[INFO] |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[INFO] +- javax.servlet:javax.servlet-api:jar:4.0.1:provided
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.7.9:test
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.7.9:test
+[INFO] |  |  +- (org.springframework.boot:spring-boot:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.9:test
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:test
+[INFO] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:test
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:test
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.35; omitted for duplicate)
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:test
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:test
+[INFO] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.35; omitted for duplicate)
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:test
+[INFO] |  |  +- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.30:test
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.9:test
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-web:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:test
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.5:test
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.5:test
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.5:test
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.5:test - omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:test - omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.5:test
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.5:test - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.5:test - omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:test - omitted for duplicate)
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.5:test
+[INFO] |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.5:test - omitted for duplicate)
+[INFO] |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:test - omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.9:test
+[INFO] |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:test
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.71:test
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.71:test
+[INFO] |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.71:test - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-web:jar:5.3.25:test
+[INFO] |  |  +- (org.springframework:spring-beans:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.3.25:test
+[INFO] |     +- (org.springframework:spring-aop:jar:5.3.25:compile - scope updated from test; omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-beans:jar:5.3.25:test - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-context:jar:5.3.25:test - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-expression:jar:5.3.25:compile - scope updated from test; omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-web:jar:5.3.25:test - omitted for duplicate)
+[INFO] +- org.springframework.boot:spring-boot-starter-test:jar:2.7.9:test
+[INFO] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-test:jar:2.7.9:test
+[INFO] |  |  \- (org.springframework.boot:spring-boot:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.7.9:test
+[INFO] |  |  +- (org.springframework.boot:spring-boot:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework.boot:spring-boot-test:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  |  \- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.7.0:test
+[INFO] |  |  +- net.minidev:json-smart:jar:2.4.8:test (version managed from 2.4.7)
+[INFO] |  |  |  \- net.minidev:accessors-smart:jar:2.4.8:test
+[INFO] |  |  |     \- org.ow2.asm:asm:jar:9.1:test
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.33; omitted for duplicate)
+[INFO] |  +- (jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:test - version managed from 2.3.2; omitted for duplicate)
+[INFO] |  +- org.assertj:assertj-core:jar:3.22.0:test
+[INFO] |  +- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter:jar:5.8.2:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.8.2:test
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.8.2:test
+[INFO] |  |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:test
+[INFO] |  |     +- org.junit.platform:junit-platform-engine:jar:1.8.2:test
+[INFO] |  |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |  |     |  +- (org.junit.platform:junit-platform-commons:jar:1.8.2:test - omitted for duplicate)
+[INFO] |  |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - omitted for duplicate)
+[INFO] |  |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- org.mockito:mockito-core:jar:4.5.1:test
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.12.23:test (version managed from 1.12.9)
+[INFO] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.12.23:test (version managed from 1.12.9)
+[INFO] |  |  \- org.objenesis:objenesis:jar:3.2:test
+[INFO] |  +- org.mockito:mockito-junit-jupiter:jar:4.5.1:test
+[INFO] |  |  +- (org.mockito:mockito-core:jar:4.5.1:test - omitted for duplicate)
+[INFO] |  |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - omitted for duplicate)
+[INFO] |  +- org.skyscreamer:jsonassert:jar:1.5.1:test
+[INFO] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO] |  +- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-test:jar:5.3.25:test
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  \- org.xmlunit:xmlunit-core:jar:2.9.1:test
+[INFO] +- org.springframework.boot:spring-boot-starter-data-jpa:jar:2.7.9:test
+[INFO] |  +- org.springframework.boot:spring-boot-starter-aop:jar:2.7.9:test
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-aop:jar:5.3.25:compile - scope updated from test; omitted for duplicate)
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:test
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.9:test
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.9:test - omitted for duplicate)
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:4.0.3:test
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.30; omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-jdbc:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  +- jakarta.transaction:jakarta.transaction-api:jar:1.3.3:test
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:2.2.3:test
+[INFO] |  +- org.hibernate:hibernate-core:jar:5.6.15.Final:test
+[INFO] |  |  +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:test
+[INFO] |  |  +- (net.bytebuddy:byte-buddy:jar:1.12.23:test - version managed from 1.12.18; omitted for duplicate)
+[INFO] |  |  +- antlr:antlr:jar:2.7.7:test
+[INFO] |  |  +- org.jboss:jandex:jar:2.4.2.Final:test
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.5.1:test
+[INFO] |  |  +- org.hibernate.common:hibernate-commons-annotations:jar:5.1.2.Final:test
+[INFO] |  |  |  \- (org.jboss.logging:jboss-logging:jar:3.4.3.Final:test - version managed from 3.3.2.Final; omitted for duplicate)
+[INFO] |  |  \- (org.glassfish.jaxb:jaxb-runtime:jar:2.3.8:test - version managed from 2.3.1; omitted for conflict with 2.3.2)
+[INFO] |  +- org.springframework.data:spring-data-jpa:jar:2.7.8:test
+[INFO] |  |  +- org.springframework.data:spring-data-commons:jar:2.7.8:test
+[INFO] |  |  |  +- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  |  +- org.springframework:spring-orm:jar:5.3.25:test
+[INFO] |  |  |  +- (org.springframework:spring-beans:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.springframework:spring-jdbc:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.springframework:spring-tx:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-context:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-aop:jar:5.3.25:compile - scope updated from test; omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-tx:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-beans:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-core:jar:5.3.25:test - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  \- org.springframework:spring-aspects:jar:5.3.25:test
+[INFO] |     \- (org.aspectj:aspectjweaver:jar:1.9.7:test - omitted for duplicate)
+[INFO] \- com.h2database:h2:jar:2.1.214:test
+[INFO] 
+[INFO] ---------------------< com.alibaba:druid-wrapper >----------------------
+[INFO] Building druid-wrapper 1.2.24-SNAPSHOT                             [4/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ druid-wrapper ---
+[INFO] com.alibaba:druid-wrapper:jar:1.2.24-SNAPSHOT
+[INFO] \- com.alibaba:druid:jar:1.2.24-SNAPSHOT:compile
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building druid-demo-petclinic 2.7.18                               [5/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/alibaba/druid-spring-boot-starter/1.2.24-SNAPSHOT/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.3.0:tree (default-cli) @ spring-petclinic ---
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/hibernate/hibernate-c3p0/5.6.15.Final/hibernate-c3p0-5.6.15.Final.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/hibernate/hibernate-c3p0/5.6.15.Final/hibernate-c3p0-5.6.15.Final.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-c3p0/5.6.15.Final/hibernate-c3p0-5.6.15.Final.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-c3p0/5.6.15.Final/hibernate-c3p0-5.6.15.Final.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/javax/ejb/ejb/3.0/ejb-3.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/javax/ejb/ejb/3.0/ejb-3.0.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/javax/ejb/ejb/3.0/ejb-3.0.pom
+[WARNING] The POM for javax.ejb:ejb:jar:3.0 is missing, no dependency information available
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/javax/jdo/jdo2-api/2.0/jdo2-api-2.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/javax/jdo/jdo2-api/2.0/jdo2-api-2.0.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/javax/jdo/jdo2-api/2.0/jdo2-api-2.0.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/javax/jdo/jdo2-api/2.0/jdo2-api-2.0.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/geronimo-spec/geronimo-spec-jta/1.0.1B-rc2/geronimo-spec-jta-1.0.1B-rc2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/geronimo-spec/geronimo-spec-jta/1.0.1B-rc2/geronimo-spec-jta-1.0.1B-rc2.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/geronimo-spec/geronimo-spec-jta/1.0.1B-rc2/geronimo-spec-jta-1.0.1B-rc2.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/geronimo-spec/geronimo-spec-jta/1.0.1B-rc2/geronimo-spec-jta-1.0.1B-rc2.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/javax/resource/connector-api/1.5/connector-api-1.5.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/javax/resource/connector-api/1.5/connector-api-1.5.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/javax/resource/connector-api/1.5/connector-api-1.5.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/javax/resource/connector-api/1.5/connector-api-1.5.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/glassfish/grizzly/grizzly-core/2.1.4/grizzly-core-2.1.4.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/glassfish/grizzly/grizzly-core/2.1.4/grizzly-core-2.1.4.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-core/2.1.4/grizzly-core-2.1.4.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-core/2.1.4/grizzly-core-2.1.4.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/glassfish/grizzly/grizzly-project/2.1.4/grizzly-project-2.1.4.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/glassfish/grizzly/grizzly-project/2.1.4/grizzly-project-2.1.4.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-project/2.1.4/grizzly-project-2.1.4.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-project/2.1.4/grizzly-project-2.1.4.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/glassfish/grizzly/grizzly-framework/2.1.4/grizzly-framework-2.1.4.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/glassfish/grizzly/grizzly-framework/2.1.4/grizzly-framework-2.1.4.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-framework/2.1.4/grizzly-framework-2.1.4.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-framework/2.1.4/grizzly-framework-2.1.4.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/glassfish/gmbal/gmbal-api-only/3.0.0-b023/gmbal-api-only-3.0.0-b023.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/glassfish/gmbal/gmbal-api-only/3.0.0-b023/gmbal-api-only-3.0.0-b023.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/gmbal/gmbal-api-only/3.0.0-b023/gmbal-api-only-3.0.0-b023.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/gmbal/gmbal-api-only/3.0.0-b023/gmbal-api-only-3.0.0-b023.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/glassfish/gmbal/gmbal/3.0.0-b023/gmbal-3.0.0-b023.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/glassfish/gmbal/gmbal/3.0.0-b023/gmbal-3.0.0-b023.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/gmbal/gmbal/3.0.0-b023/gmbal-3.0.0-b023.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/gmbal/gmbal/3.0.0-b023/gmbal-3.0.0-b023.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/glassfish/grizzly/grizzly-portunif/2.1.4/grizzly-portunif-2.1.4.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/glassfish/grizzly/grizzly-portunif/2.1.4/grizzly-portunif-2.1.4.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-portunif/2.1.4/grizzly-portunif-2.1.4.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-portunif/2.1.4/grizzly-portunif-2.1.4.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/glassfish/grizzly/grizzly-rcm/2.1.4/grizzly-rcm-2.1.4.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/glassfish/grizzly/grizzly-rcm/2.1.4/grizzly-rcm-2.1.4.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-rcm/2.1.4/grizzly-rcm-2.1.4.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/glassfish/grizzly/grizzly-rcm/2.1.4/grizzly-rcm-2.1.4.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/alibaba/fastjson/1.1.18/fastjson-1.1.18.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/alibaba/fastjson/1.1.18/fastjson-1.1.18.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/alibaba/fastjson/1.1.18/fastjson-1.1.18.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/alibaba/fastjson/1.1.18/fastjson-1.1.18.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/zookeeper/zookeeper/3.3.3/zookeeper-3.3.3.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/zookeeper/zookeeper/3.3.3/zookeeper-3.3.3.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/zookeeper/zookeeper/3.3.3/zookeeper-3.3.3.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/zookeeper/zookeeper/3.3.3/zookeeper-3.3.3.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/github/sgroschupf/zkclient/0.1/zkclient-0.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/github/sgroschupf/zkclient/0.1/zkclient-0.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/sgroschupf/zkclient/0.1/zkclient-0.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/sgroschupf/zkclient/0.1/zkclient-0.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/netflix/curator/curator-framework/1.1.10/curator-framework-1.1.10.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/netflix/curator/curator-framework/1.1.10/curator-framework-1.1.10.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/netflix/curator/curator-framework/1.1.10/curator-framework-1.1.10.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/netflix/curator/curator-framework/1.1.10/curator-framework-1.1.10.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/netflix/curator/curator-client/1.1.10/curator-client-1.1.10.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/netflix/curator/curator-client/1.1.10/curator-client-1.1.10.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/netflix/curator/curator-client/1.1.10/curator-client-1.1.10.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/netflix/curator/curator-client/1.1.10/curator-client-1.1.10.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/googlecode/xmemcached/xmemcached/1.3.6/xmemcached-1.3.6.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/googlecode/xmemcached/xmemcached/1.3.6/xmemcached-1.3.6.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/googlecode/xmemcached/xmemcached/1.3.6/xmemcached-1.3.6.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/googlecode/xmemcached/xmemcached/1.3.6/xmemcached-1.3.6.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/googlecode/hibernate-memcached/1.2/hibernate-memcached-1.2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/googlecode/hibernate-memcached/1.2/hibernate-memcached-1.2.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/googlecode/hibernate-memcached/1.2/hibernate-memcached-1.2.pom
+Downloading from java.net: http://download.java.net/maven/2/com/googlecode/hibernate-memcached/1.2/hibernate-memcached-1.2.pom
+Downloading from hibernate-memcached: http://raykrueger.googlecode.com/svn/repository/com/googlecode/hibernate-memcached/1.2/hibernate-memcached-1.2.pom
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf-rt-frontend-simple/2.6.1/cxf-rt-frontend-simple-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf-rt-frontend-simple/2.6.1/cxf-rt-frontend-simple-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-frontend-simple/2.6.1/cxf-rt-frontend-simple-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-frontend-simple/2.6.1/cxf-rt-frontend-simple-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf-parent/2.6.1/cxf-parent-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf-parent/2.6.1/cxf-parent-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-parent/2.6.1/cxf-parent-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-parent/2.6.1/cxf-parent-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf/2.6.1/cxf-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf/2.6.1/cxf-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf/2.6.1/cxf-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf/2.6.1/cxf-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/aries/blueprint/org.apache.aries.blueprint.core/0.3.1/org.apache.aries.blueprint.core-0.3.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/aries/blueprint/org.apache.aries.blueprint.core/0.3.1/org.apache.aries.blueprint.core-0.3.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/blueprint/org.apache.aries.blueprint.core/0.3.1/org.apache.aries.blueprint.core-0.3.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/blueprint/org.apache.aries.blueprint.core/0.3.1/org.apache.aries.blueprint.core-0.3.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/aries/blueprint/blueprint/0.3.1/blueprint-0.3.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/aries/blueprint/blueprint/0.3.1/blueprint-0.3.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/blueprint/blueprint/0.3.1/blueprint-0.3.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/blueprint/blueprint/0.3.1/blueprint-0.3.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/aries/blueprint/org.apache.aries.blueprint.api/0.3.1/org.apache.aries.blueprint.api-0.3.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/aries/blueprint/org.apache.aries.blueprint.api/0.3.1/org.apache.aries.blueprint.api-0.3.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/blueprint/org.apache.aries.blueprint.api/0.3.1/org.apache.aries.blueprint.api-0.3.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/blueprint/org.apache.aries.blueprint.api/0.3.1/org.apache.aries.blueprint.api-0.3.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/aries/quiesce/org.apache.aries.quiesce.api/0.3/org.apache.aries.quiesce.api-0.3.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/aries/quiesce/org.apache.aries.quiesce.api/0.3/org.apache.aries.quiesce.api-0.3.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/quiesce/org.apache.aries.quiesce.api/0.3/org.apache.aries.quiesce.api-0.3.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/quiesce/org.apache.aries.quiesce.api/0.3/org.apache.aries.quiesce.api-0.3.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/aries/quiesce/quiesce/0.3/quiesce-0.3.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/aries/quiesce/quiesce/0.3/quiesce-0.3.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/quiesce/quiesce/0.3/quiesce-0.3.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/aries/quiesce/quiesce/0.3/quiesce-0.3.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf-api/2.6.1/cxf-api-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf-api/2.6.1/cxf-api-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-api/2.6.1/cxf-api-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-api/2.6.1/cxf-api-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/sun/xml/bind/jaxb-impl/2.1.13/jaxb-impl-2.1.13.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/sun/xml/bind/jaxb-impl/2.1.13/jaxb-impl-2.1.13.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/sun/xml/bind/jaxb-impl/2.1.13/jaxb-impl-2.1.13.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/sun/xml/bind/jaxb-impl/2.1.13/jaxb-impl-2.1.13.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/woodstox/woodstox-core-asl/4.1.2/woodstox-core-asl-4.1.2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/woodstox/woodstox-core-asl/4.1.2/woodstox-core-asl-4.1.2.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/codehaus/woodstox/woodstox-core-asl/4.1.2/woodstox-core-asl-4.1.2.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/codehaus/woodstox/woodstox-core-asl/4.1.2/woodstox-core-asl-4.1.2.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/ws/xmlschema/xmlschema-core/2.0.2/xmlschema-core-2.0.2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/ws/xmlschema/xmlschema-core/2.0.2/xmlschema-core-2.0.2.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/ws/xmlschema/xmlschema-core/2.0.2/xmlschema-core-2.0.2.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/ws/xmlschema/xmlschema-core/2.0.2/xmlschema-core-2.0.2.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/ws/xmlschema/xmlschema/2.0.2/xmlschema-2.0.2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/ws/xmlschema/xmlschema/2.0.2/xmlschema-2.0.2.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/ws/xmlschema/xmlschema/2.0.2/xmlschema-2.0.2.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/ws/xmlschema/xmlschema/2.0.2/xmlschema-2.0.2.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/geronimo/specs/geronimo-javamail_1.4_spec/1.7.1/geronimo-javamail_1.4_spec-1.7.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/geronimo/specs/geronimo-javamail_1.4_spec/1.7.1/geronimo-javamail_1.4_spec-1.7.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/geronimo/specs/geronimo-javamail_1.4_spec/1.7.1/geronimo-javamail_1.4_spec-1.7.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/geronimo/specs/geronimo-javamail_1.4_spec/1.7.1/geronimo-javamail_1.4_spec-1.7.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf-rt-core/2.6.1/cxf-rt-core-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf-rt-core/2.6.1/cxf-rt-core-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-core/2.6.1/cxf-rt-core-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-core/2.6.1/cxf-rt-core-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf-rt-bindings-soap/2.6.1/cxf-rt-bindings-soap-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf-rt-bindings-soap/2.6.1/cxf-rt-bindings-soap-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-bindings-soap/2.6.1/cxf-rt-bindings-soap-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-bindings-soap/2.6.1/cxf-rt-bindings-soap-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf-rt-databinding-jaxb/2.6.1/cxf-rt-databinding-jaxb-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf-rt-databinding-jaxb/2.6.1/cxf-rt-databinding-jaxb-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-databinding-jaxb/2.6.1/cxf-rt-databinding-jaxb-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-databinding-jaxb/2.6.1/cxf-rt-databinding-jaxb-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/cxf/cxf-rt-transports-http/2.6.1/cxf-rt-transports-http-2.6.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/cxf/cxf-rt-transports-http/2.6.1/cxf-rt-transports-http-2.6.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-transports-http/2.6.1/cxf-rt-transports-http-2.6.1.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/cxf/cxf-rt-transports-http/2.6.1/cxf-rt-transports-http-2.6.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/caucho/hessian/4.0.7/hessian-4.0.7.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/caucho/hessian/4.0.7/hessian-4.0.7.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/caucho/hessian/4.0.7/hessian-4.0.7.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/caucho/hessian/4.0.7/hessian-4.0.7.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/hibernate/hibernate-validator/4.2.0.Final/hibernate-validator-4.2.0.Final.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/hibernate/hibernate-validator/4.2.0.Final/hibernate-validator-4.2.0.Final.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-validator/4.2.0.Final/hibernate-validator-4.2.0.Final.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-validator/4.2.0.Final/hibernate-validator-4.2.0.Final.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/hibernate/hibernate-validator-parent/4.2.0.Final/hibernate-validator-parent-4.2.0.Final.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/hibernate/hibernate-validator-parent/4.2.0.Final/hibernate-validator-parent-4.2.0.Final.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-validator-parent/4.2.0.Final/hibernate-validator-parent-4.2.0.Final.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-validator-parent/4.2.0.Final/hibernate-validator-parent-4.2.0.Final.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/jakarta/enterprise/jakarta.enterprise.cdi-api/2.0.1/jakarta.enterprise.cdi-api-2.0.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/jakarta/enterprise/jakarta.enterprise.cdi-api/2.0.1/jakarta.enterprise.cdi-api-2.0.1.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/jakarta/enterprise/jakarta.enterprise.cdi-api/2.0.1/jakarta.enterprise.cdi-api-2.0.1.pom
+Progress (1): 3.6/10 kB
+Progress (1): 7.7/10 kB
+Progress (1): 10 kB    
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/jakarta/enterprise/jakarta.enterprise.cdi-api/2.0.1/jakarta.enterprise.cdi-api-2.0.1.pom (10 kB at 22 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/jakarta/interceptor/jakarta.interceptor-api/1.2.3/jakarta.interceptor-api-1.2.3.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/jakarta/interceptor/jakarta.interceptor-api/1.2.3/jakarta.interceptor-api-1.2.3.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/jakarta/interceptor/jakarta.interceptor-api/1.2.3/jakarta.interceptor-api-1.2.3.pom
+Progress (1): 3.6/12 kB
+Progress (1): 7.7/12 kB
+Progress (1): 12/12 kB 
+Progress (1): 12 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/jakarta/interceptor/jakarta.interceptor-api/1.2.3/jakarta.interceptor-api-1.2.3.pom (12 kB at 27 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-instrument/5.3.31/spring-instrument-5.3.31.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-instrument/5.3.31/spring-instrument-5.3.31.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/spring-instrument/5.3.31/spring-instrument-5.3.31.pom
+Progress (1): 1.8 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/spring-instrument/5.3.31/spring-instrument-5.3.31.pom (1.8 kB at 6.0 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/hibernate/hibernate-jpamodelgen/5.6.15.Final/hibernate-jpamodelgen-5.6.15.Final.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/hibernate/hibernate-jpamodelgen/5.6.15.Final/hibernate-jpamodelgen-5.6.15.Final.pom
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-jpamodelgen/5.6.15.Final/hibernate-jpamodelgen-5.6.15.Final.pom
+Progress (1): 2.7 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/hibernate/hibernate-jpamodelgen/5.6.15.Final/hibernate-jpamodelgen-5.6.15.Final.pom (2.7 kB at 8.4 kB/s)
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] druid-parent 1.2.24-SNAPSHOT ....................... SUCCESS [  1.047 s]
+[INFO] druid 1.2.24-SNAPSHOT .............................. SUCCESS [  2.856 s]
+[INFO] druid-spring-boot-starter 1.2.24-SNAPSHOT .......... SUCCESS [  0.685 s]
+[INFO] druid-wrapper 1.2.24-SNAPSHOT ...................... SUCCESS [  0.005 s]
+[INFO] druid-demo-petclinic 2.7.18 ........................ FAILURE [02:56 min]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:02 min
+[INFO] Finished at: 2024-10-23T15:40:49Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-dependency-plugin:3.3.0:tree (default-cli) on project spring-petclinic: Cannot build project dependency graph: Could not collect dependencies: org.springframework.samples:spring-petclinic:jar:2.7.18 (): Failed to collect dependencies at org.springframework.samples:spring-petclinic:jar:2.7.18 -> com.alibaba:druid-spring-boot-starter:jar:1.2.24-SNAPSHOT -> com.alibaba:druid:jar:1.2.24-SNAPSHOT -> com.alibaba:dubbo:jar:2.5.3 -> com.googlecode.xmemcached:xmemcached:jar:1.3.6 -> com.googlecode:hibernate-memcached:jar:1.2: Failed to read artifact descriptor for com.googlecode:hibernate-memcached:jar:1.2: Could not transfer artifact com.googlecode:hibernate-memcached:pom:1.2 from/to hibernate-memcached (http://raykrueger.googlecode.com/svn/repository): Transfer failed for http://raykrueger.googlecode.com/svn/repository/com/googlecode/hibernate-memcached/1.2/hibernate-memcached-1.2.pom: Connect to raykrueger.googlecode.com:80 [raykrueger.googlecode.com/74.125.197.82] failed: Connection timed out (Connection timed out) -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :spring-petclinic
+[INFO] Build failures were ignored.

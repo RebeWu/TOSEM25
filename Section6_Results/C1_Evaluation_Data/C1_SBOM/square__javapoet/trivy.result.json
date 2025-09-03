@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:9f569c99-2a1b-454c-8832-5ae090556d03",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T11:31:33+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "17da0eb7-acca-488a-bd84-4674b2280b23",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/square__javapoet",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "4ffa9cad-143b-4946-af09-89d55d9db1db",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.squareup/javapoet@1.14.0-SNAPSHOT",
+      "type": "library",
+      "name": "com.squareup:javapoet",
+      "version": "1.14.0-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup/javapoet@1.14.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.squareup:javapoet:1.14.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "17da0eb7-acca-488a-bd84-4674b2280b23",
+      "dependsOn": [
+        "4ffa9cad-143b-4946-af09-89d55d9db1db"
+      ]
+    },
+    {
+      "ref": "4ffa9cad-143b-4946-af09-89d55d9db1db",
+      "dependsOn": [
+        "pkg:maven/com.squareup/javapoet@1.14.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup/javapoet@1.14.0-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

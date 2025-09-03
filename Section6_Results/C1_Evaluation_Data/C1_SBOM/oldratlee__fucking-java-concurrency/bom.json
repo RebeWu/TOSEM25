@@ -1,0 +1,57 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:f0a54b17-d1d8-4fa7-a1a3-abeefe604c0c",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:25:46.212Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.example",
+      "name": "fucking-java-concurrency",
+      "version": "0.0.1-SNAPSHOT",
+      "description": "🎏 Simple showcases of java concurrency problems, seeing 🙈 is believing 🐵",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.example/fucking-java-concurrency@0.0.1-SNAPSHOT?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/oldratlee/fucking-java-concurrency"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/com.example/fucking-java-concurrency@0.0.1-SNAPSHOT?type=jar"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.example/fucking-java-concurrency@0.0.1-SNAPSHOT?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

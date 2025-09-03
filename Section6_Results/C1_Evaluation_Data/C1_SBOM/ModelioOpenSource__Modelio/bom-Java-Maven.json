@@ -1,0 +1,117 @@
+{
+	"spdxVersion": "SPDX-2.2",
+	"dataLicense": "CC0-1.0",
+	"SPDXID": "SPDXRef-DOCUMENT",
+	"name": "modelio-parent-5.4.1-SNAPSHOT",
+	"documentNamespace": "http://spdx.org/spdxpackages/modelio-parent-5.4.1-SNAPSHOT-5a3c8a74-94d1-491f-a515-126cf0497f63",
+	"creationInfo": {
+		"created": "2024-10-23T15:37:53Z",
+		"creators": [
+			"Tool: spdx-sbom-generator-v0.0.15"
+		]
+	},
+	"packages": [
+		{
+			"name": "modelio-parent",
+			"SPDXID": "SPDXRef-Package-modelio-parent",
+			"versionInfo": "5.4.1-SNAPSHOT",
+			"supplier": "Organization: org.modelio",
+			"downloadLocation": "https://mvnrepository.com/artifact/org.modelio",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "7b13222732b2048fb8c41799f19d643382b259ee"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "tycho-compiler-plugin",
+			"SPDXID": "SPDXRef-Package-tycho-compiler-plugin-2.2.0",
+			"versionInfo": "2.2.0",
+			"supplier": "Organization: tycho-compiler-plugin",
+			"downloadLocation": "https://mvnrepository.com/artifact/${tycho-groupid}/tycho-compiler-plugin/2.2.0",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "7299b6a5e9d01c5cf5b7529f6ef0e82ad81cfee4"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "tycho-source-plugin",
+			"SPDXID": "SPDXRef-Package-tycho-source-plugin-2.2.0",
+			"versionInfo": "2.2.0",
+			"supplier": "Organization: tycho-source-plugin",
+			"downloadLocation": "https://mvnrepository.com/artifact/${tycho-groupid}/tycho-source-plugin/2.2.0",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "7175e30959fcf55f30f38d772fa9b14a05e660e5"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "target-platform-validation-plugin",
+			"SPDXID": "SPDXRef-Package-target-platform-validation-plugin-2.2.0",
+			"versionInfo": "2.2.0",
+			"supplier": "Organization: target-platform-validation-plugin",
+			"downloadLocation": "https://mvnrepository.com/artifact/org.eclipse.tycho.extras/target-platform-validation-plugin/2.2.0",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "8b71fa4b54237dc4994806217289fe9f0b815bc6"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		}
+	],
+	"relationships": [
+		{
+			"spdxElementId": "SPDXRef-DOCUMENT",
+			"relatedSpdxElement": "SPDXRef-Package-modelio-parent",
+			"relationshipType": "DESCRIBES"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-modelio-parent",
+			"relatedSpdxElement": "SPDXRef-Package-tycho-compiler-plugin-2.2.0",
+			"relationshipType": "DEPENDS_ON"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-modelio-parent",
+			"relatedSpdxElement": "SPDXRef-Package-tycho-source-plugin-2.2.0",
+			"relationshipType": "DEPENDS_ON"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-modelio-parent",
+			"relatedSpdxElement": "SPDXRef-Package-target-platform-validation-plugin-2.2.0",
+			"relationshipType": "DEPENDS_ON"
+		}
+	]
+}

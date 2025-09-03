@@ -1,0 +1,105 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:33c850b3-fafc-4712-92b3-8280007db371",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T13:04:20+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "6b1107a6-cbc9-47ca-8691-159aa53d8da6",
+      "type": "application",
+      "name": "/home/dataset/rebuild2/c0ny1__passive-scan-client",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "3a5d020f-ede1-459e-9125-57bd5731a84c",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1",
+      "type": "library",
+      "name": "me.gv7.tools.burpextend:passive-scan-client",
+      "version": "0.3.1",
+      "purl": "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "me.gv7.tools.burpextend:passive-scan-client:0.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22",
+      "type": "library",
+      "name": "net.portswigger.burp.extender:burp-extender-api",
+      "version": "1.7.22",
+      "purl": "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.portswigger.burp.extender:burp-extender-api:1.7.22"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "3a5d020f-ede1-459e-9125-57bd5731a84c",
+      "dependsOn": [
+        "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1",
+        "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22"
+      ]
+    },
+    {
+      "ref": "6b1107a6-cbc9-47ca-8691-159aa53d8da6",
+      "dependsOn": [
+        "3a5d020f-ede1-459e-9125-57bd5731a84c"
+      ]
+    },
+    {
+      "ref": "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1",
+      "dependsOn": [
+        "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:1deddbff-fb52-406e-a7b3-800b3cc67385",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T10:11:06+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "e1d4b772-0b36-4dc2-b0f1-ba5182de707a",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/apache__commons-lang",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "3c7e3012-6d5b-4c01-9641-967426401332",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.17.0-SNAPSHOT",
+      "type": "library",
+      "name": "org.apache.commons:commons-lang3",
+      "version": "3.17.0-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.17.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-lang3:3.17.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "3c7e3012-6d5b-4c01-9641-967426401332",
+      "dependsOn": [
+        "pkg:maven/org.apache.commons/commons-lang3@3.17.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "e1d4b772-0b36-4dc2-b0f1-ba5182de707a",
+      "dependsOn": [
+        "3c7e3012-6d5b-4c01-9641-967426401332"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.17.0-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

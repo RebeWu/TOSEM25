@@ -1,0 +1,1060 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:9075c242-03fd-4c9f-9c67-9c190d4cfaed",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T14:19:03.341Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "publisher": "oshi",
+      "group": "com.github.oshi",
+      "name": "oshi-parent",
+      "version": "6.6.4-SNAPSHOT",
+      "description": "A JNA-based (native) operating system information library for Java that aims to provide a cross-platform implementation to retrieve system information, such as version, memory, CPU, disk, battery, etc.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-parent@6.6.4-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/oshi/oshi"
+        },
+        {
+          "type": "build-system",
+          "url": "https://github.com/oshi/oshi/actions"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/oshi/oshi/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/oshi/oshi.git"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-parent@6.6.4-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "publisher": "oshi",
+      "group": "com.github.oshi",
+      "name": "oshi-core",
+      "version": "6.6.4-SNAPSHOT",
+      "description": "A JNA-based (native) operating system information library for Java that aims to provide a cross-platform implementation to retrieve system information, such as version, memory, CPU, disk, battery, etc.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "net.java.dev.jna",
+      "name": "jna",
+      "version": "5.14.0",
+      "description": "Java Native Access",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8b3cc652920435ad9f801e6d9b2a3497"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "67bf3eaea4f0718cb376a181a629e5f88fa1c9dd"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9b4963d049c735192a46216b392e5f718aa2441f4cb318f999188c0ac39b1a3da31e91da01cca7c6bb37772b4a3d9d8ca18ed719bad54d334da40161f49e2eb2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2338597e15be0a8cb9a26599b744b044cd7c9b73b6e18e8b3db04233140521cde4aff484098d44a0e91a25e8636c5f1d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6f9f4f890574e993942281ad1c97ece05d8987e4933c34f3515168c86466a5d99919129c3158c8d5b71b8b2a91709b21"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "3a4b5c008deee746be7d0a95c42e6a78524b2aa911a83054eb95284b38a8cdc6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5701b6ccaddccecb9dfcc33b72047ad5677e4066e0e981ddaa9a766c6089482b8430f91b39520cfd118ca41e3ec462522be91c0bcf0460934fbc9bf90cd0fadf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later",
+            "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna@5.14.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna@5.14.0?type=jar"
+    },
+    {
+      "group": "net.java.dev.jna",
+      "name": "jna-platform",
+      "version": "5.14.0",
+      "description": "Java Native Access Platform",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3bc3f09a698e6ad250dd093f64fbb8a7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "28934d48aed814f11e4c584da55c49fa7032b31b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6d6e5292b50c53c6b42bcf293cd28ccf32f8580e6818329604af4277e916d375e436b4f3858586f5e07a93405a930e04d88d6384bc9f1ac2d58de4bb7180faeb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bc7ce0c8e1d96c7fb4c6ac63af2cd8f58762e4c75ee07f38363baebdd40a0174b8e58e9e2561e38dd6957075a2450f9f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3b8c6e51db79159954624a33101df8b4e4f97552e71d4acd2e626b7aae8a1cf0fa6bdfb73a1aecb76cc5289fe7bf9cad"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5d093bc369bc9635ad309c8be702dd7c8969f5d6c8099c1aa14735564d81559b"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8c0213d254dbe3e7751782dff5f949cb94b4f61dc4d1c9a1c31a9eb57aa14f6b84babbe91dab27daf539f74bb6b55dbbc46752e534b9e6cea4b39bdb69faf668"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later",
+            "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna-platform@5.14.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna-platform@5.14.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "2.0.16",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c8de8f5d740584cb24b5652cfba8b3c4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0172931663a09a1fa515567af5fbef00897d3c04"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "91c2e7b30f24649bb3edfc7f138c2b7dc715ad36963af159defb80a71205eb7e4c5bcc80d779ef993b567a56724064f190c93985f32665a8df85198a03a2f1bb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ed0cc7ad67343b9fe4df03ea534025bf9d90c112b33cd8920f29890d923c349b69820c9c42b9e8882047af848b74f99d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "331ac707cfa4b2bda44deffce7d2a640abb9ae12968cb1ac4879ba1b45542e3d3ce1016c812ff1f2449336bc7ea6bebb"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "3f68204951bb4baedc34fdd7194d0801042268aba0c58ac5d760779510743fbb"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "d7a2f7359e7b2cd6ae3650d28352bf8789acf5855a3596a3be2a236a94931abf8bacf0d6a457afa43164be53abb19cc223ef4f030822a3295c036c078527e361"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-simple",
+      "version": "2.0.16",
+      "description": "SLF4J Simple Provider",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "58c531dfe60020700c53c45fdf6234bf"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "56d3d8e59293543780ad35af4ee4a5d9c111a588"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "effc32018658bea09d1e08c7d1060ccad46c086960f583d07dd7ffe9c1172a47"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3439eeed44c60d2781a7794a515d3c61f4bfcc8d3a88a10279fae76b791fc602908c33d8f1a13e6dd24c36a680d30da75a7022e290aa7bbea4959706f7d0008b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c1c032be12eeb336106aa99e080460b7fc77fcc7a945dbbdc7ab3aab34c4a85a4e4ff3ee4c47fd9e6be2d2229d087efb"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "30c35ea0df4f923843bcee57476cf61ecd2862657dd168638be381dea3194d35d1e1e71aec642c490cf9f219a1087179"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "fddd51e67ec72585cced7048a8841e77008c3634ad1c50f255590bb2e573b9db"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b7c251b50eb363ad093d467809dc2c68268e48ef3638ec0c28e91d9978a5f34a1e4166ea78cb6c827c4fea6c62385429b10db1080a30f2f242aae67843bf6d18"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-api",
+      "version": "5.11.0",
+      "description": "Module \"junit-jupiter-api\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fc81c1495c12380b4190f6b69d0be84a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "02093fd814e940224cfa5a1882d87cc9d81e25c3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "42aa202fc862f76cc5af65b47b1c0b1961cdd79cd2216405a6dfa2bd20b20974"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "628606a67a06a8c09aae02e4cbac49364e0dbfbedad550c5cd89d1b744bdba3edf2f4c71f1007dc285bb715952458eae4539775987522aa5617bbb325a4d23ac"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dd644a861be4dd375d2078cb5cd05b68b5730a6478fc658b4eefdeb26ddb3f1f9e0340a55d18f481795bc698a6aa4112"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "76caeb975aed7df486660824f7fca3084b56b2c61b0da70f8846115ecc618d47342ac899320e2755e6e29955c7cd357b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cedee513df1cf7a086ced3afdaf3bf496f1722323b3b7fde300c19d118584516"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "83df4e128ae3694bc766cd26e5be14a87a99abcb8246a12731febb062993f30703ba4381c34a7690375d6be0b830d4780e81a6e1790ab1ab4591b9a278b0636d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar"
+    },
+    {
+      "group": "org.opentest4j",
+      "name": "opentest4j",
+      "version": "1.3.0",
+      "description": "Open Test Alliance for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "03c404f727531f3fd3b4c73997899327"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "78fc698a7871bb50305e3657893c10500595f043348d875f57bc39ca4a6a51eda3967b7c8c8a7ec3e8f85f2171bca4aa98823e912e416e87e81c6ba5b70a37c3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "10398b6998c9202a0731e2e19ae1c3f9d8a83582c2663fe7bdda15794ee6fa816727dbd8f7c7164bd5395ee1cfe7c97e"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3abe706fd78509c25a402c7bbf6f9ddf71ffb5b35054864ba0fdf7902207115f888a0ba728fd71d2e87a9360d2498121"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d961907a1bfa1dcda329dca494ffbc251b31fabcaca5ab7095661a8ce3c1d654"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "0ad661617bcac51bcd26f7ad4611c69b1fd9811b50dbf734e041a3243ab1f845e7796620e8a7c40c4a2df3946864598b1251396c7d9bd813203d82710788cce0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-commons",
+      "version": "1.11.0",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "00f120150f50572c9a0500d3812a4cba"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9bb41eff52781584798c487b68782ae3b4126f14"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "609333a4545f9018eb0c59071efd30663a9e9fdce528121b65a04c27e5fc26a7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2ffa55c14ba25911852406e1974f11e956fd9afd6b4854f9c4db9b85f46e7f1678ab7ebc4780b26f1cb23b41abbf12e568e011d7f47e42b92622a838a8a0c4b0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4380108050b0837cb8b43c6e00fa9a49e8e4a74aa076c346a23b3dbbc06a79bdabdcc6d4e77cf66ed648df1472343e5c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "c6c19146a0cf452a502b9c8140e6f943f3bc06ff0211c07b6239b1e67e9e651c9d6e882abf60d28c356ce2b4ccd4ab6c"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5d1ab7bfee383633f99130e14b7bf71df744cdf4ef541651b4d739f038cb5808"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "0e7fee2a41ae61406c019f342f1a04a0ee7d37a599aab86fbaa7a24523ba43814c2d51d64b7076752e35085e8600bd058b408fb1ff56668f48c3792abb4c0daf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.2",
+      "description": "@API Guardian",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8c7de3f82037fa4a2e8be2a2f13092af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7ccd0e7019f1a997de39d66dc0ad4efe150428fdd7f4c743c93884f1602a3e90135ad34baea96d5b6d925ad6c0c8487c8e78304f0a089a12383d4a62e2c9a61"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ae11cfedcee7da43a506a67946ddc8a7a2622284a924ba78f74541e9a22db6868a15f5d84edb91a541e38afded734ea"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "c146116b3dfd969200b2ce52d96b92dd02d6f5a45a86e7e85edf35600ddbc2f3c6e8a1ad7e2db4dcd2c398c09fad0927"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b4b436d7f615fc0b820204e69f83c517d1c1ccc5f6b99e459209ede4482268de"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "7b95b7ac68a6891b8901b5507acd2c24a0c1e20effa63cd513764f513eab4eb55f8de5178edbe0a400c11f3a18d3f56243569d6d663100f06dd98288504c09c5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest",
+      "version": "3.0",
+      "description": "Core API and libraries of hamcrest matcher framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "781023c38b054e9cf1c818c77895e1eb"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8fd9b78a8e6a6510a078a9e30e9e86a6035cfaf7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5d66b6a4a680755cb6ed7cb104fa7835ef644667586ff0737adeb977c39ecdbc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c09968882d8467d43576444b3fab868e175f0826e1d6e2015d1efec8934cdd5ffce8f285a7fc072306711ee0645dea92783a97a9e1dd8206e5e1de5de1ea8e7f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "370f5960e0d1fd7b7729597f9412a388a1fca27a3f097767a11129f6d4487fda27488cc57e5c36eacb476bac12cd93b9"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "129266ff10191f1fd60ee5dd386df52ec10fb8f03a2dd3ec723c4e8455a77934f128b2a560e6a3f3d54a5390527c3d9f"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "750ad10b01940ab4cf06316a16e7ea8ca3f20db603bd844c40edf0b3c0c693b3"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "54da4107c4172ae0602261da2517c13962b8c2fe391348becb87295a831109155d603bec42c411e975fe1fc8b35981f7811dbc7d9dd4a26829902e174f4be307"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar"
+    },
+    {
+      "publisher": "oshi",
+      "group": "com.github.oshi",
+      "name": "oshi-demo",
+      "version": "6.6.4-SNAPSHOT",
+      "description": "A JNA-based (native) operating system information library for Java that aims to provide a cross-platform implementation to retrieve system information, such as version, memory, CPU, disk, battery, etc.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.17.2",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3e1ff7c1f0fda885946619a47ef9d5de"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e6deb029e5901e027c129341fac39e515066b68c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c04993f33c0f845342653784f14f38373d005280e6359db5f808701cfae73c0c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ec62267bf58aea531ec7f253e67974fac89e8aa61e7b54a7fb00edf3132ecb969b510630fd353adbbd2ab7d845a25702f168c296c57983a00bd6abc9ce3630f9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d2de4602f779a456d0037f9d64efa8bcf9a1a9f06e3c628b2a3b2313319e22209cdfab9157f9251243bc05da870bdcf4"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "14618ad7737700ccd941feefd0bbbb7235ecbc1ac0cf22ba1bd72155eb68a800e98fe72f6ea03ab71cb9927a1d117d39"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "800f9886351c0968d6640e9c7e312c963b0146022fcfc27b173d06fe0c581041"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "49ff7e89ab8936043ac9371cc05c57bf88899a91ca11bd50227c58da9e6716c270e38c34bade5ba5cf39ed6443edf538bd25e85127c3e22f6788b84e14f3019a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-annotations",
+      "version": "2.17.2",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e68e7e593ae47e106421688707683297"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "147b7b9412ffff24339f8aba080b292448e08698"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "873a606e23507969f9bbbea939d5e19274a88775ea5a169ba7e2d795aa5156e1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "006d3a054b22daa7f378b005cc29b3544dc7f3b509176e0eac946e0a3bafa73b824bae61b5183b61938b19044d2142a285da2fce2ffdaef5bfe91b2d8dcb6804"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "edb09e196ede070ba1ab1b99e96be6049f60b664eb89e60e28f08327e510e7aedf8c4696bc719113d24fe3367b8b89b7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9c54c25762e7b5e05c5e17deaa35ef5b9af764fb3e19bd790479920d9fb7084f3e89dd2ea2ef2fd680e72aebe74ab271"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5d1625676fc95b4625ef73658e47074a24804518d1455a610ff40b3017b1b86e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b4354ed913789689ac4f7dc7385aa2de383324a6b8ff59a2497b6b605c2451bec372c8a4335189c916b24c7a68e83102e0f53fca54c2389f2006ccc84a5eaa17"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.17.2",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "50c2dab1f29136714d5ef5c6c640336c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "969a35cb35c86512acbadcdbbbfb044c877db814"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "721a189241dab0525d9e858e5cb604d3ecc0ede081e2de77d6f34fa5779a5b46"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "694ae3bf756421d925f833f59a6309c7748ac3a68b28ed4de8ce0d6f93347dfc19991d1106db911c7da78e20734e6f44a02caef751150378a6ffa638c80fc75b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "acc969e3c312f9d2694e3202eb601dbe2317cb9a444dcb67f6e0f00871f6d5593bebcba272afab55f2541c6a7a107842"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "890610781e8f8c3c1283d8f6bd446d19dd5d83107a852f1446d5d2a4fdb57ff611b36b2267eba46746a305607c5e586a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a4b8acc3fd90cc86a9a1507a3e51abf984521f9189218f17a3b551e0a7ccdf44"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f55e7d0b7a68919c8f8d3b5472796ecb82df852a97b1bb4bb0b45d1f9408d50545b717e8632f7ff975b77541e4d4b35de6ed32eeaff556677227b0985a74172b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2?type=jar"
+    },
+    {
+      "publisher": "JFree.org",
+      "group": "org.jfree",
+      "name": "jfreechart",
+      "version": "1.5.5",
+      "description": "JFreeChart is a class library, written in Java, for generating charts. Utilising the Java2D API, it supports a wide range of chart types including bar charts, pie charts, line charts, XY-plots, time series plots, Sankey charts and more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f39186dfa4084491a92094f6ed195427"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4147651ba863c28090a585a6f1e91c7a9bcc1f12"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0912b43a7dd4456c9fd4012fcc9c7b14fd70732adfeaead996824b734a036d5a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bdf563bdc4544e2c2ba8d541ffb7e1da9d4b347f75b8a3330f4f5456bc8272a8b272ce12f15da9aa9fcba2edb4c3f8ca1d607f11b10d3e8e5bc94b26020a85ad"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4a82bc01c8aa83bc74eee8644f9cd7df8ecacca7354d141504b18a1f912e18ff18d934961f097bbaa788ec4d691fc380"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "f4c9f88f2a3a2813da9c6d9b514e83b84ab05ec240bff85701aa76ac000485434a80ce72711a755fa1cbbd9cb4a46843"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "6ea207250134cb4a452072d9e4f2640eed09580662dcf4cc2fdd60e9ae858330"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6a1c92913d885faa660a151c7759e1cd4c80db7a241cd91fdac50fe0e6b50ce8d5ca6e88d4b881cf6e6d937ceb457cd5b03fee7ddf2598e73d78c7ba86e35e89"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public Licence",
+            "url": "http://www.gnu.org/licenses/lgpl.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jfree/jfreechart@1.5.5?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.jfree/jfreechart@1.5.5?type=jar"
+    },
+    {
+      "publisher": "oshi",
+      "group": "com.github.oshi",
+      "name": "oshi-core-java11",
+      "version": "6.6.4-SNAPSHOT",
+      "description": "A JNA-based (native) operating system information library for Java that aims to provide a cross-platform implementation to retrieve system information, such as version, memory, CPU, disk, battery, etc.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "net.java.dev.jna",
+      "name": "jna-jpms",
+      "version": "5.14.0",
+      "description": "Java Native Access",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c3a153b373aa094253a6742420ef51e3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9513388696e34db7c9b564aaec0ccbd7395e9389"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "204912ead5e0891f53aab7be346b75758abbe38bd9fb2d320bfa21bbca6905b7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8fe8be95eb43776f636531a9631ec9245fcfb11f587a4a326400aca510895340680ceb380f56de79307f5787377703224598f53de6d7b9337ab332ec643c3122"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f4f937fb278738230d595dc7f552197639f3f51fc1c9aeee7c62c41f125ed34c6a2094e6be22610d3445329d9ea9322d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9ee2800b3776c21104273a1ae07d57dec28bc0eb321ad5a0443416eb73007ecf3ec73c863ef68d25e889385a57ae7d60"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "4da8328f47e8e73cd502de2bfe7297a048aa70a6cd37d2c072a4781f88ad16be"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "507ae005a5442ed4c53616f49489f771a39ccabc6a60a22f5d2db1fcdbb644a84c214f8d5c7bf0264d9858d81e415dea7a16a0fd605f17e61ece72fa656abd6f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later",
+            "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?type=jar"
+    },
+    {
+      "group": "net.java.dev.jna",
+      "name": "jna-platform-jpms",
+      "version": "5.14.0",
+      "description": "Java Native Access Platform",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e47bdb4498394d706a5dfb2173006531"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "24fde384a42c2c75c46116edda48895e5763fc85"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "60dd009545f8cef45a9e6e31cace03dc28ab335220a64b24083045eddc351d45"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "88ab95244fd16a9bc22b64be92e6cdb21df8d0226d9115f77f6722cefff2913e66ba3a552b285367d796c4a0217b4d6a0ef46c6901102a054cddd0c9b0013e85"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2715e6b2653fcbc07bcec2a8f4c7cf0226af748cf5288c78a03354fc469293d185acbfe7ce2fa807c9e3e12436ace74e"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "8054e5c6e55fd42d7c2e5b8ffa35cd19f4baae5df5cf6e6856a2817270f8143110089274fd226fb5f5987e1325d177ca"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "fa3ac12b53dc70bec3080e37a151e1d120eccf6d2ccdbf2cb47568f52e86fece"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "87d04ff7edddbce4331b582442bd465d55aa626265b117d4b3f9cdc6172d449a1b8406e380ff099b054ec5538266dbf35f3fbb03afccd406ef280029bd8327ba"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later",
+            "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0?type=jar"
+    },
+    {
+      "group": "com.github.oshi",
+      "name": "oshi-dist",
+      "version": "6.6.4-SNAPSHOT",
+      "purl": "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT?type=pom"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-parent@6.6.4-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT?type=jar",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?type=jar",
+        "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?type=jar",
+        "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT?type=pom"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna-platform@5.14.0?type=jar",
+        "pkg:maven/net.java.dev.jna/jna@5.14.0?type=jar",
+        "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna@5.14.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna-platform@5.14.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna@5.14.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2?type=jar",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?type=jar",
+        "pkg:maven/org.jfree/jfreechart@1.5.5?type=jar",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jfree/jfreechart@1.5.5?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?type=jar",
+        "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0?type=jar",
+        "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.oshi/oshi-dist@6.6.4-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT?type=jar",
+        "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?type=jar",
+        "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?type=jar"
+      ]
+    }
+  ]
+}

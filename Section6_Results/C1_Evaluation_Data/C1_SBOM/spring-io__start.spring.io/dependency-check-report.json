@@ -1,0 +1,1041 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ],
+    "analysisExceptions" : [ {
+      "exception" : {
+        "message" : "org.owasp.dependencycheck.exception.InitializationException: Unable to read yarn audit output.",
+        "stackTrace" : [ "org.owasp.dependencycheck.analyzer.YarnAuditAnalyzer.prepareFileTypeAnalyzer(YarnAuditAnalyzer.java:171)", "org.owasp.dependencycheck.analyzer.AbstractFileTypeAnalyzer.prepareAnalyzer(AbstractFileTypeAnalyzer.java:83)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.prepare(AbstractAnalyzer.java:102)", "org.owasp.dependencycheck.Engine.initializeAnalyzer(Engine.java:830)", "org.owasp.dependencycheck.Engine.analyzeDependencies(Engine.java:666)", "org.owasp.dependencycheck.App.runScan(App.java:262)", "org.owasp.dependencycheck.App.run(App.java:194)", "org.owasp.dependencycheck.App.main(App.java:89)" ],
+        "cause" : {
+          "message" : "java.io.IOException: Cannot run program \"yarn\": error=2, No such file or directory",
+          "stackTrace" : [ "java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1143)", "java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)", "org.owasp.dependencycheck.analyzer.YarnAuditAnalyzer.prepareFileTypeAnalyzer(YarnAuditAnalyzer.java:152)", "org.owasp.dependencycheck.analyzer.AbstractFileTypeAnalyzer.prepareAnalyzer(AbstractFileTypeAnalyzer.java:83)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.prepare(AbstractAnalyzer.java:102)", "org.owasp.dependencycheck.Engine.initializeAnalyzer(Engine.java:830)", "org.owasp.dependencycheck.Engine.analyzeDependencies(Engine.java:666)", "org.owasp.dependencycheck.App.runScan(App.java:262)", "org.owasp.dependencycheck.App.run(App.java:194)", "org.owasp.dependencycheck.App.main(App.java:89)" ],
+          "cause" : {
+            "message" : "java.io.IOException: error=2, No such file or directory",
+            "stackTrace" : [ "java.base/java.lang.ProcessImpl.forkAndExec(Native Method)", "java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:314)", "java.base/java.lang.ProcessImpl.start(ProcessImpl.java:244)", "java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1110)", "java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)", "org.owasp.dependencycheck.analyzer.YarnAuditAnalyzer.prepareFileTypeAnalyzer(YarnAuditAnalyzer.java:152)", "org.owasp.dependencycheck.analyzer.AbstractFileTypeAnalyzer.prepareAnalyzer(AbstractFileTypeAnalyzer.java:83)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.prepare(AbstractAnalyzer.java:102)", "org.owasp.dependencycheck.Engine.initializeAnalyzer(Engine.java:830)", "org.owasp.dependencycheck.Engine.analyzeDependencies(Engine.java:666)", "org.owasp.dependencycheck.App.runScan(App.java:262)", "org.owasp.dependencycheck.App.run(App.java:194)", "org.owasp.dependencycheck.App.main(App.java:89)" ]
+          }
+        }
+      }
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "spring-io__start.spring.io",
+    "reportDate" : "2024-10-23T19:12:59.642268632Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "Actions.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/Actions.js",
+    "md5" : "24383a73eb5f0cf59d63d73617f50567",
+    "sha1" : "e2878ab2a0de53373adc6d00653ad3dda47d530b",
+    "sha256" : "736336a2503f4be5e7cf3f508538bfb16226cac4c04a206392a76e86ac963e65",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "ApiUtils.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/ApiUtils.js",
+    "md5" : "7cb53bd9c2d9c72e75e082043d7760ca",
+    "sha1" : "34a2d56a0e0c078fcbcfe267dedc00db60589ecd",
+    "sha256" : "1fd20e61f2c85c4db2c4fe865edfe9a5fbdaeebafca1b9aef84e5d564389eecc",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "ApiUtils.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/__tests__/ApiUtils.js",
+    "md5" : "cad0b265a6152f00cd8e4f0fdf2d343e",
+    "sha1" : "994677af0335df7fffa9d90add335c89e0a3f63f",
+    "sha256" : "163eb23b61ea66a092c014e5906eb84c5de370c60d1e0ab5ddc9465dc95de850",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "App.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/App.js",
+    "md5" : "534697558d990500b8841577c9a421c3",
+    "sha1" : "4a4b1bd4e6fc8c9dbe9621f65030e1d1c820f2e4",
+    "sha256" : "090a18a28bf9a3937376c80c948e369d57bf8114ac5b659d5c8003259be26e2d",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "App.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/reducer/App.js",
+    "md5" : "cd8dace74e15d9c2cddc947eac619f9d",
+    "sha1" : "d5faa584fa73b63fcbf18f57fd94a02ea3fbe7ae",
+    "sha256" : "69e0f5d4a224fba4d8cde4b5df63a3134d9f71f9c9f8f4e319c9201f1962486d",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "App.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/reducer/__tests__/App.js",
+    "md5" : "5ffecab56e54bd6358cec7f8e17b4b3d",
+    "sha1" : "e632baf636616b07d57ca39028f6a77a42114190",
+    "sha256" : "0f4d018d6b3c1e02b1dbb8a0b589b4528b20625e6433e930c2fcf0c84f3237c6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Application.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/Application.js",
+    "md5" : "345b99508f0dc576a2f60f273ac4ba0d",
+    "sha1" : "dbe3c33ee0e677bfd5b8f5acf0031f63b6146e69",
+    "sha256" : "644727234439ece42f9d4b15a9c786dd28a714c49dc1f191640f097168b3353b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Button.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/form/Button.js",
+    "md5" : "3b1dd04e57bef6349cc8b7b9fac5ecef",
+    "sha1" : "90a584c8575815e1db56a25c571daa952164f41a",
+    "sha256" : "11dba727c802758bd85a2db462ea705857adbb7fd16d325da20d0b1bf9b39d95",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Close.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/form/Close.js",
+    "md5" : "d0526e6ad112625a63cd58d60a11f334",
+    "sha1" : "e34e0eb92ed50a575cbc7a4b0681ad23b5ece349",
+    "sha256" : "2b688db35999b28e39f18fcc10834089ef1e025270898119bf5bab6ecaf99158",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Code.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/explore/Code.js",
+    "md5" : "ba30730e396d27449bac4b3e219f0bb2",
+    "sha1" : "fdcfc48460862681b59a55badf008dd5854a33ee",
+    "sha256" : "10f06ef194a73e272892ab5a655244eb4b1b69049302ad209554140663b0fb2a",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Control.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/Control.js",
+    "md5" : "a26dc53fe9d51207192bcbb39cd15f2d",
+    "sha1" : "dd203d7d995abafd563cfaaee41db59c9c8614f4",
+    "sha256" : "d7d53c507418d45f18ea82c652280a35c7c6f11416da3d290fd8f6ede8c37b8c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Dependency.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/dependency/Dependency.js",
+    "md5" : "dfba4a8e8a8cb1aa432e546fdc3b3028",
+    "sha1" : "9871d176b849e54954552821c8a10ba57716984d",
+    "sha256" : "b7872f343e4597d29979c5c83130f7918a5c92db535394563bee137f230b2b17",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Dialog.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/dependency/Dialog.js",
+    "md5" : "a1c3d49aeef62117e2b33b6156bf2134",
+    "sha1" : "8ac6c5267a46b08df2b0c299fc3f40858545dcb4",
+    "sha256" : "4f1e35caac5cdc7b14ee578bbb9bf63bf4f01a76817a0aa2088630767b4dea68",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Explore.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/explore/Explore.js",
+    "md5" : "603cc403e894068f7024e23188ddac7e",
+    "sha1" : "d70fd4f172763cbfbfa3ed5eac66046bb233b403",
+    "sha256" : "ec3e5b34bb55de12e7d323c46d97156e8ff6f78d9b9fbe1d2ec86d3ad323492f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "FieldError.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/FieldError.js",
+    "md5" : "99da35e64b05829906fdcc33b48c075d",
+    "sha1" : "9abc8b88e14326b17ee5de8f13a06ecef6ac546c",
+    "sha256" : "38f2bace594c73544a8166b0cea9d47fd291f9f198a9805c7c9c4272e470bcef",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "FieldInput.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/FieldInput.js",
+    "md5" : "6ac6e2244bf2cfa312558ba71db22b24",
+    "sha1" : "ff16342814650faf75baa0ae0610dcad63a4b0ee",
+    "sha256" : "30e047fa6d11cb8a0746c5eca56eb0dfa6358c94178bdd4be592b02275f38e9f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "FieldRadio.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/FieldRadio.js",
+    "md5" : "27492863fb5cfe1f31a8eeda718d448e",
+    "sha1" : "6db4577e1e9c7fadf03ee16007c114dda9e128a9",
+    "sha256" : "297b17f76942b4e1d1b438d670d67eb4ff0cfcc8b22e60d4e8badc68d18fe288",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Fields.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/Fields.js",
+    "md5" : "4d33904cc0862e41ae9b08cc9b0cbb63",
+    "sha1" : "d5499a594642ac2352f73e10344b39652c1f3c1c",
+    "sha256" : "071663d0daaf4d70ac3f7d1736e35037cf631e9f40503e5f448566280202cb14",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Form.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/form/Form.js",
+    "md5" : "d801945cd62548fd9861bafe1247fae8",
+    "sha1" : "fee20c58682f7b61e74d94818376fd9eeb9d86b0",
+    "sha256" : "a58ef3267c5db0e6824047284acca2591120866dbf159a3685d45ec4a8247e6c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Hash.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/Hash.js",
+    "md5" : "d863572fcfcb7603a138e1652c347dfd",
+    "sha1" : "154a9bf891f9c25ba85db94da8d2743adf790eb2",
+    "sha256" : "9c090fef898894f9d5a596c6d0f810e29ec7c4e3dab9f1d09a88e4a4c8432ba1",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Header.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/Header.js",
+    "md5" : "fbe068748e59c99ce84f0fcdc193d70d",
+    "sha1" : "1ea6839846ee7b34f5ed003bb656158a9fe3455c",
+    "sha256" : "53ab944e68f541f4668056e4253faabc005ba48154584c06e802f060834a84c6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "HeaderMobile.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/HeaderMobile.js",
+    "md5" : "bdd9ac267b059fbce592c2c45da9aac9",
+    "sha1" : "5c6e91192d9adfacce799bc2aff0cff39aca98ad",
+    "sha256" : "be6f0284bdb9cd3f67d9d94634453b0e108f9f8209aaeea38bf55afbf56dd669",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "History.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/history/History.js",
+    "md5" : "1a2f8abc5ad1a2c16cb44ae7f47533c7",
+    "sha1" : "4e0b5e2aaf505228e7fca18ca271f3dd541a4048",
+    "sha256" : "7be2b650ef527532c8d1383bc81baae7e111bceb0611fca8d2692cf74f43cde9",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "HotKeys.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/HotKeys.js",
+    "md5" : "525527135f72462241ea4826d31ccc20",
+    "sha1" : "8379d1e73e8e2b560c7c24b512bfdbcc78ad8938",
+    "sha256" : "a0b02e9a116ac2a3730229cb418d213b6dbb15408cff096cf82677ec4ca0d1fd",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "IconSpring.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/icons/IconSpring.js",
+    "md5" : "c9c3b7a819cbdd230e74a9a790b825e0",
+    "sha1" : "458ef66951f91e4f7c3688d0d2f854f1f8141fcb",
+    "sha256" : "c433a196386928674251d392a5937e94b67693843145121f44a6ea18439eb186",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Icons.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/icons/Icons.js",
+    "md5" : "d2f9c415eca3e139b1923c1bc9782a49",
+    "sha1" : "3447b0509d4f86aafd88a2b477957c72b90e93ad",
+    "sha256" : "609e379b933eaafd4903723a755897302aeaaa5d38adb7c572e284dcfb60b80c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Initializr.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/reducer/Initializr.js",
+    "md5" : "092b6327903a522e40a71c455ae204df",
+    "sha1" : "de7562e0e29cd299b8240b6b7de7d8c79ff29dcb",
+    "sha256" : "f65dfdbee7a63d14c72ba3183c5d5e8c4192de6555c1626bfceda5ec606ca8f2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Initializr.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/reducer/__tests__/Initializr.js",
+    "md5" : "9db8579e0794628adb32665fe6dc9b7f",
+    "sha1" : "749af26621fcd0f585c80900cdc8964d000360f6",
+    "sha256" : "9d86e990ba43d73aab1a037521d0741778c4e3b566aac2af2c1551317f8f72fd",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Item.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/dependency/Item.js",
+    "md5" : "0e860ad1352a12087a8af14da141c574",
+    "sha1" : "591b6c17d52937f978aee89f71818322657eb1f5",
+    "sha256" : "1a8d424dcd2cbf261a17bc958672775684a0e422d46d4436392e5a346f86f8d6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "List.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/dependency/List.js",
+    "md5" : "bca4f27a5f403b22df226308d904e74e",
+    "sha1" : "33b8c9b5510de3144fde869d810c1fde6dd7a10d",
+    "sha256" : "d3df9483df8c1ef270b8c1c89ae51c02cdafd11871ffceff46f769e04b848910",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Loading.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/Loading.js",
+    "md5" : "bb9242cd8ff1ba8706d4d135f86e0a72",
+    "sha1" : "4aba6f81a34a8ed8ef49203c13beac757030340a",
+    "sha256" : "2a6602a13280ae82cea07dbc391f335ef69d7fe66713ff3201738a9a55c1088f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Loading.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/explore/Loading.js",
+    "md5" : "e783395e3c0f0d191bb7fc1b27ec75ca",
+    "sha1" : "b024fafd273c5ef8a7814fb001699c3aa16c5210",
+    "sha256" : "2a87be7132f365ba549d4543a21d6822ff145f7910a965480a4c5b31c628b4d7",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Logo.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/Logo.js",
+    "md5" : "40c907a08d132670947ebea4df1efd52",
+    "sha1" : "07d919ab53c7779c54859ea68b17d0a27a5f4130",
+    "sha256" : "8e4b86b976d523ba14f42ff1a86dbaa58bb59f1a2668610aaf823cffd1ea4ce7",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "LogoMobile.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/LogoMobile.js",
+    "md5" : "3310f147491edb5d657ab65dadeff760",
+    "sha1" : "3296b73a29c188f45de45aa3c5fa568157f1b921",
+    "sha256" : "8cb33a980e1b3b0de955cff4f3d75b1fd3da8a63ac21c74513e45473161f40a5",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Modal.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/history/Modal.js",
+    "md5" : "b2e0f5b01d85d18058baf52ee382564c",
+    "sha1" : "e736a680c3b9aa7a692ff318e614b891ca717e14",
+    "sha256" : "246c5b1947c6e62cb6c899855c4eca2085e24e018c89d61626937957f7b26fe5",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Overlay.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/form/Overlay.js",
+    "md5" : "b14c36022e8a77d17d92687917bd37fa",
+    "sha1" : "19d15458c7cebf7c13fae342819b3279e1b41504",
+    "sha256" : "d4d6f7192dc69bc7bbeb7009b4f7ca6cc7e045d383c8c08b57f773804fd92444",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Placeholder.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/Placeholder.js",
+    "md5" : "71e57304dc5f06ec649308eda8130efd",
+    "sha1" : "363c717918c82b789c04586575d7bdc8baa3578a",
+    "sha256" : "db33fef0bb584902c32a8a0fa2e9791d59346e506f85b152498d68d4c54d5d9b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Popover.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/share/Popover.js",
+    "md5" : "c26671aa698981efe7f7b3afa4106d49",
+    "sha1" : "d6be6ac65fc7a6f0ace43bef8a605fece9f459ff",
+    "sha256" : "5cc5bf8f9d64851db656a0227da8e7de1145599efeb438130d954f30adcbbaac",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Radio.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/form/Radio.js",
+    "md5" : "b851655d3eb740da76a6fc83ec5419c8",
+    "sha1" : "a97b5788b2b95285a2d62958564c77091c3a30c3",
+    "sha256" : "45eeedcfce0036d34719be7ac09ef8546e3ff91c1c44a62ab64681b4cb1d72b2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Select.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/explore/Select.js",
+    "md5" : "9c084ef792cc87b9f0807c61353cf3f3",
+    "sha1" : "a061b326390c8f3d8ddf9625b708ddd8b01b3cf8",
+    "sha256" : "f912ba32c9412865058c3d5f0c39088a585691a01a9943924cc11dae5f8a9ad2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Share.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/share/Share.js",
+    "md5" : "75c7b9671170ee35f7b0a7568ba3e0b2",
+    "sha1" : "6299c2120c2d6c3a969d07e76a694983af8bbc95",
+    "sha256" : "3d662b7ad1e76c1421c0519ab35c9d61f7215694dfc59bec103d7dc24d5419c2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "SideLeft.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/SideLeft.js",
+    "md5" : "b51b98890b5ab7ac7d4c7ab9da6e23a9",
+    "sha1" : "dc6e9435d80a18d89534cdac50fc2abb90b31083",
+    "sha256" : "cb74d6889c358083a163bbe17a8c318a704c4ac935aac3432e78d1d248e2b4e7",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "SideRight.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/SideRight.js",
+    "md5" : "c4c1bb6f7c59cb186f1f48fdec41a15f",
+    "sha1" : "ba2b3c66a5fa3b98aa05839d69bc6f2862907395",
+    "sha256" : "ab6925225979e1270b9bcbd0ceb56f3f7167b245293f939f69297db604fccaa6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Social.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/Social.js",
+    "md5" : "f209a02d25c5aa0a16f8cc1c5f3f89f4",
+    "sha1" : "2f3f44116dc867c5484f68e3a906ecca0162d27d",
+    "sha256" : "5d06ebc81b2595f0a7fde241b8ee514b67a27ceddf40538b155f6b11aa61b28e",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Theme.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/Theme.js",
+    "md5" : "d5f5fd948263ebd5bdf4489e944924cc",
+    "sha1" : "9c75f0e4589373becbc9aec123f3e8f987a5d616",
+    "sha256" : "4d021250baa1997b7c75b2d3b8a4926422eeb968adac1af3a2f03e5b7b62fca0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Tree.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/explore/Tree.js",
+    "md5" : "5aa8954efdd741fa93197a52aa01d559",
+    "sha1" : "0ad031aba734d63d2e83dace5d54277fe95d20b3",
+    "sha256" : "325577d736b6fe0f6725e16141a84b7ca5407ed4a4aeaa4acf34ebecf0e2498b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Utils.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/history/Utils.js",
+    "md5" : "15a816d2ecee9e0b3a79e4dd535bd199",
+    "sha1" : "6d7df786fccefd9aaa53f228a24a02df33d89a0d",
+    "sha256" : "b4d0ffd6e33d8e74a7ec7dd7a6e0579d00c57fd41d921f0e127a74cdaa0987f5",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Version.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/Version.js",
+    "md5" : "9ef7412225140c7b387f689b3812afbc",
+    "sha1" : "587c8dd20364842434ae585c3dabb51fd4222e8e",
+    "sha256" : "9bffbb607ca79581610f902804c86a62be40f4634653555734e0f7830e55e4ae",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Version.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/__tests__/Version.js",
+    "md5" : "e9d5290c6f8fbe9cac341e1e55f7067f",
+    "sha1" : "4735f744ce2b484277a73255aafd11fdbf050c09",
+    "sha256" : "f4d85670ee56d3b3c613ffbe221e13f22d3533743bcc6a413ee8c57a8a2d72b3",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Warnings.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/Warnings.js",
+    "md5" : "e6a49847b7b5e4758ea1f7c3182e4941",
+    "sha1" : "4f17701d73f2f905229344b03f6f30680d581015",
+    "sha256" : "777903a621804f7a61ff4af22dd9149c07fefcffa87521bf27fa278005138a15",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "WindowsUtils.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/WindowsUtils.js",
+    "md5" : "867a8b3ba5000687dc26d90fdbc54af2",
+    "sha1" : "11d013eaa14a6ea026bcf4b9b3ffe532bcab3a07",
+    "sha256" : "6f1b6a004223f18bbe826840e251babdf1eedb14a1b1aee0c5b451f2ae30e993",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Zip.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/Zip.js",
+    "md5" : "454772137061e62f76d83b346a895744",
+    "sha1" : "7fae951204384d2bca07748c3cc1df7454ed99eb",
+    "sha256" : "8ebcb66f6b95d491c85b1145e6a96d27c6dd935e90139febd86fa60b1a45f666",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "Zip.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/utils/__tests__/Zip.js",
+    "md5" : "35c8944395ee4f36cd386a9bae77eb97",
+    "sha1" : "1645f2bf5ed93ed0243dd1a8bc43791fa11d8bd4",
+    "sha256" : "0bbd805c36b820762f1c163b8d21855390762f73973aa5d5b0abc5b4ffac7d1f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/builder/index.js",
+    "md5" : "63107cf71cdb181680da162b958fdd28",
+    "sha1" : "db794392e04eb90889814582ce6cc10808a97e0c",
+    "sha256" : "b345e9c12f2b4a9329659754fad55dd2c0ffab652e16c983bdc7b5a2276e4d9b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/dependency/index.js",
+    "md5" : "bff3fe65976f63af7c9dc95c7422bd83",
+    "sha1" : "1fec3f4ad4aa51873ad04934a90d6d50cf133b33",
+    "sha256" : "1a8fd3fc1c7d93bc301bba9880bc8a3339247bbdb1b573e0b1b58086e48c479f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/explore/index.js",
+    "md5" : "f39e090c5aaa3f573bd7f2cb240569f8",
+    "sha1" : "492834c00cb1f19c3fb664e365f78b0db3e1b35b",
+    "sha256" : "6af8e20a23ceebf96798cbf20f0b84e7921c8c145b09effdca9f31e74bb171c8",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/form/index.js",
+    "md5" : "dd6eac5ba07eea9cb32d8df719a6b3af",
+    "sha1" : "7af5deaf49bb8dfd675790a375fd0317bcff3b3f",
+    "sha256" : "ae5cdf29560c0f770b918b765e9182eff12ceb49ce17f170711a350566731052",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/history/index.js",
+    "md5" : "52ad1873357d4d34f2123c4d84ae87e4",
+    "sha1" : "04bcee4b40e86aabe96a5aa51d680355e1128229",
+    "sha256" : "5a0800e30ec48b1fbdb72ab170a4fcb268114189df06477e6730f6cf9566516b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/icons/index.js",
+    "md5" : "131057c45a786552625371731acdfbf0",
+    "sha1" : "6dea6056e0b89341f1274e1a533b84dff32caba1",
+    "sha256" : "07847d0ff13b3cf44f3c5eb3655ff12dae036064568e6cd628b3ff373c43969b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/layout/index.js",
+    "md5" : "1797ee4ec4737df8ce00602d16a9df41",
+    "sha1" : "6e6dc4643592d68f23b3cafd4e72f6ea5bae0716",
+    "sha256" : "4dd6b2e0d3d764d82e70d99041fcdaa9ec07bae792bc8910b2ef67939b3e3c9f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "index.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/src/components/common/share/index.js",
+    "md5" : "cf6c009dce5f405b91fdced04b6b990a",
+    "sha1" : "321b86fc785ed971287dfa8074a86537bf53d012",
+    "sha256" : "c44e622b426bc0e94c0aa46a1362d53eedccdd51a205b13969d3b4c30b27305c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "package.json",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/package.json",
+    "md5" : "1fd52acd47178253673263ed51819d7f",
+    "sha1" : "4c9d78c4251af79fd6e2754a9d2c466b716a7ff4",
+    "sha256" : "c2e0b6181bb1693a985ae0b33253d944061faed563da707971ea19e7c5ef9b51",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "setupJest.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/setupJest.js",
+    "md5" : "d47b69e043fcb2c0d77e88cb93307dcc",
+    "sha1" : "11ec6d8b56abbfeeb8817e732a913b15aac6a8c0",
+    "sha256" : "c7eaf3425c181b7c37f99286f743e160f549f494910f951c6f8e19fd8a11d8c0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "starter.mock.zip: maven-wrapper.jar",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/dev/starter.mock.zip/demo/.mvn/wrapper/maven-wrapper.jar",
+    "md5" : "f24493a75bff0bff5a83b097f6726f11",
+    "sha1" : "ca0763264dc2e879c0ec8f3460f35d017fd8f61c",
+    "sha256" : "1dfe794c50f17f7808b1ed3cde3c009ba9a1b56aeb5c54e1dd3c3b1a93feefe7",
+    "license" : "Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "groupid",
+        "value" : "io.takari"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "apache"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "maven"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "wrapper"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor-Id",
+        "value" : "io.takari"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.takari"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Maven Wrapper"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "takari"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "cli"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "maven"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "maven"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "maven-wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.takari"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Maven Wrapper"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "takari"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "version",
+        "value" : "0.4.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "0.4.2"
+      }, {
+        "type" : "version",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-version",
+        "value" : "0.4.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.4.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.takari/maven-wrapper@0.4.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.takari/maven-wrapper@0.4.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "webpack.common.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/webpack.common.js",
+    "md5" : "d8d678d3e8b7ac735e653e5b6387156f",
+    "sha1" : "fc030df5647eaebb45364511422ea88387e31018",
+    "sha256" : "63327e618c392a38ee436aa1727a397d8375e8b7f6846f76bf3d9af59cdc6a85",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "webpack.dev.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/webpack.dev.js",
+    "md5" : "decb6aabc194fc2050fb41403dd507c7",
+    "sha1" : "0059b87963df564a5ff5259c0b1dd975772a7155",
+    "sha256" : "a3ac82a4953de8fec084f1bc2af5f5627f1eb9aeb199cb8a74e318ba5650d7b6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "webpack.prod.js",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/webpack.prod.js",
+    "md5" : "b55562a8070019e14a60169f6295b613",
+    "sha1" : "ae95a38d893bd3f31ab395dd7c2e830812d3d7d0",
+    "sha256" : "b2cbb2f3c20c45a0cd0794eb82552df3cd271da4319a9beae9d876c9d48e5284",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "yarn.lock",
+    "filePath" : "/home/dataset/build1/spring-io__start.spring.io/start-client/yarn.lock",
+    "md5" : "760de45a8790ed439e5b0c1edea75625",
+    "sha1" : "586e473e9cef9425ad4c1c27fd723dfdd6f72d33",
+    "sha256" : "d8a211bb139c164fc2c73603174de8ca4edf8beac0009b0f7e0df6786a7f4d94",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "yarn"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "yarn"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  } ]
+}

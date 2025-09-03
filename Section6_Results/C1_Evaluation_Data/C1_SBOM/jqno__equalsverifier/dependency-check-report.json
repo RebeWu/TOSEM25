@@ -1,0 +1,643 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ],
+    "analysisExceptions" : [ {
+      "exception" : {
+        "message" : "org.owasp.dependencycheck.exception.InitializationException: Exception from bundle-audit process: java.io.IOException: Cannot run program \"bundle-audit\" (in directory \"/tmp/dctempde6b359e-a5e1-41fa-95bb-7b3ba53762f3\"): error=2, No such file or directory. Disabling Ruby Bundle Audit Analyzer",
+        "stackTrace" : [ "org.owasp.dependencycheck.analyzer.RubyBundleAuditAnalyzer.prepareFileTypeAnalyzer(RubyBundleAuditAnalyzer.java:234)", "org.owasp.dependencycheck.analyzer.AbstractFileTypeAnalyzer.prepareAnalyzer(AbstractFileTypeAnalyzer.java:83)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.prepare(AbstractAnalyzer.java:102)", "org.owasp.dependencycheck.Engine.initializeAnalyzer(Engine.java:830)", "org.owasp.dependencycheck.Engine.analyzeDependencies(Engine.java:666)", "org.owasp.dependencycheck.App.runScan(App.java:262)", "org.owasp.dependencycheck.App.run(App.java:194)", "org.owasp.dependencycheck.App.main(App.java:89)" ],
+        "cause" : {
+          "message" : "org.owasp.dependencycheck.analyzer.exception.AnalysisException: bundle-audit initialization failure; this error can be ignored if you are not analyzing Ruby. Otherwise ensure that bundle-audit is installed and the path to bundle audit is correctly specified",
+          "stackTrace" : [ "org.owasp.dependencycheck.analyzer.RubyBundleAuditAnalyzer.launchBundleAudit(RubyBundleAuditAnalyzer.java:193)", "org.owasp.dependencycheck.analyzer.RubyBundleAuditAnalyzer.prepareFileTypeAnalyzer(RubyBundleAuditAnalyzer.java:214)", "org.owasp.dependencycheck.analyzer.AbstractFileTypeAnalyzer.prepareAnalyzer(AbstractFileTypeAnalyzer.java:83)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.prepare(AbstractAnalyzer.java:102)", "org.owasp.dependencycheck.Engine.initializeAnalyzer(Engine.java:830)", "org.owasp.dependencycheck.Engine.analyzeDependencies(Engine.java:666)", "org.owasp.dependencycheck.App.runScan(App.java:262)", "org.owasp.dependencycheck.App.run(App.java:194)", "org.owasp.dependencycheck.App.main(App.java:89)" ],
+          "cause" : {
+            "message" : "java.io.IOException: Cannot run program \"bundle-audit\" (in directory \"/tmp/dctempde6b359e-a5e1-41fa-95bb-7b3ba53762f3\"): error=2, No such file or directory",
+            "stackTrace" : [ "java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)", "org.owasp.dependencycheck.analyzer.RubyBundleAuditAnalyzer.launchBundleAudit(RubyBundleAuditAnalyzer.java:191)", "org.owasp.dependencycheck.analyzer.RubyBundleAuditAnalyzer.prepareFileTypeAnalyzer(RubyBundleAuditAnalyzer.java:214)", "org.owasp.dependencycheck.analyzer.AbstractFileTypeAnalyzer.prepareAnalyzer(AbstractFileTypeAnalyzer.java:83)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.prepare(AbstractAnalyzer.java:102)", "org.owasp.dependencycheck.Engine.initializeAnalyzer(Engine.java:830)", "org.owasp.dependencycheck.Engine.analyzeDependencies(Engine.java:666)", "org.owasp.dependencycheck.App.runScan(App.java:262)", "org.owasp.dependencycheck.App.run(App.java:194)", "org.owasp.dependencycheck.App.main(App.java:89)" ],
+            "cause" : {
+              "message" : "java.io.IOException: error=2, No such file or directory",
+              "stackTrace" : [ "java.lang.UNIXProcess.forkAndExec(Native Method)", "java.lang.UNIXProcess.<init>(UNIXProcess.java:247)", "java.lang.ProcessImpl.start(ProcessImpl.java:134)", "java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)", "org.owasp.dependencycheck.analyzer.RubyBundleAuditAnalyzer.launchBundleAudit(RubyBundleAuditAnalyzer.java:191)", "org.owasp.dependencycheck.analyzer.RubyBundleAuditAnalyzer.prepareFileTypeAnalyzer(RubyBundleAuditAnalyzer.java:214)", "org.owasp.dependencycheck.analyzer.AbstractFileTypeAnalyzer.prepareAnalyzer(AbstractFileTypeAnalyzer.java:83)", "org.owasp.dependencycheck.analyzer.AbstractAnalyzer.prepare(AbstractAnalyzer.java:102)", "org.owasp.dependencycheck.Engine.initializeAnalyzer(Engine.java:830)", "org.owasp.dependencycheck.Engine.analyzeDependencies(Engine.java:666)", "org.owasp.dependencycheck.App.runScan(App.java:262)", "org.owasp.dependencycheck.App.run(App.java:194)", "org.owasp.dependencycheck.App.main(App.java:89)" ]
+            }
+          }
+        }
+      }
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "jqno__equalsverifier",
+    "reportDate" : "2024-10-24T08:29:33.682Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "Gemfile.lock",
+    "filePath" : "/home/dataset/rebuild2/jqno__equalsverifier/docs/Gemfile.lock",
+    "md5" : "12f6aee18cfb2fd85118cdc82986bfcf",
+    "sha1" : "e0b46db1c07bb36fcbe75c5a149a336c50a49a09",
+    "sha256" : "4a0d9a64246a9ea378ac6b6f6268a7ffb1f2ea270b617f5d857f16de31dcfab3",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "equalsverifier-core-3.16.3-SNAPSHOT-shaded.jar",
+    "filePath" : "/home/dataset/rebuild2/jqno__equalsverifier/equalsverifier-core/target/equalsverifier-core-3.16.3-SNAPSHOT-shaded.jar",
+    "md5" : "7d872bc76ee64899e9eaaa3800c2f18b",
+    "sha1" : "723b0c6ffedf71244f35125a1f8a003679d8b2c3",
+    "sha256" : "2d82070796a16fdeffc7a2be96c2640a804f8697d6f63e91556e109fbde542d1",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "internal"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "3.16.3.snapshot"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "equalsverifier-core-3.16.3-SNAPSHOT-sources.jar",
+    "filePath" : "/home/dataset/rebuild2/jqno__equalsverifier/equalsverifier-core/target/equalsverifier-core-3.16.3-SNAPSHOT-sources.jar",
+    "md5" : "929f62fa910f8724fde4db84eafbc7b9",
+    "sha1" : "1a66349399073a4d85102130fe2574e2dbe1e6bf",
+    "sha256" : "f6192ac0a8772a66b8ffc677a5d70306542688ebb46303849192e4421db18ec6",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "3.16.3.snapshot"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "equalsverifier-core-3.16.3-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild2/jqno__equalsverifier/equalsverifier-core/target/equalsverifier-core-3.16.3-SNAPSHOT.jar",
+    "md5" : "d6f3504fa55c7ac623f6776edad8cb83",
+    "sha1" : "9bb5580a5b18021114a59038cf88a9e007ed35a5",
+    "sha256" : "cb8ca4e3843ac8ea41f367c69d43909905d2561dfa7f275f6e4dfaef694a4557",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "nl.jqno.equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "EqualsVerifier | core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "equalsverifier-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "equalsverifier-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "nl.jqno.equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "EqualsVerifier | core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "equalsverifier-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "3.16.3-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "equalsverifier-signedjar-test-0.1.jar",
+    "filePath" : "/home/dataset/rebuild2/jqno__equalsverifier/equalsverifier-core/lib/nl/jqno/equalsverifier/equalsverifier-signedjar-test/0.1/equalsverifier-signedjar-test-0.1.jar",
+    "md5" : "8d1c6b62ff0a1165c1b2a0829feccb49",
+    "sha1" : "f6548c4a55d00129dd6a21dabab38327c506ba16",
+    "sha256" : "3a7f8bbaca9fae22ac8168a574a33f28dfcd8bde8450937c3b5d754f1b1464ea",
+    "description" : "Generates a signed jar that EqualsVerifier can use for testing.",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "signedjar"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "nl.jqno.equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "EqualsVerifier signed jar test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.jqno.nl/equalsverifier"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "signedjar"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "signedjar"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "nl.jqno.equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "EqualsVerifier signed jar test"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.jqno.nl/equalsverifier"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.1"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.1",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.1?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "equalsverifier-signedjar-test-0.2.jar",
+    "filePath" : "/home/dataset/rebuild2/jqno__equalsverifier/equalsverifier-core/lib/nl/jqno/equalsverifier/equalsverifier-signedjar-test/0.2/equalsverifier-signedjar-test-0.2.jar",
+    "md5" : "02abdd10d35f0f36708a1fc97e85487a",
+    "sha1" : "16a21459d357a6f2ad535d4f83a0278275f8c1a6",
+    "sha256" : "e3793ff9d8c9b6be551ca0e129cdd4f07ac07436be6e79a6333798d7a29dc7a2",
+    "description" : "Generates a signed jar that EqualsVerifier can use for testing.",
+    "license" : "The Apache Software License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "signedjar"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "nl.jqno.equalsverifier"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "EqualsVerifier signed jar test"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.jqno.nl/equalsverifier"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jqno"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nl"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "signedjar"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "signedjar"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "equalsverifier-signedjar-test"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "nl.jqno.equalsverifier"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "EqualsVerifier signed jar test"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.jqno.nl/equalsverifier"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  } ]
+}

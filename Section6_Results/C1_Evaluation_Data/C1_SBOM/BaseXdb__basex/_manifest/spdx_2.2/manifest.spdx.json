@@ -1,0 +1,143 @@
+{
+  "files": [
+    {
+      "fileName": "./bom.json",
+      "SPDXID": "SPDXRef-File--bom.json-3569CDBC5132D3F982AA486ED62B32921F7CBB82",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "729c017c8e3c57feab81d8ac971ab463e7ad8eebb62afebf8586ebffde946f58"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3569cdbc5132d3f982aa486ed62b32921f7cbb82"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./trivy.result.json",
+      "SPDXID": "SPDXRef-File--trivy.result.json-3A11D0085A9776F689AA87688F995BF280FFA242",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e8781c7ed26aca78f39a90ff626dc318d0ef39f727bfc1bf44fa6782272d7806"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3a11d0085a9776f689aa87688f995bf280ffa242"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./syft.spdx.json",
+      "SPDXID": "SPDXRef-File--syft.spdx.json-EDA364B5082039984B5ABEEA33DEDC1AB2F1FBD7",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "776689eda4d1ffe6d035e422856dfe18370442efb7a1669da0bd854f7e33e417"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "eda364b5082039984b5abeea33dedc1ab2f1fbd7"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileTypes": [
+        "SPDX"
+      ]
+    },
+    {
+      "fileName": "./maven_tree.log",
+      "SPDXID": "SPDXRef-File--maven-tree.log-ACC81EB9175DBBB4D8B4608FDC82225B5C44B70F",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f42eded88fb96eeba3ab8bb44e06a3b8e77e0cba1613a6f1ef9a1f8f9ae43488"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "acc81eb9175dbbb4d8b4608fdc82225b5c44b70f"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "packages": [
+    {
+      "name": "example",
+      "SPDXID": "SPDXRef-RootPackage",
+      "downloadLocation": "NOASSERTION",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "1c9b669219a26bae040d4fc4586ff8cf0f56ea8f"
+      },
+      "filesAnalyzed": true,
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoFromFiles": [
+        "NOASSERTION"
+      ],
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "version1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:swid/sbom-tool/spdx.org/example@version1?tag_id=dffe093e-6362-4799-aacd-2fe578f6e627"
+        }
+      ],
+      "supplier": "Organization: sbom-tool",
+      "hasFiles": [
+        "SPDXRef-File--bom.json-3569CDBC5132D3F982AA486ED62B32921F7CBB82",
+        "SPDXRef-File--trivy.result.json-3A11D0085A9776F689AA87688F995BF280FFA242",
+        "SPDXRef-File--maven-tree.log-ACC81EB9175DBBB4D8B4608FDC82225B5C44B70F",
+        "SPDXRef-File--syft.spdx.json-EDA364B5082039984B5ABEEA33DEDC1AB2F1FBD7"
+      ]
+    }
+  ],
+  "externalDocumentRefs": [],
+  "relationships": [
+    {
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-RootPackage",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-DOCUMENT",
+      "spdxElementId": "SPDXRef-File--syft.spdx.json-EDA364B5082039984B5ABEEA33DEDC1AB2F1FBD7"
+    }
+  ],
+  "spdxVersion": "SPDX-2.2",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "example version1",
+  "documentNamespace": "https://spdx.org/spdxdocs/sbom-tool-1.6.2-7ea45848-4cce-41ab-9f49-b642379c08b0/example/version1/-qJE5UMU8EyybFyXaGKlxw",
+  "creationInfo": {
+    "created": "2024-10-24T08:10:42Z",
+    "creators": [
+      "Organization: sbom-tool",
+      "Tool: Microsoft.SBOMTool-1.6.2"
+    ]
+  },
+  "documentDescribes": [
+    "SPDXRef-RootPackage"
+  ]
+}

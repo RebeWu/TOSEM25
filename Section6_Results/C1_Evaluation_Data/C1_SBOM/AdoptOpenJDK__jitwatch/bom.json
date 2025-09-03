@@ -1,0 +1,1004 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:40feaafc-0470-4520-857d-235319591391",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T12:50:56.060Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.chrisnewland",
+      "name": "jitwatch-ui",
+      "version": "1.4.9",
+      "description": "Visualisation of JIT behaviour",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause",
+            "url": "https://opensource.org/licenses/BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/AdoptOpenJDK/jitwatch/jitwatch-ui"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/AdoptOpenJDK/jitwatch/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/AdoptOpenJDK/jitwatch/jitwatch-ui/jitwatch-ui"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9?type=jar"
+    }
+  },
+  "components": [
+    {
+      "group": "com.chrisnewland",
+      "name": "jitwatch-core",
+      "version": "1.4.9",
+      "description": "Visualisation of JIT behaviour",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "46b7c644dd668618821a448f5484d6d7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b10f3c360a11f075f51c402fd5a3e23f8906a5de"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "01cdb7b0ee6d30da30ebde76cf31496563a681d5bde7ca791daa3c2add0d91f7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5591ef31e3237f26dbaecd87c0e0ea5b8a86a8719dd79d4e42475413a0b5e1ba1f117e549469fcfb5ed17585ec958b1aae7848552c2b928d0ecf83bc56aa4607"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "417ee4f9c4f01ca7806a73fa2e9e7bfb17bf8b2788373e13f5977f67edfa0a06949945e77839b04558d0c76c08e08664"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3d540afb56fb4a9b8a6221f718d8e7129fe8bcdb1fd240149d268afacfd22b346710689a4bdd7ac9367e6328a74ccc3b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "e6acdac5c4beea2fbe24701fe95cb1ca2825d4dc085183f683cf6d66972e18e6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f7229bdec8f1ceacfd40682a91a313cdfb31fb375c07b5f97d6cf88a98cc5dcf8b646f8503d02d113bc2f09127bc91a80fc6dfe22f92bb5ce7cae9ccf87d4572"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause",
+            "url": "https://opensource.org/licenses/BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.2",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d98a9a02a99a9acd22d7653cbcc1f31f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a31b9950f929a7e5a600d89787ef40e42a8a8e2392e210d0c0f45b3572937670a18a524f1815508cd1152cd1eaa7275cb7430ba45c053be365c83c231bccd3f0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9f85c56a77c699eb87630b9e8224068a34c296bcd9aadb52248dd4665036f5bf1048fe75e5cb590b59e7855ca716acae"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "590cfd9396424583879ca8ad732870406bab18325ac72fb2bbe188b9611278d6341700badf7cfc32525b8ff42900c905"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a06b3fd2fd1d9f4306b58125484e3605a395afe5ffe2c801e43ae462f366a430"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "a6d25ce3c14f9065f06dfd0e68e1dad5c03bd5de0a302c44ca4733d2cb87ec1bc6f0abd36d65aeee8caf328b6881432c4b682fa4b4b1fa931c3c950de5129fb2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.2?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "b14d34985c0a78cf0ba19b5a18bffd403e08adcb2afde228ddef6e16121c7046dbebf58c04d3419311c4496c48aa93be"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f679af77deedf69b3c3066f7916583848c6fd32a950f9c0b0e2ef1da121717ba"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bca821931e438a1977b7b4356b5f8cebf485634f82159d505c48267c34e6a0f4fde9c2917331365f66dc0e52e2ca3a2db5256863584110c27ecebefc28741f63"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    },
+    {
+      "group": "com.chrisnewland",
+      "name": "FreeLogJ",
+      "version": "0.0.1",
+      "description": "Simple logging library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7ccac459d533174e749bb9ae9ebd0ce1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c84e94d1e3509a0ce6014ed606372ca5da4b28c9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9365f1d9fd1b58898206491893cb68522879bdfe780850d81ea0b5f2b2a5a5bb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8c51371929010236f107b488abf83077f34fe24982fc08bb4f7fbe1462a0f57c55a4836b9bdce2db2bd02d52f208ce99919c12f6354c0d1d166e0f7d80ea8014"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7dd6a025e9981f8595ed3c640fc197a91abd4e8061a84ec8a076a76adb0983866be067b4dbe4ce4a304f04d904975888"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "d9b4896bede36a7582dcd46b28f2f8dba496090bfc0b9d3b3463e5a863df123f5367777332e8bfb7f7b22223cb564497"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d3855a8f0f1cf7d13a1bbbae1e5b2a58b3d8c3767c84ac4b6dd52e5088e78404"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "284cf9296d7b8b8ccfc1ac15c00f0df14bfbb1784ab4f331632a4d9a428af67b2afc9c0c0f6193cda2217358432ab2b50f37ba5663ac0a90d2c81e89efd4a11f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause",
+            "url": "https://opensource.org/licenses/BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-controls",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8d829882eb2d6cce2caa9d81248c60f1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5cd256c5fc0974ed662b48ee8da232f8b736fe8a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a277165a7fb2b4de0c30ce3e76f5ff855a90a867a5b0923b9b9125226096df8d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c943ae6eae19c2885d32bea64df794f797e319d30960290c772223bac829e87f62281d959b65900ddd0a3b3b13e0a858dab43270ca888a3fde32e077f35b7738"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "76e354f332f4f9332e8f5903aa1ad90f2e02db6f3052bf6ac53ced98becd53de910dc54deebb8b9fd4c58068be0f0630"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "05c94cf5209cac95c9ad12bb02269462f8f4a76cedc91afc5a108ea396180305b06fa7445c366d5601b9d9a97a52d460"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "9ceb9a1c3f226976b15d645a76382531bae7efd3d7f6ff3d4bb9092a8505dbe0"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8d6ddd05da1eb57c2419c5dc3245efd871314b68a94fd7df0a3fb2817cf9961ce95bd268f8d0af6d072e9afa9cd50b4f3e6c1e2f65172918cfdba876c6c8eefd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-controls",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e6196449759bd2632ded1e8c640bccd5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b5b2a8ead40bd43476740aa51697bb1cac23de5c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5602fbfb6631d822b56b0e27b3970411983a2c9916633624a1c579cae4368084"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c9a0af30ff8a51e067eba646de6faacd0f1d58c3ab696de96e5766ed55f2ce374031e5daf452e1c85c425a8f977079825c0c833b34afd5ff97a1a50d1a1fdb3c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cc2d515ed1148ed305f62194d536983553fd5966a421cc4b43975268b5052a409a22bf894961df090567fdcaeb34f5e0"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "cb7b9173db2badd86b48abec27f9beb87ff3d0127de148963effeb4ec6ead493791b90a0a54df9f00aa111d144c0b881"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b23616b596f32a1dc221e024194b53b653fcc2540b81029430eb0e90b3ca67e8"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9e26dfc224b84311a0a877a18c261489041fc2cfe642040ed6b0d25432099f3fed3b84652a0f112e4a38e4afdd8ce409a3f8258279261a354ac90a137f9ea77d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?classifier=linux&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?classifier=linux&type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-graphics",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "763657656f47808a1d866ae0bb56a4d0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c1f87742c6d96f3e68334fa53d58b343f254f59f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "479327dc37a458a7bc5c2e318c8709f6f71e930281563e1eac38277ccbc81c2b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b0f27b9cedc3b2ec2423add3ce1db853164aade9c8bc3ead0734ec300717f7acd98e4c3ef15bb9648afc5a87435e87eaa424e77dae42ffe198e5d2878c3b5b94"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fd1c5c7ee3501df5d705e39d5ba6f8f80346958fdd531beb6724cd17c891187cae3036a2b246159d670367980e184870"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "c8ea7402a7867a573f0cd2a283aaf49e6781d847c7f565e00e66ab0d488b5cde8f1512692ec7d2b52ce0444bd1cf4fea"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "1b4da09fbf3f7e15a7974f2ac440b318a8a0ea63d5b4fc76a62fe56d069e3618"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f1fed396dea2cb6d4566e028370615805dedb3be9c96a3e84f2b8de08276b3c893e4af95d9069e0ec10b04a29a283f8eeb7dfe3bf51b7bc58be6d919f1e9476a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-graphics",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2b4913ade5940da748ebc17ff38eef77"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "27c64e4e1569ddf198f28eda84cf8d014ab80693"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "abc060422ca5cdcaaba64148dbabb2eec7331e168504debd759d12d0501a4ff4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "77d964e3adc787c2aea3b7471f933df491c9fbb2b4725f809db7fb789030fd85fff160deab72fb6235a0649b9a6c735ceb8adf813d136ecddeaa291ece4a4fa4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b19246d4eb72b478c8e6c6d25641f100e165c09d99ca1531327db3de114fa446267db070f8c8fdf24fd8ff78e82dccec"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ff8e5b32afa701b16ef4e18c19127da5c097a943a82d5c7dd0e3e50099ed99e0be8274e3e0ff7f7be5696c6d3792372c"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "1bd0773f47e5b860780b73757b32219b278c63e1042d11bd841699c98e7d4c46"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "431722e6b6ad192a225399fff1a38b4f40844489cbe13913805a12d89723f89010ffa32b4ef96bb0092a133e829d15d8aa18ccb99bb22dda8ee9c7e49f5cd874"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?classifier=linux&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?classifier=linux&type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-base",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4c339d668c695dba4ba2e05a88eb8138"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2667dcd38eb1c7d13998b9ce7ff7dd4f9b63c540"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "69ea50ddc22c18c264883a26dd2dfe2edcfa2f6149daf2fa2a24e14cf93078eb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "abeb4b67442c491a2816707fe022ebb8643f5a06888bd8ae5d37535d23463111269770320162d163d7184e6875b16c7604d7ace2d6663b6bb576ac9b581c3bf2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8491f24561ea550468541eeb9115febd4ff6e33f6264f40e7276514771b5d002b9668fc4ffdbca93407e6d78e0c7871f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "5cc10fa883b038df1db4c38b39ea84b4c3d9084a7a73cc1ee4bfbfca7e8c9d9b31682a194195a00d9d5278f432a20d63"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "4ca3f3263938cec7fab5d02c6aabf6532d04a9ccb12c840596cd323822814cee"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "cf9b0f4167d897d85a568a8dbf4d3edd01201f78467e0a1003a18a2939f6f0ef6d7de7eef9abb9c7b170f68a27e9f67fe733fb03fb6b33b86c624ffc90eb4cd8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-base",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7cca1790d701ca3ea3fabc09539d5a1b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9e4ca5ce2b87c479d2cc445ff411a48aeae76936"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d4cd07caf819ce0fc6d4452709ec6cd887bf21ea5840ad0a147ce15c4fcf6bcb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a75c5423abcc50260e211b6b7ba66a551e4bcc920a9517049e3dd6b63a044e7ad4176a4f594aea1414e65f283ef74c7ab7d500848994ff6cf501f9428ac036fe"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1684370c92cf3d78a3cd6ad1197319001e1a0021d4365d407fabee112b9d009c42d699c5241f5c0268a3b84d6a68b0af"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "742b674e5f8cdc473ac719d4f0465c4f3fbed3482f875a93d57fb11a161782761fadbe143e2dda2639d3dff1236c6673"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "77c265092a193573dec500e0f07e3c804adc7ed04b00dc0f7f3962ab828232fd"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "7a96233509916475e8d17bb499c5384be9af412f3bf3034bffab6ec0c09a77f5b1e0d644e43a52eb1ffe30eee13529a7dfd4d63e74717232b89d364e30b11bbe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-web",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a649abd92b302ebc2b5b93e98ad05fa7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1efc9fd5cd78e37e3d3205a6480ac70eda66988f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4233600f7e8cde1a50b917806133330e3f13bfb3a00a08353cc6e8b1811b6db2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5d13581d63f782ffb505312c34a65193290e84f0fe02bad13daf1750cf98a2a3ef457d4f98483d70bc174ee5b57826fd052eae1781f445780459f6e10a17883d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b5c9f8adc5968b7028eee3dd8c382fc7d21ec90b36eb6cb5c3fa5333f735a554b211dd816e549d84cbae4de0a6b0bb4d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4293e0bab5640161c7c87c25fcd5b8c4b80093d1e1e8a133a90cdb2943e4cce8cdc4d61c69de62035bc9bf7dd7c4976c"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "64fc3be6eaa73e9c25b059e5dc208b0503ecaf77a3007bad813c52ed7613ea75"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "05e00897ddff8cb0e0e3f6d55e6bef362cf7ca36a032780902e77191f2dedec109c3f567765b2666d313e2d740735ab23a91a187353ef31bdf5857a96d24489c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-web@19.0.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-web@19.0.2.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-web",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cffed557e67299803b7f028164766a1e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3e50a18612544c186065fec1a3bdd38dd441bea0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c93d75d4fe25ef8439fbc02e61db2e00570fd431ab69b168663d83874b3769ac"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d0f772220ce5e440413efdf86b1fc3aa25fa195224b03a983ed4b387b8642ab08811e56c99de43087604a1f7e6f1316a263cfa9fd6ff751e4baab1bb3bc2fa81"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0f749b57624f8334291f030babbcc8ba4b1da1e2dafaa87ad5948d9f19d1099b998e07959dfadd27c015b96a48ffa921"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ea171c145518f11bdc76a2514873182e7cb26399cdfc093fed3cedf70b903073602c386a509149d5b32c6572bd37bfeb"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "3c071d74f8294a335aff875a2b418642b16b8d2def4be82b2f7caee1501faf23"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f7a9bd55107c7cdefa88d793f937a1f2bf515952d2668ac290f833966fa63cef283d60f1a71d57f7ed03355e9e64b47f41fbd6b3f00cdaeb77c9003eaa174345"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-web@19.0.2.1?classifier=linux&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-web@19.0.2.1?classifier=linux&type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-media",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c6dede9aabe4d0c4167282b5db5cad9d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c173a243d2355202de28edf6df99d09bb8278eec"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8c7cd2acdf429b80b86dbf90eb60b7c065265bdd0a1c3bba3cf31db29b7b2b8e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6bf3c18277eaf94e5118af72889052f1829ee7abd1812a9e1f3bc695cbe246ad7259a90630a06dd879e4a60772ede7d0f1914ac4a7ec86440e74435c0bd86441"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cfc64d1aba94f9f8a67e65378676db7273b9a65f6cca30c0052dbc81e413628985ab400b4c8d2bfc5e99037660745cc5"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "2329d33250deb1fc6edd6478c18c62bcedac5f97106f8c8b8f0e18b6a44a60b458395e6fec21d91c076a4064927240d4"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d8fe3287272ecb8b5cf5a0d08a817dcdb98f9fc88fa7d52a5298a0af4e7a31b5"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "53a4e3da4981b557032719247e5f38d7cd01f069aed22cdad73c630311c7ffa5aac0f2e43b9b4c0760cb36d3d10d2694a6a7a65291cc6839c170f56e991e0dd6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-media@19.0.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-media@19.0.2.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-media",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "348039c5ad58328a66175f0fe00275a8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dcab0ef40f7ec4f2e6ff6a85917e7a87dea963fa"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6fcd3d020d2c2df1c0553466e0643700c081ec89b3c986405469a433c2da5773"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f914c540f42bdae040c0ced6e72404e28cba3e5134faa590faccf0df23a96a04108fe745b8787d48ccda9c6f55b8d857ace9fb3e0010c678b971b514053c3f8e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a2ffaf97e3f7964b00e6d4c8336895a4eb72e5a34984598cbf6fa2451a7f832f06f05bb99fd7710825ac062c97267f5e"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "0ff05ddf148b22729d7acd7b9dd7ef96b833747d7a70962b1fe5a7d4fdd8b0f33e60ea71b8aa6102633cc10cf1a67311"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b350de603072d0b4d74f4c33314bf0294c6f14b3ca36c786c8c746ab4f8a7a5e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "06867b78f7ba2a589e493a8b94462b03619f615f9225aad9b48580b1f1d9cdd56f8dd787181fc3c5ab10e2b57d75278c5e301c0aaebaf8bc9fb1b610a656e4e9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-media@19.0.2.1?classifier=linux&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-media@19.0.2.1?classifier=linux&type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-swing",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a1ef0337c1e5e79b988be7c704a0d73f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da7ff4974eabfad03d891d8dd984aba7b5c71663"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "45eaa5d224573216eba3d01f254ccc54befe591978ccbaf41824c2a4951b2fe1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a1e4c85d563f4e053ab957ba1543f104139ce172db0b4a19c19b6e023de6c084818f47734d95c0a5ed80db9f8e0185fbdb1db3de5c0bf2eb6d418c84a806b9dc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ac08d007ecc67a693fc7c29eeb56aac223185193c6bec5f3fb6009d5fa4e82fae3d379188eed4a2d109b5e972c522f52"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "aea8f31188fd5092ed498343a80443b748a88345ca4460d12fa467f013e4b8e022bb0a1a162e95b5d43ba94905eb6ff3"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "10bac3a4b0204f947e9ee78db764e327d899ecb95c2183c652c87b37beeef342"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "ce4a8e96ee8f7e79ddb09cb7f2b74ca4b972b6d4ffe26ebb8c073bf40dde515b9796f3a737a52454eb600cb68335d22782043c26b3e7606247484c454294e810"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-swing",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3217a2e4dcff9889311b6b75789357f7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "24e650292acb23970ef8791005d24cada63f5d5c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8b7e04be5e094c22436e74ce41b5d741bf3726bf22bf3a0654ea6c8f9c702c86"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2a9c992f5b920caab8768b2b422b9d393120bd8feeffec974e41a8c7a5e458a193a05c2918dce69a3020ccd8e7603e08e0b3efcefd4fb16c9611d1092311b1f7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "46b756d8958d6d615cecdbb43a4d1613c687958bd2d9f7dd5d407ae0e85cec1e798f3b064cde3aac688f8f13caa0f0db"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "14b25f0a415a4595e8fc84cf0bc4b291dcf2fa6ade0c78b84e62db727a4468510849c59717886fdac5527e379b7493b7"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "efed4a0996f10568a54f0c3a111a773d0855753e788f567cadaab2f4ada8ada7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "3935e5bf36fb64b5095a837a3d8362236ae0b2a4663560facd4768439a8c46703115123c50de4c5164f18b4848f1698852b0356e87586ad84f693be7cd95a33b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?classifier=linux&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?classifier=linux&type=jar"
+    },
+    {
+      "group": "com.chrisnewland",
+      "name": "jitwatch-ui",
+      "version": "1.4.9",
+      "description": "Visualisation of JIT behaviour",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause",
+            "url": "https://opensource.org/licenses/BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1?type=jar",
+        "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?type=jar",
+        "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?type=jar",
+        "pkg:maven/org.openjfx/javafx-web@19.0.2.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?classifier=linux&type=jar",
+        "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?classifier=linux&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar",
+        "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?classifier=linux&type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?classifier=linux&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-web@19.0.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjfx/javafx-controls@19.0.2.1?type=jar",
+        "pkg:maven/org.openjfx/javafx-media@19.0.2.1?type=jar",
+        "pkg:maven/org.openjfx/javafx-web@19.0.2.1?classifier=linux&type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-web@19.0.2.1?classifier=linux&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-media@19.0.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?type=jar",
+        "pkg:maven/org.openjfx/javafx-media@19.0.2.1?classifier=linux&type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-media@19.0.2.1?classifier=linux&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjfx/javafx-graphics@19.0.2.1?type=jar",
+        "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?classifier=linux&type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-swing@19.0.2.1?classifier=linux&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.chrisnewland/jitwatch-parent@1.4.9?type=pom",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9?type=jar"
+      ]
+    }
+  ]
+}

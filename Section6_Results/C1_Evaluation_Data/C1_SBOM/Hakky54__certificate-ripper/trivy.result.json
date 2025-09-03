@@ -1,0 +1,211 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:8209b505-fc87-440e-9c75-ee1d1ead526a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:55:39+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "4cdeffab-9bd1-43c4-bd12-62381a49749f",
+      "type": "application",
+      "name": "/home/dataset/build2/Hakky54__certificate-ripper",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "6c8fc68c-0a77-44d4-aadc-c35c7eaab115",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/info.picocli/picocli@4.7.0",
+      "type": "library",
+      "name": "info.picocli:picocli",
+      "version": "4.7.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/info.picocli/picocli@4.7.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "info.picocli:picocli:4.7.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.github.hakky54/certificate-ripper@1.0.0-SNAPSHOT",
+      "type": "library",
+      "name": "io.github.hakky54:certificate-ripper",
+      "version": "1.0.0-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.github.hakky54/certificate-ripper@1.0.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.github.hakky54:certificate-ripper:1.0.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.github.hakky54/sslcontext-kickstart@8.3.5",
+      "type": "library",
+      "name": "io.github.hakky54:sslcontext-kickstart",
+      "version": "8.3.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.github.hakky54/sslcontext-kickstart@8.3.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.github.hakky54:sslcontext-kickstart:8.3.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.13",
+      "type": "library",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.13",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.13",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:2.0.13"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.5",
+      "type": "library",
+      "name": "org.slf4j:slf4j-simple",
+      "version": "2.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-simple:2.0.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "4cdeffab-9bd1-43c4-bd12-62381a49749f",
+      "dependsOn": [
+        "6c8fc68c-0a77-44d4-aadc-c35c7eaab115"
+      ]
+    },
+    {
+      "ref": "6c8fc68c-0a77-44d4-aadc-c35c7eaab115",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.7.0",
+        "pkg:maven/io.github.hakky54/certificate-ripper@1.0.0-SNAPSHOT",
+        "pkg:maven/io.github.hakky54/sslcontext-kickstart@8.3.5",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.5"
+      ]
+    },
+    {
+      "ref": "pkg:maven/info.picocli/picocli@4.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.github.hakky54/certificate-ripper@1.0.0-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.7.0",
+        "pkg:maven/io.github.hakky54/sslcontext-kickstart@8.3.5",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.5"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.github.hakky54/sslcontext-kickstart@8.3.5",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.13"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.13",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.5",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.13"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

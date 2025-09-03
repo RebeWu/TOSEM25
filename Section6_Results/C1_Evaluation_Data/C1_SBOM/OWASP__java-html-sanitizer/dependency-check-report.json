@@ -1,0 +1,626 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "OWASP__java-html-sanitizer",
+    "reportDate" : "2024-10-23T14:20:31.255687Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "canned-data.js",
+    "filePath" : "/home/dataset/build1/OWASP__java-html-sanitizer/empiricism/canned-data.js",
+    "md5" : "43ef6af86a2e3a8080c8c3ae63c5b464",
+    "sha1" : "a1877d5521d07960fc2f1f3e27f166dc707c8852",
+    "sha256" : "62f1e6f286861632fa18f13a3697202aa31690fd2800522d525208c670d18f98",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "empiricism-20240325.2-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/OWASP__java-html-sanitizer/empiricism/target/empiricism-20240325.2-SNAPSHOT.jar",
+    "md5" : "b311d9a02e874a7e383bc2519547645f",
+    "sha1" : "ba8bc2dd7394bcc35554b0f6e15a150d973aed02",
+    "sha256" : "6e25b6ee4b2b91acb34619b74876f1b3b985e4c0b5c178ad5a7d522a3cb87f48",
+    "description" : "\n    HTML metadata derived by interrogating a browser's HTML parser\n  ",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "empiricism"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "empiricism"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "empiricism"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "html"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "html"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "empiricism"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "empiricism"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "empiricism"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "empiricism"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "empiricism"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "html"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "html"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "empiricism"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "empiricism"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "20240325.2-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:owasp:java_html_sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp&cpe_product=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer&cpe_version=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer%3A20240325.2"
+    }, {
+      "id" : "cpe:2.3:a:owasp-java-html-sanitizer_project:owasp-java-html-sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp-java-html-sanitizer_project&cpe_product=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer&cpe_version=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer%3A20240325.2"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "html-containment.js",
+    "filePath" : "/home/dataset/build1/OWASP__java-html-sanitizer/empiricism/html-containment.js",
+    "md5" : "53a7f0b4cd3b6b5c809e52838f2934cf",
+    "sha1" : "25b7a4b1d64399c65874b8da2db1e5c5084454ed",
+    "sha256" : "6bfd91a5adab05a29564b63b7da08768488ea5165ced6778e4c5eb4def320c5c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "java10-shim-20240325.2-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/OWASP__java-html-sanitizer/java10-shim/target/java10-shim-20240325.2-SNAPSHOT.jar",
+    "md5" : "fab506092d37994789e19a2ebb9bacc6",
+    "sha1" : "9335b88e9c9af517e38beaf5c218b1cf0e89d88f",
+    "sha256" : "e2b13b2ecd944ebfa7a54aa31404f8ae43954d7b037d56d1779de83eecdaabff",
+    "description" : "\n    Provides an implementation of java8-shim that interoperates with\n    Java >= 10 idioms for immutable collections.\n  ",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "java10-shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "java10-shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java 10 Shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "java10-shim"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "java10-shim"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java 10 Shim"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "20240325.2-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:owasp:java_html_sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp&cpe_product=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer&cpe_version=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer%3A20240325.2"
+    }, {
+      "id" : "cpe:2.3:a:owasp-java-html-sanitizer_project:owasp-java-html-sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp-java-html-sanitizer_project&cpe_product=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer&cpe_version=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer%3A20240325.2"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "java8-shim-20240325.2-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/OWASP__java-html-sanitizer/java8-shim/target/java8-shim-20240325.2-SNAPSHOT.jar",
+    "md5" : "72e7fcbb39ce42438886e8e51376987d",
+    "sha1" : "2a2b27413a41cf915f3c21f5d819e5b99868b52d",
+    "sha256" : "759f48fefbaad994690789608e3fa39089c7c807ad792bb5cf62b8fdbdd72ab7",
+    "description" : "\n    Backports @since Java 9 collection factories like List.of onto\n    Java8 in a way that uses the real ones where available, falls back\n    to a conforming implementation on Java8 and JIT compiles well.\n  ",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "java8-shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "java8-shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java 8 Shim"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "java8-shim"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "shim"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "java8-shim"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java 8 Shim"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "20240325.2-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:owasp:java_html_sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp&cpe_product=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer&cpe_version=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer%3A20240325.2"
+    }, {
+      "id" : "cpe:2.3:a:owasp-java-html-sanitizer_project:owasp-java-html-sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp-java-html-sanitizer_project&cpe_product=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer&cpe_version=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer%3A20240325.2"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "owasp-java-html-sanitizer-20240325.2-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/OWASP__java-html-sanitizer/owasp-java-html-sanitizer/target/owasp-java-html-sanitizer-20240325.2-SNAPSHOT.jar",
+    "md5" : "d049af5c3d78b23d83d8c84457a9d1dc",
+    "sha1" : "7057565f68f4cf27768905b8b55cbf07dade6f7a",
+    "sha256" : "760aefae30d601a474f982f693be6aa13e247c3041d54e39cf66958a5dda6ed9",
+    "description" : "\n    Takes third-party HTML and produces HTML that is safe to embed in\n    your web application.\n    Fast and easy to configure.\n  ",
+    "license" : "http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "owasp-java-html-sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "html"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://owasp.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "owasp-java-html-sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "OWASP Java HTML Sanitizer"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "owasp-java-html-sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "html"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "owasp"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://owasp.org"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "OWASP Java HTML Sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "owasp-java-html-sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.googlecode.owasp-java-html-sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "OWASP Java HTML Sanitizer"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "20240325.2-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:owasp:java_html_sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp&cpe_product=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer&cpe_version=cpe%3A%2F%3Aowasp%3Ajava_html_sanitizer%3A20240325.2"
+    }, {
+      "id" : "cpe:2.3:a:owasp-java-html-sanitizer_project:owasp-java-html-sanitizer:20240325.2:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aowasp-java-html-sanitizer_project&cpe_product=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer&cpe_version=cpe%3A%2F%3Aowasp-java-html-sanitizer_project%3Aowasp-java-html-sanitizer%3A20240325.2"
+    } ]
+  } ]
+}

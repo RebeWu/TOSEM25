@@ -1,0 +1,973 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:31e122f4-6721-42b0-8890-8ab9fde8be42",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:21:14.961Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.bazaarvoice.jolt",
+      "name": "jolt",
+      "version": "0.1.9-SNAPSHOT",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "licenses": [],
+      "purl": "pkg:maven/com.bazaarvoice.jolt/jolt@0.1.9-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://nexus.sonatype.org/oss-repository-hosting.html/bv-opensource-super-pom/jolt-parent/jolt"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/bazaarvoice/jolt"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/com.bazaarvoice.jolt/jolt@0.1.9-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "com.bazaarvoice.jolt",
+      "name": "jolt-parent",
+      "version": "0.1.9-SNAPSHOT",
+      "purl": "pkg:maven/com.bazaarvoice.jolt/jolt-parent@0.1.9-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.bazaarvoice.jolt/jolt-parent@0.1.9-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "com.bazaarvoice.jolt",
+      "name": "json-utils",
+      "version": "0.1.9-SNAPSHOT",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "licenses": [],
+      "purl": "pkg:maven/com.bazaarvoice.jolt/json-utils@0.1.9-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.bazaarvoice.jolt/json-utils@0.1.9-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.13.4",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "03cb7aea126610e4c96ca6d14d75cc55"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "98b0edfa8e4084078f10b7b356c300ded4a71491"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c9faff420d9e2c7e1e4711dbeebec2506a32c9942027211c5c293d8d87807eb6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "23f32026b181c6c71efc7789a8420c7d5cbcfb15f7696657e75f9cbe3635d13a88634b5db3c344deb914b719d60e3a9bfc1b63fa23152394e1e70b8e7bcd2116"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e25e844575891b2f3bcb2fdc67ae9fadf54d2836052c9ea2c045f1375eaa97e4780cd6752bef0ebc658fa17400c55268"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.4?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-annotations",
+      "version": "2.13.4",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7e982dafcf25c24b365b5088eaf8a0a6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "858c6cc78e1f08a885b1613e1d817c829df70a6e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ac5b27a634942391ca113850ee7db01df1499a240174021263501c05fc653b44"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "788a836b1631dabed472a0387de2ccdf86ab9091b04246d58e257780bb382e6ae068b6df862407c1256b0b83d1f9366813e54e98982f881c3d222a9f4a8e9ebb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7ae717dc399ccfe7c2a4831fae5c410d896e0a5afdff710003fa306ae2663a3c21ca000edfec9cdba30b0997c4c66757"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.4?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.13.4",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e8f064827ddb8deb06e45d20988bcaa5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0cf934c681294b97ef6d80082faeefbe1edadf56"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4c2e043200edd9ee7ba6fc378bd5c17784a5bf2388e152d208068b51fd0839cf"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "cf54bf5be3a5015a4b2c3ac986bf01f64517df224c8ba67197118d06f7fbe8ad64e39d002df326a72feb5aec8f0bc7f15338e90c4ba0668a167a0f03a81ce47f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5fd2723a9f5bae811e71b596180c56355497f87cdd6c9bdc74716224ea1d133b6ed4e5df20b6ec169b3745066019ad94"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.4?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "29.0-jre",
+      "description": "Guava is a suite of core and expanded libraries that include utility classes, google's collections, io classes, and much much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c87962fe0522b105531f37fe351b3b0c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "801142b4c3d0f0770dd29abea50906cacfddd447"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b22c5fb66d61e7b9522531d04b2f915b5158e80aa0b40ee7282c8bfb07b0da25"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4d2fe3d5ea032f4717fbdb6855e341a24295cb351387a1255bd4224ab2a46c7c78f5a339a5d42a9b829a5420a66353f1d937d7ef87378b1f23028dcfef717f02"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "205e5f8cf87ddd36af26ffe36190ac34e967e53af7c6d37ac6ad19238f3dafd67b31da41a008b9ba205a645c2049398e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@29.0-jre?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "failureaccess",
+      "version": "1.0.1",
+      "description": "Contains com.google.common.util.concurrent.internal.InternalFutureFailureAccess and InternalFutures. Most users will never need to use this artifact. Its classes is conceptually a part of Guava, but they're in this separate artifact so that Android libraries can use them without pulling in all of Guava (just as they can use ListenableFuture by depending on the listenablefuture artifact).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "091883993ef5bfa91da01dcc8fc52236"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1dcf1de382a0bf95a3d8b0849546c88bac1292c9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f8d59b808d6ba617252305b66d5590937da9b2b843d492d06b8d0b1b1f397e39f360d5817707797b979a5bf20bf21987b35333e7a15c44ed7401fea2d2119cae"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "67659dbd9647ec303d7f15128dc9dba19b98fd8d74758ee3b602451e32c855e236ccaafe08edf4bbfa245f981268440f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava",
+      "description": "An empty artifact that Guava depends on to signal that it is providing ListenableFuture -- but is also available in a second \"version\" that contains com.google.common.util.concurrent.ListenableFuture class, without any other Guava classes. The idea is: - If users want only ListenableFuture, they depend on listenablefuture-1.0. - If users want all of Guava, they depend on guava, which, as of Guava 27.0, depends on listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-... version number is enough for some build systems (notably, Gradle) to select that empty artifact over the \"real\" listenablefuture-1.0 -- avoiding a conflict with the copy of ListenableFuture in guava itself. If users are using an older version of Guava or a build system other than Gradle, they may see class conflicts. If so, they can solve them by manually excluding the listenablefuture artifact or manually forcing their build systems to use 9999.0-....",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d094c22570d65e132c19cea5d352e381"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b421526c5f297295adef1c886e5246c39d4ac629"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5987a979174cbacae2e78b319f080420cc71bcdbcf7893745731eeb93c23ed13bff8d4599441f373f3a246023d33df03e882de3015ee932a74a774afdd0782f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "caff9b74079f95832ca7f6029346b34b606051cc8c5a4389fac263511d277ada0c55f28b0d43011055b268c6eb7184d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar"
+    },
+    {
+      "group": "com.google.code.findbugs",
+      "name": "jsr305",
+      "version": "3.0.2",
+      "description": "JSR305 Annotations for Findbugs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "dd83accb899363c32b07d7a1b2e4ce40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bb09db62919a50fa5b55906013be6ca4fc7acb2e87455fac5eaf9ede2e41ce8bbafc0e5a385a561264ea4cd71bbbd3ef5a45e02d63277a201d06a0ae1636f804"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ca0b169d3eb2d0922dc031133a021f861a043bb3e405a88728215fd6ff00fa52fdc7347842dcc2031472e3726164bdc4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar"
+    },
+    {
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "2.11.1",
+      "description": "Checker Qual is the set of annotations (qualifiers) and supporting classes used by the Checker Framework to type check Java source code. Please see artifact: org.checkerframework:checker",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "936884d7b04ee8f064df137bcdfe470d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8c43bf8f99b841d23aadda6044329dad9b63c185"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "015224a4b1dc6de6da053273d4da7d39cfea20e63038169fc45ac0d1dc9c5938"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "aa541c66272d8f5320849cafadaadfa36a9fcf169e103e01fe1e77292e91670e254e405d3ca9aa7ad47ff04894e9474fe388c68e5da24c0638e8b77c0ef880c0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "74e08672ea70930e8bcbc3883a8d0732d20324bb6e0c7a58c1be0e305be6133b67f1c5d6fd8ce199948553d05ceafb33"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar"
+    },
+    {
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.3.4",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "67beeee58df00366100061c7da82f4c2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dac170e4594de319655ffb62f41cbd6dbb5e601e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "baf7d6ea97ce606c53e11b6854ba5f2ce7ef5c24dddf0afa18d1260bd25b002c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d48080d877aa121a7e46323f0af3581c583c6375ad3b4632332a63290c0a4bd454f908caf777448ba83288968d532fcdb5400ea2a84bc0549f4fd4c38a9bfd7a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f034bbbaad111dc7935696875e09d103ae0e4d2e6ae1dab7f69cc93c6d1ebf48d73e7f42c5f7c0610fb43cf528c32049"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar"
+    },
+    {
+      "group": "com.google.j2objc",
+      "name": "j2objc-annotations",
+      "version": "1.3",
+      "description": "A set of annotations that provide additional information to the J2ObjC translator to modify the result of translation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5fa4ec4ec0c5aa70af8a7d4922df1931"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ba035118bc8bac37d7eff77700720999acd9986d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "21af30c92267bd6122c0e0b4d20cccb6641a37eaf956c6540ec471d584e64a7b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "51ea975179f809cb260751d11a513881b643bf016d15949bcb63b57d3c8868a2197e0620ccbaa5739e032797ec6faa3aa6d64606e999fce32930314780ca4115"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d2a54e4bb17793a98f85fb8f91138cd3b3d311385b7fb2c09d05c3112d42218a6da29154ba184f00031919548022aa71"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar"
+    },
+    {
+      "group": "org.testng",
+      "name": "testng",
+      "version": "6.8.21",
+      "description": "TestNG is a testing framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e2713a3dde65e7c1c58c419f2f32fcf1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "15e02d8d7be3c3640b585b97eda56026fdb5bf4d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0811dcf08fe329ef5d4d37d51a6a00032697e7f54ba84c6687bbf7cd39d29fec"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c04be79dc48dd2054b5074bbd04d7b722a7a37b98ad5824f5ce0501196165a37c6189df1130c9f13aa43f943ad69f538a0d801efabbaa09ce003a62f7eb87eaa"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "32d501d57623a9661b7a94000bb8b8885b27c02f7af9cc8aac275f25510853ec7949b32662abcd43ee64830628b7cc09"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.testng/testng@6.8.21?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.testng/testng@6.8.21?type=jar"
+    },
+    {
+      "publisher": "http://www.beanshell.org/",
+      "group": "org.beanshell",
+      "name": "bsh",
+      "version": "2.0b4",
+      "description": "BeanShell",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a1c60aa83c9c9a6cb2391c1c1b85eb00"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a05f0a0feefa8d8467ac80e16e7de071489f0d9c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "91395c07885839a8c6986d5b7c577cd9bacf01bf129c89141f35e8ea858427b6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "29ce6d2640e5806b4ba83c67a6e0bada52a572fff9055c7af14ff0ab24a705549850c537ee3273f90252a5c2ae386d46276b4f341925364e407ce165bd29d662"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "37deb3f73db7f2f3b5ad0d820966b3973dab7acb3422207d43dc524ced8bdc5907aace38db10f36b3724c347947a1d03"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU LESSER GENERAL PUBLIC LICENSE",
+            "url": "http://www.gnu.org/licenses/lgpl.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.beanshell/bsh@2.0b4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.beanshell/bsh@2.0b4?type=jar"
+    },
+    {
+      "group": "com.beust",
+      "name": "jcommander",
+      "version": "1.27",
+      "description": "A Java framework to parse command line options with annotations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "63161bc8e603e60bab62bd61c349f370"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "58c9cbf0f1fa296f93c712f2cf46de50471920f9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0b7873f51a5f292637f49423d9a83b19de15c4be3dc092decbd6afeff56263fa"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "53ca7bfed126875234de1da4a822d13ae68b57f71a05fcb2d185318edbcf390fbf430370ec3f7ac6901d59e89228adf519d4952513d14cb15923572a63993493"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "42ff8ed32cd73f5bd81e3d1ef0a0f0c2554b2cab97e1fe91c4f1c38bbe2a4be91e498e58fe1c53f64a5345298297f309"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.beust/jcommander@1.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/com.beust/jcommander@1.27?type=jar"
+    },
+    {
+      "group": "com.bazaarvoice.jolt",
+      "name": "jolt-core",
+      "version": "0.1.9-SNAPSHOT",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "licenses": [],
+      "purl": "pkg:maven/com.bazaarvoice.jolt/jolt-core@0.1.9-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.bazaarvoice.jolt/jolt-core@0.1.9-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "javax.inject",
+      "name": "javax.inject",
+      "version": "1",
+      "description": "The javax.inject API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "289075e48b909e9e74e6c915b3631d2e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6975da39a7040257bd51d21a231b76c915872d38"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e126b7ccf3e42fd1984a0beef1004a7269a337c202e59e04e8e2af714280d2f2d8d2ba5e6f59481b8dcd34aaf35c966a688d0b48ec7e96f102c274dc0d3b381e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ac04c9f03ccbe35a25deb8b50280a0ca01dbe6aff0dd795d55af6112bfe3cd5817eb82f32fb18378d86cd64b07597190"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/javax.inject/javax.inject@1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/javax.inject/javax.inject@1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.4",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8667a442ee77e509fbe8176b94726eb2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5fe28b9518e58819180a43a850fbc0dd24b7c050"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "734c8356420cc8e30c795d64fd1fcd5d44ea9d90342a2cc3262c5158fbc6d98b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b1b556692341a240f8b81f8f71b8b5c0225ccf857ce1b185e7fe6d7a9bb2a4d77823496cd6e2697a20386e7f3ba02d476a0e4ff38071367beb3090104544922d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "961bd98a9b176b23f6162fa26b887ea54e970815f6ad10c5f98c0d8a35d6f056c19a46889bb380947a741daf7bc264cd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.4?type=jar"
+    },
+    {
+      "group": "com.bazaarvoice.jolt",
+      "name": "jolt-complete",
+      "version": "0.1.9-SNAPSHOT",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "licenses": [],
+      "purl": "pkg:maven/com.bazaarvoice.jolt/jolt-complete@0.1.9-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.bazaarvoice.jolt/jolt-complete@0.1.9-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.bazaarvoice.jolt",
+      "name": "jolt-cli",
+      "version": "0.1.9-SNAPSHOT",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "licenses": [],
+      "purl": "pkg:maven/com.bazaarvoice.jolt/jolt-cli@0.1.9-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.bazaarvoice.jolt/jolt-cli@0.1.9-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "net.sourceforge.argparse4j",
+      "name": "argparse4j",
+      "version": "0.4.4",
+      "description": "The command-line parser library based on Python's argparse",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "55392465fccd14aaff1c7c58a4f97c3d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dc98ca2920397106f2399c68c90baea75e6bbc8c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "837e47058ef00eb152364bc4f407a2dd49d2fa336d5a202ee520b3d4868fa7ff"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9fe360a6e344c00c91d4c7548ae7af64876dc3e0f654bf35d3347f4600d9b41aa4f5c54fc989dc193c90bcd0591185d529e7216461d098b211e66cde82686f98"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2105c99112fc06485688a48f5f3e7d495079fc64c66437a57896227c47dd6ce8e31702cd81c4be6b5e25a952ac1051f1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sourceforge.argparse4j/argparse4j@0.4.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sourceforge.argparse4j/argparse4j@0.4.4?type=jar"
+    },
+    {
+      "group": "com.bazaarvoice.jolt",
+      "name": "jolt-guice",
+      "version": "0.1.9-SNAPSHOT",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "licenses": [],
+      "purl": "pkg:maven/com.bazaarvoice.jolt/jolt-guice@0.1.9-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.bazaarvoice.jolt/jolt-guice@0.1.9-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "Google, Inc.",
+      "group": "com.google.inject",
+      "name": "guice",
+      "version": "4.1.0",
+      "description": "Guice is a lightweight dependency injection framework for Java 6 and above",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "41f66d1d4d250efebde3bbf8b2d55dfa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "eeb69005da379a10071aa4948c48d89250febb07"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9b9df27a5b8c7864112b4137fd92b36c3f1395bfe57be42fedf2f520ead1a93e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "109a1595668293b32376e885ad59e0e4c0e088ea00f58119f0f7d0d2055f03eb93a9f92d974b6dbd56ef721792ac03c889d9add3a2850aa7ccd732c2682d17ef"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "936813dd6dd66251a7f7eb90963ba7247fdfed432d4e47fc2219fde83c4c5309503d8e2b65a4604c8663dd6965475cab"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.inject/guice@4.1.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/com.google.inject/guice@4.1.0?type=jar"
+    },
+    {
+      "group": "aopalliance",
+      "name": "aopalliance",
+      "version": "1.0",
+      "description": "AOP Alliance",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "04177054e180d09e3998808efa0401c7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0235ba8b489512805ac13a8f9ea77a1ca5ebe3e8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0addec670fedcd3f113c5c8091d783280d23f75e3acb841b61a9cdb079376a08"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3f44a932d8c00cfeee2eb057bcd7c301a2d029063e0a916e1e20b3aec4877d19d67a2fd8aaf58fa2d5a00133d1602128a7f50912ffb6cabc7b0fdc7fbda3f8a1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4dddf44338b5aff9580da2532b81c0ac3e1d09e1f28c6db871a55cad442b705dd7791eb07f9d4577d49d0be3673ba783"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "purl": "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/aopalliance/aopalliance@1.0?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.bazaarvoice.jolt/jolt-parent@0.1.9-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/com.bazaarvoice.jolt/jolt-cli@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.bazaarvoice.jolt/jolt-complete@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.bazaarvoice.jolt/jolt-core@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.bazaarvoice.jolt/jolt-guice@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.bazaarvoice.jolt/json-utils@0.1.9-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.bazaarvoice.jolt/json-utils@0.1.9-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.4?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.4?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/org.testng/testng@6.8.21?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.4?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+        "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+        "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+        "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+        "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.testng/testng@6.8.21?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.beust/jcommander@1.27?type=jar",
+        "pkg:maven/org.beanshell/bsh@2.0b4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.beanshell/bsh@2.0b4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.beust/jcommander@1.27?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.bazaarvoice.jolt/jolt-core@0.1.9-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.bazaarvoice.jolt/json-utils@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/javax.inject/javax.inject@1?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.4?type=jar",
+        "pkg:maven/org.testng/testng@6.8.21?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/javax.inject/javax.inject@1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.bazaarvoice.jolt/jolt-complete@0.1.9-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.bazaarvoice.jolt/jolt-core@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.bazaarvoice.jolt/json-utils@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/org.testng/testng@6.8.21?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.bazaarvoice.jolt/jolt-cli@0.1.9-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.bazaarvoice.jolt/jolt-complete@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/net.sourceforge.argparse4j/argparse4j@0.4.4?type=jar",
+        "pkg:maven/org.testng/testng@6.8.21?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sourceforge.argparse4j/argparse4j@0.4.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.bazaarvoice.jolt/jolt-guice@0.1.9-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.bazaarvoice.jolt/jolt-core@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.bazaarvoice.jolt/json-utils@0.1.9-SNAPSHOT?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/com.google.inject/guice@4.1.0?type=jar",
+        "pkg:maven/javax.inject/javax.inject@1?type=jar",
+        "pkg:maven/org.testng/testng@6.8.21?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.inject/guice@4.1.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/javax.inject/javax.inject@1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.bazaarvoice.jolt/jolt@0.1.9-SNAPSHOT?type=pom",
+      "dependsOn": []
+    }
+  ]
+}

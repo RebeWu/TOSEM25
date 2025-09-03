@@ -1,0 +1,467 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:776c1959-6391-4a00-9a6b-c46163ca87a8",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T13:13:39+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "41078a46-5d51-4d69-8b4a-191e5ce7c5da",
+      "type": "application",
+      "name": "/home/dataset/build2/spring-projects__spring-hateoas",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "75562642-e84b-4783-a4c8-1d8956e201b6",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+      "type": "library",
+      "name": "com.jayway.jsonpath:json-path",
+      "version": "2.9.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.jayway.jsonpath:json-path:2.9.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.micrometer/micrometer-commons@1.14.0-M3",
+      "type": "library",
+      "name": "io.micrometer:micrometer-commons",
+      "version": "1.14.0-M3",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.micrometer/micrometer-commons@1.14.0-M3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.micrometer:micrometer-commons:1.14.0-M3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.micrometer/micrometer-observation@1.14.0-M3",
+      "type": "library",
+      "name": "io.micrometer:micrometer-observation",
+      "version": "1.14.0-M3",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.micrometer/micrometer-observation@1.14.0-M3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.micrometer:micrometer-observation:1.14.0-M3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "type": "library",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.16",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:2.0.16"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.hateoas/spring-hateoas@2.4.0-SNAPSHOT",
+      "type": "library",
+      "name": "org.springframework.hateoas:spring-hateoas",
+      "version": "2.4.0-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.hateoas/spring-hateoas@2.4.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.hateoas:spring-hateoas:2.4.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework.plugin/spring-plugin-core@3.0.0",
+      "type": "library",
+      "name": "org.springframework.plugin:spring-plugin-core",
+      "version": "3.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.plugin/spring-plugin-core@3.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework.plugin:spring-plugin-core:3.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-aop@6.2.0-RC1",
+      "type": "library",
+      "name": "org.springframework:spring-aop",
+      "version": "6.2.0-RC1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-aop@6.2.0-RC1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-aop:6.2.0-RC1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+      "type": "library",
+      "name": "org.springframework:spring-beans",
+      "version": "6.2.0-RC1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-beans:6.2.0-RC1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-context@6.2.0-RC1",
+      "type": "library",
+      "name": "org.springframework:spring-context",
+      "version": "6.2.0-RC1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-context@6.2.0-RC1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-context:6.2.0-RC1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-core@6.2.0-RC1",
+      "type": "library",
+      "name": "org.springframework:spring-core",
+      "version": "6.2.0-RC1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-core@6.2.0-RC1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-core:6.2.0-RC1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@6.2.0-RC1",
+      "type": "library",
+      "name": "org.springframework:spring-expression",
+      "version": "6.2.0-RC1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-expression@6.2.0-RC1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-expression:6.2.0-RC1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-jcl@6.2.0-RC1",
+      "type": "library",
+      "name": "org.springframework:spring-jcl",
+      "version": "6.2.0-RC1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-jcl@6.2.0-RC1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-jcl:6.2.0-RC1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-web@6.2.0-RC1",
+      "type": "library",
+      "name": "org.springframework:spring-web",
+      "version": "6.2.0-RC1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-web@6.2.0-RC1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-web:6.2.0-RC1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "41078a46-5d51-4d69-8b4a-191e5ce7c5da",
+      "dependsOn": [
+        "75562642-e84b-4783-a4c8-1d8956e201b6"
+      ]
+    },
+    {
+      "ref": "75562642-e84b-4783-a4c8-1d8956e201b6",
+      "dependsOn": [
+        "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+        "pkg:maven/org.springframework.hateoas/spring-hateoas@2.4.0-SNAPSHOT",
+        "pkg:maven/org.springframework.plugin/spring-plugin-core@3.0.0",
+        "pkg:maven/org.springframework/spring-aop@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-context@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-core@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-web@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.micrometer/micrometer-commons@1.14.0-M3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.micrometer/micrometer-observation@1.14.0-M3",
+      "dependsOn": [
+        "pkg:maven/io.micrometer/micrometer-commons@1.14.0-M3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.hateoas/spring-hateoas@2.4.0-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+        "pkg:maven/org.springframework.plugin/spring-plugin-core@3.0.0",
+        "pkg:maven/org.springframework/spring-aop@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-context@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-core@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-web@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework.plugin/spring-plugin-core@3.0.0",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+        "pkg:maven/org.springframework/spring-aop@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-context@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-aop@6.2.0-RC1",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-core@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-context@6.2.0-RC1",
+      "dependsOn": [
+        "pkg:maven/io.micrometer/micrometer-observation@1.14.0-M3",
+        "pkg:maven/org.springframework/spring-aop@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-core@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-expression@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-core@6.2.0-RC1",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-jcl@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-expression@6.2.0-RC1",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@6.2.0-RC1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-jcl@6.2.0-RC1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-web@6.2.0-RC1",
+      "dependsOn": [
+        "pkg:maven/io.micrometer/micrometer-observation@1.14.0-M3",
+        "pkg:maven/org.springframework/spring-beans@6.2.0-RC1",
+        "pkg:maven/org.springframework/spring-core@6.2.0-RC1"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,122 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/HttpCore-sc",
+ "documentNamespace": "https://anchore.com/syft/dir/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/HttpCore-sc-e5860a66-078f-49bc-8659-7c92d97955ad",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-28T10:13:58Z"
+ },
+ "packages": [
+  {
+   "name": "HttpCore-sc",
+   "SPDXID": "SPDXRef-Package-java-archive-HttpCore-sc-4d5b3ada4f156f45",
+   "versionInfo": "1.0-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "2878a1b4fe74126894c41286d3f4e8f30ebce203"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /target/HttpCore-sc-1.0-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:HttpCore-sc:HttpCore-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:HttpCore-sc:HttpCore_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:HttpCore_sc:HttpCore-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:HttpCore_sc:HttpCore_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:HttpCore:HttpCore-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:HttpCore:HttpCore_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:HttpCore-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:HttpCore_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.example/HttpCore-sc@1.0-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/HttpCore-sc",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-HttpCore-sc",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/target/HttpCore-sc-1.0-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-target-HttpCore-sc-1.0-SNAPSHOT.jar-b4640db5ec662740",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-HttpCore-sc-4d5b3ada4f156f45",
+   "relatedSpdxElement": "SPDXRef-File-target-HttpCore-sc-1.0-SNAPSHOT.jar-b4640db5ec662740",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-HttpCore-sc",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-HttpCore-sc-4d5b3ada4f156f45",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-HttpCore-sc",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

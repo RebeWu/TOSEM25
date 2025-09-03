@@ -1,0 +1,81 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:1dc9abb1-cf2e-4299-ac54-be784410c698",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-28T10:14:19+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "828628a4-6ad3-4098-982e-dae3decef583",
+      "type": "application",
+      "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/stringHeadle-sc",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "a88d9e7d-e7ec-4644-9b8b-4b0a43c6fad8",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT",
+      "type": "library",
+      "name": "org.example:stringHeadle-sd",
+      "version": "1.0-SNAPSHOT",
+      "purl": "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.example:stringHeadle-sd:1.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "828628a4-6ad3-4098-982e-dae3decef583",
+      "dependsOn": [
+        "a88d9e7d-e7ec-4644-9b8b-4b0a43c6fad8"
+      ]
+    },
+    {
+      "ref": "a88d9e7d-e7ec-4644-9b8b-4b0a43c6fad8",
+      "dependsOn": [
+        "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

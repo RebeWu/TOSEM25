@@ -1,0 +1,122 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/stringHeadle-sc",
+ "documentNamespace": "https://anchore.com/syft/dir/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/stringHeadle-sc-e4808703-6c06-4b9c-af51-fc6a2b21c2b8",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-28T10:14:18Z"
+ },
+ "packages": [
+  {
+   "name": "stringHeadle-sd",
+   "SPDXID": "SPDXRef-Package-java-archive-stringHeadle-sd-fc0b62b64d568f29",
+   "versionInfo": "1.0-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "db8c96497902b30e2ffb9e355a70bfbb323caa89"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /target/stringHeadle-sd-1.0-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:stringHeadle-sd:stringHeadle-sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:stringHeadle-sd:stringHeadle_sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:stringHeadle_sd:stringHeadle-sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:stringHeadle_sd:stringHeadle_sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:stringHeadle:stringHeadle-sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:stringHeadle:stringHeadle_sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:stringHeadle-sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:stringHeadle_sd:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/stringHeadle-sc",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-stringHeadle-sc",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/target/stringHeadle-sd-1.0-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...stringHeadle-sd-1.0-SNAPSHOT.jar-50a6bcbf4ebcba53",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-stringHeadle-sd-fc0b62b64d568f29",
+   "relatedSpdxElement": "SPDXRef-File-...stringHeadle-sd-1.0-SNAPSHOT.jar-50a6bcbf4ebcba53",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-stringHeadle-sc",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-stringHeadle-sd-fc0b62b64d568f29",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-stringHeadle-sc",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

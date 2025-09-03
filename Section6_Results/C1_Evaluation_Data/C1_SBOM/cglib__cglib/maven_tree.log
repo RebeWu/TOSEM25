@@ -1,0 +1,103 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for cglib:cglib-nodep:jar:3.3.1-SNAPSHOT
+[[1;33mWARNING[m] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-jar-plugin is missing. @ line 26, column 21
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] The project cglib:cglib-jmh:jar:3.3.1-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Code Generation Library                                            [pom]
+[[1;34mINFO[m] cglib                                                              [jar]
+[[1;34mINFO[m] cglib-nodep                                                        [jar]
+[[1;34mINFO[m] cglib-sample                                                       [jar]
+[[1;34mINFO[m] cglib-integration-test                                             [jar]
+[[1;34mINFO[m] CGLIB jmh benchmarks                                               [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------------< [0;36mcglib:cglib-parent[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding Code Generation Library 3.3.1-SNAPSHOT                    [1/6][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mcglib-parent[0;1m ---[m
+[[1;34mINFO[m] cglib:cglib-parent:pom:3.3.1-SNAPSHOT
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------------< [0;36mcglib:cglib[0;1m >-----------------------------[m
+[[1;34mINFO[m] [1mBuilding cglib 3.3.1-SNAPSHOT                                      [2/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mcglib[0;1m ---[m
+[[1;34mINFO[m] cglib:cglib:jar:3.3.1-SNAPSHOT
+[[1;34mINFO[m] +- org.ow2.asm:asm:jar:7.1:compile
+[[1;34mINFO[m] +- org.apache.ant:ant:jar:1.10.3:compile
+[[1;34mINFO[m] |  \- org.apache.ant:ant-launcher:jar:1.10.3:compile
+[[1;34mINFO[m] \- junit:junit:jar:4.12:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------------< [0;36mcglib:cglib-nodep[0;1m >--------------------------[m
+[[1;34mINFO[m] [1mBuilding cglib-nodep 3.3.1-SNAPSHOT                                [3/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/cglib/cglib/3.3.1-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mcglib-nodep[0;1m ---[m
+[[1;34mINFO[m] cglib:cglib-nodep:jar:3.3.1-SNAPSHOT
+[[1;34mINFO[m] \- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[[1;34mINFO[m]    \- org.ow2.asm:asm:jar:7.1:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------------< [0;36mcglib:cglib-sample[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding cglib-sample 3.3.1-SNAPSHOT                               [4/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mcglib-sample[0;1m ---[m
+[[1;34mINFO[m] cglib:cglib-sample:jar:3.3.1-SNAPSHOT
+[[1;34mINFO[m] +- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  \- org.ow2.asm:asm:jar:7.1:compile
+[[1;34mINFO[m] \- junit:junit:jar:4.12:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mcglib:cglib-integration-test[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding cglib-integration-test 3.3.1-SNAPSHOT                     [5/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/cglib/cglib-sample/3.3.1-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mcglib-integration-test[0;1m ---[m
+[[1;34mINFO[m] cglib:cglib-integration-test:jar:3.3.1-SNAPSHOT
+[[1;34mINFO[m] +- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  \- org.ow2.asm:asm:jar:7.1:compile
+[[1;34mINFO[m] +- cglib:cglib-sample:jar:3.3.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  \- (cglib:cglib:jar:3.3.1-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] \- junit:junit:jar:4.12:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------------< [0;36mcglib:cglib-jmh[0;1m >---------------------------[m
+[[1;34mINFO[m] [1mBuilding CGLIB jmh benchmarks 3.3.1-SNAPSHOT                       [6/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mcglib-jmh[0;1m ---[m
+[[1;34mINFO[m] cglib:cglib-jmh:jar:3.3.1-SNAPSHOT
+[[1;34mINFO[m] +- cglib:cglib-sample:jar:3.3.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  \- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[[1;34mINFO[m] |     \- org.ow2.asm:asm:jar:7.1:compile
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.21:compile
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:compile
+[[1;34mINFO[m] |  \- org.apache.commons:commons-math3:jar:3.2:compile
+[[1;34mINFO[m] \- org.openjdk.jmh:jmh-generator-annprocess:jar:1.21:provided
+[[1;34mINFO[m]    \- (org.openjdk.jmh:jmh-core:jar:1.21:provided - omitted for duplicate)
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for Code Generation Library 3.3.1-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Code Generation Library ............................ [1;32mSUCCESS[m [  0.584 s]
+[[1;34mINFO[m] cglib .............................................. [1;32mSUCCESS[m [  0.120 s]
+[[1;34mINFO[m] cglib-nodep ........................................ [1;32mSUCCESS[m [  5.511 s]
+[[1;34mINFO[m] cglib-sample ....................................... [1;32mSUCCESS[m [  0.013 s]
+[[1;34mINFO[m] cglib-integration-test ............................. [1;32mSUCCESS[m [  0.734 s]
+[[1;34mINFO[m] CGLIB jmh benchmarks ............................... [1;32mSUCCESS[m [  0.216 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  7.517 s
+[[1;34mINFO[m] Finished at: 2024-10-23T15:32:26Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

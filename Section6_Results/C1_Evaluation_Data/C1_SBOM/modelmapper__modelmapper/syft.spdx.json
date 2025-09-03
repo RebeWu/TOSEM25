@@ -1,0 +1,4579 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/dataset/build1/modelmapper__modelmapper",
+ "documentNamespace": "https://anchore.com/syft/dir/home/dataset/build1/modelmapper__modelmapper-8688927b-5843-4184-98f9-f42220e01e6c",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-23T15:35:19Z"
+ },
+ "packages": [
+  {
+   "name": "actions/checkout",
+   "SPDXID": "SPDXRef-Package-github-action-actions-checkout-af865cd4ce4fd89a",
+   "versionInfo": "v2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: /.github/workflows/ci.yml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:github/actions/checkout@v2"
+    }
+   ]
+  },
+  {
+   "name": "actions/setup-java",
+   "SPDXID": "SPDXRef-Package-github-action-actions-setup-java-afa55a5f4772ee00",
+   "versionInfo": "v2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: /.github/workflows/ci.yml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup-java:actions\\/setup-java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup-java:actions\\/setup_java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup_java:actions\\/setup-java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup_java:actions\\/setup_java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup:actions\\/setup-java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:actions\\/setup:actions\\/setup_java:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:github/actions/setup-java@v2"
+    }
+   ]
+  },
+  {
+   "name": "asm",
+   "SPDXID": "SPDXRef-Package-java-archive-asm-2ff70dcdcebe4e42",
+   "versionInfo": "9.6",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "aa205cf0a06dbd8e04ece91c0b37c3f5d567546a"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/asm-9.6.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-BSD-3-Clause-link-https---asm.ow2.io-LICENSE.txt",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.objectweb.asm/asm@9.6"
+    }
+   ]
+  },
+  {
+   "name": "asm-commons",
+   "SPDXID": "SPDXRef-Package-java-archive-asm-commons-63e907811ecfdc01",
+   "versionInfo": "9.6",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "f1a9e5508eff490744144565c47326c8648be309"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/asm-commons-9.6.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-BSD-3-Clause-link-https---asm.ow2.io-LICENSE.txt",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-commons:asm-commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-commons:asm_commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_commons:asm-commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_commons:asm_commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:asm-commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:asm_commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-commons:commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_commons:commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:commons:asm-commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:commons:asm_commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-commons:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm-commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm_commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_commons:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:commons:commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:commons:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:commons:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.objectweb.asm.commons/asm-commons@9.6"
+    }
+   ]
+  },
+  {
+   "name": "asm-tree",
+   "SPDXID": "SPDXRef-Package-java-archive-asm-tree-ae249e2552bfae99",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-tree:asm-tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-tree:asm_tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_tree:asm-tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_tree:asm_tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-tree:asm:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm-tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm_tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_tree:asm:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:ow2:asm-tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:ow2:asm_tree:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:ow2:asm:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.ow2.asm/asm-tree"
+    }
+   ]
+  },
+  {
+   "name": "asm-tree",
+   "SPDXID": "SPDXRef-Package-java-archive-asm-tree-ee94704518864ceb",
+   "versionInfo": "9.6",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "c0cdda9d211e965d2a4448aa3fd86110f2f8c2de"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/asm-tree-9.6.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-BSD-3-Clause-link-https---asm.ow2.io-LICENSE.txt",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:asm-tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:asm_tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-tree:asm-tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-tree:asm_tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_tree:asm-tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_tree:asm_tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-tree:tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_tree:tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objectweb:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:tree:asm-tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:tree:asm_tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm-tree:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm-tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm_tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm_tree:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:tree:tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:tree:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:tree:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:asm:asm:9.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.objectweb.asm.tree/asm-tree@9.6"
+    }
+   ]
+  },
+  {
+   "name": "benchmarks",
+   "SPDXID": "SPDXRef-Package-java-archive-benchmarks-c64ffae8d441b493",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "ec26b79fecd978db0d282245696f1f3dec042488"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/benchmarks-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:benchmarks:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmarks:benchmarks:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/benchmarks@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "byte-buddy-dep",
+   "SPDXID": "SPDXRef-Package-java-archive-byte-buddy-dep-7f9ae1fa9682c1e7",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte-buddy-dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte_buddy_dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte-buddy-dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte_buddy_dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte-buddy-dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte_buddy_dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte-buddy-dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte_buddy_dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte-buddy-dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte_buddy_dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte-buddy-dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte_buddy_dep:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.bytebuddy/byte-buddy-dep"
+    }
+   ]
+  },
+  {
+   "name": "byte-buddy-dep",
+   "SPDXID": "SPDXRef-Package-java-archive-byte-buddy-dep-a2feb104119c4ab5",
+   "versionInfo": "1.14.9",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "8011879b4683c19457f06309c68d4bc64a81f749"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/byte-buddy-dep-1.14.9.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.bytebuddy/byte-buddy-dep@1.14.9"
+    }
+   ]
+  },
+  {
+   "name": "byte-buddy-dep",
+   "SPDXID": "SPDXRef-Package-java-archive-byte-buddy-dep-7ee8b1cbd59e5324",
+   "versionInfo": "1.14.9",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.bytebuddy/byte-buddy-dep@1.14.9"
+    }
+   ]
+  },
+  {
+   "name": "byte-buddy-dep",
+   "SPDXID": "SPDXRef-Package-java-archive-byte-buddy-dep-fe25170337159eb5",
+   "versionInfo": "1.14.9",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/target/modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy-dep:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy_dep:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte-buddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte_buddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:bytebuddy:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte-buddy-dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:byte:byte_buddy_dep:1.14.9:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.bytebuddy/byte-buddy-dep@1.14.9"
+    }
+   ]
+  },
+  {
+   "name": "cglib",
+   "SPDXID": "SPDXRef-Package-java-archive-cglib-915f4e48f0bd5873",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:cglib:cglib:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/cglib/cglib"
+    }
+   ]
+  },
+  {
+   "name": "commons-math3",
+   "SPDXID": "SPDXRef-Package-java-archive-commons-math3-c6651deec35a8d5d",
+   "versionInfo": "3.2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "ec2544ab27e110d2d431bdad7d538ed509b21e62"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/commons-math3-3.2.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-http---www.apache.org-licenses-LICENSE-2.0.txt",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:commons-math3:3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:commons_math3:3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:commons:3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:math3:3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.commons/commons-math3@3.2"
+    }
+   ]
+  },
+  {
+   "name": "dagger",
+   "SPDXID": "SPDXRef-Package-java-archive-dagger-ea46bc78c4788341",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/dagger/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:squareup:dagger:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:dagger:dagger:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.squareup.dagger/dagger"
+    }
+   ]
+  },
+  {
+   "name": "dozer",
+   "SPDXID": "SPDXRef-Package-java-archive-dozer-196f8dd4b9c41b4a",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:dozer:dozer:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:sf:dozer:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.sf.dozer/dozer"
+    }
+   ]
+  },
+  {
+   "name": "groovy-all",
+   "SPDXID": "SPDXRef-Package-java-archive-groovy-all-c3a6d7c14f27cfd4",
+   "versionInfo": "1.8.6",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /groovy/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy-all:groovy-all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy-all:groovy_all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy_all:groovy-all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy_all:groovy_all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:codehaus:groovy-all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:codehaus:groovy_all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy-all:groovy:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy:groovy-all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy:groovy_all:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy_all:groovy:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:codehaus:groovy:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:groovy:groovy:1.8.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.codehaus.groovy/groovy-all@1.8.6"
+    }
+   ]
+  },
+  {
+   "name": "gson",
+   "SPDXID": "SPDXRef-Package-java-archive-gson-b26b2cf2f29fcfea",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/gson/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:gson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:code:gson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:gson:gson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.google.code.gson/gson"
+    }
+   ]
+  },
+  {
+   "name": "guice",
+   "SPDXID": "SPDXRef-Package-java-archive-guice-9c8bcd25dc5bde15",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/guice/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:guice:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:inject:guice:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:guice:guice:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.google.inject/guice"
+    }
+   ]
+  },
+  {
+   "name": "h2",
+   "SPDXID": "SPDXRef-Package-java-archive-h2-95a3db83f940ce4b",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:h2database:h2:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:h2:h2:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.h2database/h2"
+    }
+   ]
+  },
+  {
+   "name": "h2",
+   "SPDXID": "SPDXRef-Package-java-archive-h2-0ddabfede9e27be6",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/jooq/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:h2database:h2:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:h2:h2:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.h2database/h2"
+    }
+   ]
+  },
+  {
+   "name": "hibernate-entitymanager",
+   "SPDXID": "SPDXRef-Package-java-archive-hibernate-entitymanager-bec64be2c2926578",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hibernate-entitymanager:hibernate-entitymanager:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hibernate-entitymanager:hibernate_entitymanager:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hibernate_entitymanager:hibernate-entitymanager:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hibernate_entitymanager:hibernate_entitymanager:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hibernate:hibernate-entitymanager:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hibernate:hibernate_entitymanager:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.hibernate/hibernate-entitymanager"
+    }
+   ]
+  },
+  {
+   "name": "jackson-core",
+   "SPDXID": "SPDXRef-Package-java-archive-jackson-core-019635ce7dde4eb2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/jackson/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson-core:jackson-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson-core:jackson_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson_core:jackson-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson_core:jackson_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fasterxml:jackson-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fasterxml:jackson_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson-core:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson:jackson-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson:jackson_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson_core:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:core:jackson-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:core:jackson_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fasterxml:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson-core:core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson_core:core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fasterxml:core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:core:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson:core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:core:core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+    }
+   ]
+  },
+  {
+   "name": "jackson-databind",
+   "SPDXID": "SPDXRef-Package-java-archive-jackson-databind-d59152aada792928",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/jackson/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson-databind:jackson-databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson-databind:jackson_databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson_databind:jackson-databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson_databind:jackson_databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fasterxml:jackson-databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fasterxml:jackson_databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson-databind:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson:jackson-databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson:jackson_databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson_databind:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:core:jackson-databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:core:jackson_databind:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:fasterxml:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jackson:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:core:jackson:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+    }
+   ]
+  },
+  {
+   "name": "javassist",
+   "SPDXID": "SPDXRef-Package-java-archive-javassist-664e1b6db6699a00",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:javassist:javassist:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/javassist/javassist"
+    }
+   ]
+  },
+  {
+   "name": "jcommander",
+   "SPDXID": "SPDXRef-Package-java-archive-jcommander-a7fdaf2888d0caf6",
+   "versionInfo": "1.78",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "a3927de9bd6f351429bcf763712c9890629d8f51"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/jcommander-1.78.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jcommander:jcommander:1.78:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/jcommander/jcommander@1.78"
+    }
+   ]
+  },
+  {
+   "name": "jmh-core",
+   "SPDXID": "SPDXRef-Package-java-archive-jmh-core-7aac6f270d66ff43",
+   "versionInfo": "1.32",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-core:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-core:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_core:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_core:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-core:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_core:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.openjdk.jmh/jmh-core@1.32"
+    }
+   ]
+  },
+  {
+   "name": "jmh-core",
+   "SPDXID": "SPDXRef-Package-java-archive-jmh-core-1c48d5d0c061c102",
+   "versionInfo": "1.32",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "9a8b69ea08118fd4e5d30a152d37b7087ee4a720"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/jmh-core-1.32.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-core:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-core:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_core:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_core:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-core:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh-core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh_core:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_core:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.openjdk.jmh/jmh-core@1.32"
+    }
+   ]
+  },
+  {
+   "name": "jmh-generator-annprocess",
+   "SPDXID": "SPDXRef-Package-java-archive-jmh-generator-annprocess-e1a9118de65b9398",
+   "versionInfo": "1.32",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator-annprocess:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator-annprocess:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator_annprocess:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator_annprocess:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator-annprocess:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator_annprocess:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.32"
+    }
+   ]
+  },
+  {
+   "name": "jmh-generator-annprocess",
+   "SPDXID": "SPDXRef-Package-java-archive-jmh-generator-annprocess-2dab1cb2fd42ca03",
+   "versionInfo": "1.32",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0a28eccc75e0d65984ce25e1ec4dd021a0ca6c57"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/jmh-generator-annprocess-1.32.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator-annprocess:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator-annprocess:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator_annprocess:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator_annprocess:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator-annprocess:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh-generator-annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh_generator_annprocess:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator_annprocess:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh-generator:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh_generator:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:openjdk:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jmh:jmh:1.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.32"
+    }
+   ]
+  },
+  {
+   "name": "jooq",
+   "SPDXID": "SPDXRef-Package-java-archive-jooq-a13acc5a111015f8",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/jooq/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jooq:jooq:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.jooq/jooq"
+    }
+   ]
+  },
+  {
+   "name": "jopt-simple",
+   "SPDXID": "SPDXRef-Package-java-archive-jopt-simple-943d48ae0ea67dde",
+   "versionInfo": "4.6",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "306816fb57cf94f108a43c95731b08934dcae15c"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/jopt-simple-4.6.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jopt-simple:jopt-simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jopt-simple:jopt_simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jopt_simple:jopt-simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jopt_simple:jopt_simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jopt:jopt-simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jopt:jopt_simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:sf:jopt-simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:sf:jopt_simple:4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6"
+    }
+   ]
+  },
+  {
+   "name": "jquery",
+   "SPDXID": "SPDXRef-Package-java-archive-jquery-5ab34bc2fc5e84cb",
+   "versionInfo": "3.5.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "2392938e374f561c27c53872bdc9b6b351b6ba34"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/jquery-3.5.1.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:webjars:jquery:3.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jquery:jquery:3.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.webjars/jquery@3.5.1"
+    }
+   ]
+  },
+  {
+   "name": "jsr305",
+   "SPDXID": "SPDXRef-Package-java-archive-jsr305-3bcd1a8501bc2b8b",
+   "versionInfo": "3.0.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "f7be08ec23c21485b9b5a1cf1654c2ec8c58168d"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/jsr305-3.0.1.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-http---www.apache.org-licenses-LICENSE-2.0.txt",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:findbugs:jsr305:3.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jsr-305:jsr305:3.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jsr_305:jsr305:3.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:jsr305:3.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jsr305:jsr305:3.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:code:jsr305:3.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jsr:jsr305:3.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.google.code.findbugs/jsr305@3.0.1"
+    }
+   ]
+  },
+  {
+   "name": "mockito-core",
+   "SPDXID": "SPDXRef-Package-java-archive-mockito-core-b8c04e296e121421",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:mockito-core:mockito-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:mockito-core:mockito_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:mockito_core:mockito-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:mockito_core:mockito_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:mockito:mockito-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:mockito:mockito_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.mockito/mockito-core"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-f48aa7cc81316cea",
+   "versionInfo": "${project.version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper:\\$\\{project.version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper@${project.version}"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-1c3e42cbe4090cc6",
+   "versionInfo": "${project.version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /examples/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper:\\$\\{project.version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper@${project.version}"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-72bf67116c562782",
+   "versionInfo": "${project.version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper:\\$\\{project.version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper@${project.version}"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-dba9a3a4b32cbecf",
+   "versionInfo": "${project.version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /groovy/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper:\\$\\{project.version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper@${project.version}"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-166c736cedba7c25",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "16fdc1ea08a856952aed53ab173a27d8c8e66dfc"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-http---apache.org-licenses-LICENSE-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-8df97717a275d6a3",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "16fdc1ea08a856952aed53ab173a27d8c8e66dfc"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /core/target/modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-http---apache.org-licenses-LICENSE-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-ca60e3a427680791",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/target/original-modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-dagger",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-dagger-9832a2ced58be993",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "74abe3967ae51482dc9cdbcdace1c539348ec2eb"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /extensions/dagger/target/modelmapper-dagger-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-dagger:modelmapper-dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-dagger:modelmapper_dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_dagger:modelmapper-dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_dagger:modelmapper_dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper-dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper_dagger:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper.extensions/modelmapper-dagger@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-examples",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-examples-75d568a8295060e9",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "8a3d3f8063cff7af6e78c780eca69acb5849b936"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /examples/target/modelmapper-examples-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-examples:modelmapper-examples:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-examples:modelmapper_examples:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_examples:modelmapper-examples:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_examples:modelmapper_examples:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-examples:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_examples:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper/modelmapper-examples@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-gson",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-gson-1391fdea9aa890bf",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "3f84a2aba16543abba0a4ad7ff78a34791bb68aa"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /extensions/gson/target/modelmapper-gson-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-gson:modelmapper-gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-gson:modelmapper_gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_gson:modelmapper-gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_gson:modelmapper_gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper-gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper_gson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper.extensions/modelmapper-gson@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-guice",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-guice-e3568a818e92452b",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "ff121bdaa6ffe25c9e879489530311c3b312af64"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /extensions/guice/target/modelmapper-guice-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-guice:modelmapper-guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-guice:modelmapper_guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_guice:modelmapper-guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_guice:modelmapper_guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper-guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper_guice:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper.extensions/modelmapper-guice@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-jackson",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-jackson-703cdcccf36efac8",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "1e88bf9a8f1b2932cf572ceed46438f2935985a2"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /extensions/jackson/target/modelmapper-jackson-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-jackson:modelmapper-jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-jackson:modelmapper_jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_jackson:modelmapper-jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_jackson:modelmapper_jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper-jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper_jackson:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper.extensions/modelmapper-jackson@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-jooq",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-jooq-92d2cde2a8b63c86",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "97bc53b035ea11ec3d765ec4af220faff75d1c96"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /extensions/jooq/target/modelmapper-jooq-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-jooq:modelmapper-jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-jooq:modelmapper_jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_jooq:modelmapper-jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_jooq:modelmapper_jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper-jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper_jooq:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper.extensions/modelmapper-jooq@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-protobuf",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-protobuf-7672ef53a495310b",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "9b15a767e32e5ba7b4a3b8106234f2fbe43ee4ff"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /extensions/protobuf/target/modelmapper-protobuf-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-protobuf:modelmapper-protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-protobuf:modelmapper_protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_protobuf:modelmapper-protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_protobuf:modelmapper_protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper-protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper_protobuf:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper.extensions/modelmapper-protobuf@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "modelmapper-spring",
+   "SPDXID": "SPDXRef-Package-java-archive-modelmapper-spring-8da6afeec0fca14b",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "7672f0b68a434a9a2799ac5404731f1689a4b1ce"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /extensions/spring/target/modelmapper-spring-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-spring:modelmapper-spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper-spring:modelmapper_spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_spring:modelmapper-spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper_spring:modelmapper_spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper-spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:modelmapper:modelmapper_spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper-spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:extensions:modelmapper_spring:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.modelmapper.extensions/modelmapper-spring@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "objenesis",
+   "SPDXID": "SPDXRef-Package-java-archive-objenesis-35e793a4d0dec78a",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objenesis:objenesis:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.objenesis/objenesis"
+    }
+   ]
+  },
+  {
+   "name": "objenesis",
+   "SPDXID": "SPDXRef-Package-java-archive-objenesis-b4a9970b0e532347",
+   "versionInfo": "3.2",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "7fadf57620c8b8abdf7519533e5527367cb51f09"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/objenesis-3.2.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-http---www.apache.org-licenses-LICENSE-2.0.txt",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:joe-walnes\\,-henri-tremblay\\,-leonardo-mesquita:objenesis:3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:joe_walnes\\,_henri_tremblay\\,_leonardo_mesquita:objenesis:3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:objenesis:objenesis:3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.objenesis/objenesis@3.2"
+    }
+   ]
+  },
+  {
+   "name": "original-modelmapper",
+   "SPDXID": "SPDXRef-Package-java-archive-original-modelmapper-cd0a6311abb42d9c",
+   "versionInfo": "3.2.2-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "30bfb75e6f5f4597819ea2f0f05f4d94df507b5a"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /core/target/original-modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-http---apache.org-licenses-LICENSE-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:original-modelmapper:original-modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:original-modelmapper:original_modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:original_modelmapper:original-modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:original_modelmapper:original_modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:original:original-modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:original:original_modelmapper:3.2.2-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/original-modelmapper/original-modelmapper@3.2.2-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "orika-core",
+   "SPDXID": "SPDXRef-Package-java-archive-orika-core-1b5717e911ad412f",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:orika-core:orika-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:orika-core:orika_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:orika_core:orika-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:orika_core:orika_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:orika:orika-core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:orika:orika_core:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/ma.glasnost.orika/orika-core"
+    }
+   ]
+  },
+  {
+   "name": "protobuf-java",
+   "SPDXID": "SPDXRef-Package-java-archive-protobuf-java-31b4fe6ccd895a78",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/protobuf/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf-java:protobuf-java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf-java:protobuf_java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf_java:protobuf-java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf_java:protobuf_java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf-java:protobuf:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf:protobuf-java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf:protobuf_java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf_java:protobuf:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:protobuf-java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:protobuf_java:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:protobuf:protobuf:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.google.protobuf/protobuf-java"
+    }
+   ]
+  },
+  {
+   "name": "slf4j-api",
+   "SPDXID": "SPDXRef-Package-java-archive-slf4j-api-923725411cbdd496",
+   "versionInfo": "1.7.32",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "cdcff33940d9f2de763bc41ea05a0be5941176c3"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/slf4j-api-1.7.32.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j-api:slf4j-api:1.7.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j-api:slf4j_api:1.7.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j_api:slf4j-api:1.7.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j_api:slf4j_api:1.7.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j:slf4j-api:1.7.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j:slf4j_api:1.7.32:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.slf4j/slf4j-api@1.7.32"
+    }
+   ]
+  },
+  {
+   "name": "spring-beans",
+   "SPDXID": "SPDXRef-Package-java-archive-spring-beans-5de603a840194a4b",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /extensions/spring/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:springframework:spring-beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:springframework:spring_beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spring-beans:spring-beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spring-beans:spring_beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spring_beans:spring-beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spring_beans:spring_beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spring:spring-beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spring:spring_beans:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.springframework/spring-beans"
+    }
+   ]
+  },
+  {
+   "name": "testng",
+   "SPDXID": "SPDXRef-Package-java-archive-testng-d6cc40e554a011b8",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /examples/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:testng:testng:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.testng/testng"
+    }
+   ]
+  },
+  {
+   "name": "testng",
+   "SPDXID": "SPDXRef-Package-java-archive-testng-41d929cf35b0bf6c",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /groovy/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:testng:testng:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.testng/testng"
+    }
+   ]
+  },
+  {
+   "name": "testng",
+   "SPDXID": "SPDXRef-Package-java-archive-testng-148e7a0331647372",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:testng:testng:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.testng/testng"
+    }
+   ]
+  },
+  {
+   "name": "testng",
+   "SPDXID": "SPDXRef-Package-java-archive-testng-970fee1009a98929",
+   "versionInfo": "7.5",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "1416a607fae667c14e390b484e8d02b5824c0674"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/testng-7.5.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "Apache-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:testng:testng:7.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.testng/testng@7.5"
+    }
+   ]
+  },
+  {
+   "name": "typetools",
+   "SPDXID": "SPDXRef-Package-java-archive-typetools-6ead62cdce4720c9",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:typetools:typetools:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jodah:typetools:*:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.jodah/typetools"
+    }
+   ]
+  },
+  {
+   "name": "typetools",
+   "SPDXID": "SPDXRef-Package-java-archive-typetools-893a9c34c95113c2",
+   "versionInfo": "0.6.3",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:typetools:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:sonatype:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jodah:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:oss:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.jodah/typetools@0.6.3"
+    }
+   ]
+  },
+  {
+   "name": "typetools",
+   "SPDXID": "SPDXRef-Package-java-archive-typetools-84fb0a6efe863bca",
+   "versionInfo": "0.6.3",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "a01aaa6ddaea9ec07ec4f209487b7a46a526283a"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmarks/target/dependency/typetools-0.6.3.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "LicenseRef-http---apache.org-licenses-LICENSE-2.0",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:typetools:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jodah:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.jodah/typetools@0.6.3"
+    }
+   ]
+  },
+  {
+   "name": "typetools",
+   "SPDXID": "SPDXRef-Package-java-archive-typetools-686f2bf2fbe0f94c",
+   "versionInfo": "0.6.3",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /core/target/modelmapper-3.2.2-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:typetools:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:sonatype:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jodah:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:oss:typetools:0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.jodah/typetools@0.6.3"
+    }
+   ]
+  },
+  {
+   "name": "/home/dataset/build1/modelmapper__modelmapper",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/.github/workflows/ci.yml",
+   "SPDXID": "SPDXRef-File-.github-workflows-ci.yml-7561d461b00ff11d",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/pom.xml",
+   "SPDXID": "SPDXRef-File-benchmarks-pom.xml-bcd2f4ff2921791d",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/benchmarks-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...target-benchmarks-3.2.2-SNAPSHOT.jar-49d2a080f929062e",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/asm-9.6.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-asm-9.6.jar-2828b066b3b207de",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/asm-commons-9.6.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-asm-commons-9.6.jar-df312d08b7944d92",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/asm-tree-9.6.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-asm-tree-9.6.jar-fd8a13b58ef5cb9e",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/byte-buddy-dep-1.14.9.jar",
+   "SPDXID": "SPDXRef-File-...dependency-byte-buddy-dep-1.14.9.jar-d50759304910c96d",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/commons-math3-3.2.jar",
+   "SPDXID": "SPDXRef-File-...dependency-commons-math3-3.2.jar-ae88cc054b99c91b",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/jcommander-1.78.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-jcommander-1.78.jar-4d5d35e30f0454f5",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/jmh-core-1.32.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-jmh-core-1.32.jar-39147f36d86a4544",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/jmh-generator-annprocess-1.32.jar",
+   "SPDXID": "SPDXRef-File-...jmh-generator-annprocess-1.32.jar-9b444f3f58888fb0",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/jopt-simple-4.6.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-jopt-simple-4.6.jar-9eea4b2f0d80858d",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/jquery-3.5.1.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-jquery-3.5.1.jar-e0de35072e8eb3a2",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/jsr305-3.0.1.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-jsr305-3.0.1.jar-f9fe616499fd820b",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/modelmapper-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-3.2.2-SNAPSHOT.jar-ee6cd3b8a83ecb52",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/objenesis-3.2.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-objenesis-3.2.jar-de1f86c49623f365",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/slf4j-api-1.7.32.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-slf4j-api-1.7.32.jar-a3d8b4db78da9a4f",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/testng-7.5.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-testng-7.5.jar-cd326ddd29a78c47",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmarks/target/dependency/typetools-0.6.3.jar",
+   "SPDXID": "SPDXRef-File-...target-dependency-typetools-0.6.3.jar-dfa39349a199b598",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/core/pom.xml",
+   "SPDXID": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/core/target/modelmapper-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...target-modelmapper-3.2.2-SNAPSHOT.jar-fc89f650ce21cf57",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/core/target/original-modelmapper-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...original-modelmapper-3.2.2-SNAPSHOT.jar-72f692d8c0604c6a",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/examples/pom.xml",
+   "SPDXID": "SPDXRef-File-examples-pom.xml-d2a4830b522e871d",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/examples/target/modelmapper-examples-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-examples-3.2.2-SNAPSHOT.jar-af5e43ecb68773cd",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/dagger/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-dagger-pom.xml-a27c5eeb412b040e",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/dagger/target/modelmapper-dagger-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-dagger-3.2.2-SNAPSHOT.jar-26d7f0b1058fbfc3",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/gson/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-gson-pom.xml-c263d774ef0f621f",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/gson/target/modelmapper-gson-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-gson-3.2.2-SNAPSHOT.jar-c75476619224a505",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/guice/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-guice-pom.xml-dd299a6fd1ace3fc",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/guice/target/modelmapper-guice-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-guice-3.2.2-SNAPSHOT.jar-cd32100912ab926b",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/jackson/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-jackson-pom.xml-c764655fff44ea0e",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/jackson/target/modelmapper-jackson-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-jackson-3.2.2-SNAPSHOT.jar-bedc27491a57898e",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/jooq/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-jooq-pom.xml-343971e5901ed3d2",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/jooq/target/modelmapper-jooq-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-jooq-3.2.2-SNAPSHOT.jar-c75af68687d894c7",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-pom.xml-33df4a8e6e156a05",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/protobuf/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-protobuf-pom.xml-28360e553ef021dd",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/protobuf/target/modelmapper-protobuf-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-protobuf-3.2.2-SNAPSHOT.jar-739f96d56b3e9e28",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/spring/pom.xml",
+   "SPDXID": "SPDXRef-File-extensions-spring-pom.xml-e05bcd2e0f03457c",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/extensions/spring/target/modelmapper-spring-3.2.2-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-...modelmapper-spring-3.2.2-SNAPSHOT.jar-c3802d86819e27ff",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/groovy/pom.xml",
+   "SPDXID": "SPDXRef-File-groovy-pom.xml-9e9748d756a9a459",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/pom.xml",
+   "SPDXID": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "hasExtractedLicensingInfos": [
+  {
+   "licenseId": "LicenseRef-BSD-3-Clause-link-https---asm.ow2.io-LICENSE.txt",
+   "extractedText": "BSD-3-Clause;link=https://asm.ow2.io/LICENSE.txt"
+  },
+  {
+   "licenseId": "LicenseRef-http---apache.org-licenses-LICENSE-2.0",
+   "extractedText": "http://apache.org/licenses/LICENSE-2.0"
+  },
+  {
+   "licenseId": "LicenseRef-http---www.apache.org-licenses-LICENSE-2.0.txt",
+   "extractedText": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jackson-core-019635ce7dde4eb2",
+   "relatedSpdxElement": "SPDXRef-File-extensions-jackson-pom.xml-c764655fff44ea0e",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-h2-0ddabfede9e27be6",
+   "relatedSpdxElement": "SPDXRef-File-extensions-jooq-pom.xml-343971e5901ed3d2",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-gson-1391fdea9aa890bf",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-gson-3.2.2-SNAPSHOT.jar-c75476619224a505",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-testng-148e7a0331647372",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-166c736cedba7c25",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-3.2.2-SNAPSHOT.jar-ee6cd3b8a83ecb52",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-dozer-196f8dd4b9c41b4a",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-orika-core-1b5717e911ad412f",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-1c3e42cbe4090cc6",
+   "relatedSpdxElement": "SPDXRef-File-examples-pom.xml-d2a4830b522e871d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jmh-core-1c48d5d0c061c102",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-jmh-core-1.32.jar-39147f36d86a4544",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jmh-generator-annprocess-2dab1cb2fd42ca03",
+   "relatedSpdxElement": "SPDXRef-File-...jmh-generator-annprocess-1.32.jar-9b444f3f58888fb0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-asm-2ff70dcdcebe4e42",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-asm-9.6.jar-2828b066b3b207de",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-protobuf-java-31b4fe6ccd895a78",
+   "relatedSpdxElement": "SPDXRef-File-extensions-protobuf-pom.xml-28360e553ef021dd",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-objenesis-35e793a4d0dec78a",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jsr305-3bcd1a8501bc2b8b",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-jsr305-3.0.1.jar-f9fe616499fd820b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-testng-41d929cf35b0bf6c",
+   "relatedSpdxElement": "SPDXRef-File-groovy-pom.xml-9e9748d756a9a459",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jquery-5ab34bc2fc5e84cb",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-jquery-3.5.1.jar-e0de35072e8eb3a2",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-spring-beans-5de603a840194a4b",
+   "relatedSpdxElement": "SPDXRef-File-extensions-spring-pom.xml-e05bcd2e0f03457c",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-asm-commons-63e907811ecfdc01",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-asm-commons-9.6.jar-df312d08b7944d92",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-javassist-664e1b6db6699a00",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-typetools-686f2bf2fbe0f94c",
+   "relatedSpdxElement": "SPDXRef-File-...target-modelmapper-3.2.2-SNAPSHOT.jar-fc89f650ce21cf57",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-typetools-6ead62cdce4720c9",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-jackson-703cdcccf36efac8",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-jackson-3.2.2-SNAPSHOT.jar-bedc27491a57898e",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-72bf67116c562782",
+   "relatedSpdxElement": "SPDXRef-File-extensions-pom.xml-33df4a8e6e156a05",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-examples-75d568a8295060e9",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-examples-3.2.2-SNAPSHOT.jar-af5e43ecb68773cd",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-protobuf-7672ef53a495310b",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-protobuf-3.2.2-SNAPSHOT.jar-739f96d56b3e9e28",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jmh-core-7aac6f270d66ff43",
+   "relatedSpdxElement": "SPDXRef-File-benchmarks-pom.xml-bcd2f4ff2921791d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-byte-buddy-dep-7ee8b1cbd59e5324",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-3.2.2-SNAPSHOT.jar-ee6cd3b8a83ecb52",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-byte-buddy-dep-7f9ae1fa9682c1e7",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-typetools-84fb0a6efe863bca",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-typetools-0.6.3.jar-dfa39349a199b598",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-typetools-893a9c34c95113c2",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-3.2.2-SNAPSHOT.jar-ee6cd3b8a83ecb52",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-spring-8da6afeec0fca14b",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-spring-3.2.2-SNAPSHOT.jar-c3802d86819e27ff",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-8df97717a275d6a3",
+   "relatedSpdxElement": "SPDXRef-File-...target-modelmapper-3.2.2-SNAPSHOT.jar-fc89f650ce21cf57",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-cglib-915f4e48f0bd5873",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-slf4j-api-923725411cbdd496",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-slf4j-api-1.7.32.jar-a3d8b4db78da9a4f",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-jooq-92d2cde2a8b63c86",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-jooq-3.2.2-SNAPSHOT.jar-c75af68687d894c7",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jopt-simple-943d48ae0ea67dde",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-jopt-simple-4.6.jar-9eea4b2f0d80858d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-h2-95a3db83f940ce4b",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-testng-970fee1009a98929",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-testng-7.5.jar-cd326ddd29a78c47",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-dagger-9832a2ced58be993",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-dagger-3.2.2-SNAPSHOT.jar-26d7f0b1058fbfc3",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-guice-9c8bcd25dc5bde15",
+   "relatedSpdxElement": "SPDXRef-File-extensions-guice-pom.xml-dd299a6fd1ace3fc",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jooq-a13acc5a111015f8",
+   "relatedSpdxElement": "SPDXRef-File-extensions-jooq-pom.xml-343971e5901ed3d2",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-byte-buddy-dep-a2feb104119c4ab5",
+   "relatedSpdxElement": "SPDXRef-File-...dependency-byte-buddy-dep-1.14.9.jar-d50759304910c96d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jcommander-a7fdaf2888d0caf6",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-jcommander-1.78.jar-4d5d35e30f0454f5",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-asm-tree-ae249e2552bfae99",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-github-action-actions-checkout-af865cd4ce4fd89a",
+   "relatedSpdxElement": "SPDXRef-File-.github-workflows-ci.yml-7561d461b00ff11d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-github-action-actions-setup-java-afa55a5f4772ee00",
+   "relatedSpdxElement": "SPDXRef-File-.github-workflows-ci.yml-7561d461b00ff11d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-gson-b26b2cf2f29fcfea",
+   "relatedSpdxElement": "SPDXRef-File-extensions-gson-pom.xml-c263d774ef0f621f",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-objenesis-b4a9970b0e532347",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-objenesis-3.2.jar-de1f86c49623f365",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-mockito-core-b8c04e296e121421",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-hibernate-entitymanager-bec64be2c2926578",
+   "relatedSpdxElement": "SPDXRef-File-core-pom.xml-52f680dee13ced8b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-groovy-all-c3a6d7c14f27cfd4",
+   "relatedSpdxElement": "SPDXRef-File-groovy-pom.xml-9e9748d756a9a459",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-benchmarks-c64ffae8d441b493",
+   "relatedSpdxElement": "SPDXRef-File-...target-benchmarks-3.2.2-SNAPSHOT.jar-49d2a080f929062e",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-commons-math3-c6651deec35a8d5d",
+   "relatedSpdxElement": "SPDXRef-File-...dependency-commons-math3-3.2.jar-ae88cc054b99c91b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-ca60e3a427680791",
+   "relatedSpdxElement": "SPDXRef-File-...original-modelmapper-3.2.2-SNAPSHOT.jar-72f692d8c0604c6a",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-original-modelmapper-cd0a6311abb42d9c",
+   "relatedSpdxElement": "SPDXRef-File-...original-modelmapper-3.2.2-SNAPSHOT.jar-72f692d8c0604c6a",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jackson-databind-d59152aada792928",
+   "relatedSpdxElement": "SPDXRef-File-extensions-jackson-pom.xml-c764655fff44ea0e",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-testng-d6cc40e554a011b8",
+   "relatedSpdxElement": "SPDXRef-File-examples-pom.xml-d2a4830b522e871d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-dba9a3a4b32cbecf",
+   "relatedSpdxElement": "SPDXRef-File-groovy-pom.xml-9e9748d756a9a459",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jmh-generator-annprocess-e1a9118de65b9398",
+   "relatedSpdxElement": "SPDXRef-File-benchmarks-pom.xml-bcd2f4ff2921791d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-guice-e3568a818e92452b",
+   "relatedSpdxElement": "SPDXRef-File-...modelmapper-guice-3.2.2-SNAPSHOT.jar-cd32100912ab926b",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-dagger-ea46bc78c4788341",
+   "relatedSpdxElement": "SPDXRef-File-extensions-dagger-pom.xml-a27c5eeb412b040e",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-asm-tree-ee94704518864ceb",
+   "relatedSpdxElement": "SPDXRef-File-...target-dependency-asm-tree-9.6.jar-fd8a13b58ef5cb9e",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-modelmapper-f48aa7cc81316cea",
+   "relatedSpdxElement": "SPDXRef-File-benchmarks-pom.xml-bcd2f4ff2921791d",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-byte-buddy-dep-fe25170337159eb5",
+   "relatedSpdxElement": "SPDXRef-File-...target-modelmapper-3.2.2-SNAPSHOT.jar-fc89f650ce21cf57",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-github-action-actions-checkout-af865cd4ce4fd89a",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-github-action-actions-setup-java-afa55a5f4772ee00",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-asm-2ff70dcdcebe4e42",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-asm-commons-63e907811ecfdc01",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-asm-tree-ae249e2552bfae99",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-asm-tree-ee94704518864ceb",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-benchmarks-c64ffae8d441b493",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-byte-buddy-dep-7f9ae1fa9682c1e7",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-byte-buddy-dep-a2feb104119c4ab5",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-byte-buddy-dep-7ee8b1cbd59e5324",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-byte-buddy-dep-fe25170337159eb5",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-cglib-915f4e48f0bd5873",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-commons-math3-c6651deec35a8d5d",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-dagger-ea46bc78c4788341",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-dozer-196f8dd4b9c41b4a",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-groovy-all-c3a6d7c14f27cfd4",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-gson-b26b2cf2f29fcfea",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-guice-9c8bcd25dc5bde15",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-h2-95a3db83f940ce4b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-h2-0ddabfede9e27be6",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-hibernate-entitymanager-bec64be2c2926578",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jackson-core-019635ce7dde4eb2",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jackson-databind-d59152aada792928",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-javassist-664e1b6db6699a00",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jcommander-a7fdaf2888d0caf6",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jmh-core-7aac6f270d66ff43",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jmh-core-1c48d5d0c061c102",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jmh-generator-annprocess-e1a9118de65b9398",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jmh-generator-annprocess-2dab1cb2fd42ca03",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jooq-a13acc5a111015f8",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jopt-simple-943d48ae0ea67dde",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jquery-5ab34bc2fc5e84cb",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jsr305-3bcd1a8501bc2b8b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-mockito-core-b8c04e296e121421",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-f48aa7cc81316cea",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-1c3e42cbe4090cc6",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-72bf67116c562782",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-dba9a3a4b32cbecf",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-166c736cedba7c25",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-8df97717a275d6a3",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-ca60e3a427680791",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-dagger-9832a2ced58be993",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-examples-75d568a8295060e9",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-gson-1391fdea9aa890bf",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-guice-e3568a818e92452b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-jackson-703cdcccf36efac8",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-jooq-92d2cde2a8b63c86",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-protobuf-7672ef53a495310b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-modelmapper-spring-8da6afeec0fca14b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-objenesis-35e793a4d0dec78a",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-objenesis-b4a9970b0e532347",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-original-modelmapper-cd0a6311abb42d9c",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-orika-core-1b5717e911ad412f",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-protobuf-java-31b4fe6ccd895a78",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-slf4j-api-923725411cbdd496",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-spring-beans-5de603a840194a4b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-testng-d6cc40e554a011b8",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-testng-41d929cf35b0bf6c",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-testng-148e7a0331647372",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-testng-970fee1009a98929",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-typetools-6ead62cdce4720c9",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-typetools-893a9c34c95113c2",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-typetools-84fb0a6efe863bca",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-typetools-686f2bf2fbe0f94c",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-modelmapper--modelmapper",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

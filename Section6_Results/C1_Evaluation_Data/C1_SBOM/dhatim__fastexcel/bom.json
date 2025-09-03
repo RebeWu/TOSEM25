@@ -1,0 +1,1763 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:2640f5b5-359c-4a08-afec-3db30f13d174",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:12:25.951Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "org.dhatim",
+      "name": "fastexcel-parent",
+      "version": "0-SNAPSHOT",
+      "description": "Fast library to process Excel workbooks",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.dhatim/fastexcel-parent@0-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/dhatim/fastexcel"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/org.dhatim/fastexcel-parent@0-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "org.dhatim",
+      "name": "fastexcel",
+      "version": "0-SNAPSHOT",
+      "description": "Fast library to process Excel workbooks",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.dhatim/fastexcel@0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.dhatim/fastexcel@0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.github.rzymek",
+      "name": "opczip",
+      "version": "1.2.0",
+      "description": "PKZIP64 implementation compatible with MS Excel",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7e3d2372396be15bb5b5b6e1917e4cd2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "122a02534846cf72e5a35a5ab22a2536177fc28a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "253a4e1bca79cbf242cc52efb7c931121bc28c3393e2aef24f1efe03cd6d9c28"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8822ac7861f41e4b38050d17ded1f06f0907a415b4e794110de39801f68af7caf844f00a5da7234fa2fbd4afe6e06b656565bd4612fbcb42873e67e79f6010c3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9ece0d2ae3b97ccdf00634ac7a7ed76d6b6c37e292501fb1f77d310e67fd67809581c3119185af17ace0552a5f72290d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.rzymek/opczip@1.2.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.rzymek/opczip@1.2.0?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.poi",
+      "name": "poi-ooxml",
+      "version": "5.3.0",
+      "description": "Apache POI - Java API To Access Microsoft Format Files",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "89881c6bf5ee5028dcf85dd1c1b55da2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "55e5ecb93bd06ff70857d514b3607ae22866806c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9aff00ff55aea842c67d7b042b81a0aa99e9f5e1395d9947ca7cf1bcb74e5cb1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "808d20b596f0ebd42967e5aed36320386277f49f6176cd5bb43978c571458c64e06416445519051150a352a8275652da85627fe30284ee728afb846070e49646"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "837013c7cd85fdb01b5076d07a59fa379b7a7f253a90a61813cc6601bcebeec54fdeb36eccac512afcd8ec6d1e0cb410"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.poi/poi-ooxml@5.3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.poi/poi-ooxml@5.3.0?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.poi",
+      "name": "poi",
+      "version": "5.3.0",
+      "description": "Apache POI - Java API To Access Microsoft Format Files",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "03fe04731115d9a90fa3394eef25db26"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0a26d24e85a2440d7b76d2ddd187abb0ee7c056e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d514ebff22327762d38f551b6d1d78bb764770afd8d37546387ca41790323fef"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e240b1726155e9a262377bdd2b50558f7cd8b780eeb506f2163df79c083126149790ecc9353ba0253d254bd3b8c7949ea1f009f49f979117ec578f67b40a1115"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "55286fcc45995298dad027e82b20a6c9762fa71fad1dcd6bc3bfc898d48c072a86bed68f99d890022bb4833cbda788cb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.poi/poi@5.3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.poi/poi@5.3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-codec",
+      "name": "commons-codec",
+      "version": "1.17.0",
+      "description": "The Apache Commons Codec component contains encoder and decoders for various formats such as Base16, Base32, Base64, digest, and Hexadecimal. In addition to these widely used encoders and decoders, the codec package also maintains a collection of phonetic encoding utilities.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ca1f080782f7e77cb3aec451e7a7f02d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0dbe8eef6e14460e73da07f7b11bf994d6626355"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f700de80ac270d0344fdea7468201d8b9c805e5c648331c3619f2ee067ccfc59"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "cb9c3b2055d0b31d106293f0bc3696f90a11a30953e5b05a1a3c453e98a563475c93d7c6d1707e75f59d0806fba5fd8e4486b8bd72e58bb6ae995bdbbeeb7e17"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a0fd174b2f8a21b43828371a7ee03c915b79e69d7b0e16cfe6367f794e2f8e6bbebc261e8a4ba35a79779b2338a774a4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-codec/commons-codec@1.17.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-codec/commons-codec@1.17.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-math3",
+      "version": "3.6.1",
+      "description": "The Apache Commons Math project is a library of lightweight, self-contained mathematics and statistics components addressing the most common practical problems not immediately available in the Java programming language or commons-lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5b730d97e4e6368069de1983937c508e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8bc2438b3b4d9a6be4a47a58410b2d4d0e56e05787ab24badab8cbc9075d61857e8d2f0bffedad33f18f8a356541d00f80a8597b5dedb995be8480d693d03226"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "95d1186d9ca06a3ea2e6437ddec3a55698e2493d3e72f6f554746b74fa929892bd71a2ab501a4e7b1ce56b7cd64e7ab4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar"
+    },
+    {
+      "publisher": "Zaxxer.com",
+      "group": "com.zaxxer",
+      "name": "SparseBitSet",
+      "version": "1.3",
+      "description": "An efficient sparse bitset implementation for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fbe27bb4c05e8719b7fff5aa71a57364"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "533eac055afe3d5f614ea95e333afd6c2bde8f26"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f76b85adb0c00721ae267b7cfde4da7f71d3121cc2160c9fc00c0c89f8c53c8a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5609f2fdd72ab2e7461a03c85004a47941b883926f84665302bfff35aba5fa48d4ce47ac24314a3bc2dd7c70e1f8d824567e5026fd17485b06c44999942af5f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bb6204a7383b1ad02f5f314c65ad50e264d4f7818e1aeaf7b45b28124dc740eebee3ff74fb07f09787dcd3985fe6de17"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.zaxxer/SparseBitSet@1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.zaxxer/SparseBitSet@1.3?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.poi",
+      "name": "poi-ooxml-lite",
+      "version": "5.3.0",
+      "description": "Apache POI - Java API To Access Microsoft Format Files",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0051cd84b4cc7ea2e9fbb59271a75cae"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4a639ca45af85065713bde6c5acddbf1418c3f02"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "78e3eee7982aba1b323caa4dcd9d9e73b6c664ab57e3104f1b61935c3321c925"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4b09e43f645b72ead6b554009c76a6ae9d7cf10fb2860b64b9f7919831977843a422b4cb355fadb1ee6ea887616d15e4461d7817d0c0f9673a1f0062a7b53510"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f7a6b046818c1b559e5f3c5e8c790f78b9a112e31e389e7b8b83a92c0cb4ac817acb1ab8160f6d0b35a0fbf428da9915"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.poi/poi-ooxml-lite@5.3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.poi/poi-ooxml-lite@5.3.0?type=jar"
+    },
+    {
+      "publisher": "XmlBeans",
+      "group": "org.apache.xmlbeans",
+      "name": "xmlbeans",
+      "version": "5.2.1",
+      "description": "XmlBeans main jar",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "48f887315aeea29588550b86aada1068"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e16ddf17fe181c202b097e0dcc0ee2fed91cb7da"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "eff1746a43780845d625a3ceb137976d4665d01a71209507dc383c6f43ab288a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5891ce5b8d2c7a4d18087ac8c390a449bd35093bef8128570d184ca87452de42988af12960a05fcf934f8ff3cc646fc1cd561961550953d01b6441bd861177a4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "438e5c8d6ed74260033f94e9c21606bd0853c4a7edda98b393c98b0c765bc47a381ef0bc42142a82ac90178fa5618179"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlbeans/xmlbeans@5.2.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlbeans/xmlbeans@5.2.1?type=jar"
+    },
+    {
+      "group": "xml-apis",
+      "name": "xml-apis",
+      "version": "1.4.01",
+      "description": "xml-commons provides an Apache-hosted set of DOM, SAX, and JAXP interfaces for use in other xml-based projects. Our hope is that we can standardize on both a common version and packaging scheme for these critical XML standards interfaces to make the lives of both our developers and users easier. The External Components portion of xml-commons contains interfaces that are defined by external standards organizations. For DOM, that's the W3C; for SAX it's David Megginson and sax.sourceforge.net; for JAXP it's Sun.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7eaad6fea5925cca6c36ee8b3e02ac9d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3789d9fada2d3d458c4ba2de349d48780f381ee3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a840968176645684bb01aed376e067ab39614885f9eee44abe35a5f20ebe7fad"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8db0283b6840cd6407957d296b802e3edf90653e2722f8e29f86c1c0b60996c4b43e9e065e6864dab89b2138ddb0174d9b4fdda4a93f94eeb884783db82f3268"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bce0ec0f0f692213a1110197c4a11c333673ae0630481255d12b441a8cba70aecfaf104c3d8d9b500ed2a0a19a2bfcce"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "SAX-PD",
+            "url": "http://www.saxproject.org/copying.html"
+          }
+        },
+        {
+          "license": {
+            "name": "The W3C License",
+            "url": "http://www.w3.org/TR/2004/REC-DOM-Level-3-Core-20040407/java-binding.zip"
+          }
+        }
+      ],
+      "purl": "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-compress",
+      "version": "1.26.2",
+      "description": "Apache Commons Compress defines an API for working with compression and archive formats. These include bzip2, gzip, pack200, LZMA, XZ, Snappy, traditional Unix Compress, DEFLATE, DEFLATE64, LZ4, Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d2c5abbd0a822c0b79cf4f03ead483ee"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "eb1f823447af685208e684fce84783b43517960c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9168a03141d8fc7eda21a2360d83cc0412bcbb1d6204d992bd48c2573cb3c6b8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7106a722d26da945f6d6eea6f0c61b420bff45749bf60c572d992c545b10ccd926dc4b9a9f366ff29d5940c99f26dfeca98f6c1c4b630632a65f04c2d7b94b26"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8422ef0d5e9ca419a8b3a33a4c330348f4495b9edded4fde38636d11e99fc3f725df11769d310edc233beed2401daf53"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-compress@1.26.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-compress@1.26.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.14.0",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4e5c3f5e6b0b965ef241d7d72ac8971f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1ed471194b02f2c6cb734a0cd6f6f107c673afae"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0338b50767166e5746ada6d6aa2e071e7221d699323bfb629f7f204b294c1dc4cad140610a129ed751798443b43e74e0818989c7df7d33c5915aa29742be9ba8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "908d0a22dc17aaa04caa5104cff7cad5b88b77eecb78dd5b3b3fefa22ff71ac50a4fb9e31c897ac243f9d841e4b3453d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.14.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.14.0?type=jar"
+    },
+    {
+      "group": "com.github.virtuald",
+      "name": "curvesapi",
+      "version": "1.08",
+      "description": "Implementation of various mathematical curves that define themselves over a set of control points. The API is written in Java. The curves supported are: Bezier, B-Spline, Cardinal Spline, Catmull-Rom Spline, Lagrange, Natural Cubic Spline, and NURBS.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fc3aed90346691e7c79da06bb6606beb"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3d3d36568154059825089b289dcfca481fe44e2c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ad95b08b8bbf9d7d17e5e00814898fa23324f32bc5b62f1a37801e6a56ce0079"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "772b06dbd310a8a06a0c2d3639ad2d16c54a78bcb845274b303d140699ebb15c641d4e078f28a75467fc05b5b3d35bc2c05f7fc44324dcb1c96f76f90378822e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "48d790121d66e144173b87ae4c91158157b1bc93e6a36ffe4f97d42bf669e26c27b6604de1ecda2e52c8b03dcf2910fb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.virtuald/curvesapi@1.08?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.virtuald/curvesapi@1.08?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-collections4",
+      "version": "4.4",
+      "description": "The Apache Commons Collections package contains types that extend and augment the Java Collections Framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4a37023740719b391f10030362c86be6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "62ebe7544cb7164d87e0637a2a6a2bdc981395e8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1df8b9430b5c8ed143d7815e403e33ef5371b2400aadbe9bda0883762e0846d1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5939c9931eb9557caee3b45fe1dd9ce54cabdc4e6182ed7faac77e1a866dd0cb602bfa4ece2f3316d769913366106bd2b61bf3bb5faad1fa7d808124c06dec0f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "74059fd8f61c366ed448e102256fdbd1db0d690501c2c296c80f3657a2c0d8ade3dd9533b1431cc29786bbb624195f46"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-collections4@4.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-collections4@4.4?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-engine",
+      "version": "5.11.2",
+      "description": "Module \"junit-jupiter-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "07c3038d6b8aaf7c2e09de3a2cea90bd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c81c96d7db26197a3fa1012fa3d26dd07de0efb1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d1e5647ce985c5d70d53e04cf23437e4ee8ecabb118c9fda85d0b08b7f9f5f15"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1830c4a3c9eb9034e98ee07494804ec4b1f76c2918e62406bd3168d36b4bf07b3b6ac1ea177f53d2216f3b187f7b9e28918cc19efc53cb9ef9ceb77c71673a7b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ab98c7c634af0c61d5f40308393178706b1e6b5f5ee7ff2adc1fd9798b1a883817ae4383c3d34567255c4367eb8391bb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.2?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-engine",
+      "version": "1.11.2",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4844fc7b206eb259866c870bfdf7c475"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "846aa12289332e3bc7bc2d3d32a931d17c0086c4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4e625500397631304726da32f7ae599ce3bfc71d4ea11947de69dbbdf0fc4409"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d3d31ab6ec660e40d26919f20a28a5d1aefb6bc1773b37c1a3a7560304cce0e1d6c91458afc74bb5dca3d9712db1b19dc1d6a0a3b29bf50503713e0b2e611538"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5c3af7b3be66d4790fe08b9559c1d6e54dbff3efc361fb72d412c0f95f7d1a664b2bb83b270808e6aba933fa91d180f4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.2?type=jar"
+    },
+    {
+      "group": "org.opentest4j",
+      "name": "opentest4j",
+      "version": "1.3.0",
+      "description": "Open Test Alliance for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "03c404f727531f3fd3b4c73997899327"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "78fc698a7871bb50305e3657893c10500595f043348d875f57bc39ca4a6a51eda3967b7c8c8a7ec3e8f85f2171bca4aa98823e912e416e87e81c6ba5b70a37c3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "10398b6998c9202a0731e2e19ae1c3f9d8a83582c2663fe7bdda15794ee6fa816727dbd8f7c7164bd5395ee1cfe7c97e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-commons",
+      "version": "1.11.2",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6fda65f077f400e4b8f658a3f212648a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5ebabe980aa4e445414a37ce728b99cba40ec0ff"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "03ce3c6054c011a26953a065da6a48489d1fbc1995e4ca3c6d700293e71b5800"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "012b3a30f8beb36925f4a4a332b08763e1937c01556cbd1a0b7cf00d920963ac074de83501872da38e1f52589bef04cf849fac0d2fe871a82bcb7bc8af7acdbf"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6b0e35dc6a4c4e9b2ad655f04f3ebe66d3bfd7393ed051d75daa7058c151469ca95c491afb791d94573b8cf55c0c5b68"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.2?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-api",
+      "version": "5.11.2",
+      "description": "Module \"junit-jupiter-api\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0a0164129654c379934750c29912a9db"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "914037e4618c6532d5733bad9e22da57af1c854f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0a68106f390138230c1639b87f1ff854c680113ba4876997cb0483f53457fb5c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2a12cb393f3055333d2ead415bdd9578a034b4d87e51077cd0cbcbc25ebf1aae2c59383f208bff4fda1a28914bb4a829dcf6e96bc05afe821669d0bb0321056d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "da17a43aff27031db7ada5d931a8e43779c92287896a22471489340adc89eb26931b43987ab619239c19db94ecbbfa98"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.2?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.2",
+      "description": "@API Guardian",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8c7de3f82037fa4a2e8be2a2f13092af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7ccd0e7019f1a997de39d66dc0ad4efe150428fdd7f4c743c93884f1602a3e90135ad34baea96d5b6d925ad6c0c8487c8e78304f0a089a12383d4a62e2c9a61"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ae11cfedcee7da43a506a67946ddc8a7a2622284a924ba78f74541e9a22db6868a15f5d84edb91a541e38afded734ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-params",
+      "version": "5.11.2",
+      "description": "Module \"junit-jupiter-params\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "96b4de8b1c724fd9c37323b08cd28fe6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0f77edaf3c9c2717e0a6518cffd5c324d790ce76"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "57e03be4509cc2afceeb0dd7529485a3b3d09d0ff5554cab4b1347df01d21478"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "efb6bf3755066c1e574c85b833c1a3ce59e010785bab1eb0002d2483f57df18b31e25688d439d2e5cc45edae1a3007617ea612ac9351a0fe167d45239a6fc4b9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f119daffbc4253118108af20a647c4ad188ec3f1d7d8c38523633b2c092606fdfb57194183303129d7f71c0ab24f0cff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.2?type=jar"
+    },
+    {
+      "group": "org.assertj",
+      "name": "assertj-core",
+      "version": "3.26.3",
+      "description": "Rich and fluent assertions for testing in Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "59820c6af7b175494863c0b2eb4d0acc"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0d26263eb7524252d98e602fc6942996a3195e29"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4c2f86418ff47ee6b67fbc6adb194e80219b793281b3bda28799d4425bc9a0bd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2cf7310e2079e0b694ad3e948f874faa8c6895b50f9db9e4e4829cef22788f9ab9a4fbd36c14030514e42a5b3d9529933462ace8df7862efc8a19ff1c1372325"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "00f1e308894884f37415768fd408648fd80a1ae748523e7143bce734c3b05811d739d7c07018fa3c970fc421faec860c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.assertj/assertj-core@3.26.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.assertj/assertj-core@3.26.3?type=jar"
+    },
+    {
+      "group": "net.bytebuddy",
+      "name": "byte-buddy",
+      "version": "1.14.18",
+      "description": "Byte Buddy is a Java library for creating Java classes at run time. This artifact is a build of Byte Buddy with all ASM dependencies repackaged into its own name space.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e6429ed037d76e045ed06df9398f09ae"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0081e9b9a20944626e6757b5950676af901c2485"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "52117af1696a53aa77c131353074ada25ccbdf2df511f2af33fad6704fa95104"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "da050e5f32bc2825f04fe4f3c6c23654779c0d6b0c8126a287f7a03e9a520de55f7f0209609e672aecc75ba76a33fc555a3b485ba2ac82ad2a24c8e3f9eacffd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d7852af5215971303eead221db52aa427e0081fbfca7b157da0e7da5c98578cdb81394d7048745804d068bf3c7777260"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.bytebuddy/byte-buddy@1.14.18?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.bytebuddy/byte-buddy@1.14.18?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-io",
+      "name": "commons-io",
+      "version": "2.17.0",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters, file comparators, endian transformation classes, and much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f6232d0e290d58bb93f74f67165bf91f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ddcc8433eb019fb48fe25207c0278143f3e1d7e2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4aa4ca48f3dfd30b78220b7881d8cb93eac4093ec94361b6befa9487998a550b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "98bc665c16268ff1074f415f493ba66d214ac23665b6e964086b60d523b35b1b03fd2e79211e84aa8ebf0921ea028f992827e4642fd086d7104a408b454d38ce"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4dabc3cd47eec79ae537e48739f9abbc64e9b75f63809f35f062d54b8d737de0ba282d7d35a236940b9152e1c54f5918"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.17.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-api",
+      "version": "2.24.1",
+      "description": "The logging API of the Log4j project. Library and application code can log through this API. It contains a simple built-in implementation (`SimpleLogger`) for trivial use cases. Production applications are recommended to use Log4j API in combination with a fully-fledged implementation, such as Log4j Core.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4dac8bc9a21f3503cd1a856503b6fea0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7ebeb12c20606373005af4232cd0ecca72613dda"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6e77bb229fc8dcaf09038beeb5e9030b22e9e01b51b458b0183ce669ebcc92ef"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d579bd99e6187f4c67510908351955b263e7b894e7d13bc09a73bb4c3df62127e1bee6061be4cff94a657b99c2d379652525baa142ebe928e90c9a6e226d2638"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ad3f9c522d6eb0779f1181428fa01dacae2647077d0f89da4a8ea997aa6cf06679aa4ef9d1a7b317aed594998613513d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-core",
+      "version": "2.24.1",
+      "description": "A versatile, industrial-grade, and reference implementation of the Log4j API. It bundles a rich set of components to assist various use cases: Appenders targeting files, network sockets, databases, SMTP servers; Layouts that can render CSV, HTML, JSON, Syslog, etc. formatted outputs; Filters that can be configured using log event rates, regular expressions, scripts, time, etc. It contains several extension points to introduce custom components, if needed.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fd982d71f36250bc31528fc7e3d0807d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c85285146f28d8c8962384f786e2dff04172fb43"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "00bcf388472ca80a687014181763b66d777177f22cbbf179fd60e1b1ac9bc9b0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "aba76422f8cf2659298ce67d4b192260d7260bb1e45d66529feb066b5c260d1e8e30011a61e98ee45e84e42e0afd60a61352a16807dcf8cf2a22de38bb228c9c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d8823699e765fbf0857ee39a2d9b46400751f868fd6256f74a8666462d12db810ee7a27799a37255e8c6afccc61c4653"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.24.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.24.1?type=jar"
+    },
+    {
+      "group": "org.dhatim",
+      "name": "fastexcel-reader",
+      "version": "0-SNAPSHOT",
+      "description": "Fast library to process Excel workbooks",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.dhatim/fastexcel-reader@0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.dhatim/fastexcel-reader@0-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml",
+      "name": "aalto-xml",
+      "version": "1.3.3",
+      "description": "Ultra-high performance non-blocking XML processor (Stax/Stax2, SAX/SAX2)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f2d21393ccb827d88ebf41cc950aee76"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1e120978218b92dc6c6ea91798e5bd9e0a6cd72f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "28829eebb36863b058108fa1b9b8b5cfb94c1871346e4a4f73e69e1fe0a5f0f6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "77faf4b8461d3224ebb1f00501b4c33f062a5ab955a0638801a5bf536f51966b704ecaa1b01cdcbaefe1961a7a0562a08cf9679f9d9d9c61946d8f363430cbae"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dc279b4b546e18f452634df979499892352e5c11b46c3d4530fc0883ff93fb1a3b2e140135ad6f6edf74cd6df7cb33cc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml/aalto-xml@1.3.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml/aalto-xml@1.3.3?type=jar"
+    },
+    {
+      "publisher": "fasterxml.com",
+      "group": "org.codehaus.woodstox",
+      "name": "stax2-api",
+      "version": "4.2.2",
+      "description": "Stax2 API is an extension to basic Stax 1.0 API that adds significant new functionality, such as full-featured bi-direction validation interface and high-performance Typed Access API.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6949cace015c0f408f0b846e3735d301"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b0d746cadea928e5264f2ea294ea9a1bf815bbde"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a61c48d553efad78bc01fffc4ac528bebbae64cbaec170b2a5e39cf61eb51abe"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1c0587ecb4c5a659ce2ae1fe36ffc12636a8ecba549a29f2cf91cb4d1d36a335c05f35776f480488d40d894230389f76aeeb363887026c6ef5c565995c17b7c6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3b617db8307a081df858a4110f5b8fec51c06355762506cbc4be5557fb06959f0499f7e672103d46f71c66bae472a7bd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-compress",
+      "version": "1.27.1",
+      "description": "Apache Commons Compress defines an API for working with compression and archive formats. These include bzip2, gzip, pack200, LZMA, XZ, Snappy, traditional Unix Compress, DEFLATE, DEFLATE64, LZ4, Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1db4bd87b0082044c6e7a6af0b977a3e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a19151084758e2fbb6b41eddaa88e7b8ff4e6599"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "293d80f54b536b74095dcd7ea3cf0a29bbfc3402519281332495f4420d370d16"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5e1fcf9f552ab86beceef6743609e97d700dcbaa5b5ee58858e765c1238cd4dbca2852e1eb415bc2a09dad478d31197ddf09b2ba148dd30be8c9ecd565775226"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "307707c885a45c1725e940b9e42d75871d47442fcc31ec9d8fa56af2e1a2372eed178ebf86c61b5a577465a2674c0f1f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-codec",
+      "name": "commons-codec",
+      "version": "1.17.1",
+      "description": "The Apache Commons Codec component contains encoders and decoders for various formats such as Base16, Base32, Base64, digest, and Hexadecimal. In addition to these widely used encoders and decoders, the codec package also maintains a collection of phonetic encoding utilities.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7b3438ab4c6d91e0066d410947e43f3e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "973638b7149d333563584137ebf13a691bb60579"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f9f6cb103f2ddc3c99a9d80ada2ae7bf0685111fd6bffccb72033d1da4e6ff23"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a7db98db470e6ad338266ff442fbdfbc277ba1d07a591336f7d15dc49fdac884da7dac04d806628b12437f993d8b5e6a4b800a66590ff11936dbf8bedcd8e860"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ef0b8e0fbea5ee057b2c39114ff862a057d207d4dd6b4fd2f5ca96bfc039e76274f1dd02ddf985f1fa965736a522f5c5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.16.0",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang. The code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17 and 21 currently. See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml Please ensure your build environment is up-to-date and kindly report any build issues.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "67bc6dbd753fc276d69aeb4cfa205e15"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3eb54effe40946dfb06dc5cd6c7ce4116cd51ea4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "08709dd74d602b705ce4017d26544210056a4ba583d5b20c09373406fe7a00f8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2dcb5b9403ae6de1be75d06d10b3c0af34465199781878dd4161d00c30eb47a63e7c5cce0317fb301646aac7dc9cb0a6e197e66b45a1177f2c235342d9bb2732"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a2bd4e9d396145632bca41fa383ebae67a7c76b44cb01b7f37394b73fa615634d270fa573ce3028d5b12fb20de431f74"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar"
+    },
+    {
+      "group": "org.dhatim",
+      "name": "fastexcel-e2e",
+      "version": "0-SNAPSHOT",
+      "description": "Fast library to process Excel workbooks",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.dhatim/fastexcel-e2e@0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.dhatim/fastexcel-e2e@0-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "Oracle",
+      "group": "org.openjdk.jmh",
+      "name": "jmh-core",
+      "version": "1.37",
+      "description": "The jmh is a Java harness for building, running, and analysing nano/micro/macro benchmarks written in Java and other languages targeting the JVM.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "db951a09b14a411f1b642dc6ddc39125"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "896f27e49105b35ea1964319c83d12082e7a79ef"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8e434cc89f7c8a3035e172675d9f914415039ad8dc403a9f4a306efbe3249c20da0343aa51ebf9e3b9f8ba6746e8544ac561fbcd62f29dbb163b7f10c96c1f34"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d90f632fccbe1511298a98bbf8757dc654fb4eb021acae9be1f8b679a20451c1e68a59e23f65b32a8f9499d0794a2fa4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar"
+    },
+    {
+      "group": "net.sf.jopt-simple",
+      "name": "jopt-simple",
+      "version": "5.0.4",
+      "description": "A Java library for parsing command line options",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "eb0d9dffe9b0eddead68fe678be76c49"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "cbc27e0b6da6ae4b6245353d6626d2e3c171c3026a555fa21e8ef61b30714e286db85086d1a57c167016e8a7f07be2a243e34b3ab504b1877806f3bcec5df986"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5911a03e11958951abf8450de13598f617471e53554ba79e203d6e7af1241022592cc97ad656650415d78c66d6882cfa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar"
+    },
+    {
+      "group": "org.openjdk.jmh",
+      "name": "jmh-generator-annprocess",
+      "version": "1.37",
+      "description": "JMH benchmark generator, based on annotation processors.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "68593f57af0d1bb87d857904e3cfc4f5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da93888682df163144edf9b13d2b78e54166063a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0e828c394e02ea1c3472cb3b334f4e13f9e7c2e237dd2915d895b277afbd52573ffc824a3850b0808f190407c8644625ea7d06d77e567fd09607514b4d87f77a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7f8e96e9de30082a1583cd9694f5bffb7c4222884b07db7ea1d2db461ef503985ef7b8eb6b8b52704c59d6b28addc7b4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar"
+    },
+    {
+      "group": "com.monitorjbl",
+      "name": "xlsx-streamer",
+      "version": "2.2.0",
+      "description": "Streaming Excel reader",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5c5aaf7c46d8f8129af416e1d7ba1daa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b75106f257fcd9bb4b5363c5f0c1874e74e22d85"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e39d68d568bd075532c15e542de9d8087e9e5615f690e3c4f034c1c59f45af66"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "27d4433a17fc0a5424655675fb3c6d517947101dc685a93d885e0c7fc856d0eb96dd162759f4b139156f821da107ebff8250f841042b456f4527dc4eb503aec2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3787168d0d3b56a572a2d86d678d2faab4b5c3478ccdf01a688df6907ff9599e78a5e638a7bc3a8de6fd1ac67c6529ae"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.monitorjbl/xlsx-streamer@2.2.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.monitorjbl/xlsx-streamer@2.2.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.30",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f8be00da99bc4ab64c79ab1e2be7cb7c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b5a4b6d16ab13e34a88fae84c35cd5d68cac922c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cdba07964d1bb40a0761485c6b1e8c2f8fd9eb1d19c53928ac0d7f9510105c57"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e5435852569dda596ba46138af8ee9c4ecba8a7a43f4f1e7897aeb4430523a0f037088a7b63877df5734578f19d331f03d7b0f32d5ae6c425df211947b3e6173"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d8061c2f86f33b813cb86d3d54c615d26aa89afb43cabf8d828ff6a3f4f8e63d4a3b27355033f67ba60c2cdf2558d9de"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.dhatim/fastexcel-parent@0-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/org.dhatim/fastexcel-e2e@0-SNAPSHOT?type=jar",
+        "pkg:maven/org.dhatim/fastexcel-reader@0-SNAPSHOT?type=jar",
+        "pkg:maven/org.dhatim/fastexcel@0-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.dhatim/fastexcel@0-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.github.rzymek/opczip@1.2.0?type=jar",
+        "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.24.1?type=jar",
+        "pkg:maven/org.apache.poi/poi-ooxml@5.3.0?type=jar",
+        "pkg:maven/org.assertj/assertj-core@3.26.3?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.rzymek/opczip@1.2.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.poi/poi-ooxml@5.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.github.virtuald/curvesapi@1.08?type=jar",
+        "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+        "pkg:maven/org.apache.commons/commons-collections4@4.4?type=jar",
+        "pkg:maven/org.apache.commons/commons-compress@1.26.2?type=jar",
+        "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar",
+        "pkg:maven/org.apache.poi/poi-ooxml-lite@5.3.0?type=jar",
+        "pkg:maven/org.apache.poi/poi@5.3.0?type=jar",
+        "pkg:maven/org.apache.xmlbeans/xmlbeans@5.2.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.poi/poi@5.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.zaxxer/SparseBitSet@1.3?type=jar",
+        "pkg:maven/commons-codec/commons-codec@1.17.0?type=jar",
+        "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar",
+        "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+        "pkg:maven/org.apache.commons/commons-collections4@4.4?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/commons-codec/commons-codec@1.17.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-collections4@4.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.zaxxer/SparseBitSet@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.poi/poi-ooxml-lite@5.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlbeans/xmlbeans@5.2.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlbeans/xmlbeans@5.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar",
+        "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-compress@1.26.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-codec/commons-codec@1.17.0?type=jar",
+        "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.14.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.14.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.github.virtuald/curvesapi@1.08?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.11.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.11.2?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.11.2?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.assertj/assertj-core@3.26.3?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.18?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.bytebuddy/byte-buddy@1.14.18?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.24.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.dhatim/fastexcel-reader@0-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml/aalto-xml@1.3.3?type=jar",
+        "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.24.1?type=jar",
+        "pkg:maven/org.apache.poi/poi-ooxml@5.3.0?type=jar",
+        "pkg:maven/org.assertj/assertj-core@3.26.3?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml/aalto-xml@1.3.3?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar",
+        "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.dhatim/fastexcel-e2e@0-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.monitorjbl/xlsx-streamer@2.2.0?type=jar",
+        "pkg:maven/commons-io/commons-io@2.17.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.24.1?type=jar",
+        "pkg:maven/org.apache.poi/poi-ooxml@5.3.0?type=jar",
+        "pkg:maven/org.assertj/assertj-core@3.26.3?type=jar",
+        "pkg:maven/org.dhatim/fastexcel-reader@0-SNAPSHOT?type=jar",
+        "pkg:maven/org.dhatim/fastexcel@0-SNAPSHOT?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.monitorjbl/xlsx-streamer@2.2.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+        "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

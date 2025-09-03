@@ -1,0 +1,332 @@
+[INFO] Scanning for projects...
+[INFO] Tycho Version:  4.0.8 (d07e53b9e5b0b4c40ee529fb831732f631e4e3ef)
+[INFO] Tycho Mode:     project
+[INFO] Tycho Builder:  maven
+[INFO] Build Threads:  1
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] JDK Mission Control                                                [pom]
+[INFO] missioncontrol.application                                         [pom]
+[INFO] org.openjdk.jmc.ui.common                               [eclipse-plugin]
+[INFO] org.openjdk.jmc.commands                                [eclipse-plugin]
+[INFO] org.openjdk.jmc.ui                                      [eclipse-plugin]
+[INFO] org.openjdk.jmc.greychart                               [eclipse-plugin]
+[INFO] org.openjdk.jmc.greychart.ui                            [eclipse-plugin]
+[INFO] org.openjdk.jmc.rjmx                                    [eclipse-plugin]
+[INFO] org.openjdk.jmc.ui.celleditors                          [eclipse-plugin]
+[INFO] org.openjdk.jmc.rjmx.ui                                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.alert                                   [eclipse-plugin]
+[INFO] org.openjdk.jmc.attach                                  [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.attach                          [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser                                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.jdp                             [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.ui                       [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui                              [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.agent                           [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.jconsole                        [eclipse-plugin]
+[INFO] org.openjdk.jmc.pde                                     [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.pde                             [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.persistence                     [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.diagnostic                   [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.mbeanbrowser                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.configuration [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui          [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.notification                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.subscriptions                [eclipse-plugin]
+[INFO] org.openjdk.jmc.docs                                    [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.license                        [eclipse-feature]
+[INFO] org.openjdk.jmc.jolokia                                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.rjmx.ext                                [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.core                           [eclipse-feature]
+[INFO] org.openjdk.jmc.feature.console                        [eclipse-feature]
+[INFO] org.openjdk.jmc.feature.console.ui.subscriptions       [eclipse-feature]
+[INFO] org.openjdk.jmc.flightrecorder.rules.extensionprovider  [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.heatmap                  [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.dependencyview           [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.flamegraph               [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.graphview                [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.flightrecorder                 [eclipse-feature]
+[INFO] org.openjdk.jmc.flightrecorder.ext.g1                   [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.flightrecorder.ext.g1          [eclipse-feature]
+[INFO] org.openjdk.jmc.flightrecorder.ext.jfx                  [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.flightrecorder.ext.jfx         [eclipse-feature]
+[INFO] org.openjdk.jmc.flightrecorder.metadata                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.flightrecorder.metadata        [eclipse-feature]
+[INFO] org.openjdk.jmc.ide.jdt                                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.ide.ui                                  [eclipse-plugin]
+[INFO] org.openjdk.jmc.joverflow                               [eclipse-plugin]
+[INFO] org.openjdk.jmc.joverflow.ui                            [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.joverflow                      [eclipse-feature]
+[INFO] org.openjdk.jmc.feature.ide                            [eclipse-feature]
+[INFO] org.openjdk.jmc.ide.launch                              [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.ide.launch                     [eclipse-feature]
+[INFO] org.openjdk.jmc.feature.jconsole                       [eclipse-feature]
+[INFO] org.openjdk.jmc.flightrecorder.pde                      [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.pde                            [eclipse-feature]
+[INFO] missioncontrol.application.l10n                                    [pom]
+[INFO] org.openjdk.jmc.console.ui.mbeanbrowser.ja              [eclipse-plugin]
+[INFO] org.openjdk.jmc.docs.ja                                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.ja       [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.ja                           [eclipse-plugin]
+[INFO] org.openjdk.jmc.ui.ja                                   [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.diagnostic.ja                [eclipse-plugin]
+[INFO] org.openjdk.jmc.alert.ja                                [eclipse-plugin]
+[INFO] org.openjdk.jmc.rjmx.ui.ja                              [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.ja                              [eclipse-plugin]
+[INFO] org.openjdk.jmc.greychart.ui.ja                         [eclipse-plugin]
+[INFO] org.openjdk.jmc.rcp.application                         [eclipse-plugin]
+[INFO] org.openjdk.jmc.rcp.application.ja                      [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.ui.ja                    [eclipse-plugin]
+[INFO] org.openjdk.jmc.rjmx.ja                                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.jdp.ja                          [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.notification.ja              [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.attach.ja                       [eclipse-plugin]
+[INFO] org.openjdk.jmc.rcp.intro                               [eclipse-plugin]
+[INFO] org.openjdk.jmc.rcp.intro.ja                            [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.persistence.ja                  [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.rcp.ja                         [eclipse-feature]
+[INFO] org.openjdk.jmc.osgi.extension                          [eclipse-plugin]
+[INFO] org.openjdk.jmc.rcp.intro.zh_CN                         [eclipse-plugin]
+[INFO] org.openjdk.jmc.alert.zh_CN                             [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.jdp.zh_CN                       [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.zh_CN    [eclipse-plugin]
+[INFO] org.openjdk.jmc.docs.zh_CN                              [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.zh_CN                           [eclipse-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.ui.zh_CN                 [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.diagnostic.zh_CN             [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.persistence.zh_CN               [eclipse-plugin]
+[INFO] org.openjdk.jmc.rjmx.zh_CN                              [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.notification.zh_CN           [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.mbeanbrowser.zh_CN           [eclipse-plugin]
+[INFO] org.openjdk.jmc.console.ui.zh_CN                        [eclipse-plugin]
+[INFO] org.openjdk.jmc.rcp.application.zh_CN                   [eclipse-plugin]
+[INFO] org.openjdk.jmc.greychart.ui.zh_CN                      [eclipse-plugin]
+[INFO] org.openjdk.jmc.rjmx.ui.zh_CN                           [eclipse-plugin]
+[INFO] org.openjdk.jmc.ui.zh_CN                                [eclipse-plugin]
+[INFO] org.openjdk.jmc.browser.attach.zh_CN                    [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.rcp.zh_CN                      [eclipse-feature]
+[INFO] org.openjdk.jmc.feature.console.agent                  [eclipse-feature]
+[INFO] org.openjdk.jmc.feature.rcp                            [eclipse-feature]
+[INFO] org.openjdk.jmc.feature.rcp.update                     [eclipse-feature]
+[INFO] org.openjdk.jmc.rcp.product                         [eclipse-repository]
+[INFO] org.openjdk.jmc.rcp.product.feature                    [eclipse-feature]
+[INFO] org.openjdk.jmc.ide.ui.ja                               [eclipse-plugin]
+[INFO] org.openjdk.jmc.ide.jdt.ja                              [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.ja                             [eclipse-feature]
+[INFO] org.openjdk.jmc.ide.ui.zh_CN                            [eclipse-plugin]
+[INFO] org.openjdk.jmc.ide.jdt.zh_CN                           [eclipse-plugin]
+[INFO] org.openjdk.jmc.feature.zh_CN                          [eclipse-feature]
+[INFO] org.openjdk.jmc.updatesite.ide                      [eclipse-repository]
+[INFO] org.openjdk.jmc.updatesite.rcp                      [eclipse-repository]
+[INFO] org.openjdk.jmc.ui.celleditors.ja                       [eclipse-plugin]
+[INFO] org.openjdk.jmc.ui.celleditors.zh_CN                    [eclipse-plugin]
+[INFO] org.openjdk.jmc.ui.common.ja                            [eclipse-plugin]
+[INFO] org.openjdk.jmc.ui.common.zh_CN                         [eclipse-plugin]
+[INFO] missioncontrol.application.tests                                   [pom]
+[INFO] org.openjdk.jmc.rjmx.test                          [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.rjmx.services.jfr.test             [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.test [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.ext.jfx.test        [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.graphview.test      [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.flightrecorder.ui.test             [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.greychart.test                     [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.ide.launch.test                    [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.joverflow.test                     [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.ui.common.test                     [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.ui.test                            [eclipse-test-plugin]
+[INFO] org.openjdk.jmc.jolokia.test                       [eclipse-test-plugin]
+[INFO] missioncontrol.releng                                              [pom]
+[INFO] platform-definitions                                               [pom]
+[INFO] platform-definition-2024-06                  [eclipse-target-definition]
+[INFO] platform-definition-2024-03                  [eclipse-target-definition]
+[INFO] 
+[INFO] -------------------< org.openjdk.jmc:missioncontrol >-------------------
+[INFO] Building JDK Mission Control 9.1.0-SNAPSHOT                      [1/134]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ missioncontrol ---
+[INFO] org.openjdk.jmc:missioncontrol:pom:9.1.0-SNAPSHOT
+[INFO] 
+[INFO] -------------< org.openjdk.jmc:missioncontrol.application >-------------
+[INFO] Building missioncontrol.application 9.1.0-SNAPSHOT               [2/134]
+[INFO]   from application/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[WARNING] The POM for org.openjdk.jmc:common:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.openjdk.jmc:flightrecorder:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.openjdk.jmc:flightrecorder.configuration:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.openjdk.jmc:flightrecorder.rules:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.openjdk.jmc:flightrecorder.rules.jdk:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.openjdk.jmc:flightrecorder.serializers:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.openjdk.jmc:rjmx.common:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[WARNING] The POM for org.openjdk.jmc:jdp:jar:9.1.0-SNAPSHOT is missing, no dependency information available
+[INFO] 
+[INFO] -------------< org.openjdk.jmc:org.openjdk.jmc.ui.common >--------------
+[INFO] Building org.openjdk.jmc.ui.common 9.1.0-SNAPSHOT                [3/134]
+[INFO]   from application/org.openjdk.jmc.ui.common/pom.xml
+[INFO] ---------------------------[ eclipse-plugin ]---------------------------
+[INFO] Resolving target definition file:/home/dataset/build2/openjdk__jmc/releng/platform-definitions/platform-definition-2024-06/platform-definition-2024-06.target for environments=[win32/win32/x86_64, linux/gtk/x86_64, linux/gtk/aarch64, macosx/cocoa/x86_64, macosx/cocoa/aarch64], include source mode=honor, referenced repository mode =ignore, execution environment=org.eclipse.tycho.core.ee.impl.CustomEEResolutionHints@447126b7, remote p2 repository options=org.eclipse.tycho.p2maven.DefaultProvisioningAgent@2bbcb801
+[INFO] ### Using TychoRepositoryTransport for remote P2 access ###
+[INFO]     Cache location:         /root/.m2/repository/.cache/tycho
+[INFO]     Transport mode:         online
+[INFO]     Http Transport type:    Java11Client
+[INFO]     Update mode:            cache first
+[INFO]     Minimum cache duration: 60 minutes
+[INFO]       (you can configure this with -Dtycho.p2.transport.min-cache-minutes=<desired minimum cache duration>)
+[INFO] Downloading from p2: http://localhost:8080/site/p2.index
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] JDK Mission Control 9.1.0-SNAPSHOT ................. SUCCESS [  0.264 s]
+[INFO] missioncontrol.application 9.1.0-SNAPSHOT .......... FAILURE [  0.007 s]
+[INFO] org.openjdk.jmc.ui.common 9.1.0-SNAPSHOT ........... FAILURE [  0.462 s]
+[INFO] org.openjdk.jmc.commands 9.1.0-SNAPSHOT ............ SKIPPED
+[INFO] org.openjdk.jmc.ui 9.1.0-SNAPSHOT .................. SKIPPED
+[INFO] org.openjdk.jmc.greychart 9.1.0-SNAPSHOT ........... SKIPPED
+[INFO] org.openjdk.jmc.greychart.ui 9.1.0-SNAPSHOT ........ SKIPPED
+[INFO] org.openjdk.jmc.rjmx 9.1.0-SNAPSHOT ................ SKIPPED
+[INFO] org.openjdk.jmc.ui.celleditors 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.rjmx.ui 9.1.0-SNAPSHOT ............. SKIPPED
+[INFO] org.openjdk.jmc.alert 9.1.0-SNAPSHOT ............... SKIPPED
+[INFO] org.openjdk.jmc.attach 9.1.0-SNAPSHOT .............. SKIPPED
+[INFO] org.openjdk.jmc.browser.attach 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.browser 9.1.0-SNAPSHOT ............. SKIPPED
+[INFO] org.openjdk.jmc.browser.jdp 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.ui 9.1.0-SNAPSHOT ... SKIPPED
+[INFO] org.openjdk.jmc.console.ui 9.1.0-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.console.agent 9.1.0-SNAPSHOT ....... SKIPPED
+[INFO] org.openjdk.jmc.console.jconsole 9.1.0-SNAPSHOT .... SKIPPED
+[INFO] org.openjdk.jmc.pde 9.1.0-SNAPSHOT ................. SKIPPED
+[INFO] org.openjdk.jmc.console.pde 2.0.0-SNAPSHOT ......... SKIPPED
+[INFO] org.openjdk.jmc.console.persistence 9.1.0-SNAPSHOT . SKIPPED
+[INFO] org.openjdk.jmc.console.ui.diagnostic 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.ui.mbeanbrowser 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.configuration 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.ui.notification 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.ui.subscriptions 0.0.3-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.docs 9.1.0-SNAPSHOT ................ SKIPPED
+[INFO] org.openjdk.jmc.feature.license 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] org.openjdk.jmc.jolokia 9.1.0-SNAPSHOT ............. SKIPPED
+[INFO] org.openjdk.jmc.rjmx.ext 9.1.0-SNAPSHOT ............ SKIPPED
+[INFO] org.openjdk.jmc.feature.core 9.1.0-SNAPSHOT ........ SKIPPED
+[INFO] org.openjdk.jmc.feature.console 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] org.openjdk.jmc.feature.console.ui.subscriptions 0.0.3-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.rules.extensionprovider 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.heatmap 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.dependencyview 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.flamegraph 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.graphview 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.feature.flightrecorder 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.ext.g1 1.0.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.feature.flightrecorder.ext.g1 1.0.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.ext.jfx 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.feature.flightrecorder.ext.jfx 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.metadata 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.feature.flightrecorder.metadata 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.ide.jdt 9.1.0-SNAPSHOT ............. SKIPPED
+[INFO] org.openjdk.jmc.ide.ui 9.1.0-SNAPSHOT .............. SKIPPED
+[INFO] org.openjdk.jmc.joverflow 9.1.0-SNAPSHOT ........... SKIPPED
+[INFO] org.openjdk.jmc.joverflow.ui 9.1.0-SNAPSHOT ........ SKIPPED
+[INFO] org.openjdk.jmc.feature.joverflow 9.1.0-SNAPSHOT ... SKIPPED
+[INFO] org.openjdk.jmc.feature.ide 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] org.openjdk.jmc.ide.launch 0.0.4-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.feature.ide.launch 0.0.4-SNAPSHOT .. SKIPPED
+[INFO] org.openjdk.jmc.feature.jconsole 9.1.0-SNAPSHOT .... SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.pde 2.0.0-SNAPSHOT .. SKIPPED
+[INFO] org.openjdk.jmc.feature.pde 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] missioncontrol.application.l10n 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] org.openjdk.jmc.console.ui.mbeanbrowser.ja 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.docs.ja 9.1.0-SNAPSHOT ............. SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.ja 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.ui.ja 9.1.0-SNAPSHOT ....... SKIPPED
+[INFO] org.openjdk.jmc.ui.ja 9.1.0-SNAPSHOT ............... SKIPPED
+[INFO] org.openjdk.jmc.console.ui.diagnostic.ja 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.alert.ja 9.1.0-SNAPSHOT ............ SKIPPED
+[INFO] org.openjdk.jmc.rjmx.ui.ja 9.1.0-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.browser.ja 9.1.0-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.greychart.ui.ja 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] org.openjdk.jmc.rcp.application 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] org.openjdk.jmc.rcp.application.ja 9.1.0-SNAPSHOT .. SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.ui.ja 9.1.0-SNAPSHOT  SKIPPED
+[INFO] org.openjdk.jmc.rjmx.ja 9.1.0-SNAPSHOT ............. SKIPPED
+[INFO] org.openjdk.jmc.browser.jdp.ja 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.console.ui.notification.ja 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.browser.attach.ja 9.1.0-SNAPSHOT ... SKIPPED
+[INFO] org.openjdk.jmc.rcp.intro 9.1.0-SNAPSHOT ........... SKIPPED
+[INFO] org.openjdk.jmc.rcp.intro.ja 9.1.0-SNAPSHOT ........ SKIPPED
+[INFO] org.openjdk.jmc.console.persistence.ja 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.feature.rcp.ja 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.osgi.extension 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.rcp.intro.zh_CN 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] org.openjdk.jmc.alert.zh_CN 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] org.openjdk.jmc.browser.jdp.zh_CN 9.1.0-SNAPSHOT ... SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.zh_CN 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.docs.zh_CN 9.1.0-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.browser.zh_CN 9.1.0-SNAPSHOT ....... SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.ui.zh_CN 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.ui.diagnostic.zh_CN 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.persistence.zh_CN 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.rjmx.zh_CN 9.1.0-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.console.ui.notification.zh_CN 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.ui.mbeanbrowser.zh_CN 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.console.ui.zh_CN 9.1.0-SNAPSHOT .... SKIPPED
+[INFO] org.openjdk.jmc.rcp.application.zh_CN 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.greychart.ui.zh_CN 9.1.0-SNAPSHOT .. SKIPPED
+[INFO] org.openjdk.jmc.rjmx.ui.zh_CN 9.1.0-SNAPSHOT ....... SKIPPED
+[INFO] org.openjdk.jmc.ui.zh_CN 9.1.0-SNAPSHOT ............ SKIPPED
+[INFO] org.openjdk.jmc.browser.attach.zh_CN 9.1.0-SNAPSHOT  SKIPPED
+[INFO] org.openjdk.jmc.feature.rcp.zh_CN 9.1.0-SNAPSHOT ... SKIPPED
+[INFO] org.openjdk.jmc.feature.console.agent 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.feature.rcp 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] org.openjdk.jmc.feature.rcp.update 9.1.0-SNAPSHOT .. SKIPPED
+[INFO] org.openjdk.jmc.rcp.product 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] org.openjdk.jmc.rcp.product.feature 9.1.0-SNAPSHOT . SKIPPED
+[INFO] org.openjdk.jmc.ide.ui.ja 9.1.0-SNAPSHOT ........... SKIPPED
+[INFO] org.openjdk.jmc.ide.jdt.ja 9.1.0-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.feature.ja 9.1.0-SNAPSHOT .......... SKIPPED
+[INFO] org.openjdk.jmc.ide.ui.zh_CN 9.1.0-SNAPSHOT ........ SKIPPED
+[INFO] org.openjdk.jmc.ide.jdt.zh_CN 9.1.0-SNAPSHOT ....... SKIPPED
+[INFO] org.openjdk.jmc.feature.zh_CN 9.1.0-SNAPSHOT ....... SKIPPED
+[INFO] org.openjdk.jmc.updatesite.ide 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.updatesite.rcp 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.ui.celleditors.ja 9.1.0-SNAPSHOT ... SKIPPED
+[INFO] org.openjdk.jmc.ui.celleditors.zh_CN 9.1.0-SNAPSHOT  SKIPPED
+[INFO] org.openjdk.jmc.ui.common.ja 9.1.0-SNAPSHOT ........ SKIPPED
+[INFO] org.openjdk.jmc.ui.common.zh_CN 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] missioncontrol.application.tests 9.1.0-SNAPSHOT .... SKIPPED
+[INFO] org.openjdk.jmc.rjmx.test 9.1.0-SNAPSHOT ........... SKIPPED
+[INFO] org.openjdk.jmc.rjmx.services.jfr.test 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.controlpanel.ui.test 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.ext.jfx.test 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.graphview.test 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.flightrecorder.ui.test 9.1.0-SNAPSHOT SKIPPED
+[INFO] org.openjdk.jmc.greychart.test 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.ide.launch.test 9.1.0-SNAPSHOT ..... SKIPPED
+[INFO] org.openjdk.jmc.joverflow.test 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.ui.common.test 9.1.0-SNAPSHOT ...... SKIPPED
+[INFO] org.openjdk.jmc.ui.test 9.1.0-SNAPSHOT ............. SKIPPED
+[INFO] org.openjdk.jmc.jolokia.test 9.1.0-SNAPSHOT ........ SKIPPED
+[INFO] missioncontrol.releng 9.1.0-SNAPSHOT ............... SKIPPED
+[INFO] platform-definitions 9.1.0-SNAPSHOT ................ SKIPPED
+[INFO] platform-definition-2024-06 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] platform-definition-2024-03 9.1.0-SNAPSHOT ......... SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.185 s
+[INFO] Finished at: 2024-10-23T12:15:38Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project missioncontrol.application: Could not resolve dependencies for project org.openjdk.jmc:missioncontrol.application:pom:9.1.0-SNAPSHOT: The following artifacts could not be resolved: org.openjdk.jmc:common:jar:9.1.0-SNAPSHOT, org.openjdk.jmc:flightrecorder:jar:9.1.0-SNAPSHOT, org.openjdk.jmc:flightrecorder.configuration:jar:9.1.0-SNAPSHOT, org.openjdk.jmc:flightrecorder.rules:jar:9.1.0-SNAPSHOT, org.openjdk.jmc:flightrecorder.rules.jdk:jar:9.1.0-SNAPSHOT, org.openjdk.jmc:flightrecorder.serializers:jar:9.1.0-SNAPSHOT, org.openjdk.jmc:rjmx.common:jar:9.1.0-SNAPSHOT, org.openjdk.jmc:jdp:jar:9.1.0-SNAPSHOT: Could not find artifact org.openjdk.jmc:common:jar:9.1.0-SNAPSHOT -> [Help 1]
+[ERROR] Failed to resolve target definition file:/home/dataset/build2/openjdk__jmc/releng/platform-definitions/platform-definition-2024-06/platform-definition-2024-06.target: Failed to load p2 metadata repository from location http://localhost:8080/site: Unable to read repository at http://localhost:8080/site. ConnectException: ClosedChannelException
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :missioncontrol.application
+[INFO] Build failures were ignored.

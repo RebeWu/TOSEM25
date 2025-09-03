@@ -1,0 +1,170 @@
+[INFO] Scanning for projects...
+[INFO] Inferred project version: 0.2.1-dev.0.dirty+82a105d6
+[INFO] Inferred project.build.finalName: openpdfsign-0.2.1-dev.0.dirty+82a105d6
+[INFO] 
+[INFO] --------------------< org.openpdfsign:openpdfsign >---------------------
+[INFO] Building openpdfsign 0.2.1-dev.0.dirty+82a105d6
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ openpdfsign ---
+[INFO] org.openpdfsign:openpdfsign:jar:0.2.1-dev.0.dirty+82a105d6
+[INFO] +- org.apache.pdfbox:pdfbox:jar:2.0.31:compile
+[INFO] |  +- org.apache.pdfbox:fontbox:jar:2.0.31:compile
+[INFO] |  |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[INFO] |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] +- eu.europa.ec.joinup.sd-dss:dss-pades:jar:6.0:compile
+[INFO] |  \- eu.europa.ec.joinup.sd-dss:dss-cades:jar:6.0:compile
+[INFO] |     \- eu.europa.ec.joinup.sd-dss:dss-document:jar:6.0:compile
+[INFO] |        +- (eu.europa.ec.joinup.sd-dss:dss-spi:jar:6.0:compile - omitted for duplicate)
+[INFO] |        \- eu.europa.ec.joinup.sd-dss:validation-policy:jar:6.0:compile
+[INFO] |           +- (eu.europa.ec.joinup.sd-dss:dss-utils:jar:6.0:compile - omitted for duplicate)
+[INFO] |           +- eu.europa.ec.joinup.sd-dss:dss-policy-jaxb:jar:6.0:compile
+[INFO] |           |  \- (eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile - omitted for duplicate)
+[INFO] |           +- eu.europa.ec.joinup.sd-dss:dss-diagnostic-jaxb:jar:6.0:compile
+[INFO] |           |  \- (eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile - omitted for duplicate)
+[INFO] |           +- eu.europa.ec.joinup.sd-dss:dss-simple-report-jaxb:jar:6.0:compile
+[INFO] |           |  \- (eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile - omitted for duplicate)
+[INFO] |           +- eu.europa.ec.joinup.sd-dss:dss-simple-certificate-report-jaxb:jar:6.0:compile
+[INFO] |           |  \- (eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile - omitted for duplicate)
+[INFO] |           +- eu.europa.ec.joinup.sd-dss:dss-detailed-report-jaxb:jar:6.0:compile
+[INFO] |           |  \- (eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile - omitted for duplicate)
+[INFO] |           +- eu.europa.ec.joinup.sd-dss:specs-validation-report:jar:6.0:compile
+[INFO] |           |  +- (eu.europa.ec.joinup.sd-dss:specs-xmldsig:jar:6.0:compile - omitted for duplicate)
+[INFO] |           |  +- (eu.europa.ec.joinup.sd-dss:specs-xades:jar:6.0:compile - omitted for duplicate)
+[INFO] |           |  +- (eu.europa.ec.joinup.sd-dss:specs-trusted-list:jar:6.0:compile - omitted for duplicate)
+[INFO] |           |  +- (eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile - omitted for duplicate)
+[INFO] |           |  \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |           +- eu.europa.ec.joinup.sd-dss:dss-i18n:jar:6.0:compile
+[INFO] |           |  \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |           \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] +- eu.europa.ec.joinup.sd-dss:dss-pades-pdfbox:jar:6.0:compile
+[INFO] |  +- (eu.europa.ec.joinup.sd-dss:dss-pades:jar:6.0:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.pdfbox:pdfbox:jar:2.0.30:compile - omitted for conflict with 2.0.31)
+[INFO] +- eu.europa.ec.joinup.sd-dss:dss-token:jar:6.0:compile
+[INFO] |  +- eu.europa.ec.joinup.sd-dss:dss-model:jar:6.0:compile
+[INFO] |  |  \- eu.europa.ec.joinup.sd-dss:dss-enumerations:jar:6.0:compile
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.9:compile
+[INFO] +- eu.europa.ec.joinup.sd-dss:dss-utils-apache-commons:jar:6.0:compile
+[INFO] |  +- eu.europa.ec.joinup.sd-dss:dss-utils:jar:6.0:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.14.0:compile
+[INFO] |  +- org.apache.commons:commons-collections4:jar:4.4:compile
+[INFO] |  +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] |  \- commons-io:commons-io:jar:2.15.1:compile
+[INFO] +- eu.europa.ec.joinup.sd-dss:dss-service:jar:6.0:compile
+[INFO] |  +- eu.europa.ec.joinup.sd-dss:dss-spi:jar:6.0:compile
+[INFO] |  |  +- (eu.europa.ec.joinup.sd-dss:dss-model:jar:6.0:compile - omitted for duplicate)
+[INFO] |  |  +- eu.europa.ec.joinup.sd-dss:dss-alert:jar:6.0:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |  |  +- (eu.europa.ec.joinup.sd-dss:dss-utils:jar:6.0:compile - omitted for duplicate)
+[INFO] |  |  +- (eu.europa.ec.joinup.sd-dss:dss-crl-parser:jar:6.0:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |  |  \- (org.bouncycastle:bcpkix-jdk18on:jar:1.76:compile - omitted for conflict with 1.77)
+[INFO] |  \- org.apache.httpcomponents.client5:httpclient5:jar:5.3:compile
+[INFO] |     +- org.apache.httpcomponents.core5:httpcore5:jar:5.2.4:compile
+[INFO] |     +- org.apache.httpcomponents.core5:httpcore5-h2:jar:5.2.4:compile
+[INFO] |     |  \- (org.apache.httpcomponents.core5:httpcore5:jar:5.2.4:compile - omitted for duplicate)
+[INFO] |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - omitted for conflict with 2.0.9)
+[INFO] +- com.beust:jcommander:jar:1.82:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.32:provided
+[INFO] +- org.eclipse.jetty:jetty-server:jar:9.4.53.v20231009:compile
+[INFO] |  +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[INFO] |  +- org.eclipse.jetty:jetty-http:jar:9.4.53.v20231009:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-util:jar:9.4.53.v20231009:compile
+[INFO] |  |  \- (org.eclipse.jetty:jetty-io:jar:9.4.53.v20231009:compile - omitted for duplicate)
+[INFO] |  \- org.eclipse.jetty:jetty-io:jar:9.4.53.v20231009:compile
+[INFO] |     \- (org.eclipse.jetty:jetty-util:jar:9.4.53.v20231009:compile - omitted for duplicate)
+[INFO] +- org.eclipse.jetty:jetty-servlet:jar:9.4.53.v20231009:compile
+[INFO] |  +- org.eclipse.jetty:jetty-security:jar:9.4.53.v20231009:compile
+[INFO] |  |  \- (org.eclipse.jetty:jetty-server:jar:9.4.53.v20231009:compile - omitted for duplicate)
+[INFO] |  \- org.eclipse.jetty:jetty-util-ajax:jar:9.4.53.v20231009:compile
+[INFO] |     \- (org.eclipse.jetty:jetty-util:jar:9.4.53.v20231009:compile - omitted for duplicate)
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.0:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.0:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.17.0:compile
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.9:compile
+[INFO] +- com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.17.0:compile
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.17.0:compile - omitted for duplicate)
+[INFO] |  +- org.yaml:snakeyaml:jar:2.2:compile
+[INFO] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.17.0:compile - omitted for duplicate)
+[INFO] +- com.github.vandeseer:easytable:jar:0.8.5:compile
+[INFO] |  \- (org.apache.pdfbox:pdfbox:jar:2.0.24:compile - omitted for conflict with 2.0.31)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.10.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.3:test (version managed from 5.10.2)
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.3:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.3:test (version managed from 5.10.2)
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.3:test - version managed from 5.10.2; omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.3:test (version managed from 5.10.2)
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.3:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.3:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.3:test - version managed from 5.10.2; omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- org.bouncycastle:bcpkix-jdk18on:jar:1.77:compile
+[INFO] |  +- org.bouncycastle:bcprov-jdk18on:jar:1.77:compile
+[INFO] |  \- org.bouncycastle:bcutil-jdk18on:jar:1.77:compile
+[INFO] |     \- (org.bouncycastle:bcprov-jdk18on:jar:1.77:compile - omitted for duplicate)
+[INFO] +- org.apache.commons:commons-configuration2:jar:2.10.1:compile
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.14.0:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-text:jar:1.11.0:compile
+[INFO] |  |  \- (org.apache.commons:commons-lang3:jar:3.13.0:compile - omitted for conflict with 3.14.0)
+[INFO] |  \- (commons-logging:commons-logging:jar:1.3.0:compile - omitted for conflict with 1.2)
+[INFO] +- commons-beanutils:commons-beanutils:jar:1.9.4:compile
+[INFO] |  +- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[INFO] |  \- commons-collections:commons-collections:jar:3.2.2:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.12:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.12:compile - omitted for conflict with 2.0.9)
+[INFO] +- eu.europa.ec.joinup.sd-dss:dss-crl-parser-stream:jar:6.0:compile
+[INFO] |  \- eu.europa.ec.joinup.sd-dss:dss-crl-parser:jar:6.0:compile
+[INFO] |     +- (eu.europa.ec.joinup.sd-dss:dss-model:jar:6.0:compile - omitted for duplicate)
+[INFO] |     +- (org.bouncycastle:bcprov-jdk18on:jar:1.76:compile - omitted for conflict with 1.77)
+[INFO] |     \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] \- eu.europa.ec.joinup.sd-dss:dss-tsl-validation:jar:6.0:compile
+[INFO]    +- eu.europa.ec.joinup.sd-dss:specs-trusted-list:jar:6.0:compile
+[INFO]    |  +- eu.europa.ec.joinup.sd-dss:specs-xmldsig:jar:6.0:compile
+[INFO]    |  |  \- eu.europa.ec.joinup.sd-dss:dss-jaxb-common:jar:6.0:compile
+[INFO]    |  |     +- (eu.europa.ec.joinup.sd-dss:dss-xml-common:jar:6.0:compile - omitted for duplicate)
+[INFO]    |  |     +- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO]    |  |     +- (jakarta.xml.bind:jakarta.xml.bind-api:jar:3.0.1:compile - omitted for duplicate)
+[INFO]    |  |     \- (org.glassfish.jaxb:jaxb-runtime:jar:3.0.2:runtime - omitted for duplicate)
+[INFO]    |  +- eu.europa.ec.joinup.sd-dss:specs-xades:jar:6.0:compile
+[INFO]    |  |  +- (eu.europa.ec.joinup.sd-dss:specs-xmldsig:jar:6.0:compile - omitted for duplicate)
+[INFO]    |  |  \- (eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile - omitted for duplicate)
+[INFO]    |  \- eu.europa.ec.joinup.sd-dss:dss-jaxb-parsers:jar:6.0:compile
+[INFO]    |     +- (eu.europa.ec.joinup.sd-dss:dss-jaxb-common:jar:6.0:compile - omitted for duplicate)
+[INFO]    |     +- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO]    |     +- jakarta.xml.bind:jakarta.xml.bind-api:jar:3.0.1:compile
+[INFO]    |     |  \- com.sun.activation:jakarta.activation:jar:2.0.1:compile
+[INFO]    |     \- org.glassfish.jaxb:jaxb-runtime:jar:3.0.2:runtime
+[INFO]    |        +- (com.sun.activation:jakarta.activation:jar:2.0.1:runtime - omitted for duplicate)
+[INFO]    |        \- org.glassfish.jaxb:jaxb-core:jar:3.0.2:runtime
+[INFO]    |           +- (jakarta.xml.bind:jakarta.xml.bind-api:jar:3.0.1:runtime - omitted for duplicate)
+[INFO]    |           +- (com.sun.activation:jakarta.activation:jar:2.0.1:runtime - omitted for duplicate)
+[INFO]    |           +- org.glassfish.jaxb:txw2:jar:3.0.2:runtime
+[INFO]    |           \- com.sun.istack:istack-commons-runtime:jar:4.0.1:runtime
+[INFO]    \- eu.europa.ec.joinup.sd-dss:dss-xades:jar:6.0:compile
+[INFO]       +- (eu.europa.ec.joinup.sd-dss:dss-document:jar:6.0:compile - omitted for duplicate)
+[INFO]       \- eu.europa.ec.joinup.sd-dss:dss-xml-utils:jar:6.0:compile
+[INFO]          +- eu.europa.ec.joinup.sd-dss:dss-xml-common:jar:6.0:compile
+[INFO]          |  +- (eu.europa.ec.joinup.sd-dss:dss-enumerations:jar:6.0:compile - omitted for duplicate)
+[INFO]          |  +- (eu.europa.ec.joinup.sd-dss:dss-alert:jar:6.0:compile - omitted for duplicate)
+[INFO]          |  \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO]          +- (eu.europa.ec.joinup.sd-dss:dss-utils:jar:6.0:compile - omitted for duplicate)
+[INFO]          +- (eu.europa.ec.joinup.sd-dss:dss-model:jar:6.0:compile - omitted for duplicate)
+[INFO]          \- org.apache.santuario:xmlsec:jar:3.0.3:compile
+[INFO]             +- (org.slf4j:slf4j-api:jar:1.7.36:compile - omitted for conflict with 2.0.9)
+[INFO]             +- (jakarta.xml.bind:jakarta.xml.bind-api:jar:3.0.1:compile - omitted for duplicate)
+[INFO]             +- (commons-codec:commons-codec:jar:1.15:compile - omitted for duplicate)
+[INFO]             \- com.fasterxml.woodstox:woodstox-core:jar:6.5.1:runtime
+[INFO]                \- org.codehaus.woodstox:stax2-api:jar:4.2.1:runtime
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.561 s
+[INFO] Finished at: 2024-10-23T18:28:53Z
+[INFO] ------------------------------------------------------------------------

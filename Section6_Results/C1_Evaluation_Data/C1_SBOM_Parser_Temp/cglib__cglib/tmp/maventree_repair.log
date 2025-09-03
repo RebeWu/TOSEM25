@@ -1,0 +1,103 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for cglib:cglib-nodep:jar:3.3.1-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-jar-plugin is missing. @ line 26, column 21
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[WARNING] The project cglib:cglib-jmh:jar:3.3.1-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Code Generation Library                                            [pom]
+[INFO] cglib                                                              [jar]
+[INFO] cglib-nodep                                                        [jar]
+[INFO] cglib-sample                                                       [jar]
+[INFO] cglib-integration-test                                             [jar]
+[INFO] CGLIB jmh benchmarks                                               [jar]
+[INFO] 
+[INFO] -------------------------< cglib:cglib-parent >-------------------------
+[INFO] Building Code Generation Library 3.3.1-SNAPSHOT                    [1/6]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ cglib-parent ---
+[INFO] cglib:cglib-parent:pom:3.3.1-SNAPSHOT
+[INFO] 
+[INFO] ----------------------------< cglib:cglib >-----------------------------
+[INFO] Building cglib 3.3.1-SNAPSHOT                                      [2/6]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ cglib ---
+[INFO] cglib:cglib:jar:3.3.1-SNAPSHOT
+[INFO] +- org.ow2.asm:asm:jar:7.1:compile
+[INFO] +- org.apache.ant:ant:jar:1.10.3:compile
+[INFO] |  \- org.apache.ant:ant-launcher:jar:1.10.3:compile
+[INFO] \- junit:junit:jar:4.12:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] -------------------------< cglib:cglib-nodep >--------------------------
+[INFO] Building cglib-nodep 3.3.1-SNAPSHOT                                [3/6]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/cglib/cglib/3.3.1-SNAPSHOT/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ cglib-nodep ---
+[INFO] cglib:cglib-nodep:jar:3.3.1-SNAPSHOT
+[INFO] \- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[INFO]    \- org.ow2.asm:asm:jar:7.1:compile
+[INFO] 
+[INFO] -------------------------< cglib:cglib-sample >-------------------------
+[INFO] Building cglib-sample 3.3.1-SNAPSHOT                               [4/6]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ cglib-sample ---
+[INFO] cglib:cglib-sample:jar:3.3.1-SNAPSHOT
+[INFO] +- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[INFO] |  \- org.ow2.asm:asm:jar:7.1:compile
+[INFO] \- junit:junit:jar:4.12:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] --------------------< cglib:cglib-integration-test >--------------------
+[INFO] Building cglib-integration-test 3.3.1-SNAPSHOT                     [5/6]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/cglib/cglib-sample/3.3.1-SNAPSHOT/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ cglib-integration-test ---
+[INFO] cglib:cglib-integration-test:jar:3.3.1-SNAPSHOT
+[INFO] +- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[INFO] |  \- org.ow2.asm:asm:jar:7.1:compile
+[INFO] +- cglib:cglib-sample:jar:3.3.1-SNAPSHOT:compile
+[INFO] |  \- (cglib:cglib:jar:3.3.1-SNAPSHOT:compile - omitted for duplicate)
+[INFO] \- junit:junit:jar:4.12:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] --------------------------< cglib:cglib-jmh >---------------------------
+[INFO] Building CGLIB jmh benchmarks 3.3.1-SNAPSHOT                       [6/6]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ cglib-jmh ---
+[INFO] cglib:cglib-jmh:jar:3.3.1-SNAPSHOT
+[INFO] +- cglib:cglib-sample:jar:3.3.1-SNAPSHOT:compile
+[INFO] |  \- cglib:cglib:jar:3.3.1-SNAPSHOT:compile
+[INFO] |     \- org.ow2.asm:asm:jar:7.1:compile
+[INFO] +- org.openjdk.jmh:jmh-core:jar:1.21:compile
+[INFO] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:compile
+[INFO] |  \- org.apache.commons:commons-math3:jar:3.2:compile
+[INFO] \- org.openjdk.jmh:jmh-generator-annprocess:jar:1.21:provided
+[INFO]    \- (org.openjdk.jmh:jmh-core:jar:1.21:provided - omitted for duplicate)
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Code Generation Library 3.3.1-SNAPSHOT:
+[INFO] 
+[INFO] Code Generation Library ............................ SUCCESS [  0.584 s]
+[INFO] cglib .............................................. SUCCESS [  0.120 s]
+[INFO] cglib-nodep ........................................ SUCCESS [  5.511 s]
+[INFO] cglib-sample ....................................... SUCCESS [  0.013 s]
+[INFO] cglib-integration-test ............................. SUCCESS [  0.734 s]
+[INFO] CGLIB jmh benchmarks ............................... SUCCESS [  0.216 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.517 s
+[INFO] Finished at: 2024-10-23T15:32:26Z
+[INFO] ------------------------------------------------------------------------

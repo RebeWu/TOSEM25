@@ -1,0 +1,1163 @@
+[INFO] Scanning for projects...
+[WARNING] The project com.vaadin:vaadin-root:pom:8.15-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] vaadin-root                                                        [pom]
+[INFO] vaadin-shared                                                      [jar]
+[INFO] vaadin-push                                                        [jar]
+[INFO] vaadin-server                                                      [jar]
+[INFO] vaadin-client                                                      [jar]
+[INFO] vaadin-client-compiler                                             [jar]
+[INFO] vaadin-client-compiled                                             [jar]
+[INFO] vaadin-themes                                                      [jar]
+[INFO] vaadin-compatibility-shared                                        [jar]
+[INFO] vaadin-compatibility-server                                        [jar]
+[INFO] vaadin-compatibility-client                                        [jar]
+[INFO] vaadin-compatibility-client-compiled                               [jar]
+[INFO] vaadin-compatibility-themes                                        [jar]
+[INFO] vaadin-testbench-api                                               [jar]
+[INFO] vaadin-uitest                                                      [war]
+[INFO] vaadin-liferay                                                     [pom]
+[INFO] vaadin-liferay-integration                                         [jar]
+[INFO] vaadin-osgi-integration                                            [jar]
+[INFO] vaadin-compatibility-server-gae                                    [jar]
+[INFO] vaadin-all                                                         [jar]
+[INFO] Vaadin Framework (Bill of Materials)                               [pom]
+[INFO] 
+[INFO] -----------------------< com.vaadin:vaadin-root >-----------------------
+[INFO] Building vaadin-root 8.15-SNAPSHOT                                [1/21]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-root ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-root:pom:8.15-SNAPSHOT
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ----------------------< com.vaadin:vaadin-shared >----------------------
+[INFO] Building vaadin-shared 8.15-SNAPSHOT                              [2/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-shared ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT
+[INFO] +- com.google.gwt:gwt-elemental:jar:2.8.2:provided
+[INFO] |  \- com.google.gwt:gwt-user:jar:2.8.2:provided
+[INFO] |     +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:provided
+[INFO] |     +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:provided
+[INFO] |     +- javax.validation:validation-api:jar:sources:1.0.0.GA:provided
+[INFO] |     +- javax.servlet:javax.servlet-api:jar:3.0.1:provided
+[INFO] |     \- org.w3c.css:sac:jar:1.3:provided
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:provided
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] -----------------------< com.vaadin:vaadin-push >-----------------------
+[INFO] Building vaadin-push 8.15-SNAPSHOT                                [3/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-shared/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-shared/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 91 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-push ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-push:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin.external.atmosphere:atmosphere-runtime:jar:2.4.30.vaadin4:compile
+[INFO] |  \- com.vaadin.external.slf4j:vaadin-slf4j-jdk14:jar:1.6.1:compile
+[INFO] +- com.vaadin.external.atmosphere.client:javascript:war:2.3.2.vaadin2:provided
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:provided
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ----------------------< com.vaadin:vaadin-server >----------------------
+[INFO] Building vaadin-server 8.15-SNAPSHOT                              [4/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-push/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-push/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.3 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-server ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-server:jar:8.15-SNAPSHOT
+[INFO] +- com.liferay.portal:com.liferay.portal.kernel:jar:2.0.0:provided
+[INFO] +- com.liferay.portal:portal-service:jar:6.2.5:provided
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.0.1:provided
+[INFO] +- javax.portlet:portlet-api:jar:2.0:provided
+[INFO] +- javax.validation:validation-api:jar:2.0.1.Final:provided (optional) 
+[INFO] +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] +- com.vaadin:vaadin-push:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.vaadin.external.atmosphere:atmosphere-runtime:jar:2.4.30.vaadin4:provided
+[INFO] |     \- com.vaadin.external.slf4j:vaadin-slf4j-jdk14:jar:1.6.1:provided
+[INFO] +- com.vaadin:vaadin-icons:jar:3.0.2:provided
+[INFO] +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] +- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- commons-io:commons-io:jar:2.7:test
+[INFO] +- commons-lang:commons-lang:jar:2.6:test
+[INFO] +- org.hsqldb:hsqldb:jar:2.2.6:test
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.6.1:test
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.6.1:test
+[INFO] |  \- log4j:log4j:jar:1.2.16:test
+[INFO] +- org.reflections:reflections:jar:0.9.11:test
+[INFO] |  +- com.google.guava:guava:jar:20.0:test
+[INFO] |  \- org.javassist:javassist:jar:3.21.0-GA:test
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ----------------------< com.vaadin:vaadin-client >----------------------
+[INFO] Building vaadin-client 8.15-SNAPSHOT                              [5/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-server/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.4 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-server/8.15-SNAPSHOT/maven-metadata.xml (1.4 kB at 2.8 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-client ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-client:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- com.google.gwt:gwt-elemental:jar:2.8.2:compile
+[INFO] |  \- com.google.gwt:gwt-user:jar:2.8.2:compile
+[INFO] |     +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:compile
+[INFO] |     +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:compile
+[INFO] |     +- javax.validation:validation-api:jar:sources:1.0.0.GA:compile
+[INFO] |     +- javax.servlet:javax.servlet-api:jar:3.0.1:compile
+[INFO] |     \- org.w3c.css:sac:jar:1.3:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:compile
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] -----------------< com.vaadin:vaadin-client-compiler >------------------
+[INFO] Building vaadin-client-compiler 8.15-SNAPSHOT                     [6/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-client/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-client/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.5 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-client-compiler ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-client-compiler:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-client:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] |  +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] |  \- com.google.gwt:gwt-elemental:jar:2.8.2:compile
+[INFO] |     \- com.google.gwt:gwt-user:jar:2.8.2:compile
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:compile
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:compile
+[INFO] |        \- javax.validation:validation-api:jar:sources:1.0.0.GA:compile
+[INFO] +- com.google.gwt:gwt-dev:jar:2.8.2:compile
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:1.3.9:compile
+[INFO] |  +- com.google.code.gson:gson:jar:2.6.2:compile
+[INFO] |  +- org.ow2.asm:asm:jar:5.0.3:compile
+[INFO] |  +- org.ow2.asm:asm-util:jar:5.0.3:compile
+[INFO] |  |  \- org.ow2.asm:asm-tree:jar:5.0.3:compile
+[INFO] |  +- org.ow2.asm:asm-commons:jar:5.0.3:compile
+[INFO] |  +- colt:colt:jar:1.2.0:compile
+[INFO] |  +- ant:ant:jar:1.6.5:compile
+[INFO] |  +- commons-collections:commons-collections:jar:3.2.2:compile
+[INFO] |  +- commons-io:commons-io:jar:2.7:compile
+[INFO] |  +- com.ibm.icu:icu4j:jar:50.1.1:compile
+[INFO] |  +- tapestry:tapestry:jar:4.0.2:compile
+[INFO] |  +- net.sourceforge.htmlunit:htmlunit:jar:2.19:compile
+[INFO] |  |  +- xalan:xalan:jar:2.7.2:compile
+[INFO] |  |  |  \- xalan:serializer:jar:2.7.2:compile
+[INFO] |  |  +- org.apache.commons:commons-lang3:jar:3.4:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.1:compile
+[INFO] |  |  |  \- org.apache.httpcomponents:httpcore:jar:4.4.3:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpmime:jar:4.5.1:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.5:compile
+[INFO] |  |  +- net.sourceforge.htmlunit:htmlunit-core-js:jar:2.17:compile
+[INFO] |  |  +- xerces:xercesImpl:jar:2.11.0:compile
+[INFO] |  |  |  \- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO] |  |  +- net.sourceforge.nekohtml:nekohtml:jar:1.9.22:compile
+[INFO] |  |  +- net.sourceforge.cssparser:cssparser:jar:0.9.18:compile
+[INFO] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  |  \- org.eclipse.jetty.websocket:websocket-client:jar:9.2.13.v20150730:compile
+[INFO] |  |     \- org.eclipse.jetty.websocket:websocket-common:jar:9.2.13.v20150730:compile
+[INFO] |  |        \- org.eclipse.jetty.websocket:websocket-api:jar:9.2.13.v20150730:compile
+[INFO] |  +- org.eclipse.jetty:jetty-webapp:jar:9.4.43.v20210629:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-xml:jar:9.4.43.v20210629:compile
+[INFO] |  |  \- org.eclipse.jetty:jetty-servlet:jar:9.4.43.v20210629:compile
+[INFO] |  |     +- org.eclipse.jetty:jetty-security:jar:9.4.43.v20210629:compile
+[INFO] |  |     \- org.eclipse.jetty:jetty-util-ajax:jar:9.4.43.v20210629:compile
+[INFO] |  +- org.eclipse.jetty:jetty-servlets:jar:9.4.43.v20210629:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-continuation:jar:9.4.43.v20210629:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-http:jar:9.4.43.v20210629:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-util:jar:9.4.43.v20210629:compile
+[INFO] |  |  \- org.eclipse.jetty:jetty-io:jar:9.4.43.v20210629:compile
+[INFO] |  +- org.eclipse.jetty:jetty-annotations:jar:9.2.14.v20151106:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-plus:jar:9.2.14.v20151106:compile
+[INFO] |  |  |  \- org.eclipse.jetty:jetty-jndi:jar:9.2.14.v20151106:compile
+[INFO] |  |  \- javax.annotation:javax.annotation-api:jar:1.2:compile
+[INFO] |  \- org.eclipse.jetty:apache-jsp:jar:9.2.14.v20151106:compile
+[INFO] |     +- org.eclipse.jetty:jetty-server:jar:9.4.43.v20210629:compile
+[INFO] |     +- org.eclipse.jetty.toolchain:jetty-schemas:jar:3.1.M0:compile
+[INFO] |     +- javax.servlet:javax.servlet-api:jar:3.0.1:compile
+[INFO] |     \- org.mortbay.jasper:apache-jsp:jar:8.0.9.M3:compile
+[INFO] |        \- org.mortbay.jasper:apache-el:jar:8.0.9.M3:compile
+[INFO] +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:compile
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] -----------------< com.vaadin:vaadin-client-compiled >------------------
+[INFO] Building vaadin-client-compiled 8.15-SNAPSHOT                     [7/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-maven-plugin/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 776 B
+                   
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-maven-plugin/8.15-SNAPSHOT/maven-metadata.xml (776 B at 1.5 kB/s)
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-client-compiler/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-client-compiler/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.4 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-client-compiled ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-client-compiled:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:provided
+[INFO] |  +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:provided
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:provided
+[INFO] |  |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:provided
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:provided
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:provided
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:provided
+[INFO] +- com.vaadin:vaadin-client:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.google.gwt:gwt-elemental:jar:2.8.2:provided
+[INFO] |     \- com.google.gwt:gwt-user:jar:2.8.2:provided
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:provided
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:provided
+[INFO] |        +- javax.validation:validation-api:jar:sources:1.0.0.GA:provided
+[INFO] |        \- javax.servlet:javax.servlet-api:jar:3.0.1:provided
+[INFO] +- com.vaadin:vaadin-client-compiler:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.google.gwt:gwt-dev:jar:2.8.2:provided
+[INFO] |     +- com.google.code.findbugs:jsr305:jar:1.3.9:provided
+[INFO] |     +- com.google.code.gson:gson:jar:2.6.2:provided
+[INFO] |     +- org.ow2.asm:asm:jar:5.0.3:provided
+[INFO] |     +- org.ow2.asm:asm-util:jar:5.0.3:provided
+[INFO] |     |  \- org.ow2.asm:asm-tree:jar:5.0.3:provided
+[INFO] |     +- org.ow2.asm:asm-commons:jar:5.0.3:provided
+[INFO] |     +- colt:colt:jar:1.2.0:provided
+[INFO] |     +- ant:ant:jar:1.6.5:provided
+[INFO] |     +- commons-collections:commons-collections:jar:3.2.2:provided
+[INFO] |     +- commons-io:commons-io:jar:2.7:provided
+[INFO] |     +- com.ibm.icu:icu4j:jar:50.1.1:provided
+[INFO] |     +- tapestry:tapestry:jar:4.0.2:provided
+[INFO] |     +- net.sourceforge.htmlunit:htmlunit:jar:2.19:provided
+[INFO] |     |  +- xalan:xalan:jar:2.7.2:provided
+[INFO] |     |  |  \- xalan:serializer:jar:2.7.2:provided
+[INFO] |     |  +- org.apache.commons:commons-lang3:jar:3.4:provided
+[INFO] |     |  +- org.apache.httpcomponents:httpclient:jar:4.5.1:provided
+[INFO] |     |  |  \- org.apache.httpcomponents:httpcore:jar:4.4.3:provided
+[INFO] |     |  +- org.apache.httpcomponents:httpmime:jar:4.5.1:provided
+[INFO] |     |  +- commons-codec:commons-codec:jar:1.5:provided
+[INFO] |     |  +- net.sourceforge.htmlunit:htmlunit-core-js:jar:2.17:provided
+[INFO] |     |  +- xerces:xercesImpl:jar:2.11.0:provided
+[INFO] |     |  |  \- xml-apis:xml-apis:jar:1.4.01:provided
+[INFO] |     |  +- net.sourceforge.nekohtml:nekohtml:jar:1.9.22:provided
+[INFO] |     |  +- net.sourceforge.cssparser:cssparser:jar:0.9.18:provided
+[INFO] |     |  +- commons-logging:commons-logging:jar:1.2:provided
+[INFO] |     |  \- org.eclipse.jetty.websocket:websocket-client:jar:9.2.13.v20150730:provided
+[INFO] |     |     \- org.eclipse.jetty.websocket:websocket-common:jar:9.2.13.v20150730:provided
+[INFO] |     |        \- org.eclipse.jetty.websocket:websocket-api:jar:9.2.13.v20150730:provided
+[INFO] |     +- org.eclipse.jetty:jetty-webapp:jar:9.4.43.v20210629:provided
+[INFO] |     |  +- org.eclipse.jetty:jetty-xml:jar:9.4.43.v20210629:provided
+[INFO] |     |  \- org.eclipse.jetty:jetty-servlet:jar:9.4.43.v20210629:provided
+[INFO] |     |     +- org.eclipse.jetty:jetty-security:jar:9.4.43.v20210629:provided
+[INFO] |     |     \- org.eclipse.jetty:jetty-util-ajax:jar:9.4.43.v20210629:provided
+[INFO] |     +- org.eclipse.jetty:jetty-servlets:jar:9.4.43.v20210629:provided
+[INFO] |     |  +- org.eclipse.jetty:jetty-continuation:jar:9.4.43.v20210629:provided
+[INFO] |     |  +- org.eclipse.jetty:jetty-http:jar:9.4.43.v20210629:provided
+[INFO] |     |  +- org.eclipse.jetty:jetty-util:jar:9.4.43.v20210629:provided
+[INFO] |     |  \- org.eclipse.jetty:jetty-io:jar:9.4.43.v20210629:provided
+[INFO] |     +- org.eclipse.jetty:jetty-annotations:jar:9.2.14.v20151106:provided
+[INFO] |     |  +- org.eclipse.jetty:jetty-plus:jar:9.2.14.v20151106:provided
+[INFO] |     |  |  \- org.eclipse.jetty:jetty-jndi:jar:9.2.14.v20151106:provided
+[INFO] |     |  \- javax.annotation:javax.annotation-api:jar:1.2:provided
+[INFO] |     \- org.eclipse.jetty:apache-jsp:jar:9.2.14.v20151106:provided
+[INFO] |        +- org.eclipse.jetty:jetty-server:jar:9.4.43.v20210629:provided
+[INFO] |        +- org.eclipse.jetty.toolchain:jetty-schemas:jar:3.1.M0:provided
+[INFO] |        \- org.mortbay.jasper:apache-jsp:jar:8.0.9.M3:provided
+[INFO] |           \- org.mortbay.jasper:apache-el:jar:8.0.9.M3:provided
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:provided
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ----------------------< com.vaadin:vaadin-themes >----------------------
+[INFO] Building vaadin-themes 8.15-SNAPSHOT                              [8/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-themes ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-themes:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:provided
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:provided
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:provided
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:provided
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:provided
+[INFO] +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:provided
+[INFO] |  +- org.w3c.css:sac:jar:1.3:provided
+[INFO] |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:provided
+[INFO] +- com.vaadin:vaadin-icons:jar:3.0.2:provided
+[INFO] +- com.carrotsearch:smartsprites:jar:0.2.10:provided
+[INFO] |  +- com.google.guava:guava:jar:14.0.1:provided
+[INFO] |  +- args4j:args4j:jar:2.0.16:provided
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.0:provided
+[INFO] |  \- org.apache.commons:commons-lang3:jar:3.1:provided
+[INFO] +- commons-io:commons-io:jar:2.7:provided
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ---------------< com.vaadin:vaadin-compatibility-shared >---------------
+[INFO] Building vaadin-compatibility-shared 8.15-SNAPSHOT                [9/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-compatibility-shared ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-compatibility-shared:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ---------------< com.vaadin:vaadin-compatibility-server >---------------
+[INFO] Building vaadin-compatibility-server 8.15-SNAPSHOT               [10/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-shared/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-shared/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.4 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-compatibility-server ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-compatibility-server:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- com.vaadin:vaadin-server:jar:tests:8.15-SNAPSHOT:test
+[INFO] +- com.vaadin:vaadin-compatibility-shared:jar:8.15-SNAPSHOT:compile
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.0.1:provided
+[INFO] +- commons-lang:commons-lang:jar:2.6:test
+[INFO] +- org.hsqldb:hsqldb:jar:2.2.6:test
+[INFO] +- javax.portlet:portlet-api:jar:2.0:test
+[INFO] +- com.vaadin.external.atmosphere:atmosphere-runtime:jar:2.4.30.vaadin4:test
+[INFO] |  \- com.vaadin.external.slf4j:vaadin-slf4j-jdk14:jar:1.6.1:test
+[INFO] +- javax.validation:validation-api:jar:2.0.1.Final:provided (optional) 
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ---------------< com.vaadin:vaadin-compatibility-client >---------------
+[INFO] Building vaadin-compatibility-client 8.15-SNAPSHOT               [11/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-server/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-server/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.4 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-compatibility-client ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-compatibility-client:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-client:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] |  +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] |  \- com.google.gwt:gwt-elemental:jar:2.8.2:compile
+[INFO] |     \- com.google.gwt:gwt-user:jar:2.8.2:compile
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:compile
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:compile
+[INFO] |        +- javax.validation:validation-api:jar:sources:1.0.0.GA:compile
+[INFO] |        +- javax.servlet:javax.servlet-api:jar:3.0.1:compile
+[INFO] |        \- org.w3c.css:sac:jar:1.3:compile
+[INFO] +- com.vaadin:vaadin-compatibility-server:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-shared:jar:8.15-SNAPSHOT:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:compile
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ----------< com.vaadin:vaadin-compatibility-client-compiled >-----------
+[INFO] Building vaadin-compatibility-client-compiled 8.15-SNAPSHOT      [12/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-client/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-client/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.5 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-compatibility-client-compiled ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-compatibility-client-compiled:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-compatibility-server:jar:8.15-SNAPSHOT:provided
+[INFO] |  +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:provided
+[INFO] |  |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:provided
+[INFO] |  |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:provided
+[INFO] |  |  +- org.jsoup:jsoup:jar:1.14.3:provided
+[INFO] |  |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:provided
+[INFO] |  \- com.vaadin:vaadin-compatibility-shared:jar:8.15-SNAPSHOT:provided
+[INFO] +- com.vaadin:vaadin-compatibility-client:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.vaadin:vaadin-client:jar:8.15-SNAPSHOT:provided
+[INFO] |     \- com.google.gwt:gwt-elemental:jar:2.8.2:provided
+[INFO] |        \- com.google.gwt:gwt-user:jar:2.8.2:provided
+[INFO] |           +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:provided
+[INFO] |           +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:provided
+[INFO] |           \- javax.validation:validation-api:jar:sources:1.0.0.GA:provided
+[INFO] +- com.vaadin:vaadin-client-compiler:jar:8.15-SNAPSHOT:provided
+[INFO] |  +- com.google.gwt:gwt-dev:jar:2.8.2:provided
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:1.3.9:provided
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.6.2:provided
+[INFO] |  |  +- org.ow2.asm:asm:jar:5.0.3:provided
+[INFO] |  |  +- org.ow2.asm:asm-util:jar:5.0.3:provided
+[INFO] |  |  |  \- org.ow2.asm:asm-tree:jar:5.0.3:provided
+[INFO] |  |  +- org.ow2.asm:asm-commons:jar:5.0.3:provided
+[INFO] |  |  +- colt:colt:jar:1.2.0:provided
+[INFO] |  |  +- ant:ant:jar:1.6.5:provided
+[INFO] |  |  +- commons-collections:commons-collections:jar:3.2.2:provided
+[INFO] |  |  +- commons-io:commons-io:jar:2.7:provided
+[INFO] |  |  +- com.ibm.icu:icu4j:jar:50.1.1:provided
+[INFO] |  |  +- tapestry:tapestry:jar:4.0.2:provided
+[INFO] |  |  +- net.sourceforge.htmlunit:htmlunit:jar:2.19:provided
+[INFO] |  |  |  +- xalan:xalan:jar:2.7.2:provided
+[INFO] |  |  |  |  \- xalan:serializer:jar:2.7.2:provided
+[INFO] |  |  |  +- org.apache.commons:commons-lang3:jar:3.4:provided
+[INFO] |  |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.1:provided
+[INFO] |  |  |  |  \- org.apache.httpcomponents:httpcore:jar:4.4.3:provided
+[INFO] |  |  |  +- org.apache.httpcomponents:httpmime:jar:4.5.1:provided
+[INFO] |  |  |  +- commons-codec:commons-codec:jar:1.5:provided
+[INFO] |  |  |  +- net.sourceforge.htmlunit:htmlunit-core-js:jar:2.17:provided
+[INFO] |  |  |  +- xerces:xercesImpl:jar:2.11.0:provided
+[INFO] |  |  |  |  \- xml-apis:xml-apis:jar:1.4.01:provided
+[INFO] |  |  |  +- net.sourceforge.nekohtml:nekohtml:jar:1.9.22:provided
+[INFO] |  |  |  +- net.sourceforge.cssparser:cssparser:jar:0.9.18:provided
+[INFO] |  |  |  +- commons-logging:commons-logging:jar:1.2:provided
+[INFO] |  |  |  \- org.eclipse.jetty.websocket:websocket-client:jar:9.2.13.v20150730:provided
+[INFO] |  |  |     \- org.eclipse.jetty.websocket:websocket-common:jar:9.2.13.v20150730:provided
+[INFO] |  |  |        \- org.eclipse.jetty.websocket:websocket-api:jar:9.2.13.v20150730:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-webapp:jar:9.4.43.v20210629:provided
+[INFO] |  |  |  +- org.eclipse.jetty:jetty-xml:jar:9.4.43.v20210629:provided
+[INFO] |  |  |  \- org.eclipse.jetty:jetty-servlet:jar:9.4.43.v20210629:provided
+[INFO] |  |  |     +- org.eclipse.jetty:jetty-security:jar:9.4.43.v20210629:provided
+[INFO] |  |  |     \- org.eclipse.jetty:jetty-util-ajax:jar:9.4.43.v20210629:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-servlets:jar:9.4.43.v20210629:provided
+[INFO] |  |  |  +- org.eclipse.jetty:jetty-continuation:jar:9.4.43.v20210629:provided
+[INFO] |  |  |  +- org.eclipse.jetty:jetty-http:jar:9.4.43.v20210629:provided
+[INFO] |  |  |  +- org.eclipse.jetty:jetty-util:jar:9.4.43.v20210629:provided
+[INFO] |  |  |  \- org.eclipse.jetty:jetty-io:jar:9.4.43.v20210629:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-annotations:jar:9.2.14.v20151106:provided
+[INFO] |  |  |  +- org.eclipse.jetty:jetty-plus:jar:9.2.14.v20151106:provided
+[INFO] |  |  |  |  \- org.eclipse.jetty:jetty-jndi:jar:9.2.14.v20151106:provided
+[INFO] |  |  |  \- javax.annotation:javax.annotation-api:jar:1.2:provided
+[INFO] |  |  \- org.eclipse.jetty:apache-jsp:jar:9.2.14.v20151106:provided
+[INFO] |  |     +- org.eclipse.jetty:jetty-server:jar:9.4.43.v20210629:provided
+[INFO] |  |     +- org.eclipse.jetty.toolchain:jetty-schemas:jar:3.1.M0:provided
+[INFO] |  |     +- javax.servlet:javax.servlet-api:jar:3.0.1:provided
+[INFO] |  |     \- org.mortbay.jasper:apache-jsp:jar:8.0.9.M3:provided
+[INFO] |  |        \- org.mortbay.jasper:apache-el:jar:8.0.9.M3:provided
+[INFO] |  \- com.vaadin:vaadin-sass-compiler:jar:0.9.13:provided
+[INFO] |     +- org.w3c.css:sac:jar:1.3:provided
+[INFO] |     \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:provided
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:provided
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ---------------< com.vaadin:vaadin-compatibility-themes >---------------
+[INFO] Building vaadin-compatibility-themes 8.15-SNAPSHOT               [13/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-compatibility-themes ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-compatibility-themes:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:provided
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:provided
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:provided
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:provided
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:provided
+[INFO] +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:provided
+[INFO] |  +- org.w3c.css:sac:jar:1.3:provided
+[INFO] |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:provided
+[INFO] +- com.carrotsearch:smartsprites:jar:0.2.10:provided
+[INFO] |  +- com.google.guava:guava:jar:14.0.1:provided
+[INFO] |  +- args4j:args4j:jar:2.0.16:provided
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.0:provided
+[INFO] |  \- org.apache.commons:commons-lang3:jar:3.1:provided
+[INFO] +- commons-io:commons-io:jar:2.7:provided
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ------------------< com.vaadin:vaadin-testbench-api >-------------------
+[INFO] Building vaadin-testbench-api 8.15-SNAPSHOT                      [14/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-testbench-api ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-testbench-api:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-testbench-core:jar:5.2.0:compile
+[INFO] |  +- org.seleniumhq.selenium:selenium-server:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-api:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-chrome-driver:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-edge-driver:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-firefox-driver:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-ie-driver:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-opera-driver:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-safari-driver:jar:3.12.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:selenium-support:jar:3.12.0:compile
+[INFO] |  |  +- com.beust:jcommander:jar:1.72:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.8.3:compile
+[INFO] |  |  +- org.apache.commons:commons-exec:jar:1.3:compile
+[INFO] |  |  +- org.apache.commons:commons-lang3:jar:3.7:compile
+[INFO] |  |  +- org.apache.commons:commons-text:jar:1.1:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.5:compile
+[INFO] |  |  +- commons-io:commons-io:jar:2.7:compile
+[INFO] |  |  +- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  |  +- commons-net:commons-net:jar:3.6:compile
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  |  +- net.sourceforge.cssparser:cssparser:jar:0.9.24:compile
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.2:compile
+[INFO] |  |  +- com.google.guava:guava:jar:23.6-jre:compile
+[INFO] |  |  |  +- com.google.code.findbugs:jsr305:jar:1.3.9:compile
+[INFO] |  |  |  +- org.checkerframework:checker-compat-qual:jar:2.0.0:compile
+[INFO] |  |  |  +- com.google.errorprone:error_prone_annotations:jar:2.1.3:compile
+[INFO] |  |  |  +- com.google.j2objc:j2objc-annotations:jar:1.1:compile
+[INFO] |  |  |  \- org.codehaus.mojo:animal-sniffer-annotations:jar:1.14:compile
+[INFO] |  |  +- net.sourceforge.htmlunit:htmlunit:jar:2.29:compile
+[INFO] |  |  +- net.sourceforge.htmlunit:htmlunit-core-js:jar:2.28:compile
+[INFO] |  |  +- net.sourceforge.htmlunit:neko-htmlunit:jar:2.28:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.3:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.6:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpmime:jar:4.5.3:compile
+[INFO] |  |  +- net.jcip:jcip-annotations:jar:1.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:jetty-repacked:jar:9.4.7.v20171121:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-client:jar:9.4.7.v20170914:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-http:jar:9.4.8.v20171121:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-io:jar:9.4.8.v20171121:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-util:jar:9.4.43.v20210629:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-xml:jar:9.4.7.v20170914:compile
+[INFO] |  |  +- com.squareup.okhttp3:okhttp:jar:3.9.1:compile
+[INFO] |  |  +- com.squareup.okio:okio:jar:1.13.0:compile
+[INFO] |  |  +- org.seleniumhq.selenium:htmlunit-driver:jar:2.29.0:compile
+[INFO] |  |  +- javax.servlet:javax.servlet-api:jar:3.0.1:compile
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-api:jar:9.4.7.v20170914:compile
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-client:jar:9.4.7.v20170914:compile
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-common:jar:9.4.7.v20170914:compile
+[INFO] |  |  +- xalan:serializer:jar:2.7.2:compile
+[INFO] |  |  +- xalan:xalan:jar:2.7.2:compile
+[INFO] |  |  +- xerces:xercesImpl:jar:2.11.0:compile
+[INFO] |  |  +- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.19:compile
+[INFO] |  +- org.seleniumhq.selenium:selenium-remote-driver:jar:3.12.0:compile
+[INFO] |  +- org.seleniumhq.selenium:selenium-java:jar:3.12.0:compile
+[INFO] |  +- com.codeborne:phantomjsdriver:jar:1.4.4:compile
+[INFO] |  +- org.javassist:javassist:jar:3.18.1-GA:compile
+[INFO] |  \- com.google.gwt:gwt-elemental:jar:2.8.2:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ----------------------< com.vaadin:vaadin-uitest >----------------------
+[INFO] Building vaadin-uitest 8.15-SNAPSHOT                             [15/21]
+[INFO] --------------------------------[ war ]---------------------------------
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/sonatype/plugins/nexus-staging-maven-plugin/maven-metadata.xml
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/org/sonatype/plugins/nexus-staging-maven-plugin/maven-metadata.xml
+Progress (1): 1.4 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/sonatype/plugins/nexus-staging-maven-plugin/maven-metadata.xml (1.4 kB at 1.7 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/plugins/maven-javadoc-plugin/maven-metadata.xml
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/org/apache/maven/plugins/maven-javadoc-plugin/maven-metadata.xml
+Progress (1): 1.6 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/plugins/maven-javadoc-plugin/maven-metadata.xml (1.6 kB at 4.5 kB/s)
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-client-compiled/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-client-compiled/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-client-compiled/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 1.1 kB/s)
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-themes/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-themes/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-themes/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.1 kB/s)
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-compatibility-client-compiled/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-client-compiled/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-client-compiled/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 733 B/s)
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-themes/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-compatibility-themes/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-themes/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.3 kB/s)
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-testbench-api/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-testbench-api/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-testbench-api/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.2 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-uitest ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-server/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-shared/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-client/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-push/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-compatibility-server/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-compatibility-shared/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-compatibility-client/8.15-SNAPSHOT/maven-metadata.xml
+Downloading from vaadin-addons: https://maven.vaadin.com/vaadin-addons/com/vaadin/vaadin-client-compiler/8.15-SNAPSHOT/maven-metadata.xml
+[INFO] com.vaadin:vaadin-uitest:war:8.15-SNAPSHOT
+[INFO] +- javax.portlet:portlet-api:jar:2.0:provided
+[INFO] +- javax.validation:validation-api:jar:2.0.1.Final:compile
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:compile
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:compile
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:compile
+[INFO] +- org.eclipse.jetty:jetty-server:jar:9.4.43.v20210629:provided
+[INFO] |  +- org.eclipse.jetty:jetty-http:jar:9.4.43.v20210629:provided
+[INFO] |  \- org.eclipse.jetty:jetty-io:jar:9.4.43.v20210629:provided
+[INFO] +- org.eclipse.jetty:jetty-servlets:jar:9.4.43.v20210629:provided
+[INFO] |  \- org.eclipse.jetty:jetty-continuation:jar:9.4.43.v20210629:provided
+[INFO] +- org.eclipse.jetty.websocket:websocket-server:jar:9.4.43.v20210629:provided
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-common:jar:9.4.43.v20210629:provided
+[INFO] |  |  \- org.eclipse.jetty.websocket:websocket-api:jar:9.4.43.v20210629:provided
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-client:jar:9.4.43.v20210629:provided
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-servlet:jar:9.4.43.v20210629:provided
+[INFO] |  \- org.eclipse.jetty:jetty-servlet:jar:9.4.43.v20210629:provided
+[INFO] |     +- org.eclipse.jetty:jetty-security:jar:9.4.43.v20210629:provided
+[INFO] |     \- org.eclipse.jetty:jetty-util-ajax:jar:9.4.43.v20210629:provided
+[INFO] +- org.eclipse.jetty:jetty-webapp:jar:9.4.43.v20210629:provided
+[INFO] |  \- org.eclipse.jetty:jetty-xml:jar:9.4.43.v20210629:provided
+[INFO] +- org.eclipse.jetty:jetty-util:jar:9.4.43.v20210629:provided
+[INFO] +- org.eclipse.jetty:jetty-proxy:jar:9.4.43.v20210629:provided
+[INFO] |  \- org.eclipse.jetty:jetty-client:jar:9.4.43.v20210629:provided
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- com.vaadin:vaadin-client:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.google.gwt:gwt-elemental:jar:2.8.2:provided
+[INFO] |  \- com.google.gwt:gwt-user:jar:2.8.2:provided
+[INFO] |     +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:provided
+[INFO] |     +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:provided
+[INFO] |     \- javax.validation:validation-api:jar:sources:1.0.0.GA:provided
+[INFO] +- com.google.gwt:gwt-servlet:jar:2.8.2:compile
+[INFO] +- com.vaadin:vaadin-client-compiled:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-themes:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-push:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.atmosphere:atmosphere-runtime:jar:2.4.30.vaadin4:compile
+[INFO] |     \- com.vaadin.external.slf4j:vaadin-slf4j-jdk14:jar:1.6.1:compile
+[INFO] +- com.vaadin:vaadin-compatibility-client-compiled:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin:vaadin-compatibility-shared:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-themes:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-client:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-client-compiler:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.google.gwt:gwt-dev:jar:2.8.2:provided
+[INFO] |     +- com.google.code.findbugs:jsr305:jar:1.3.9:provided
+[INFO] |     +- com.google.code.gson:gson:jar:2.6.2:provided
+[INFO] |     +- org.ow2.asm:asm:jar:5.0.3:provided
+[INFO] |     +- org.ow2.asm:asm-util:jar:5.0.3:provided
+[INFO] |     |  \- org.ow2.asm:asm-tree:jar:5.0.3:provided
+[INFO] |     +- org.ow2.asm:asm-commons:jar:5.0.3:provided
+[INFO] |     +- colt:colt:jar:1.2.0:provided
+[INFO] |     +- ant:ant:jar:1.6.5:provided
+[INFO] |     +- commons-collections:commons-collections:jar:3.2.2:provided
+[INFO] |     +- com.ibm.icu:icu4j:jar:50.1.1:provided
+[INFO] |     +- tapestry:tapestry:jar:4.0.2:provided
+[INFO] |     +- net.sourceforge.htmlunit:htmlunit:jar:2.19:provided
+[INFO] |     |  +- xalan:xalan:jar:2.7.2:provided
+[INFO] |     |  +- org.apache.commons:commons-lang3:jar:3.4:provided
+[INFO] |     |  +- org.apache.httpcomponents:httpclient:jar:4.5.1:provided
+[INFO] |     |  +- org.apache.httpcomponents:httpmime:jar:4.5.1:provided
+[INFO] |     |  +- net.sourceforge.htmlunit:htmlunit-core-js:jar:2.17:provided
+[INFO] |     |  +- xerces:xercesImpl:jar:2.11.0:provided
+[INFO] |     |  +- net.sourceforge.nekohtml:nekohtml:jar:1.9.22:provided
+[INFO] |     |  +- net.sourceforge.cssparser:cssparser:jar:0.9.18:provided
+[INFO] |     |  \- commons-logging:commons-logging:jar:1.2:provided
+[INFO] |     +- org.eclipse.jetty:jetty-annotations:jar:9.2.14.v20151106:provided
+[INFO] |     |  +- org.eclipse.jetty:jetty-plus:jar:9.2.14.v20151106:provided
+[INFO] |     |  |  \- org.eclipse.jetty:jetty-jndi:jar:9.2.14.v20151106:provided
+[INFO] |     |  \- javax.annotation:javax.annotation-api:jar:1.2:provided
+[INFO] |     \- org.eclipse.jetty:apache-jsp:jar:9.2.14.v20151106:provided
+[INFO] |        +- org.eclipse.jetty.toolchain:jetty-schemas:jar:3.1.M0:provided
+[INFO] |        \- org.mortbay.jasper:apache-jsp:jar:8.0.9.M3:provided
+[INFO] |           \- org.mortbay.jasper:apache-el:jar:8.0.9.M3:provided
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.1.0:provided
+[INFO] +- commons-codec:commons-codec:jar:1.5:compile
+[INFO] +- commons-io:commons-io:jar:2.7:compile
+[INFO] +- org.hsqldb:hsqldb:jar:2.2.6:compile
+[INFO] +- commons-lang:commons-lang:jar:2.6:compile
+[INFO] +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] +- org.eclipse.jgit:org.eclipse.jgit:jar:3.5.1.201410131835-r:compile
+[INFO] |  +- com.jcraft:jsch:jar:0.1.50:compile
+[INFO] |  \- com.googlecode.javaewah:JavaEWAH:jar:0.7.9:compile
+[INFO] +- com.vaadin:vaadin-testbench-api:jar:8.15-SNAPSHOT:test
+[INFO] |  \- com.vaadin:vaadin-testbench-core:jar:5.2.0:test
+[INFO] |     +- org.seleniumhq.selenium:selenium-server:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-api:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-chrome-driver:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-edge-driver:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-firefox-driver:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-ie-driver:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-opera-driver:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-safari-driver:jar:3.12.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:selenium-support:jar:3.12.0:test
+[INFO] |     |  +- com.beust:jcommander:jar:1.72:test
+[INFO] |     |  +- net.bytebuddy:byte-buddy:jar:1.8.3:test
+[INFO] |     |  +- org.apache.commons:commons-exec:jar:1.3:test
+[INFO] |     |  +- org.apache.commons:commons-text:jar:1.1:test
+[INFO] |     |  +- commons-net:commons-net:jar:3.6:test
+[INFO] |     |  +- com.google.guava:guava:jar:23.6-jre:test
+[INFO] |     |  |  +- org.checkerframework:checker-compat-qual:jar:2.0.0:test
+[INFO] |     |  |  +- com.google.errorprone:error_prone_annotations:jar:2.1.3:test
+[INFO] |     |  |  +- com.google.j2objc:j2objc-annotations:jar:1.1:test
+[INFO] |     |  |  \- org.codehaus.mojo:animal-sniffer-annotations:jar:1.14:test
+[INFO] |     |  +- net.sourceforge.htmlunit:neko-htmlunit:jar:2.28:test
+[INFO] |     |  +- org.apache.httpcomponents:httpcore:jar:4.4.6:provided
+[INFO] |     |  +- net.jcip:jcip-annotations:jar:1.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:jetty-repacked:jar:9.4.7.v20171121:test
+[INFO] |     |  +- com.squareup.okhttp3:okhttp:jar:3.9.1:test
+[INFO] |     |  +- com.squareup.okio:okio:jar:1.13.0:test
+[INFO] |     |  +- org.seleniumhq.selenium:htmlunit-driver:jar:2.29.0:test
+[INFO] |     |  +- xalan:serializer:jar:2.7.2:provided
+[INFO] |     |  +- xml-apis:xml-apis:jar:1.4.01:provided
+[INFO] |     |  \- org.yaml:snakeyaml:jar:1.19:test
+[INFO] |     +- org.seleniumhq.selenium:selenium-remote-driver:jar:3.12.0:test
+[INFO] |     +- org.seleniumhq.selenium:selenium-java:jar:3.12.0:test
+[INFO] |     +- com.codeborne:phantomjsdriver:jar:1.4.4:test
+[INFO] |     \- org.javassist:javassist:jar:3.18.1-GA:test
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ---------------------< com.vaadin:vaadin-liferay >----------------------
+[INFO] Building vaadin-liferay 8.15-SNAPSHOT                            [16/21]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-liferay ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-liferay:pom:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-client-compiled:jar:8.15-SNAPSHOT:provided
+[INFO] +- com.vaadin:vaadin-push:jar:8.15-SNAPSHOT:provided
+[INFO] |  \- com.vaadin.external.atmosphere:atmosphere-runtime:jar:2.4.30.vaadin4:provided
+[INFO] |     \- com.vaadin.external.slf4j:vaadin-slf4j-jdk14:jar:1.6.1:provided
+[INFO] +- com.vaadin:vaadin-themes:jar:8.15-SNAPSHOT:provided
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:provided
+[INFO] |  +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:provided
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:provided
+[INFO] |  |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:provided
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:provided
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:provided
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:provided
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] ---------------< com.vaadin:vaadin-liferay-integration >----------------
+[INFO] Building vaadin-liferay-integration 8.15-SNAPSHOT                [17/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-liferay-integration ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-liferay-integration:jar:8.15-SNAPSHOT
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.annotation:jar:6.0.1:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- com.vaadin:vaadin-push:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.atmosphere:atmosphere-runtime:jar:2.4.30.vaadin4:compile
+[INFO] |     \- com.vaadin.external.slf4j:vaadin-slf4j-jdk14:jar:1.6.1:compile
+[INFO] +- javax.portlet:portlet-api:jar:2.0:compile
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.0.1:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] -----------------< com.vaadin:vaadin-osgi-integration >-----------------
+[INFO] Building vaadin-osgi-integration 8.15-SNAPSHOT                   [18/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-osgi-integration ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-osgi-integration:jar:8.15-SNAPSHOT
+[INFO] +- org.osgi:osgi.core:jar:6.0.0:provided
+[INFO] +- org.osgi:osgi.annotation:jar:6.0.1:provided
+[INFO] +- org.osgi:osgi.cmpn:jar:6.0.0:provided
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.0.1:compile
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] -------------< com.vaadin:vaadin-compatibility-server-gae >-------------
+[INFO] Building vaadin-compatibility-server-gae 8.15-SNAPSHOT           [19/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-compatibility-server-gae ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-compatibility-server-gae:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] |  +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.0.1:provided
+[INFO] +- com.google.appengine:appengine-api-1.0-sdk:jar:1.7.7:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:test
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] -----------------------< com.vaadin:vaadin-all >------------------------
+[INFO] Building vaadin-all 8.15-SNAPSHOT                                [20/21]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-server-gae/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-compatibility-server-gae/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 1.2 kB/s)
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-osgi-integration/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-osgi-integration/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.4 kB/s)
+Downloading from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-liferay-integration/8.15-SNAPSHOT/maven-metadata.xml
+Progress (1): 1.2 kB
+                    
+Downloaded from vaadin-prereleases: https://maven.vaadin.com/vaadin-prereleases/com/vaadin/vaadin-liferay-integration/8.15-SNAPSHOT/maven-metadata.xml (1.2 kB at 2.3 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ vaadin-all ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] com.vaadin:vaadin-all:jar:8.15-SNAPSHOT
+[INFO] +- com.vaadin:vaadin-shared:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.gwt:gwt-elemental:jar:2.8.2.vaadin2:compile
+[INFO] +- com.vaadin:vaadin-push:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.vaadin.external.atmosphere:atmosphere-runtime:jar:2.4.30.vaadin4:compile
+[INFO] |     \- com.vaadin.external.slf4j:vaadin-slf4j-jdk14:jar:1.6.1:compile
+[INFO] +- com.vaadin:vaadin-server:jar:8.15-SNAPSHOT:compile
+[INFO] |  +- com.vaadin:vaadin-sass-compiler:jar:0.9.13:compile
+[INFO] |  |  +- org.w3c.css:sac:jar:1.3:compile
+[INFO] |  |  \- com.vaadin.external.flute:flute:jar:1.3.0.gg2:compile
+[INFO] |  +- org.jsoup:jsoup:jar:1.14.3:compile
+[INFO] |  \- com.vaadin.external:gentyref:jar:1.2.0.vaadin1:compile
+[INFO] +- com.vaadin:vaadin-themes:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-client:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.google.gwt:gwt-elemental:jar:2.8.2:compile
+[INFO] |     \- com.google.gwt:gwt-user:jar:2.8.2:compile
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:1.0.2:compile
+[INFO] |        +- com.google.jsinterop:jsinterop-annotations:jar:sources:1.0.2:compile
+[INFO] |        \- javax.validation:validation-api:jar:sources:1.0.0.GA:compile
+[INFO] +- com.vaadin:vaadin-client-compiler:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- com.google.gwt:gwt-dev:jar:2.8.2:compile
+[INFO] |     +- com.google.code.findbugs:jsr305:jar:1.3.9:compile
+[INFO] |     +- com.google.code.gson:gson:jar:2.6.2:compile
+[INFO] |     +- org.ow2.asm:asm:jar:5.0.3:compile
+[INFO] |     +- org.ow2.asm:asm-util:jar:5.0.3:compile
+[INFO] |     |  \- org.ow2.asm:asm-tree:jar:5.0.3:compile
+[INFO] |     +- org.ow2.asm:asm-commons:jar:5.0.3:compile
+[INFO] |     +- colt:colt:jar:1.2.0:compile
+[INFO] |     +- ant:ant:jar:1.6.5:compile
+[INFO] |     +- commons-collections:commons-collections:jar:3.2.2:compile
+[INFO] |     +- commons-io:commons-io:jar:2.7:compile
+[INFO] |     +- com.ibm.icu:icu4j:jar:50.1.1:compile
+[INFO] |     +- tapestry:tapestry:jar:4.0.2:compile
+[INFO] |     +- net.sourceforge.htmlunit:htmlunit:jar:2.19:compile
+[INFO] |     |  +- xalan:xalan:jar:2.7.2:compile
+[INFO] |     |  |  \- xalan:serializer:jar:2.7.2:compile
+[INFO] |     |  +- org.apache.commons:commons-lang3:jar:3.4:compile
+[INFO] |     |  +- org.apache.httpcomponents:httpclient:jar:4.5.1:compile
+[INFO] |     |  |  \- org.apache.httpcomponents:httpcore:jar:4.4.3:compile
+[INFO] |     |  +- org.apache.httpcomponents:httpmime:jar:4.5.1:compile
+[INFO] |     |  +- commons-codec:commons-codec:jar:1.5:compile
+[INFO] |     |  +- net.sourceforge.htmlunit:htmlunit-core-js:jar:2.17:compile
+[INFO] |     |  +- xerces:xercesImpl:jar:2.11.0:compile
+[INFO] |     |  |  \- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO] |     |  +- net.sourceforge.nekohtml:nekohtml:jar:1.9.22:compile
+[INFO] |     |  +- net.sourceforge.cssparser:cssparser:jar:0.9.18:compile
+[INFO] |     |  +- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |     |  \- org.eclipse.jetty.websocket:websocket-client:jar:9.2.13.v20150730:compile
+[INFO] |     |     \- org.eclipse.jetty.websocket:websocket-common:jar:9.2.13.v20150730:compile
+[INFO] |     |        \- org.eclipse.jetty.websocket:websocket-api:jar:9.2.13.v20150730:compile
+[INFO] |     +- org.eclipse.jetty:jetty-webapp:jar:9.4.43.v20210629:compile
+[INFO] |     |  +- org.eclipse.jetty:jetty-xml:jar:9.4.43.v20210629:compile
+[INFO] |     |  \- org.eclipse.jetty:jetty-servlet:jar:9.4.43.v20210629:compile
+[INFO] |     |     +- org.eclipse.jetty:jetty-security:jar:9.4.43.v20210629:compile
+[INFO] |     |     \- org.eclipse.jetty:jetty-util-ajax:jar:9.4.43.v20210629:compile
+[INFO] |     +- org.eclipse.jetty:jetty-servlets:jar:9.4.43.v20210629:compile
+[INFO] |     |  +- org.eclipse.jetty:jetty-continuation:jar:9.4.43.v20210629:compile
+[INFO] |     |  +- org.eclipse.jetty:jetty-http:jar:9.4.43.v20210629:compile
+[INFO] |     |  +- org.eclipse.jetty:jetty-util:jar:9.4.43.v20210629:compile
+[INFO] |     |  \- org.eclipse.jetty:jetty-io:jar:9.4.43.v20210629:compile
+[INFO] |     +- org.eclipse.jetty:jetty-annotations:jar:9.2.14.v20151106:compile
+[INFO] |     |  +- org.eclipse.jetty:jetty-plus:jar:9.2.14.v20151106:compile
+[INFO] |     |  |  \- org.eclipse.jetty:jetty-jndi:jar:9.2.14.v20151106:compile
+[INFO] |     |  \- javax.annotation:javax.annotation-api:jar:1.2:compile
+[INFO] |     \- org.eclipse.jetty:apache-jsp:jar:9.2.14.v20151106:compile
+[INFO] |        +- org.eclipse.jetty:jetty-server:jar:9.4.43.v20210629:compile
+[INFO] |        +- org.eclipse.jetty.toolchain:jetty-schemas:jar:3.1.M0:compile
+[INFO] |        \- org.mortbay.jasper:apache-jsp:jar:8.0.9.M3:compile
+[INFO] |           \- org.mortbay.jasper:apache-el:jar:8.0.9.M3:compile
+[INFO] +- com.vaadin:vaadin-client-compiled:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-shared:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-server:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-themes:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-client:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-client-compiled:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-compatibility-server-gae:jar:8.15-SNAPSHOT:compile
+[INFO] +- com.vaadin:vaadin-osgi-integration:jar:8.15-SNAPSHOT:compile
+[INFO] |  \- javax.servlet:javax.servlet-api:jar:3.0.1:compile
+[INFO] +- com.vaadin:vaadin-liferay-integration:jar:8.15-SNAPSHOT:compile
+[INFO] +- javax.portlet:portlet-api:jar:2.0:provided
+[INFO] +- com.liferay.portal:portal-service:jar:6.2.5:provided
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.easymock:easymock:jar:3.0:test
+[INFO] |  \- cglib:cglib-nodep:jar:2.2:test
+[INFO] +- org.hibernate:hibernate-validator:jar:5.3.6.Final:test
+[INFO] |  +- javax.validation:validation-api:jar:2.0.1.Final:compile
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.3.0.Final:test
+[INFO] |  \- com.fasterxml:classmate:jar:1.3.1:test
+[INFO] \- org.glassfish:javax.el:jar:3.0.0:test
+[INFO] 
+[INFO] -----------------------< com.vaadin:vaadin-bom >------------------------
+[INFO] Building Vaadin Framework (Bill of Materials) 8.15-SNAPSHOT      [21/21]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ vaadin-bom ---
+[INFO] com.vaadin:vaadin-bom:pom:8.15-SNAPSHOT
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for vaadin-root 8.15-SNAPSHOT:
+[INFO] 
+[INFO] vaadin-root ........................................ SUCCESS [  0.437 s]
+[INFO] vaadin-shared ...................................... SUCCESS [  0.036 s]
+[INFO] vaadin-push ........................................ SUCCESS [ 13.362 s]
+[INFO] vaadin-server ...................................... SUCCESS [  0.579 s]
+[INFO] vaadin-client ...................................... SUCCESS [  0.679 s]
+[INFO] vaadin-client-compiler ............................. SUCCESS [  0.622 s]
+[INFO] vaadin-client-compiled ............................. SUCCESS [  1.094 s]
+[INFO] vaadin-themes ...................................... SUCCESS [  0.020 s]
+[INFO] vaadin-compatibility-shared ........................ SUCCESS [  0.007 s]
+[INFO] vaadin-compatibility-server ........................ SUCCESS [  0.515 s]
+[INFO] vaadin-compatibility-client ........................ SUCCESS [  0.530 s]
+[INFO] vaadin-compatibility-client-compiled ............... SUCCESS [  0.521 s]
+[INFO] vaadin-compatibility-themes ........................ SUCCESS [  0.014 s]
+[INFO] vaadin-testbench-api ............................... SUCCESS [  0.122 s]
+[INFO] vaadin-uitest ...................................... SUCCESS [ 12.354 s]
+[INFO] vaadin-liferay ..................................... SUCCESS [  0.012 s]
+[INFO] vaadin-liferay-integration ......................... SUCCESS [  0.012 s]
+[INFO] vaadin-osgi-integration ............................ SUCCESS [  0.009 s]
+[INFO] vaadin-compatibility-server-gae .................... SUCCESS [  0.011 s]
+[INFO] vaadin-all ......................................... SUCCESS [  2.106 s]
+[INFO] Vaadin Framework (Bill of Materials) ............... SUCCESS [  0.222 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  33.992 s
+[INFO] Finished at: 2024-10-24T16:50:05Z
+[INFO] ------------------------------------------------------------------------

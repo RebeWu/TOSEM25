@@ -1,0 +1,3609 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "oshi__oshi",
+    "reportDate" : "2024-10-23T14:19:37.334422Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "oshi-core-6.6.4-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-core/target/oshi-core-6.6.4-SNAPSHOT.jar",
+    "md5" : "6b9707cbb47b7b2586ca9c0074d163c0",
+    "sha1" : "e588709dd2afc5d7d11652a2c7f2597bd2953900",
+    "sha256" : "c22dc0355b053cb02d2fb9850204c1c9331d15e6f5fd274d3b73d18f40507b9f",
+    "description" : "A JNA-based (native) operating system information library for Java that aims to provide a         cross-platform implementation to retrieve system information, such as version, memory, CPU, disk, battery, etc.",
+    "license" : "\"SPDX-License-Identifier: MIT\";link=\"https://opensource.org/licenses/MIT\"",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: oshi-core-6.6.4-SNAPSHOT.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/oshi-core-6.6.4-SNAPSHOT.jar",
+      "sha256" : "c22dc0355b053cb02d2fb9850204c1c9331d15e6f5fd274d3b73d18f40507b9f",
+      "sha1" : "e588709dd2afc5d7d11652a2c7f2597bd2953900",
+      "md5" : "6b9707cbb47b7b2586ca9c0074d163c0",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: oshi-core-6.6.4-SNAPSHOT.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/oshi-core-6.6.4-SNAPSHOT.jar",
+      "sha256" : "c22dc0355b053cb02d2fb9850204c1c9331d15e6f5fd274d3b73d18f40507b9f",
+      "sha1" : "e588709dd2afc5d7d11652a2c7f2597bd2953900",
+      "md5" : "6b9707cbb47b7b2586ca9c0074d163c0",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: oshi-core-6.6.4-SNAPSHOT.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/oshi-core-6.6.4-SNAPSHOT.jar",
+      "sha256" : "c22dc0355b053cb02d2fb9850204c1c9331d15e6f5fd274d3b73d18f40507b9f",
+      "sha1" : "e588709dd2afc5d7d11652a2c7f2597bd2953900",
+      "md5" : "6b9707cbb47b7b2586ca9c0074d163c0",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "oshi-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "linux"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-time",
+        "value" : "2024-10-22 23:37:21"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-developers",
+        "value" : "dblock;email=\"dblock@dblock.org\";name=\"Daniel Doubrovkine\";organization=\"dblock.org\";organizationUrl=\"http://code.dblock.org/\",dbwiddis;email=\"widdis@gmail.com\";name=\"Daniel Widdis\";organization=\"sometegroup.com\";organizationUrl=\"https://github.com/dbwiddis/\""
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/oshi/oshi/oshi-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.github.oshi.oshi-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "copyright",
+        "value" : "2010 - 2022"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "git-revision",
+        "value" : "12239763300a00ee5e00b5b75244760cd9f9deed"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "os-arch",
+        "value" : "amd64"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "os-name",
+        "value" : "Linux"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "oshi-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "oshi-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "oshi-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "disk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "linux"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "oshi"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "11"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-time",
+        "value" : "2024-10-22 23:37:21"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-developers",
+        "value" : "dblock;email=\"dblock@dblock.org\";name=\"Daniel Doubrovkine\";organization=\"dblock.org\";organizationUrl=\"http://code.dblock.org/\",dbwiddis;email=\"widdis@gmail.com\";name=\"Daniel Widdis\";organization=\"sometegroup.com\";organizationUrl=\"https://github.com/dbwiddis/\""
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/oshi/oshi/oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.github.oshi.oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "copyright",
+        "value" : "2010 - 2022"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "git-revision",
+        "value" : "12239763300a00ee5e00b5b75244760cd9f9deed"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "os-arch",
+        "value" : "amd64"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "os-name",
+        "value" : "Linux"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "oshi-core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "oshi-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "6.6.4-SNAPSHOT"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "6.6.4-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-core@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-core-java11-6.6.4-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-core-java11/target/oshi-core-java11-6.6.4-SNAPSHOT.jar",
+    "md5" : "b4c4a9937876967b014f43ec7982b0b3",
+    "sha1" : "53cd73858146e48ee9d1a97278692db3c5eb45c8",
+    "sha256" : "ad09344fe1706a5f04a5dc43aa8e42cc38b31ef10f1d40b0f378aab6ffd8922c",
+    "description" : "A JNA-based (native) operating system information library for Java that aims to provide a         cross-platform implementation to retrieve system information, such as version, memory, CPU, disk, battery, etc.",
+    "license" : "\"SPDX-License-Identifier: MIT\";link=\"https://opensource.org/licenses/MIT\"",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "linux"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-time",
+        "value" : "2024-10-22 23:37:21"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-developers",
+        "value" : "dblock;email=\"dblock@dblock.org\";name=\"Daniel Doubrovkine\";organization=\"dblock.org\";organizationUrl=\"http://code.dblock.org/\",dbwiddis;email=\"widdis@gmail.com\";name=\"Daniel Widdis\";organization=\"sometegroup.com\";organizationUrl=\"https://github.com/dbwiddis/\""
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/oshi/oshi/oshi-core-java11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.github.oshi.oshi-core-java11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "copyright",
+        "value" : "2010 - 2022"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "git-revision",
+        "value" : "12239763300a00ee5e00b5b75244760cd9f9deed"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "os-arch",
+        "value" : "amd64"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "os-name",
+        "value" : "Linux"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "oshi-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "disk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "linux"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "oshi"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "11"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-time",
+        "value" : "2024-10-22 23:37:21"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-developers",
+        "value" : "dblock;email=\"dblock@dblock.org\";name=\"Daniel Doubrovkine\";organization=\"dblock.org\";organizationUrl=\"http://code.dblock.org/\",dbwiddis;email=\"widdis@gmail.com\";name=\"Daniel Widdis\";organization=\"sometegroup.com\";organizationUrl=\"https://github.com/dbwiddis/\""
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/oshi/oshi/oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.github.oshi.oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "copyright",
+        "value" : "2010 - 2022"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "git-revision",
+        "value" : "12239763300a00ee5e00b5b75244760cd9f9deed"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "os-arch",
+        "value" : "amd64"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "os-name",
+        "value" : "Linux"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "oshi-core-java11"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "oshi-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "6.6.4-SNAPSHOT"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "6.6.4-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-core-java11@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-demo-6.6.4-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-demo/target/oshi-demo-6.6.4-SNAPSHOT.jar",
+    "md5" : "7c4603ee8ae656cffe0b8bd49ba59b52",
+    "sha1" : "d1993b644e13f961ceb47cec29dfaf8d11517ee8",
+    "sha256" : "cdcd2ca5d186983f04bc24ddeb813eb443210a1a5611d09e38ee770109b66445",
+    "description" : "A JNA-based (native) operating system information library for Java that aims to provide a         cross-platform implementation to retrieve system information, such as version, memory, CPU, disk, battery, etc.",
+    "license" : "\"SPDX-License-Identifier: MIT\";link=\"https://opensource.org/licenses/MIT\"",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: oshi-demo-6.6.4-SNAPSHOT.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/oshi-demo-6.6.4-SNAPSHOT.jar",
+      "sha256" : "cdcd2ca5d186983f04bc24ddeb813eb443210a1a5611d09e38ee770109b66445",
+      "sha1" : "d1993b644e13f961ceb47cec29dfaf8d11517ee8",
+      "md5" : "7c4603ee8ae656cffe0b8bd49ba59b52",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: oshi-demo-6.6.4-SNAPSHOT.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/oshi-demo-6.6.4-SNAPSHOT.jar",
+      "sha256" : "cdcd2ca5d186983f04bc24ddeb813eb443210a1a5611d09e38ee770109b66445",
+      "sha1" : "d1993b644e13f961ceb47cec29dfaf8d11517ee8",
+      "md5" : "7c4603ee8ae656cffe0b8bd49ba59b52",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: oshi-demo-6.6.4-SNAPSHOT.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/oshi-demo-6.6.4-SNAPSHOT.jar",
+      "sha256" : "cdcd2ca5d186983f04bc24ddeb813eb443210a1a5611d09e38ee770109b66445",
+      "sha1" : "d1993b644e13f961ceb47cec29dfaf8d11517ee8",
+      "md5" : "7c4603ee8ae656cffe0b8bd49ba59b52",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "demo"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "linux"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "11"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-time",
+        "value" : "2024-10-22 23:37:21"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-developers",
+        "value" : "dblock;email=\"dblock@dblock.org\";name=\"Daniel Doubrovkine\";organization=\"dblock.org\";organizationUrl=\"http://code.dblock.org/\",dbwiddis;email=\"widdis@gmail.com\";name=\"Daniel Widdis\";organization=\"sometegroup.com\";organizationUrl=\"https://github.com/dbwiddis/\""
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/oshi/oshi/oshi-demo"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.github.oshi.oshi-demo"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "copyright",
+        "value" : "2010 - 2022"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "git-revision",
+        "value" : "12239763300a00ee5e00b5b75244760cd9f9deed"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "os-arch",
+        "value" : "amd64"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "os-name",
+        "value" : "Linux"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "oshi-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "demo"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "disk"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "linux"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "oshi"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "11"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-time",
+        "value" : "2024-10-22 23:37:21"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-developers",
+        "value" : "dblock;email=\"dblock@dblock.org\";name=\"Daniel Doubrovkine\";organization=\"dblock.org\";organizationUrl=\"http://code.dblock.org/\",dbwiddis;email=\"widdis@gmail.com\";name=\"Daniel Widdis\";organization=\"sometegroup.com\";organizationUrl=\"https://github.com/dbwiddis/\""
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/oshi/oshi/oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.github.oshi.oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "copyright",
+        "value" : "2010 - 2022"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "git-revision",
+        "value" : "12239763300a00ee5e00b5b75244760cd9f9deed"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "os-arch",
+        "value" : "amd64"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "os-name",
+        "value" : "Linux"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.github.oshi"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "oshi-demo"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "oshi-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "6.6.4-SNAPSHOT"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "6.6.4-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.github.oshi/oshi-demo@6.6.4-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jackson-core-2.17.2.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jackson-core-2.17.2.jar",
+    "md5" : "50c2dab1f29136714d5ef5c6c640336c",
+    "sha1" : "969a35cb35c86512acbadcdbbbfb044c877db814",
+    "sha256" : "721a189241dab0525d9e858e5cb604d3ecc0ede081e2de77d6f34fa5779a5b46",
+    "description" : "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+    "license" : "The Apache Software License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jackson-annotations-2.17.2.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jackson-annotations-2.17.2.jar",
+      "sha256" : "873a606e23507969f9bbbea939d5e19274a88775ea5a169ba7e2d795aa5156e1",
+      "sha1" : "147b7b9412ffff24339f8aba080b292448e08698",
+      "md5" : "e68e7e593ae47e106421688707683297",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jackson-core-2.17.2.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jackson-core-2.17.2.jar",
+      "sha256" : "721a189241dab0525d9e858e5cb604d3ecc0ede081e2de77d6f34fa5779a5b46",
+      "sha1" : "969a35cb35c86512acbadcdbbbfb044c877db814",
+      "md5" : "50c2dab1f29136714d5ef5c6c640336c",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jackson-core-2.17.2.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jackson-core-2.17.2.jar",
+      "sha256" : "721a189241dab0525d9e858e5cb604d3ecc0ede081e2de77d6f34fa5779a5b46",
+      "sha1" : "969a35cb35c86512acbadcdbbbfb044c877db814",
+      "md5" : "50c2dab1f29136714d5ef5c6c640336c",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jackson-annotations-2.17.2.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jackson-annotations-2.17.2.jar",
+      "sha256" : "873a606e23507969f9bbbea939d5e19274a88775ea5a169ba7e2d795aa5156e1",
+      "sha1" : "147b7b9412ffff24339f8aba080b292448e08698",
+      "md5" : "e68e7e593ae47e106421688707683297",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jackson-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "base"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "fasterxml"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jackson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "json"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/FasterXML/jackson-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.fasterxml.jackson.core.jackson-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "FasterXML"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor-Id",
+        "value" : "com.fasterxml.jackson.core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "FasterXML"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jackson-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.fasterxml.jackson.core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Jackson-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jackson-base"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-groupid",
+        "value" : "com.fasterxml.jackson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "FasterXML/jackson-core"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "product",
+        "value" : "java8"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "product",
+        "value" : "modules"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "base"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "com"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "fasterxml"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jackson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "json"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/FasterXML/jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "Jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.fasterxml.jackson.core.jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "Jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "Jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.fasterxml.jackson.core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Jackson-core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jackson-base"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-groupid",
+        "value" : "com.fasterxml.jackson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "FasterXML/jackson-core"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.17.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Bundle-Version",
+        "value" : "2.17.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "2.17.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.17.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.2:*:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jackson-databind-2.17.2.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jackson-databind-2.17.2.jar",
+    "md5" : "3e1ff7c1f0fda885946619a47ef9d5de",
+    "sha1" : "e6deb029e5901e027c129341fac39e515066b68c",
+    "sha256" : "c04993f33c0f845342653784f14f38373d005280e6359db5f808701cfae73c0c",
+    "description" : "General data-binding functionality for Jackson: works on core streaming API",
+    "license" : "The Apache Software License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jackson-databind-2.17.2.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jackson-databind-2.17.2.jar",
+      "sha256" : "c04993f33c0f845342653784f14f38373d005280e6359db5f808701cfae73c0c",
+      "sha1" : "e6deb029e5901e027c129341fac39e515066b68c",
+      "md5" : "3e1ff7c1f0fda885946619a47ef9d5de",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jackson-databind-2.17.2.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jackson-databind-2.17.2.jar",
+      "sha256" : "c04993f33c0f845342653784f14f38373d005280e6359db5f808701cfae73c0c",
+      "sha1" : "e6deb029e5901e027c129341fac39e515066b68c",
+      "md5" : "3e1ff7c1f0fda885946619a47ef9d5de",
+      "packageIds" : [ {
+        "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "databind"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "fasterxml"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jackson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/FasterXML/jackson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.fasterxml.jackson.core.jackson-databind"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "FasterXML"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor-Id",
+        "value" : "com.fasterxml.jackson.core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "FasterXML"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.fasterxml.jackson.core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jackson-base"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-groupid",
+        "value" : "com.fasterxml.jackson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "FasterXML/jackson"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "product",
+        "value" : "java8"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "product",
+        "value" : "modules"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "databind"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "fasterxml"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jackson"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "https://github.com/FasterXML/jackson"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.fasterxml.jackson.core.jackson-databind"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.fasterxml.jackson.core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "jackson-databind"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jackson-base"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-groupid",
+        "value" : "com.fasterxml.jackson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "FasterXML/jackson"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.17.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Bundle-Version",
+        "value" : "2.17.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "2.17.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.17.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:fasterxml:jackson-databind:2.17.2:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Afasterxml&cpe_product=cpe%3A%2F%3Afasterxml%3Ajackson-databind&cpe_version=cpe%3A%2F%3Afasterxml%3Ajackson-databind%3A2.17.2"
+    }, {
+      "id" : "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.2:*:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jfreechart-1.5.5.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jfreechart-1.5.5.jar",
+    "md5" : "f39186dfa4084491a92094f6ed195427",
+    "sha1" : "4147651ba863c28090a585a6f1e91c7a9bcc1f12",
+    "sha256" : "0912b43a7dd4456c9fd4012fcc9c7b14fd70732adfeaead996824b734a036d5a",
+    "description" : "\n        JFreeChart is a class library, written in Java, for generating charts. \n        Utilising the Java2D API, it supports a wide range of chart types including\n        bar charts, pie charts, line charts, XY-plots, time series plots, Sankey charts\n        and more.\n    ",
+    "license" : "GNU Lesser General Public Licence: http://www.gnu.org/licenses/lgpl.txt",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jfreechart-1.5.5.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jfreechart-1.5.5.jar",
+      "sha256" : "0912b43a7dd4456c9fd4012fcc9c7b14fd70732adfeaead996824b734a036d5a",
+      "sha1" : "4147651ba863c28090a585a6f1e91c7a9bcc1f12",
+      "md5" : "f39186dfa4084491a92094f6ed195427",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.jfree/jfreechart@1.5.5",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.jfree/jfreechart@1.5.5?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jfreechart-1.5.5.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jfreechart-1.5.5.jar",
+      "sha256" : "0912b43a7dd4456c9fd4012fcc9c7b14fd70732adfeaead996824b734a036d5a",
+      "sha1" : "4147651ba863c28090a585a6f1e91c7a9bcc1f12",
+      "md5" : "f39186dfa4084491a92094f6ed195427",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.jfree/jfreechart@1.5.5",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.jfree/jfreechart@1.5.5?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jfreechart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jfree"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jfreechart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "range"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "series"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "time"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "org.jfree.jfreechart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "21"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jfreechart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "dave@jfree.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "David Gilbert"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.jfree"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JFreeChart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "JFree.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://www.jfree.org/"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.jfree.org/jfreechart/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jfreechart"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jfree"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jfreechart"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "range"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "series"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "time"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "xy"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "org.jfree.jfreechart"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "21"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jfreechart"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "dave@jfree.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "David Gilbert"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.jfree"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JFreeChart"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "JFree.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://www.jfree.org/"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.jfree.org/jfreechart/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.5.5"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.5.5"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.jfree/jfreechart@1.5.5",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.jfree/jfreechart@1.5.5?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:time_project:time:1.5.5:*:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-5.14.0.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-5.14.0.jar",
+    "md5" : "8b3cc652920435ad9f801e6d9b2a3497",
+    "sha1" : "67bf3eaea4f0718cb376a181a629e5f88fa1c9dd",
+    "sha256" : "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+    "description" : "Java Native Access",
+    "license" : "LGPL-2.1-or-later: https://www.gnu.org/licenses/old-licenses/lgpl-2.1\nApache-2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar",
+      "sha256" : "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+      "sha1" : "67bf3eaea4f0718cb376a181a629e5f88fa1c9dd",
+      "md5" : "8b3cc652920435ad9f801e6d9b2a3497",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar",
+      "sha256" : "204912ead5e0891f53aab7be346b75758abbe38bd9fb2d320bfa21bbca6905b7",
+      "sha1" : "9513388696e34db7c9b564aaec0ccbd7395e9389",
+      "md5" : "c3a153b373aa094253a6742420ef51e3",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar",
+      "sha256" : "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+      "sha1" : "67bf3eaea4f0718cb376a181a629e5f88fa1c9dd",
+      "md5" : "8b3cc652920435ad9f801e6d9b2a3497",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar",
+      "sha256" : "204912ead5e0891f53aab7be346b75758abbe38bd9fb2d320bfa21bbca6905b7",
+      "sha1" : "9513388696e34db7c9b564aaec0ccbd7395e9389",
+      "md5" : "c3a153b373aa094253a6742420ef51e3",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-jpms-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-jpms-5.14.0.jar",
+      "sha256" : "204912ead5e0891f53aab7be346b75758abbe38bd9fb2d320bfa21bbca6905b7",
+      "sha1" : "9513388696e34db7c9b564aaec0ccbd7395e9389",
+      "md5" : "c3a153b373aa094253a6742420ef51e3",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna-jpms@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-jpms@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar (hint)",
+        "name" : "package name",
+        "value" : "oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar (hint)",
+        "name" : "package name",
+        "value" : "oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "com.sun.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-activationpolicy",
+        "value" : "lazy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-category",
+        "value" : "jni"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-nativecode",
+        "value" : "com/sun/jna/win32-x86/jnidispatch.dll; processor=x86;osname=win32, com/sun/jna/win32-x86-64/jnidispatch.dll; processor=x86-64;osname=win32, com/sun/jna/win32-aarch64/jnidispatch.dll; processor=aarch64;osname=win32, com/sun/jna/win32-x86/jnidispatch.dll; processor=x86;osname=win, com/sun/jna/win32-x86-64/jnidispatch.dll; processor=x86-64;osname=win, com/sun/jna/win32-aarch64/jnidispatch.dll; processor=aarch64;osname=win, com/sun/jna/w32ce-arm/jnidispatch.dll; processor=arm;osname=wince,  com/sun/jna/sunos-x86/libjnidispatch.so; processor=x86;osname=sunos, com/sun/jna/sunos-x86-64/libjnidispatch.so; processor=x86-64;osname=sunos, com/sun/jna/sunos-sparc/libjnidispatch.so; processor=sparc;osname=sunos, com/sun/jna/sunos-sparcv9/libjnidispatch.so; processor=sparcv9;osname=sunos,  com/sun/jna/aix-ppc/libjnidispatch.a; processor=ppc;osname=aix, com/sun/jna/aix-ppc64/libjnidispatch.a; processor=ppc64;osname=aix,  com/sun/jna/linux-ppc/libjnidispatch.so; processor=ppc;osname=linux, com/sun/jna/linux-ppc64/libjnidispatch.so; processor=ppc64;osname=linux, com/sun/jna/linux-ppc64le/libjnidispatch.so; processor=ppc64le;osname=linux, com/sun/jna/linux-x86/libjnidispatch.so; processor=x86;osname=linux, com/sun/jna/linux-x86-64/libjnidispatch.so; processor=x86-64;osname=linux, com/sun/jna/linux-arm/libjnidispatch.so; processor=arm;osname=linux, com/sun/jna/linux-arm/libjnidispatch.so; processor=arm_le;osname=linux, com/sun/jna/linux-armel/libjnidispatch.so; processor=armel;osname=linux, com/sun/jna/linux-aarch64/libjnidispatch.so; processor=aarch64;osname=linux, com/sun/jna/linux-ia64/libjnidispatch.so; processor=ia64;osname=linux, com/sun/jna/linux-sparcv9/libjnidispatch.so; processor=sparcv9;osname=linux, com/sun/jna/linux-mips64el/libjnidispatch.so; processor=mips64el;osname=linux, com/sun/jna/linux-s390x/libjnidispatch.so; processor=S390x;osname=linux, com/sun/jna/linux-loongarch64/libjnidispatch.so; processor=loongarch64;osname=linux,  com/sun/jna/freebsd-x86/libjnidispatch.so; processor=x86;osname=freebsd, com/sun/jna/freebsd-x86-64/libjnidispatch.so; processor=x86-64;osname=freebsd,  com/sun/jna/openbsd-x86/libjnidispatch.so; processor=x86;osname=openbsd, com/sun/jna/openbsd-x86-64/libjnidispatch.so; processor=x86-64;osname=openbsd,  com/sun/jna/darwin-ppc/libjnidispatch.jnilib; osname=macosx;processor=ppc, com/sun/jna/darwin-ppc64/libjnidispatch.jnilib; osname=macosx;processor=ppc64, com/sun/jna/darwin-x86/libjnidispatch.jnilib; osname=macosx;processor=x86, com/sun/jna/darwin-x86-64/libjnidispatch.jnilib; osname=macosx;processor=x86-64, com/sun/jna/darwin-aarch64/libjnidispatch.jnilib; osname=macosx;processor=aarch64"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-requiredexecutionenvironment",
+        "value" : "JavaSE-1.6"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.sun.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "JNA Development Team"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "JNA Development Team"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mblaesing@doppel-helix.eu"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "twall"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Matthias Bläsing"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Timothy Wall"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Native Access"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "java-native-access/jna"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "library"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "native"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "win32"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "com.sun.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-activationpolicy",
+        "value" : "lazy"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-category",
+        "value" : "jni"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-nativecode",
+        "value" : "com/sun/jna/win32-x86/jnidispatch.dll; processor=x86;osname=win32, com/sun/jna/win32-x86-64/jnidispatch.dll; processor=x86-64;osname=win32, com/sun/jna/win32-aarch64/jnidispatch.dll; processor=aarch64;osname=win32, com/sun/jna/win32-x86/jnidispatch.dll; processor=x86;osname=win, com/sun/jna/win32-x86-64/jnidispatch.dll; processor=x86-64;osname=win, com/sun/jna/win32-aarch64/jnidispatch.dll; processor=aarch64;osname=win, com/sun/jna/w32ce-arm/jnidispatch.dll; processor=arm;osname=wince,  com/sun/jna/sunos-x86/libjnidispatch.so; processor=x86;osname=sunos, com/sun/jna/sunos-x86-64/libjnidispatch.so; processor=x86-64;osname=sunos, com/sun/jna/sunos-sparc/libjnidispatch.so; processor=sparc;osname=sunos, com/sun/jna/sunos-sparcv9/libjnidispatch.so; processor=sparcv9;osname=sunos,  com/sun/jna/aix-ppc/libjnidispatch.a; processor=ppc;osname=aix, com/sun/jna/aix-ppc64/libjnidispatch.a; processor=ppc64;osname=aix,  com/sun/jna/linux-ppc/libjnidispatch.so; processor=ppc;osname=linux, com/sun/jna/linux-ppc64/libjnidispatch.so; processor=ppc64;osname=linux, com/sun/jna/linux-ppc64le/libjnidispatch.so; processor=ppc64le;osname=linux, com/sun/jna/linux-x86/libjnidispatch.so; processor=x86;osname=linux, com/sun/jna/linux-x86-64/libjnidispatch.so; processor=x86-64;osname=linux, com/sun/jna/linux-arm/libjnidispatch.so; processor=arm;osname=linux, com/sun/jna/linux-arm/libjnidispatch.so; processor=arm_le;osname=linux, com/sun/jna/linux-armel/libjnidispatch.so; processor=armel;osname=linux, com/sun/jna/linux-aarch64/libjnidispatch.so; processor=aarch64;osname=linux, com/sun/jna/linux-ia64/libjnidispatch.so; processor=ia64;osname=linux, com/sun/jna/linux-sparcv9/libjnidispatch.so; processor=sparcv9;osname=linux, com/sun/jna/linux-mips64el/libjnidispatch.so; processor=mips64el;osname=linux, com/sun/jna/linux-s390x/libjnidispatch.so; processor=S390x;osname=linux, com/sun/jna/linux-loongarch64/libjnidispatch.so; processor=loongarch64;osname=linux,  com/sun/jna/freebsd-x86/libjnidispatch.so; processor=x86;osname=freebsd, com/sun/jna/freebsd-x86-64/libjnidispatch.so; processor=x86-64;osname=freebsd,  com/sun/jna/openbsd-x86/libjnidispatch.so; processor=x86;osname=openbsd, com/sun/jna/openbsd-x86-64/libjnidispatch.so; processor=x86-64;osname=openbsd,  com/sun/jna/darwin-ppc/libjnidispatch.jnilib; osname=macosx;processor=ppc, com/sun/jna/darwin-ppc64/libjnidispatch.jnilib; osname=macosx;processor=ppc64, com/sun/jna/darwin-x86/libjnidispatch.jnilib; osname=macosx;processor=x86, com/sun/jna/darwin-x86-64/libjnidispatch.jnilib; osname=macosx;processor=x86-64, com/sun/jna/darwin-aarch64/libjnidispatch.jnilib; osname=macosx;processor=aarch64"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-requiredexecutionenvironment",
+        "value" : "JavaSE-1.6"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.sun.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "com.sun.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "Java Native Access (JNA)"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mblaesing@doppel-helix.eu"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "twall"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Matthias Bläsing"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Timothy Wall"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Native Access"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "java-native-access/jna"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Bundle-Version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "5.14.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/net.java.dev.jna/jna@5.14.0",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:oracle:java_se:5.14.0:*:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-5.14.0.jar: jnidispatch.dll",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-5.14.0.jar/com/sun/jna/win32-aarch64/jnidispatch.dll",
+    "md5" : "f6bef568e690d361a5dcc165f5ad4b1f",
+    "sha1" : "05638a4aaafa689a6c246530823afdc18d3fd438",
+    "sha256" : "b9d1479b9619b7ece4a36b6ae31365ffaf15a1355d4f6da02f8b5f09df2fa82f",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar/com/sun/jna/win32-aarch64/jnidispatch.dll",
+      "sha256" : "b9d1479b9619b7ece4a36b6ae31365ffaf15a1355d4f6da02f8b5f09df2fa82f",
+      "sha1" : "05638a4aaafa689a6c246530823afdc18d3fd438",
+      "md5" : "f6bef568e690d361a5dcc165f5ad4b1f"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-aarch64/jnidispatch.dll",
+      "sha256" : "b9d1479b9619b7ece4a36b6ae31365ffaf15a1355d4f6da02f8b5f09df2fa82f",
+      "sha1" : "05638a4aaafa689a6c246530823afdc18d3fd438",
+      "md5" : "f6bef568e690d361a5dcc165f5ad4b1f"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar/com/sun/jna/win32-aarch64/jnidispatch.dll",
+      "sha256" : "b9d1479b9619b7ece4a36b6ae31365ffaf15a1355d4f6da02f8b5f09df2fa82f",
+      "sha1" : "05638a4aaafa689a6c246530823afdc18d3fd438",
+      "md5" : "f6bef568e690d361a5dcc165f5ad4b1f"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-aarch64/jnidispatch.dll",
+      "sha256" : "b9d1479b9619b7ece4a36b6ae31365ffaf15a1355d4f6da02f8b5f09df2fa82f",
+      "sha1" : "05638a4aaafa689a6c246530823afdc18d3fd438",
+      "md5" : "f6bef568e690d361a5dcc165f5ad4b1f"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-aarch64/jnidispatch.dll",
+      "sha256" : "b9d1479b9619b7ece4a36b6ae31365ffaf15a1355d4f6da02f8b5f09df2fa82f",
+      "sha1" : "05638a4aaafa689a6c246530823afdc18d3fd438",
+      "md5" : "f6bef568e690d361a5dcc165f5ad4b1f"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jnidispatch"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jnidispatch"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-5.14.0.jar: jnidispatch.dll",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-5.14.0.jar/com/sun/jna/win32-x86-64/jnidispatch.dll",
+    "md5" : "719d6ba1946c25aa61ce82f90d77ffd5",
+    "sha1" : "94d2191378cac5719daecc826fc116816284c406",
+    "sha256" : "69c45175ecfd25af023f96ac0bb2c45e6a95e3ba8a5a50ee7969ccab14825c44",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar/com/sun/jna/win32-x86-64/jnidispatch.dll",
+      "sha256" : "69c45175ecfd25af023f96ac0bb2c45e6a95e3ba8a5a50ee7969ccab14825c44",
+      "sha1" : "94d2191378cac5719daecc826fc116816284c406",
+      "md5" : "719d6ba1946c25aa61ce82f90d77ffd5"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-x86-64/jnidispatch.dll",
+      "sha256" : "69c45175ecfd25af023f96ac0bb2c45e6a95e3ba8a5a50ee7969ccab14825c44",
+      "sha1" : "94d2191378cac5719daecc826fc116816284c406",
+      "md5" : "719d6ba1946c25aa61ce82f90d77ffd5"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar/com/sun/jna/win32-x86-64/jnidispatch.dll",
+      "sha256" : "69c45175ecfd25af023f96ac0bb2c45e6a95e3ba8a5a50ee7969ccab14825c44",
+      "sha1" : "94d2191378cac5719daecc826fc116816284c406",
+      "md5" : "719d6ba1946c25aa61ce82f90d77ffd5"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-x86-64/jnidispatch.dll",
+      "sha256" : "69c45175ecfd25af023f96ac0bb2c45e6a95e3ba8a5a50ee7969ccab14825c44",
+      "sha1" : "94d2191378cac5719daecc826fc116816284c406",
+      "md5" : "719d6ba1946c25aa61ce82f90d77ffd5"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-x86-64/jnidispatch.dll",
+      "sha256" : "69c45175ecfd25af023f96ac0bb2c45e6a95e3ba8a5a50ee7969ccab14825c44",
+      "sha1" : "94d2191378cac5719daecc826fc116816284c406",
+      "md5" : "719d6ba1946c25aa61ce82f90d77ffd5"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jnidispatch"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jnidispatch"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-5.14.0.jar: jnidispatch.dll",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-5.14.0.jar/com/sun/jna/win32-x86/jnidispatch.dll",
+    "md5" : "e15183ef9c6c255b76fda73d01ca7ecb",
+    "sha1" : "f816f998c43204230d9ea3eecffb5f8372a32c2e",
+    "sha256" : "38650a0612730c52580c9f32ff766b44b1c5a426d52e7dd7a53687bf3389ac2c",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar/com/sun/jna/win32-x86/jnidispatch.dll",
+      "sha256" : "38650a0612730c52580c9f32ff766b44b1c5a426d52e7dd7a53687bf3389ac2c",
+      "sha1" : "f816f998c43204230d9ea3eecffb5f8372a32c2e",
+      "md5" : "e15183ef9c6c255b76fda73d01ca7ecb"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-x86/jnidispatch.dll",
+      "sha256" : "38650a0612730c52580c9f32ff766b44b1c5a426d52e7dd7a53687bf3389ac2c",
+      "sha1" : "f816f998c43204230d9ea3eecffb5f8372a32c2e",
+      "md5" : "e15183ef9c6c255b76fda73d01ca7ecb"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-5.14.0.jar/com/sun/jna/win32-x86/jnidispatch.dll",
+      "sha256" : "38650a0612730c52580c9f32ff766b44b1c5a426d52e7dd7a53687bf3389ac2c",
+      "sha1" : "f816f998c43204230d9ea3eecffb5f8372a32c2e",
+      "md5" : "e15183ef9c6c255b76fda73d01ca7ecb"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-x86/jnidispatch.dll",
+      "sha256" : "38650a0612730c52580c9f32ff766b44b1c5a426d52e7dd7a53687bf3389ac2c",
+      "sha1" : "f816f998c43204230d9ea3eecffb5f8372a32c2e",
+      "md5" : "e15183ef9c6c255b76fda73d01ca7ecb"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-jpms-5.14.0.jar: jnidispatch.dll",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-jpms-5.14.0.jar/com/sun/jna/win32-x86/jnidispatch.dll",
+      "sha256" : "38650a0612730c52580c9f32ff766b44b1c5a426d52e7dd7a53687bf3389ac2c",
+      "sha1" : "f816f998c43204230d9ea3eecffb5f8372a32c2e",
+      "md5" : "e15183ef9c6c255b76fda73d01ca7ecb"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jnidispatch"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jnidispatch"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-platform-5.14.0.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-platform-5.14.0.jar",
+    "md5" : "3bc3f09a698e6ad250dd093f64fbb8a7",
+    "sha1" : "28934d48aed814f11e4c584da55c49fa7032b31b",
+    "sha256" : "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449",
+    "description" : "Java Native Access Platform",
+    "license" : "LGPL-2.1-or-later: https://www.gnu.org/licenses/old-licenses/lgpl-2.1\nApache-2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-platform-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-platform-5.14.0.jar",
+      "sha256" : "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449",
+      "sha1" : "28934d48aed814f11e4c584da55c49fa7032b31b",
+      "md5" : "3bc3f09a698e6ad250dd093f64fbb8a7",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-platform@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-platform-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-platform-5.14.0.jar",
+      "sha256" : "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449",
+      "sha1" : "28934d48aed814f11e4c584da55c49fa7032b31b",
+      "md5" : "3bc3f09a698e6ad250dd093f64fbb8a7",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-platform@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "jna-platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jna-platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar (hint)",
+        "name" : "package name",
+        "value" : "oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar (hint)",
+        "name" : "package name",
+        "value" : "oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "com.sun.jna.platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-category",
+        "value" : "jni"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-requiredexecutionenvironment",
+        "value" : "J2SE-1.4"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.sun.jna.platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "JNA Development Team"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "require-bundle",
+        "value" : "com.sun.jna;bundle-version=\"5.14.0\""
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "JNA Development Team"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jna-platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mblaesing@doppel-helix.eu"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "twall"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Matthias Bläsing"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Timothy Wall"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Native Access Platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "java-native-access/jna"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "jna-platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jna-platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "win32"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "automatic-module-name",
+        "value" : "com.sun.jna.platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-category",
+        "value" : "jni"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "jna-platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-requiredexecutionenvironment",
+        "value" : "J2SE-1.4"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.sun.jna.platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "com.sun.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "require-bundle",
+        "value" : "com.sun.jna;bundle-version=\"5.14.0\""
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "Java Native Access (JNA)"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jna-platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mblaesing@doppel-helix.eu"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "twall"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Matthias Bläsing"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Timothy Wall"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Native Access Platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "java-native-access/jna"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Bundle-Version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "5.14.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/net.java.dev.jna/jna-platform@5.14.0",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-platform@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: jna-platform-jpms-5.14.0.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/jna-platform-jpms-5.14.0.jar",
+    "md5" : "e47bdb4498394d706a5dfb2173006531",
+    "sha1" : "24fde384a42c2c75c46116edda48895e5763fc85",
+    "sha256" : "60dd009545f8cef45a9e6e31cace03dc28ab335220a64b24083045eddc351d45",
+    "description" : "Java Native Access Platform",
+    "license" : "LGPL-2.1-or-later: https://www.gnu.org/licenses/old-licenses/lgpl-2.1\nApache-2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: jna-platform-jpms-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-platform-jpms-5.14.0.jar",
+      "sha256" : "60dd009545f8cef45a9e6e31cace03dc28ab335220a64b24083045eddc351d45",
+      "sha1" : "24fde384a42c2c75c46116edda48895e5763fc85",
+      "md5" : "e47bdb4498394d706a5dfb2173006531",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: jna-platform-jpms-5.14.0.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/jna-platform-jpms-5.14.0.jar",
+      "sha256" : "60dd009545f8cef45a9e6e31cace03dc28ab335220a64b24083045eddc351d45",
+      "sha1" : "24fde384a42c2c75c46116edda48895e5763fc85",
+      "md5" : "e47bdb4498394d706a5dfb2173006531",
+      "packageIds" : [ {
+        "id" : "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "jna-platform-jpms"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jna-platform-jpms"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar (hint)",
+        "name" : "package name",
+        "value" : "oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar (hint)",
+        "name" : "package name",
+        "value" : "oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-category",
+        "value" : "jni"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-requiredexecutionenvironment",
+        "value" : "J2SE-1.4"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.sun.jna.platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor",
+        "value" : "JNA Development Team"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "require-bundle",
+        "value" : "com.sun.jna;bundle-version=\"5.14.0\""
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "specification-vendor",
+        "value" : "JNA Development Team"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jna-platform-jpms"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mblaesing@doppel-helix.eu"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "twall"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Matthias Bläsing"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Timothy Wall"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Native Access Platform"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "java-native-access/jna"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "artifactid",
+        "value" : "jna-platform-jpms"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jna-platform-jpms"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "win32"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-category",
+        "value" : "jni"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "jna-platform"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-requiredexecutionenvironment",
+        "value" : "J2SE-1.4"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "com.sun.jna.platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "com.sun.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "require-bundle",
+        "value" : "com.sun.jna;bundle-version=\"5.14.0\""
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "specification-title",
+        "value" : "Java Native Access (JNA)"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jna-platform-jpms"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mblaesing@doppel-helix.eu"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "twall"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Matthias Bläsing"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Timothy Wall"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.java.dev.jna"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Java Native Access Platform"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "java-native-access/jna"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "central",
+        "name" : "version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Bundle-Version",
+        "value" : "5.14.0"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "5.14.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.java.dev.jna/jna-platform-jpms@5.14.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: slf4j-api-2.0.16.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/slf4j-api-2.0.16.jar",
+    "md5" : "c8de8f5d740584cb24b5652cfba8b3c4",
+    "sha1" : "0172931663a09a1fa515567af5fbef00897d3c04",
+    "sha256" : "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a",
+    "description" : "The slf4j API",
+    "license" : "http://www.opensource.org/licenses/mit-license.php",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: slf4j-api-2.0.16.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/slf4j-api-2.0.16.jar",
+      "sha256" : "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a",
+      "sha1" : "0172931663a09a1fa515567af5fbef00897d3c04",
+      "md5" : "c8de8f5d740584cb24b5652cfba8b3c4",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-api@2.0.16?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: slf4j-api-2.0.16.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/slf4j-api-2.0.16.jar",
+      "sha256" : "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a",
+      "sha1" : "0172931663a09a1fa515567af5fbef00897d3c04",
+      "md5" : "c8de8f5d740584cb24b5652cfba8b3c4",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-api@2.0.16?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "slf4j-api"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "slf4j"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "21"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "http://www.slf4j.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "slf4j.api"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "slf4j-api"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.slf4j"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SLF4J API Module"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "slf4j-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.slf4j.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "slf4j-api"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "slf4j"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "21"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "http://www.slf4j.org"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "SLF4J API Module"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "slf4j.api"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "slf4j-api"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "slf4j-api"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.slf4j"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SLF4J API Module"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "slf4j-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.slf4j.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.0.16"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Bundle-Version",
+        "value" : "2.0.16"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "2.0.16"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.0.16"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-api@2.0.16?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "oshi-dist-6.6.4-SNAPSHOT.zip: slf4j-simple-2.0.16.jar",
+    "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.zip/lib/slf4j-simple-2.0.16.jar",
+    "md5" : "58c531dfe60020700c53c45fdf6234bf",
+    "sha1" : "56d3d8e59293543780ad35af4ee4a5d9c111a588",
+    "sha256" : "effc32018658bea09d1e08c7d1060ccad46c086960f583d07dd7ffe9c1172a47",
+    "description" : "SLF4J Simple Provider",
+    "license" : "http://www.opensource.org/licenses/mit-license.php",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.bz2: oshi-dist-6.6.4-SNAPSHOT.tar: slf4j-simple-2.0.16.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.bz2/oshi-dist-6.6.4-SNAPSHOT.tar/lib/slf4j-simple-2.0.16.jar",
+      "sha256" : "effc32018658bea09d1e08c7d1060ccad46c086960f583d07dd7ffe9c1172a47",
+      "sha1" : "56d3d8e59293543780ad35af4ee4a5d9c111a588",
+      "md5" : "58c531dfe60020700c53c45fdf6234bf",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-simple@2.0.16?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    }, {
+      "isVirtual" : false,
+      "fileName" : "oshi-dist-6.6.4-SNAPSHOT.tar.gz: oshi-dist-6.6.4-SNAPSHOT.tar: slf4j-simple-2.0.16.jar",
+      "filePath" : "/home/dataset/build1/oshi__oshi/oshi-dist/target/oshi-dist-6.6.4-SNAPSHOT.tar.gz/oshi-dist-6.6.4-SNAPSHOT.tar/lib/slf4j-simple-2.0.16.jar",
+      "sha256" : "effc32018658bea09d1e08c7d1060ccad46c086960f583d07dd7ffe9c1172a47",
+      "sha1" : "56d3d8e59293543780ad35af4ee4a5d9c111a588",
+      "md5" : "58c531dfe60020700c53c45fdf6234bf",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-simple@2.0.16?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "slf4j-simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "slf4j"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "21"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "http://www.slf4j.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "slf4j.simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "originally-created-by",
+        "value" : "Apache Maven Bundle Plugin 5.1.9"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "provide-capability",
+        "value" : "osgi.service;objectClass:List=\"org.slf4j.spi.SLF4JServiceProvider\";type=simple;effective:=active,osgi.serviceloader;osgi.serviceloader=\"org.slf4j.spi.SLF4JServiceProvider\";register:=\"org.slf4j.simple.SimpleServiceProvider\";type=simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "slf4j-simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.slf4j"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SLF4J Simple Provider"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "slf4j-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.slf4j.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "slf4j-simple"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "9"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "simple"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "simpleserviceprovider"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "slf4j"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "21"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "bundle-docurl",
+        "value" : "http://www.slf4j.org"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "SLF4J Simple Provider"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "slf4j.simple"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "slf4j-simple"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "multi-release",
+        "value" : "true"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "originally-created-by",
+        "value" : "Apache Maven Bundle Plugin 5.1.9"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "provide-capability",
+        "value" : "osgi.service;objectClass:List=\"org.slf4j.spi.SLF4JServiceProvider\";type=simple;effective:=active,osgi.serviceloader;osgi.serviceloader=\"org.slf4j.spi.SLF4JServiceProvider\";register:=\"org.slf4j.simple.SimpleServiceProvider\";type=simple"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "slf4j-simple"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.slf4j"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SLF4J Simple Provider"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "slf4j-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.slf4j.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "2.0.16"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Bundle-Version",
+        "value" : "2.0.16"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "2.0.16"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.0.16"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-simple@2.0.16?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  } ]
+}

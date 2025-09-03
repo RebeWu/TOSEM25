@@ -1,0 +1,728 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] OFD Reader And Writer                                              [pom]
+[INFO] ofdrw-gv                                                           [jar]
+[INFO] ofdrw-core                                                         [jar]
+[INFO] ofdrw-pkg                                                          [jar]
+[INFO] ofdrw-gm                                                           [jar]
+[INFO] ofdrw-reader                                                       [jar]
+[INFO] ofdrw-font                                                         [jar]
+[INFO] ofdrw-layout                                                       [jar]
+[INFO] ofdrw-sign                                                         [jar]
+[INFO] ofdrw-graphics2d                                                   [jar]
+[INFO] ofdrw-converter                                                    [jar]
+[INFO] ofdrw-tool                                                         [jar]
+[INFO] ofdrw-full                                                         [jar]
+[INFO] ofdrw-crypto                                                       [jar]
+[INFO] 
+[INFO] --------------------------< org.ofdrw:ofdrw >---------------------------
+[INFO] Building OFD Reader And Writer 2.3.2                              [1/14]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw ---
+[INFO] org.ofdrw:ofdrw:pom:2.3.2
+[INFO] 
+[INFO] -------------------------< org.ofdrw:ofdrw-gv >-------------------------
+[INFO] Building ofdrw-gv 2.3.2                                           [2/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-gv ---
+[INFO] org.ofdrw:ofdrw-gv:jar:2.3.2
+[INFO] 
+[INFO] ------------------------< org.ofdrw:ofdrw-core >------------------------
+[INFO] Building ofdrw-core 2.3.2                                         [3/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-core ---
+[INFO] org.ofdrw:ofdrw-core:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] 
+[INFO] ------------------------< org.ofdrw:ofdrw-pkg >-------------------------
+[INFO] Building ofdrw-pkg 2.3.2                                          [4/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-pkg ---
+[INFO] org.ofdrw:ofdrw-pkg:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] \- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO]    +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO]    +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO]    \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO]       \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] 
+[INFO] -------------------------< org.ofdrw:ofdrw-gm >-------------------------
+[INFO] Building ofdrw-gm 2.3.2                                           [5/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-gm ---
+[INFO] org.ofdrw:ofdrw-gm:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] 
+[INFO] -----------------------< org.ofdrw:ofdrw-reader >-----------------------
+[INFO] Building ofdrw-reader 2.3.2                                       [6/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-reader ---
+[INFO] org.ofdrw:ofdrw-reader:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[INFO] |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[INFO] |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[INFO] \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[INFO] 
+[INFO] ------------------------< org.ofdrw:ofdrw-font >------------------------
+[INFO] Building ofdrw-font 2.3.2                                         [7/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-font ---
+[INFO] org.ofdrw:ofdrw-font:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] \- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO]    +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO]    +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO]    \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO]       \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] 
+[INFO] -----------------------< org.ofdrw:ofdrw-layout >-----------------------
+[INFO] Building ofdrw-layout 2.3.2                                       [8/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-layout ---
+[INFO] org.ofdrw:ofdrw-layout:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[INFO] |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[INFO] |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO] |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[INFO] |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[INFO] |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[INFO] |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] |  \- commons-io:commons-io:jar:2.16.1:compile
+[INFO] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[INFO] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[INFO] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[INFO] \- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[INFO]    +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] 
+[INFO] ------------------------< org.ofdrw:ofdrw-sign >------------------------
+[INFO] Building ofdrw-sign 2.3.2                                         [9/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-sign ---
+[INFO] org.ofdrw:ofdrw-sign:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[INFO] |  +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[INFO] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] \- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] 
+[INFO] ---------------------< org.ofdrw:ofdrw-graphics2d >---------------------
+[INFO] Building ofdrw-graphics2d 2.3.2                                  [10/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-graphics2d ---
+[INFO] org.ofdrw:ofdrw-graphics2d:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- commons-io:commons-io:jar:2.16.1:compile
+[INFO] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] \- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO]    +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO]    +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO]    \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO]       \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] 
+[INFO] ---------------------< org.ofdrw:ofdrw-converter >----------------------
+[INFO] Building ofdrw-converter 2.3.2                                   [11/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-converter ---
+[INFO] org.ofdrw:ofdrw-converter:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[INFO] |  +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[INFO] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] +- org.ofdrw:ofdrw-layout:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[INFO] |  |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[INFO] |  |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[INFO] |  |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[INFO] |  |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[INFO] |  |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[INFO] |     +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |     \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-graphics2d:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] +- org.apache.pdfbox:fontbox:jar:2.0.27:compile
+[INFO] |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] +- org.apache.pdfbox:pdfbox:jar:2.0.27:compile
+[INFO] |  +- (org.apache.pdfbox:fontbox:jar:2.0.27:compile - omitted for duplicate)
+[INFO] |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[INFO] +- org.ujmp:ujmp-core:jar:0.3.0:compile
+[INFO] |  \- org.json:json:jar:20141113:compile
+[INFO] +- org.apache.logging.log4j:log4j-slf4j-impl:jar:2.16.0:test
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - scope updated from test; omitted for duplicate)
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.16.0:test
+[INFO] |  \- org.apache.logging.log4j:log4j-core:jar:2.16.0:test
+[INFO] |     \- (org.apache.logging.log4j:log4j-api:jar:2.16.0:test - omitted for duplicate)
+[INFO] +- com.itextpdf:kernel:jar:7.1.13:compile
+[INFO] |  +- com.itextpdf:io:jar:7.1.13:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.13)
+[INFO] |  +- (org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.13:compile
+[INFO] +- com.itextpdf:layout:jar:7.1.13:compile
+[INFO] |  +- (com.itextpdf:kernel:jar:7.1.13:compile - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[INFO] +- com.itextpdf:font-asian:jar:7.1.13:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[INFO] \- org.apache.xmlgraphics:batik-transcoder:jar:1.17:compile
+[INFO]    +- org.apache.xmlgraphics:batik-anim:jar:1.17:compile
+[INFO]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- org.apache.xmlgraphics:batik-css:jar:1.17:compile
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[INFO]    |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- org.apache.xmlgraphics:batik-ext:jar:1.17:compile
+[INFO]    |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- org.apache.xmlgraphics:batik-parser:jar:1.17:compile
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO]    +- org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile
+[INFO]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  \- org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile
+[INFO]    |     +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.11.0; omitted for duplicate)
+[INFO]    |     \- (commons-logging:commons-logging:jar:1.0.4:compile - omitted for conflict with 1.2)
+[INFO]    +- org.apache.xmlgraphics:batik-bridge:jar:1.17:compile
+[INFO]    |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-gvt:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- org.apache.xmlgraphics:batik-script:jar:1.17:compile
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[INFO]    |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO]    +- org.apache.xmlgraphics:batik-dom:jar:1.17:compile
+[INFO]    |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO]    |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO]    +- org.apache.xmlgraphics:batik-gvt:jar:1.17:compile
+[INFO]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    +- org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile
+[INFO]    +- org.apache.xmlgraphics:batik-svggen:jar:1.17:compile
+[INFO]    |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    +- org.apache.xmlgraphics:batik-util:jar:1.17:compile
+[INFO]    |  +- org.apache.xmlgraphics:batik-constants:jar:1.17:compile
+[INFO]    |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  +- org.apache.xmlgraphics:batik-i18n:jar:1.17:compile
+[INFO]    |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    +- org.apache.xmlgraphics:batik-xml:jar:1.17:compile
+[INFO]    |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO]    |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO]    \- xml-apis:xml-apis-ext:jar:1.3.04:compile
+[INFO] 
+[INFO] ------------------------< org.ofdrw:ofdrw-tool >------------------------
+[INFO] Building ofdrw-tool 2.3.2                                        [12/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-tool ---
+[INFO] org.ofdrw:ofdrw-tool:jar:2.3.2
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[INFO] |  +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[INFO] |  +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] |  +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] |  |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] |  +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[INFO] |  |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[INFO] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[INFO] \- org.ofdrw:ofdrw-layout:jar:2.3.2:compile
+[INFO]    +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[INFO]    |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[INFO]    |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[INFO]    |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[INFO]    |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[INFO]    |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO]    |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[INFO]    |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO]    |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO]    +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    \- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[INFO]       +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO]       \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] 
+[INFO] ------------------------< org.ofdrw:ofdrw-full >------------------------
+[INFO] Building ofdrw-full 2.3.2                                        [13/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-full ---
+[INFO] org.ofdrw:ofdrw-full:jar:2.3.2
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] +- org.ofdrw:ofdrw-layout:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-tiff:jar:3.5:compile
+[INFO] |  |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- com.twelvemonkeys.imageio:imageio-metadata:jar:3.5:compile
+[INFO] |  |  |  +- (com.twelvemonkeys.imageio:imageio-core:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.twelvemonkeys.common:common-image:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- com.twelvemonkeys.common:common-lang:jar:3.5:compile
+[INFO] |  |  +- com.twelvemonkeys.common:common-io:jar:3.5:compile
+[INFO] |  |  |  \- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  \- com.twelvemonkeys.common:common-image:jar:3.5:compile
+[INFO] |  |     +- (com.twelvemonkeys.common:common-lang:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |     \- (com.twelvemonkeys.common:common-io:jar:3.5:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (org.ofdrw:ofdrw-font:jar:2.3.2:compile - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.11.0; omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-font:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[INFO] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[INFO] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-sign:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-converter:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-layout:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-graphics2d:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  +- org.apache.pdfbox:fontbox:jar:2.0.27:compile
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  +- org.apache.pdfbox:pdfbox:jar:2.0.27:compile
+[INFO] |  |  +- (org.apache.pdfbox:fontbox:jar:2.0.27:compile - omitted for duplicate)
+[INFO] |  |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[INFO] |  +- org.ujmp:ujmp-core:jar:0.3.0:compile
+[INFO] |  |  \- org.json:json:jar:20141113:compile
+[INFO] |  +- com.itextpdf:kernel:jar:7.1.13:compile
+[INFO] |  |  +- com.itextpdf:io:jar:7.1.13:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[INFO] |  |  +- (org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[INFO] |  |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - version managed from 1.64; omitted for duplicate)
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:1.7.13:compile
+[INFO] |  +- com.itextpdf:layout:jar:7.1.13:compile
+[INFO] |  |  +- (com.itextpdf:kernel:jar:7.1.13:compile - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[INFO] |  +- com.itextpdf:font-asian:jar:7.1.13:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:compile - omitted for duplicate)
+[INFO] |  \- org.apache.xmlgraphics:batik-transcoder:jar:1.17:compile
+[INFO] |     +- org.apache.xmlgraphics:batik-anim:jar:1.17:compile
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- org.apache.xmlgraphics:batik-css:jar:1.17:compile
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[INFO] |     |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- org.apache.xmlgraphics:batik-ext:jar:1.17:compile
+[INFO] |     |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- org.apache.xmlgraphics:batik-parser:jar:1.17:compile
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO] |     +- org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  \- org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile
+[INFO] |     |     +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.11.0; omitted for duplicate)
+[INFO] |     |     \- (commons-logging:commons-logging:jar:1.0.4:compile - omitted for conflict with 1.2)
+[INFO] |     +- org.apache.xmlgraphics:batik-bridge:jar:1.17:compile
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-dom:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-gvt:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-parser:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- org.apache.xmlgraphics:batik-script:jar:1.17:compile
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-anim:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-svg-dom:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:xmlgraphics-commons:jar:2.9:compile - omitted for duplicate)
+[INFO] |     |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO] |     +- org.apache.xmlgraphics:batik-dom:jar:1.17:compile
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-css:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-ext:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-xml:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO] |     |  \- (xml-apis:xml-apis-ext:jar:1.3.04:compile - omitted for duplicate)
+[INFO] |     +- org.apache.xmlgraphics:batik-gvt:jar:1.17:compile
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     +- org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile
+[INFO] |     +- org.apache.xmlgraphics:batik-svggen:jar:1.17:compile
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-awt-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     +- org.apache.xmlgraphics:batik-util:jar:1.17:compile
+[INFO] |     |  +- org.apache.xmlgraphics:batik-constants:jar:1.17:compile
+[INFO] |     |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  +- org.apache.xmlgraphics:batik-i18n:jar:1.17:compile
+[INFO] |     |  |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  \- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     +- org.apache.xmlgraphics:batik-xml:jar:1.17:compile
+[INFO] |     |  +- (org.apache.xmlgraphics:batik-shared-resources:jar:1.17:compile - omitted for duplicate)
+[INFO] |     |  \- (org.apache.xmlgraphics:batik-util:jar:1.17:compile - omitted for duplicate)
+[INFO] |     \- xml-apis:xml-apis-ext:jar:1.3.04:compile
+[INFO] +- org.ofdrw:ofdrw-tool:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-reader:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (org.ofdrw:ofdrw-layout:jar:2.3.2:compile - omitted for duplicate)
+[INFO] +- org.ofdrw:ofdrw-graphics2d:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- (org.ofdrw:ofdrw-pkg:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  \- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO] \- commons-io:commons-io:jar:2.16.1:compile
+[INFO] 
+[INFO] -----------------------< org.ofdrw:ofdrw-crypto >-----------------------
+[INFO] Building ofdrw-crypto 2.3.2                                      [14/14]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ ofdrw-crypto ---
+[INFO] org.ofdrw:ofdrw-crypto:jar:2.3.2
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.5.2:test
+[INFO] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  \- org.junit.platform:junit-platform-commons:jar:1.5.2:test
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[INFO] +- org.bouncycastle:bcprov-jdk15on:jar:1.68:compile
+[INFO] +- org.ofdrw:ofdrw-gv:jar:2.3.2:compile
+[INFO] +- org.ofdrw:ofdrw-gm:jar:2.3.2:compile
+[INFO] |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.68:compile
+[INFO] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO] |  \- org.jetbrains:annotations:jar:21.0.1:compile
+[INFO] \- org.ofdrw:ofdrw-reader:jar:2.3.2:compile
+[INFO]    +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    +- org.apache.commons:commons-compress:jar:1.27.1:compile
+[INFO]    |  +- commons-codec:commons-codec:jar:1.17.1:compile
+[INFO]    |  +- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO]    |  \- org.apache.commons:commons-lang3:jar:3.16.0:compile
+[INFO]    +- org.ofdrw:ofdrw-pkg:jar:2.3.2:compile
+[INFO]    |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    |  +- net.lingala.zip4j:zip4j:jar:2.11.3:compile
+[INFO]    |  +- (org.ofdrw:ofdrw-core:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    |  \- (commons-io:commons-io:jar:2.16.1:compile - omitted for duplicate)
+[INFO]    +- commons-io:commons-io:jar:2.16.1:compile
+[INFO]    +- org.ofdrw:ofdrw-core:jar:2.3.2:compile
+[INFO]    |  +- (org.ofdrw:ofdrw-gv:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.68:compile - omitted for duplicate)
+[INFO]    |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO]    |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO]    |  \- (org.jetbrains:annotations:jar:21.0.1:compile - omitted for duplicate)
+[INFO]    +- (org.ofdrw:ofdrw-gm:jar:2.3.2:compile - omitted for duplicate)
+[INFO]    \- org.apache.pdfbox:jbig2-imageio:jar:3.0.3:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for OFD Reader And Writer 2.3.2:
+[INFO] 
+[INFO] OFD Reader And Writer .............................. SUCCESS [  0.410 s]
+[INFO] ofdrw-gv ........................................... SUCCESS [  0.018 s]
+[INFO] ofdrw-core ......................................... SUCCESS [  0.027 s]
+[INFO] ofdrw-pkg .......................................... SUCCESS [  0.037 s]
+[INFO] ofdrw-gm ........................................... SUCCESS [  0.009 s]
+[INFO] ofdrw-reader ....................................... SUCCESS [  0.082 s]
+[INFO] ofdrw-font ......................................... SUCCESS [  0.006 s]
+[INFO] ofdrw-layout ....................................... SUCCESS [  0.062 s]
+[INFO] ofdrw-sign ......................................... SUCCESS [  0.014 s]
+[INFO] ofdrw-graphics2d ................................... SUCCESS [  0.009 s]
+[INFO] ofdrw-converter .................................... SUCCESS [  0.224 s]
+[INFO] ofdrw-tool ......................................... SUCCESS [  0.018 s]
+[INFO] ofdrw-full ......................................... SUCCESS [  0.056 s]
+[INFO] ofdrw-crypto ....................................... SUCCESS [  0.010 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.168 s
+[INFO] Finished at: 2024-10-23T17:58:38Z
+[INFO] ------------------------------------------------------------------------

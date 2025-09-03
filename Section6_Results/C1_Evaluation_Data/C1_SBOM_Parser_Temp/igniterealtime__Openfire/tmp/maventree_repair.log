@@ -1,0 +1,647 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Parent                                                             [pom]
+[INFO] Internationalization files for Openfire                            [jar]
+[INFO] Core XMPP Server                                                   [jar]
+[INFO] Starter for Openfire                                               [jar]
+[INFO] Openfire Plugins                                                   [pom]
+[INFO] Openfire Plugin Assembly Descriptor                                [jar]
+[INFO] Distribution                                                       [pom]
+[INFO] 
+[INFO] -----------------< org.igniterealtime.openfire:parent >-----------------
+[INFO] Building Parent 4.10.0-SNAPSHOT                                    [1/7]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.1:tree (default-cli) @ parent ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.igniterealtime.openfire:parent:pom:4.10.0-SNAPSHOT
+[INFO] 
+[INFO] ------------------< org.igniterealtime.openfire:i18n >------------------
+[INFO] Building Internationalization files for Openfire 4.10.0-SNAPSHOT   [2/7]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.1:tree (default-cli) @ i18n ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.igniterealtime.openfire:i18n:jar:4.10.0-SNAPSHOT
+[INFO] 
+[INFO] ---------------< org.igniterealtime.openfire:xmppserver >---------------
+[INFO] Building Core XMPP Server 4.10.0-SNAPSHOT                          [3/7]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from igniterealtime: https://igniterealtime.org/archiva/repository/maven/org/igniterealtime/openfire/i18n/4.10.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 370 B
+                   
+Downloaded from igniterealtime: https://igniterealtime.org/archiva/repository/maven/org/igniterealtime/openfire/i18n/4.10.0-SNAPSHOT/maven-metadata.xml (370 B at 279 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.1:tree (default-cli) @ xmppserver ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.igniterealtime.openfire:xmppserver:jar:4.10.0-SNAPSHOT
+[INFO] +- org.igniterealtime.openfire:i18n:jar:4.10.0-SNAPSHOT:compile
+[INFO] +- org.igniterealtime:tinder:jar:2.0.0:compile
+[INFO] |  +- net.jcip:jcip-annotations:jar:1.0:compile
+[INFO] |  +- org.gnu.inet:libidn:jar:1.35:compile
+[INFO] |  \- com.github.ben-manes.caffeine:caffeine:jar:2.7.0:compile
+[INFO] +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] +- xpp3:xpp3:jar:1.1.4c:compile
+[INFO] +- org.eclipse.jetty:jetty-server:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty.toolchain:jetty-servlet-api:jar:4.0.6:compile
+[INFO] |  +- org.eclipse.jetty:jetty-http:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:jetty-io:jar:10.0.18:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.9:compile
+[INFO] +- org.eclipse.jetty:jetty-servlets:jar:10.0.18:compile
+[INFO] |  \- org.eclipse.jetty:jetty-util:jar:10.0.18:compile
+[INFO] +- org.eclipse.jetty:jetty-webapp:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:jetty-servlet:jar:10.0.18:compile
+[INFO] |  |  \- org.eclipse.jetty:jetty-security:jar:10.0.18:compile
+[INFO] |  \- org.eclipse.jetty:jetty-xml:jar:10.0.18:compile
+[INFO] +- org.eclipse.jetty:jetty-jmx:jar:10.0.18:compile
+[INFO] +- org.eclipse.jetty:jetty-plus:jar:10.0.18:compile
+[INFO] |  +- jakarta.transaction:jakarta.transaction-api:jar:1.3.3:compile
+[INFO] |  \- org.eclipse.jetty:jetty-jndi:jar:10.0.18:compile
+[INFO] +- org.eclipse.jetty:jetty-annotations:jar:10.0.18:compile
+[INFO] |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  +- org.ow2.asm:asm:jar:9.6:compile
+[INFO] |  \- org.ow2.asm:asm-commons:jar:9.6:compile
+[INFO] |     \- org.ow2.asm:asm-tree:jar:9.6:compile
+[INFO] +- org.eclipse.jetty.websocket:websocket-jetty-server:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-jetty-api:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-jetty-common:jar:10.0.18:compile
+[INFO] |  |  \- org.eclipse.jetty.websocket:websocket-core-common:jar:10.0.18:compile
+[INFO] |  \- org.eclipse.jetty.websocket:websocket-servlet:jar:10.0.18:compile
+[INFO] |     \- org.eclipse.jetty.websocket:websocket-core-server:jar:10.0.18:compile
+[INFO] +- org.eclipse.jetty:apache-jsp:jar:10.0.18:compile
+[INFO] |  \- org.mortbay.jasper:apache-jsp:jar:9.0.52:compile
+[INFO] |     +- org.eclipse.jetty.toolchain:jetty-schemas:jar:4.0.3:compile
+[INFO] |     +- org.mortbay.jasper:apache-el:jar:9.0.52:compile
+[INFO] |     \- org.eclipse.jdt:ecj:jar:3.26.0:compile
+[INFO] +- org.apache.taglibs:taglibs-standard-impl:jar:1.2.5:compile
+[INFO] +- org.apache.taglibs:taglibs-standard-spec:jar:1.2.5:compile
+[INFO] +- io.netty:netty-all:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-buffer:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-dns:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-haproxy:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-http:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-http2:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-memcache:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-mqtt:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-redis:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-smtp:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-socks:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-stomp:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-codec-xml:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-common:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-handler:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-handler-proxy:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-handler-ssl-ocsp:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-resolver:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-resolver-dns:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport-rxtx:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport-sctp:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport-udt:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport-classes-epoll:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport-classes-kqueue:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-resolver-dns-classes-macos:jar:4.1.108.Final:compile
+[INFO] |  +- io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.108.Final:runtime
+[INFO] |  +- io.netty:netty-transport-native-epoll:jar:linux-aarch_64:4.1.108.Final:runtime
+[INFO] |  +- io.netty:netty-transport-native-epoll:jar:linux-riscv64:4.1.108.Final:runtime
+[INFO] |  +- io.netty:netty-transport-native-kqueue:jar:osx-x86_64:4.1.108.Final:runtime
+[INFO] |  +- io.netty:netty-transport-native-kqueue:jar:osx-aarch_64:4.1.108.Final:runtime
+[INFO] |  +- io.netty:netty-resolver-dns-native-macos:jar:osx-x86_64:4.1.108.Final:runtime
+[INFO] |  \- io.netty:netty-resolver-dns-native-macos:jar:osx-aarch_64:4.1.108.Final:runtime
+[INFO] +- com.jcraft:jzlib:jar:1.1.3:compile
+[INFO] +- org.bouncycastle:bcpg-jdk18on:jar:1.78.1:compile
+[INFO] |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO] +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO] +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO] +- org.apache.logging.log4j:log4j-slf4j2-impl:jar:2.20.0:compile
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.20.0:compile
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.20.0:compile
+[INFO] +- org.slf4j:jcl-over-slf4j:jar:2.0.9:compile
+[INFO] +- org.fusesource.jansi:jansi:jar:1.18:compile
+[INFO] +- com.sun.mail:javax.mail:jar:1.6.2:compile
+[INFO] |  \- javax.activation:activation:jar:1.1:compile
+[INFO] +- jmdns:jmdns:jar:1.0:compile
+[INFO] +- org.apache.commons:commons-dbcp2:jar:2.9.0:compile
+[INFO] +- org.apache.commons:commons-pool2:jar:2.9.0:compile
+[INFO] +- org.apache.httpcomponents:httpclient:jar:4.5.13:compile
+[INFO] |  +- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[INFO] |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] +- org.apache.commons:commons-lang3:jar:3.9:compile
+[INFO] +- org.apache.commons:commons-text:jar:1.10.0:compile
+[INFO] +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] +- com.cenqua.shaj:shaj:jar:0.5:compile
+[INFO] +- org.jsmpp:jsmpp:jar:2.3.10:compile
+[INFO] +- opensymphony:sitemesh:jar:2.4.2:compile
+[INFO] +- commons-fileupload:commons-fileupload:jar:1.5:compile
+[INFO] |  \- commons-io:commons-io:jar:2.11.0:compile
+[INFO] +- org.directwebremoting:dwr:jar:3.0.2-RELEASE:compile
+[INFO] +- javax.xml.bind:jaxb-api:jar:2.3.1:compile
+[INFO] |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[INFO] +- org.glassfish.jaxb:jaxb-runtime:jar:2.3.3:compile
+[INFO] |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile
+[INFO] |  +- org.glassfish.jaxb:txw2:jar:2.3.3:compile
+[INFO] |  +- com.sun.istack:istack-commons-runtime:jar:3.0.11:compile
+[INFO] |  \- com.sun.activation:jakarta.activation:jar:1.2.2:runtime
+[INFO] +- com.twelvemonkeys.imageio:imageio-bmp:jar:3.9.4:compile
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.9.4:compile
+[INFO] |  +- com.twelvemonkeys.common:common-lang:jar:3.9.4:compile
+[INFO] |  +- com.twelvemonkeys.common:common-io:jar:3.9.4:compile
+[INFO] |  \- com.twelvemonkeys.common:common-image:jar:3.9.4:compile
+[INFO] +- org.json:json:jar:20231013:compile
+[INFO] +- org.hsqldb:hsqldb:jar:2.7.1:compile
+[INFO] +- com.mysql:mysql-connector-j:jar:8.2.0:compile
+[INFO] +- org.postgresql:postgresql:jar:42.7.2:compile
+[INFO] |  \- org.checkerframework:checker-qual:jar:3.42.0:compile
+[INFO] +- net.sourceforge.jtds:jtds:jar:1.3.1:compile
+[INFO] +- com.microsoft.sqlserver:mssql-jdbc:jar:9.4.1.jre11:compile
+[INFO] +- com.google.guava:guava:jar:32.0.1-jre:compile
+[INFO] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[INFO] |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[INFO] +- com.github.jgonian:commons-ip-math:jar:1.32:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.3:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.3:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  \- org.junit.platform:junit-platform-commons:jar:1.9.3:test
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.3:test
+[INFO] +- org.junit.jupiter:junit-jupiter-params:jar:5.9.3:test
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] +- org.junit.vintage:junit-vintage-engine:jar:5.9.3:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.9.3:test
+[INFO] |  \- junit:junit:jar:4.13.2:test
+[INFO] +- org.mockito:mockito-core:jar:5.4.0:test
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.14.5:test
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.14.5:test
+[INFO] |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] +- org.mockito:mockito-junit-jupiter:jar:5.4.0:test
+[INFO] +- org.hamcrest:hamcrest-all:jar:1.3:test
+[INFO] +- org.awaitility:awaitility:jar:3.1.6:test
+[INFO] |  +- org.hamcrest:hamcrest-library:jar:1.3:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] \- org.dbunit:dbunit:jar:2.7.2:test
+[INFO] 
+[INFO] ----------------< org.igniterealtime.openfire:starter >-----------------
+[INFO] Building Starter for Openfire 4.10.0-SNAPSHOT                      [4/7]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.1:tree (default-cli) @ starter ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+Downloading from ej-technologies: https://maven.ej-technologies.com/repository/org/igniterealtime/openfire/i18n/4.10.0-SNAPSHOT/maven-metadata.xml
+[INFO] org.igniterealtime.openfire:starter:jar:4.10.0-SNAPSHOT
+[INFO] +- org.igniterealtime.openfire:i18n:jar:4.10.0-SNAPSHOT:compile
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.9:compile
+[INFO] +- org.apache.logging.log4j:log4j-slf4j2-impl:jar:2.20.0:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.20.0:compile
+[INFO] |  \- org.apache.logging.log4j:log4j-core:jar:2.20.0:runtime
+[INFO] \- com.install4j:install4j-runtime:jar:10.0.3:provided
+[INFO] 
+[INFO] ----------------< org.igniterealtime.openfire:plugins >-----------------
+[INFO] Building Openfire Plugins 4.10.0-SNAPSHOT                          [5/7]
+[INFO] --------------------------------[ pom ]---------------------------------
+Downloading from igniterealtime: https://igniterealtime.org/archiva/repository/maven/org/igniterealtime/openfire/xmppserver/4.10.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 376 B
+                   
+Downloaded from igniterealtime: https://igniterealtime.org/archiva/repository/maven/org/igniterealtime/openfire/xmppserver/4.10.0-SNAPSHOT/maven-metadata.xml (376 B at 794 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.1:tree (default-cli) @ plugins ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.igniterealtime.openfire:plugins:pom:4.10.0-SNAPSHOT
+[INFO] +- org.igniterealtime.openfire:xmppserver:jar:4.10.0-SNAPSHOT:provided
+[INFO] |  +- org.igniterealtime.openfire:i18n:jar:4.10.0-SNAPSHOT:provided
+[INFO] |  +- org.igniterealtime:tinder:jar:2.0.0:provided
+[INFO] |  |  +- net.jcip:jcip-annotations:jar:1.0:provided
+[INFO] |  |  +- org.gnu.inet:libidn:jar:1.35:provided
+[INFO] |  |  \- com.github.ben-manes.caffeine:caffeine:jar:2.7.0:provided
+[INFO] |  +- org.dom4j:dom4j:jar:2.1.4:provided
+[INFO] |  +- jaxen:jaxen:jar:1.2.0:provided
+[INFO] |  +- xpp3:xpp3:jar:1.1.4c:provided
+[INFO] |  +- org.eclipse.jetty:jetty-server:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty.toolchain:jetty-servlet-api:jar:4.0.6:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-http:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-io:jar:10.0.18:provided
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:2.0.5:provided
+[INFO] |  +- org.eclipse.jetty:jetty-servlets:jar:10.0.18:provided
+[INFO] |  |  \- org.eclipse.jetty:jetty-util:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-webapp:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-servlet:jar:10.0.18:provided
+[INFO] |  |  |  \- org.eclipse.jetty:jetty-security:jar:10.0.18:provided
+[INFO] |  |  \- org.eclipse.jetty:jetty-xml:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-jmx:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-plus:jar:10.0.18:provided
+[INFO] |  |  +- jakarta.transaction:jakarta.transaction-api:jar:1.3.3:provided
+[INFO] |  |  \- org.eclipse.jetty:jetty-jndi:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-annotations:jar:10.0.18:provided
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:provided
+[INFO] |  |  +- org.ow2.asm:asm:jar:9.6:provided
+[INFO] |  |  \- org.ow2.asm:asm-commons:jar:9.6:provided
+[INFO] |  |     \- org.ow2.asm:asm-tree:jar:9.6:provided
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-jetty-server:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-jetty-api:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-jetty-common:jar:10.0.18:provided
+[INFO] |  |  |  \- org.eclipse.jetty.websocket:websocket-core-common:jar:10.0.18:provided
+[INFO] |  |  \- org.eclipse.jetty.websocket:websocket-servlet:jar:10.0.18:provided
+[INFO] |  |     \- org.eclipse.jetty.websocket:websocket-core-server:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:apache-jsp:jar:10.0.18:provided
+[INFO] |  |  \- org.mortbay.jasper:apache-jsp:jar:9.0.52:provided
+[INFO] |  |     +- org.eclipse.jetty.toolchain:jetty-schemas:jar:4.0.3:provided
+[INFO] |  |     +- org.mortbay.jasper:apache-el:jar:9.0.52:provided
+[INFO] |  |     \- org.eclipse.jdt:ecj:jar:3.26.0:provided
+[INFO] |  +- org.apache.taglibs:taglibs-standard-impl:jar:1.2.5:provided
+[INFO] |  +- org.apache.taglibs:taglibs-standard-spec:jar:1.2.5:provided
+[INFO] |  +- io.netty:netty-all:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-buffer:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-dns:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-haproxy:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-http:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-http2:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-memcache:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-mqtt:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-redis:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-smtp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-socks:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-stomp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-xml:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-common:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-handler:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-handler-proxy:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-handler-ssl-ocsp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver-dns:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-rxtx:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-sctp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-udt:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-classes-epoll:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-classes-kqueue:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver-dns-classes-macos:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-aarch_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-riscv64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-kqueue:jar:osx-x86_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-kqueue:jar:osx-aarch_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver-dns-native-macos:jar:osx-x86_64:4.1.108.Final:provided
+[INFO] |  |  \- io.netty:netty-resolver-dns-native-macos:jar:osx-aarch_64:4.1.108.Final:provided
+[INFO] |  +- com.jcraft:jzlib:jar:1.1.3:provided
+[INFO] |  +- org.bouncycastle:bcpg-jdk18on:jar:1.78.1:provided
+[INFO] |  |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:provided
+[INFO] |  +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:provided
+[INFO] |  +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:provided
+[INFO] |  +- org.apache.logging.log4j:log4j-slf4j2-impl:jar:2.20.0:provided
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.20.0:provided
+[INFO] |  +- org.apache.logging.log4j:log4j-core:jar:2.20.0:provided
+[INFO] |  +- org.slf4j:jcl-over-slf4j:jar:2.0.9:provided
+[INFO] |  +- org.fusesource.jansi:jansi:jar:1.18:provided
+[INFO] |  +- com.sun.mail:javax.mail:jar:1.6.2:provided
+[INFO] |  |  \- javax.activation:activation:jar:1.1:provided
+[INFO] |  +- jmdns:jmdns:jar:1.0:provided
+[INFO] |  +- org.apache.commons:commons-dbcp2:jar:2.9.0:provided
+[INFO] |  +- org.apache.commons:commons-pool2:jar:2.9.0:provided
+[INFO] |  +- org.apache.httpcomponents:httpclient:jar:4.5.13:provided
+[INFO] |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.13:provided
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.2:provided
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.9:provided
+[INFO] |  +- org.apache.commons:commons-text:jar:1.10.0:provided
+[INFO] |  +- commons-codec:commons-codec:jar:1.15:provided
+[INFO] |  +- com.cenqua.shaj:shaj:jar:0.5:provided
+[INFO] |  +- org.jsmpp:jsmpp:jar:2.3.10:provided
+[INFO] |  +- opensymphony:sitemesh:jar:2.4.2:provided
+[INFO] |  +- commons-fileupload:commons-fileupload:jar:1.5:provided
+[INFO] |  |  \- commons-io:commons-io:jar:2.11.0:provided
+[INFO] |  +- org.directwebremoting:dwr:jar:3.0.2-RELEASE:provided
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.1:provided
+[INFO] |  |  \- javax.activation:javax.activation-api:jar:1.2.0:provided
+[INFO] |  +- org.glassfish.jaxb:jaxb-runtime:jar:2.3.3:provided
+[INFO] |  |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:provided
+[INFO] |  |  +- org.glassfish.jaxb:txw2:jar:2.3.3:provided
+[INFO] |  |  +- com.sun.istack:istack-commons-runtime:jar:3.0.11:provided
+[INFO] |  |  \- com.sun.activation:jakarta.activation:jar:1.2.2:provided
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-bmp:jar:3.9.4:provided
+[INFO] |  |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.9.4:provided
+[INFO] |  |  +- com.twelvemonkeys.common:common-lang:jar:3.9.4:provided
+[INFO] |  |  +- com.twelvemonkeys.common:common-io:jar:3.9.4:provided
+[INFO] |  |  \- com.twelvemonkeys.common:common-image:jar:3.9.4:provided
+[INFO] |  +- org.json:json:jar:20231013:provided
+[INFO] |  +- org.hsqldb:hsqldb:jar:2.7.1:provided
+[INFO] |  +- com.mysql:mysql-connector-j:jar:8.2.0:provided
+[INFO] |  +- org.postgresql:postgresql:jar:42.7.2:provided
+[INFO] |  |  \- org.checkerframework:checker-qual:jar:3.42.0:provided
+[INFO] |  +- net.sourceforge.jtds:jtds:jar:1.3.1:provided
+[INFO] |  +- com.microsoft.sqlserver:mssql-jdbc:jar:9.4.1.jre11:provided
+[INFO] |  +- com.google.guava:guava:jar:32.0.1-jre:provided
+[INFO] |  |  +- com.google.guava:failureaccess:jar:1.0.1:provided
+[INFO] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:provided
+[INFO] |  |  \- com.google.j2objc:j2objc-annotations:jar:2.8:provided
+[INFO] |  \- com.github.jgonian:commons-ip-math:jar:1.32:provided
+[INFO] \- org.igniterealtime.openfire:xmppserver:jar:taglib:4.10.0-SNAPSHOT:provided
+[INFO] 
+[INFO] --< org.igniterealtime.openfire.plugins:openfire-plugin-assembly-descriptor >--
+[INFO] Building Openfire Plugin Assembly Descriptor 4.10.0-SNAPSHOT       [6/7]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.1:tree (default-cli) @ openfire-plugin-assembly-descriptor ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.igniterealtime.openfire.plugins:openfire-plugin-assembly-descriptor:jar:4.10.0-SNAPSHOT
+[INFO] +- org.igniterealtime.openfire:xmppserver:jar:4.10.0-SNAPSHOT:provided
+[INFO] |  +- org.igniterealtime.openfire:i18n:jar:4.10.0-SNAPSHOT:provided
+[INFO] |  +- org.igniterealtime:tinder:jar:2.0.0:provided
+[INFO] |  |  +- net.jcip:jcip-annotations:jar:1.0:provided
+[INFO] |  |  +- org.gnu.inet:libidn:jar:1.35:provided
+[INFO] |  |  \- com.github.ben-manes.caffeine:caffeine:jar:2.7.0:provided
+[INFO] |  +- org.dom4j:dom4j:jar:2.1.4:provided
+[INFO] |  +- jaxen:jaxen:jar:1.2.0:provided
+[INFO] |  +- xpp3:xpp3:jar:1.1.4c:provided
+[INFO] |  +- org.eclipse.jetty:jetty-server:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty.toolchain:jetty-servlet-api:jar:4.0.6:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-http:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-io:jar:10.0.18:provided
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:2.0.5:provided
+[INFO] |  +- org.eclipse.jetty:jetty-servlets:jar:10.0.18:provided
+[INFO] |  |  \- org.eclipse.jetty:jetty-util:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-webapp:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty:jetty-servlet:jar:10.0.18:provided
+[INFO] |  |  |  \- org.eclipse.jetty:jetty-security:jar:10.0.18:provided
+[INFO] |  |  \- org.eclipse.jetty:jetty-xml:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-jmx:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-plus:jar:10.0.18:provided
+[INFO] |  |  +- jakarta.transaction:jakarta.transaction-api:jar:1.3.3:provided
+[INFO] |  |  \- org.eclipse.jetty:jetty-jndi:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:jetty-annotations:jar:10.0.18:provided
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:provided
+[INFO] |  |  +- org.ow2.asm:asm:jar:9.6:provided
+[INFO] |  |  \- org.ow2.asm:asm-commons:jar:9.6:provided
+[INFO] |  |     \- org.ow2.asm:asm-tree:jar:9.6:provided
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-jetty-server:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-jetty-api:jar:10.0.18:provided
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-jetty-common:jar:10.0.18:provided
+[INFO] |  |  |  \- org.eclipse.jetty.websocket:websocket-core-common:jar:10.0.18:provided
+[INFO] |  |  \- org.eclipse.jetty.websocket:websocket-servlet:jar:10.0.18:provided
+[INFO] |  |     \- org.eclipse.jetty.websocket:websocket-core-server:jar:10.0.18:provided
+[INFO] |  +- org.eclipse.jetty:apache-jsp:jar:10.0.18:provided
+[INFO] |  |  \- org.mortbay.jasper:apache-jsp:jar:9.0.52:provided
+[INFO] |  |     +- org.eclipse.jetty.toolchain:jetty-schemas:jar:4.0.3:provided
+[INFO] |  |     +- org.mortbay.jasper:apache-el:jar:9.0.52:provided
+[INFO] |  |     \- org.eclipse.jdt:ecj:jar:3.26.0:provided
+[INFO] |  +- org.apache.taglibs:taglibs-standard-impl:jar:1.2.5:provided
+[INFO] |  +- org.apache.taglibs:taglibs-standard-spec:jar:1.2.5:provided
+[INFO] |  +- io.netty:netty-all:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-buffer:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-dns:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-haproxy:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-http:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-http2:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-memcache:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-mqtt:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-redis:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-smtp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-socks:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-stomp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-codec-xml:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-common:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-handler:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-handler-proxy:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-handler-ssl-ocsp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver-dns:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-rxtx:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-sctp:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-udt:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-classes-epoll:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-classes-kqueue:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver-dns-classes-macos:jar:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-aarch_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-riscv64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-kqueue:jar:osx-x86_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-transport-native-kqueue:jar:osx-aarch_64:4.1.108.Final:provided
+[INFO] |  |  +- io.netty:netty-resolver-dns-native-macos:jar:osx-x86_64:4.1.108.Final:provided
+[INFO] |  |  \- io.netty:netty-resolver-dns-native-macos:jar:osx-aarch_64:4.1.108.Final:provided
+[INFO] |  +- com.jcraft:jzlib:jar:1.1.3:provided
+[INFO] |  +- org.bouncycastle:bcpg-jdk18on:jar:1.78.1:provided
+[INFO] |  |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:provided
+[INFO] |  +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:provided
+[INFO] |  +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:provided
+[INFO] |  +- org.apache.logging.log4j:log4j-slf4j2-impl:jar:2.20.0:provided
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.20.0:provided
+[INFO] |  +- org.apache.logging.log4j:log4j-core:jar:2.20.0:provided
+[INFO] |  +- org.slf4j:jcl-over-slf4j:jar:2.0.9:provided
+[INFO] |  +- org.fusesource.jansi:jansi:jar:1.18:provided
+[INFO] |  +- com.sun.mail:javax.mail:jar:1.6.2:provided
+[INFO] |  |  \- javax.activation:activation:jar:1.1:provided
+[INFO] |  +- jmdns:jmdns:jar:1.0:provided
+[INFO] |  +- org.apache.commons:commons-dbcp2:jar:2.9.0:provided
+[INFO] |  +- org.apache.commons:commons-pool2:jar:2.9.0:provided
+[INFO] |  +- org.apache.httpcomponents:httpclient:jar:4.5.13:provided
+[INFO] |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.13:provided
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.2:provided
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.9:provided
+[INFO] |  +- org.apache.commons:commons-text:jar:1.10.0:provided
+[INFO] |  +- commons-codec:commons-codec:jar:1.15:provided
+[INFO] |  +- com.cenqua.shaj:shaj:jar:0.5:provided
+[INFO] |  +- org.jsmpp:jsmpp:jar:2.3.10:provided
+[INFO] |  +- opensymphony:sitemesh:jar:2.4.2:provided
+[INFO] |  +- commons-fileupload:commons-fileupload:jar:1.5:provided
+[INFO] |  |  \- commons-io:commons-io:jar:2.11.0:provided
+[INFO] |  +- org.directwebremoting:dwr:jar:3.0.2-RELEASE:provided
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.1:provided
+[INFO] |  |  \- javax.activation:javax.activation-api:jar:1.2.0:provided
+[INFO] |  +- org.glassfish.jaxb:jaxb-runtime:jar:2.3.3:provided
+[INFO] |  |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:provided
+[INFO] |  |  +- org.glassfish.jaxb:txw2:jar:2.3.3:provided
+[INFO] |  |  +- com.sun.istack:istack-commons-runtime:jar:3.0.11:provided
+[INFO] |  |  \- com.sun.activation:jakarta.activation:jar:1.2.2:provided
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-bmp:jar:3.9.4:provided
+[INFO] |  |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.9.4:provided
+[INFO] |  |  +- com.twelvemonkeys.common:common-lang:jar:3.9.4:provided
+[INFO] |  |  +- com.twelvemonkeys.common:common-io:jar:3.9.4:provided
+[INFO] |  |  \- com.twelvemonkeys.common:common-image:jar:3.9.4:provided
+[INFO] |  +- org.json:json:jar:20231013:provided
+[INFO] |  +- org.hsqldb:hsqldb:jar:2.7.1:provided
+[INFO] |  +- com.mysql:mysql-connector-j:jar:8.2.0:provided
+[INFO] |  +- org.postgresql:postgresql:jar:42.7.2:provided
+[INFO] |  |  \- org.checkerframework:checker-qual:jar:3.42.0:provided
+[INFO] |  +- net.sourceforge.jtds:jtds:jar:1.3.1:provided
+[INFO] |  +- com.microsoft.sqlserver:mssql-jdbc:jar:9.4.1.jre11:provided
+[INFO] |  +- com.google.guava:guava:jar:32.0.1-jre:provided
+[INFO] |  |  +- com.google.guava:failureaccess:jar:1.0.1:provided
+[INFO] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:provided
+[INFO] |  |  \- com.google.j2objc:j2objc-annotations:jar:2.8:provided
+[INFO] |  \- com.github.jgonian:commons-ip-math:jar:1.32:provided
+[INFO] \- org.igniterealtime.openfire:xmppserver:jar:taglib:4.10.0-SNAPSHOT:provided
+[INFO] 
+[INFO] --------------< org.igniterealtime.openfire:distribution >--------------
+[INFO] Building Distribution 4.10.0-SNAPSHOT                              [7/7]
+[INFO] --------------------------------[ pom ]---------------------------------
+Downloading from igniterealtime: https://igniterealtime.org/archiva/repository/maven/org/igniterealtime/openfire/starter/4.10.0-SNAPSHOT/maven-metadata.xml
+Downloading from ej-technologies: https://maven.ej-technologies.com/repository/org/igniterealtime/openfire/starter/4.10.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 373 B
+                   
+Downloaded from igniterealtime: https://igniterealtime.org/archiva/repository/maven/org/igniterealtime/openfire/starter/4.10.0-SNAPSHOT/maven-metadata.xml (373 B at 1.1 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.1:tree (default-cli) @ distribution ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+Downloading from ej-technologies: https://maven.ej-technologies.com/repository/org/igniterealtime/openfire/xmppserver/4.10.0-SNAPSHOT/maven-metadata.xml
+[INFO] org.igniterealtime.openfire:distribution:pom:4.10.0-SNAPSHOT
+[INFO] +- org.igniterealtime.openfire:xmppserver:jar:4.10.0-SNAPSHOT:compile
+[INFO] |  +- org.igniterealtime.openfire:i18n:jar:4.10.0-SNAPSHOT:compile
+[INFO] |  +- org.igniterealtime:tinder:jar:2.0.0:compile
+[INFO] |  |  +- net.jcip:jcip-annotations:jar:1.0:compile
+[INFO] |  |  +- org.gnu.inet:libidn:jar:1.35:compile
+[INFO] |  |  \- com.github.ben-manes.caffeine:caffeine:jar:2.7.0:compile
+[INFO] |  +- org.dom4j:dom4j:jar:2.1.4:compile
+[INFO] |  +- jaxen:jaxen:jar:1.2.0:compile
+[INFO] |  +- xpp3:xpp3:jar:1.1.4c:compile
+[INFO] |  +- org.eclipse.jetty:jetty-server:jar:10.0.18:compile
+[INFO] |  |  +- org.eclipse.jetty.toolchain:jetty-servlet-api:jar:4.0.6:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-http:jar:10.0.18:compile
+[INFO] |  |  \- org.eclipse.jetty:jetty-io:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:jetty-servlets:jar:10.0.18:compile
+[INFO] |  |  \- org.eclipse.jetty:jetty-util:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:jetty-webapp:jar:10.0.18:compile
+[INFO] |  |  +- org.eclipse.jetty:jetty-servlet:jar:10.0.18:compile
+[INFO] |  |  |  \- org.eclipse.jetty:jetty-security:jar:10.0.18:compile
+[INFO] |  |  \- org.eclipse.jetty:jetty-xml:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:jetty-jmx:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:jetty-plus:jar:10.0.18:compile
+[INFO] |  |  +- jakarta.transaction:jakarta.transaction-api:jar:1.3.3:compile
+[INFO] |  |  \- org.eclipse.jetty:jetty-jndi:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:jetty-annotations:jar:10.0.18:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  +- org.ow2.asm:asm:jar:9.6:compile
+[INFO] |  |  \- org.ow2.asm:asm-commons:jar:9.6:compile
+[INFO] |  |     \- org.ow2.asm:asm-tree:jar:9.6:compile
+[INFO] |  +- org.eclipse.jetty.websocket:websocket-jetty-server:jar:10.0.18:compile
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-jetty-api:jar:10.0.18:compile
+[INFO] |  |  +- org.eclipse.jetty.websocket:websocket-jetty-common:jar:10.0.18:compile
+[INFO] |  |  |  \- org.eclipse.jetty.websocket:websocket-core-common:jar:10.0.18:compile
+[INFO] |  |  \- org.eclipse.jetty.websocket:websocket-servlet:jar:10.0.18:compile
+[INFO] |  |     \- org.eclipse.jetty.websocket:websocket-core-server:jar:10.0.18:compile
+[INFO] |  +- org.eclipse.jetty:apache-jsp:jar:10.0.18:compile
+[INFO] |  |  \- org.mortbay.jasper:apache-jsp:jar:9.0.52:compile
+[INFO] |  |     +- org.eclipse.jetty.toolchain:jetty-schemas:jar:4.0.3:compile
+[INFO] |  |     +- org.mortbay.jasper:apache-el:jar:9.0.52:compile
+[INFO] |  |     \- org.eclipse.jdt:ecj:jar:3.26.0:compile
+[INFO] |  +- org.apache.taglibs:taglibs-standard-impl:jar:1.2.5:compile
+[INFO] |  +- org.apache.taglibs:taglibs-standard-spec:jar:1.2.5:compile
+[INFO] |  +- io.netty:netty-all:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-buffer:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-dns:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-haproxy:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-http:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-http2:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-memcache:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-mqtt:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-redis:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-smtp:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-socks:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-stomp:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-codec-xml:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-common:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-handler:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-handler-proxy:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-handler-ssl-ocsp:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-resolver:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-resolver-dns:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport-rxtx:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport-sctp:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport-udt:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport-classes-epoll:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport-classes-kqueue:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-resolver-dns-classes-macos:jar:4.1.108.Final:compile
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.108.Final:runtime
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-aarch_64:4.1.108.Final:runtime
+[INFO] |  |  +- io.netty:netty-transport-native-epoll:jar:linux-riscv64:4.1.108.Final:runtime
+[INFO] |  |  +- io.netty:netty-transport-native-kqueue:jar:osx-x86_64:4.1.108.Final:runtime
+[INFO] |  |  +- io.netty:netty-transport-native-kqueue:jar:osx-aarch_64:4.1.108.Final:runtime
+[INFO] |  |  +- io.netty:netty-resolver-dns-native-macos:jar:osx-x86_64:4.1.108.Final:runtime
+[INFO] |  |  \- io.netty:netty-resolver-dns-native-macos:jar:osx-aarch_64:4.1.108.Final:runtime
+[INFO] |  +- com.jcraft:jzlib:jar:1.1.3:compile
+[INFO] |  +- org.bouncycastle:bcpg-jdk18on:jar:1.78.1:compile
+[INFO] |  |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO] |  +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO] |  +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-slf4j2-impl:jar:2.20.0:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.20.0:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-core:jar:2.20.0:compile
+[INFO] |  +- org.slf4j:jcl-over-slf4j:jar:2.0.9:compile
+[INFO] |  +- org.fusesource.jansi:jansi:jar:1.18:compile
+[INFO] |  +- com.sun.mail:javax.mail:jar:1.6.2:compile
+[INFO] |  |  \- javax.activation:activation:jar:1.1:compile
+[INFO] |  +- jmdns:jmdns:jar:1.0:compile
+[INFO] |  +- org.apache.commons:commons-dbcp2:jar:2.9.0:compile
+[INFO] |  +- org.apache.commons:commons-pool2:jar:2.9.0:compile
+[INFO] |  +- org.apache.httpcomponents:httpclient:jar:4.5.13:compile
+[INFO] |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.13:compile
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.9:compile
+[INFO] |  +- org.apache.commons:commons-text:jar:1.10.0:compile
+[INFO] |  +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] |  +- com.cenqua.shaj:shaj:jar:0.5:compile
+[INFO] |  +- org.jsmpp:jsmpp:jar:2.3.10:compile
+[INFO] |  +- opensymphony:sitemesh:jar:2.4.2:compile
+[INFO] |  +- commons-fileupload:commons-fileupload:jar:1.5:compile
+[INFO] |  |  \- commons-io:commons-io:jar:2.11.0:compile
+[INFO] |  +- org.directwebremoting:dwr:jar:3.0.2-RELEASE:compile
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.3.1:compile
+[INFO] |  |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
+[INFO] |  +- org.glassfish.jaxb:jaxb-runtime:jar:2.3.3:compile
+[INFO] |  |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile
+[INFO] |  |  +- org.glassfish.jaxb:txw2:jar:2.3.3:compile
+[INFO] |  |  +- com.sun.istack:istack-commons-runtime:jar:3.0.11:compile
+[INFO] |  |  \- com.sun.activation:jakarta.activation:jar:1.2.2:runtime
+[INFO] |  +- com.twelvemonkeys.imageio:imageio-bmp:jar:3.9.4:compile
+[INFO] |  |  +- com.twelvemonkeys.imageio:imageio-core:jar:3.9.4:compile
+[INFO] |  |  +- com.twelvemonkeys.common:common-lang:jar:3.9.4:compile
+[INFO] |  |  +- com.twelvemonkeys.common:common-io:jar:3.9.4:compile
+[INFO] |  |  \- com.twelvemonkeys.common:common-image:jar:3.9.4:compile
+[INFO] |  +- org.json:json:jar:20231013:compile
+[INFO] |  +- org.hsqldb:hsqldb:jar:2.7.1:compile
+[INFO] |  +- com.mysql:mysql-connector-j:jar:8.2.0:compile
+[INFO] |  +- org.postgresql:postgresql:jar:42.7.2:compile
+[INFO] |  |  \- org.checkerframework:checker-qual:jar:3.42.0:compile
+[INFO] |  +- net.sourceforge.jtds:jtds:jar:1.3.1:compile
+[INFO] |  +- com.microsoft.sqlserver:mssql-jdbc:jar:9.4.1.jre11:compile
+[INFO] |  +- com.google.guava:guava:jar:32.0.1-jre:compile
+[INFO] |  |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[INFO] |  |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[INFO] |  \- com.github.jgonian:commons-ip-math:jar:1.32:compile
+[INFO] +- org.igniterealtime.openfire:starter:jar:4.10.0-SNAPSHOT:provided
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.9:compile
+[INFO] \- org.igniterealtime.openfire.plugins:search:jar:openfire-plugin-assembly:1.7.4:provided
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Parent 4.10.0-SNAPSHOT:
+[INFO] 
+[INFO] Parent ............................................. SUCCESS [  0.414 s]
+[INFO] Internationalization files for Openfire ............ SUCCESS [  0.013 s]
+[INFO] Core XMPP Server ................................... SUCCESS [  1.935 s]
+[INFO] Starter for Openfire ............................... SUCCESS [  3.506 s]
+[INFO] Openfire Plugins ................................... SUCCESS [  0.685 s]
+[INFO] Openfire Plugin Assembly Descriptor ................ SUCCESS [  0.042 s]
+[INFO] Distribution ....................................... SUCCESS [  7.027 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  14.383 s
+[INFO] Finished at: 2024-10-24T08:15:58Z
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,76 @@
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 1 modules...
+[INFO] Installing Nexus Staging features:
+[INFO]   ... total of 1 executions of maven-deploy-plugin replaced with nexus-staging-maven-plugin
+[INFO] 
+[INFO] ------------------< io.github.classgraph:classgraph >-------------------
+[INFO] Building ClassGraph 4.8.176-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ classgraph ---
+[INFO] io.github.classgraph:classgraph:jar:4.8.176-SNAPSHOT
+[INFO] +- io.github.toolfactory:narcissus:jar:1.0.7:compile
+[INFO] +- io.github.toolfactory:jvm-driver:jar:9.7.1:compile
+[INFO] |  \- (io.github.toolfactory:narcissus:jar:1.0.7:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.10.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.10.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- org.openjdk.jmh:jmh-core:jar:1.37:test
+[INFO] |  +- net.sf.jopt-simple:jopt-simple:jar:5.0.4:test
+[INFO] |  \- org.apache.commons:commons-math3:jar:3.6.1:test
+[INFO] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.37:test
+[INFO] |  \- (org.openjdk.jmh:jmh-core:jar:1.37:test - omitted for duplicate)
+[INFO] +- org.assertj:assertj-core:jar:3.25.3:test
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.11:test
+[INFO] +- javax.enterprise:cdi-api:jar:2.0:test
+[INFO] |  +- javax.el:javax.el-api:jar:3.0.0:test
+[INFO] |  +- javax.interceptor:javax.interceptor-api:jar:1.2:test
+[INFO] |  \- javax.inject:javax.inject:jar:1:test
+[INFO] +- org.ops4j.pax.url:pax-url-aether:jar:2.6.14:test
+[INFO] |  +- org.ops4j.pax.url:pax-url-aether-support:jar:2.6.14:test
+[INFO] |  |  \- org.apache.maven.resolver:maven-resolver-impl:jar:1.8.2:test
+[INFO] |  |     +- org.apache.maven.resolver:maven-resolver-api:jar:1.8.2:test
+[INFO] |  |     +- org.apache.maven.resolver:maven-resolver-spi:jar:1.8.2:test
+[INFO] |  |     |  \- (org.apache.maven.resolver:maven-resolver-api:jar:1.8.2:test - omitted for duplicate)
+[INFO] |  |     +- org.apache.maven.resolver:maven-resolver-named-locks:jar:1.8.2:test
+[INFO] |  |     |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for duplicate)
+[INFO] |  |     +- org.apache.maven.resolver:maven-resolver-util:jar:1.8.2:test
+[INFO] |  |     |  \- (org.apache.maven.resolver:maven-resolver-api:jar:1.8.2:test - omitted for duplicate)
+[INFO] |  |     +- org.apache.commons:commons-lang3:jar:3.12.0:test
+[INFO] |  |     +- javax.annotation:javax.annotation-api:jar:1.3.2:test
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 1.7.32)
+[INFO] |  \- org.slf4j:jcl-over-slf4j:jar:1.7.32:test
+[INFO] |     \- (org.slf4j:slf4j-api:jar:1.7.32:test - omitted for conflict with 2.0.13)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.13:test
+[INFO] +- org.slf4j:slf4j-jdk14:jar:2.0.13:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.13:test - omitted for duplicate)
+[INFO] +- org.hibernate.javax.persistence:hibernate-jpa-2.1-api:jar:1.0.2.Final:test
+[INFO] +- com.google.jimfs:jimfs:jar:1.3.0:test
+[INFO] |  \- com.google.guava:guava:jar:32.1.1-jre:test
+[INFO] |     +- com.google.guava:failureaccess:jar:1.0.1:test
+[INFO] |     +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:test
+[INFO] |     +- com.google.code.findbugs:jsr305:jar:3.0.2:test
+[INFO] |     +- org.checkerframework:checker-qual:jar:3.33.0:test
+[INFO] |     +- com.google.errorprone:error_prone_annotations:jar:2.18.0:test
+[INFO] |     \- com.google.j2objc:j2objc-annotations:jar:2.8:test
+[INFO] +- jakarta.validation:jakarta.validation-api:jar:3.0.2:test
+[INFO] \- org.eclipse.jdt:org.eclipse.jdt.annotation:jar:2.3.0:provided
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.521 s
+[INFO] Finished at: 2024-10-24T10:36:45Z
+[INFO] ------------------------------------------------------------------------

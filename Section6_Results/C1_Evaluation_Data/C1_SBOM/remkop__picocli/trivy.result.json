@@ -1,0 +1,208 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:6e5654e6-5dc1-426d-8c09-ae78faa648e7",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T11:41:14+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "8713ff3d-fc52-48c2-bcf6-1fd123150897",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/remkop__picocli",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "659f60c0-412b-4e5c-a0d8-b52470de144b",
+      "type": "application",
+      "name": "picocli-examples/generate-man-pages/example-maven-project/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6a482c9b-f09e-4de6-9064-195210f00cd6",
+      "type": "application",
+      "name": "picocli-examples/annotation-processing/example-maven-project-simple/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "914d5f51-47a6-43a9-a059-174a9bab4693",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "cd1221f6-8d8e-4e28-b6fc-95b3e5c8c719",
+      "type": "application",
+      "name": "picocli-examples/annotation-processing/example-maven-project-shading/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/info.picocli/picocli@4.0.0-alpha-3",
+      "type": "library",
+      "name": "info.picocli:picocli",
+      "version": "4.0.0-alpha-3",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/info.picocli/picocli@4.0.0-alpha-3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "info.picocli:picocli:4.0.0-alpha-3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/info.picocli/picocli@4.7.6",
+      "type": "library",
+      "name": "info.picocli:picocli",
+      "version": "4.7.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/info.picocli/picocli@4.7.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "info.picocli:picocli:4.7.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.myorg.myproject/myapp@1.0-SNAPSHOT",
+      "type": "library",
+      "name": "org.myorg.myproject:myapp",
+      "version": "1.0-SNAPSHOT",
+      "purl": "pkg:maven/org.myorg.myproject/myapp@1.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.myorg.myproject:myapp:1.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "659f60c0-412b-4e5c-a0d8-b52470de144b",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.7.6",
+        "pkg:maven/org.myorg.myproject/myapp@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "6a482c9b-f09e-4de6-9064-195210f00cd6",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.7.6",
+        "pkg:maven/org.myorg.myproject/myapp@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "8713ff3d-fc52-48c2-bcf6-1fd123150897",
+      "dependsOn": [
+        "659f60c0-412b-4e5c-a0d8-b52470de144b",
+        "6a482c9b-f09e-4de6-9064-195210f00cd6",
+        "914d5f51-47a6-43a9-a059-174a9bab4693",
+        "cd1221f6-8d8e-4e28-b6fc-95b3e5c8c719"
+      ]
+    },
+    {
+      "ref": "914d5f51-47a6-43a9-a059-174a9bab4693",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.0.0-alpha-3"
+      ]
+    },
+    {
+      "ref": "cd1221f6-8d8e-4e28-b6fc-95b3e5c8c719",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.7.6",
+        "pkg:maven/org.myorg.myproject/myapp@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/info.picocli/picocli@4.0.0-alpha-3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/info.picocli/picocli@4.7.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.myorg.myproject/myapp@1.0-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.7.6"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:d66e0358-3bbc-42ea-82fa-f36818e6a596",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T10:36:50+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "91c153eb-3957-433f-8583-832a7d5a5e2b",
+      "type": "application",
+      "name": "/home/dataset/rebuild2/classgraph__classgraph",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "b453dc0b-7ac6-413e-96c7-cad1b4cb1d93",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.github.classgraph/classgraph@4.8.176-SNAPSHOT",
+      "type": "library",
+      "name": "io.github.classgraph:classgraph",
+      "version": "4.8.176-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "The MIT License (MIT)"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.github.classgraph/classgraph@4.8.176-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.github.classgraph:classgraph:4.8.176-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "91c153eb-3957-433f-8583-832a7d5a5e2b",
+      "dependsOn": [
+        "b453dc0b-7ac6-413e-96c7-cad1b4cb1d93"
+      ]
+    },
+    {
+      "ref": "b453dc0b-7ac6-413e-96c7-cad1b4cb1d93",
+      "dependsOn": [
+        "pkg:maven/io.github.classgraph/classgraph@4.8.176-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.github.classgraph/classgraph@4.8.176-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

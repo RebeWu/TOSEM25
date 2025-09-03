@@ -1,0 +1,425 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] netdisk-fast-download                                              [pom]
+[INFO] core                                                               [jar]
+[INFO] core-database                                                      [jar]
+[INFO] parser                                                             [jar]
+[INFO] web-service                                                        [jar]
+[INFO] 
+[INFO] -------------------< cn.qaiu:netdisk-fast-download >--------------------
+[INFO] Building netdisk-fast-download 0.1.7                               [1/5]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ netdisk-fast-download ---
+[INFO] cn.qaiu:netdisk-fast-download:pom:0.1.7
+[INFO] 
+[INFO] ----------------------------< cn.qaiu:core >----------------------------
+[INFO] Building core 0.1.7                                                [2/5]
+[INFO]   from core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ core ---
+[INFO] cn.qaiu:core:jar:0.1.7
+[INFO] +- ch.qos.logback:logback-classic:jar:1.4.12:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.4.12:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.7:compile - omitted for conflict with 2.0.5)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.5:compile
+[INFO] +- io.vertx:vertx-web:jar:4.5.6:compile
+[INFO] |  +- io.vertx:vertx-web-common:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-auth-common:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-bridge-common:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  \- io.vertx:vertx-core:jar:4.5.6:compile
+[INFO] |     +- io.netty:netty-common:jar:4.1.108.Final:compile
+[INFO] |     +- io.netty:netty-buffer:jar:4.1.108.Final:compile
+[INFO] |     |  \- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-transport:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-handler:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:compile
+[INFO] |     |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  \- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- io.netty:netty-codec:jar:4.1.108.Final:compile
+[INFO] |     |     +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |     +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |     \- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-handler-proxy:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- io.netty:netty-codec-socks:jar:4.1.108.Final:compile
+[INFO] |     |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  \- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-codec-http:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-codec-http:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-codec-http2:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-codec-http:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-resolver:jar:4.1.108.Final:compile
+[INFO] |     |  \- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-resolver-dns:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- io.netty:netty-codec-dns:jar:4.1.108.Final:compile
+[INFO] |     |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  \- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     \- (com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile - omitted for duplicate)
+[INFO] +- io.vertx:vertx-codegen:jar:4.5.6:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile
+[INFO] +- io.vertx:vertx-config:jar:4.5.6:compile
+[INFO] |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] +- io.vertx:vertx-config-yaml:jar:4.5.6:compile
+[INFO] |  +- (io.vertx:vertx-config:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- org.yaml:snakeyaml:jar:2.0:compile
+[INFO] |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] +- io.vertx:vertx-service-proxy:jar:4.5.6:compile
+[INFO] |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] +- io.vertx:vertx-web-proxy:jar:4.5.6:compile
+[INFO] |  +- (io.vertx:vertx-web:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-http-proxy:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] +- org.reflections:reflections:jar:0.10.2:compile
+[INFO] |  +- org.javassist:javassist:jar:3.28.0-GA:compile
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.7:compile - version managed from 1.7.32; omitted for conflict with 2.0.5)
+[INFO] +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[INFO] +- com.melloware:commons-beanutils2:jar:2.0.0:compile
+[INFO] |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.16.1:compile (version managed from 2.14.2)
+[INFO] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile - version managed from 2.14.2; omitted for duplicate)
+[INFO] \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.14.2:compile
+[INFO]    +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.16.1:compile - version managed from 2.14.2; omitted for duplicate)
+[INFO]    +- (com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile - version managed from 2.14.2; omitted for duplicate)
+[INFO]    \- (com.fasterxml.jackson.core:jackson-databind:jar:2.16.1:compile - version managed from 2.14.2; omitted for conflict with 2.14.2)
+[INFO] 
+[INFO] -----------------------< cn.qaiu:core-database >------------------------
+[INFO] Building core-database 0.1.7                                       [3/5]
+[INFO]   from core-database/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ core-database ---
+[INFO] cn.qaiu:core-database:jar:0.1.7
+[INFO] +- cn.qaiu:core:jar:0.1.7:compile
+[INFO] |  +- ch.qos.logback:logback-classic:jar:1.4.12:compile
+[INFO] |  |  +- ch.qos.logback:logback-core:jar:1.4.12:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.7:compile - version managed from 2.0.5; omitted for duplicate)
+[INFO] |  +- org.slf4j:slf4j-api:jar:2.0.7:compile
+[INFO] |  +- io.vertx:vertx-web:jar:4.5.6:compile
+[INFO] |  |  +- io.vertx:vertx-web-common:jar:4.5.6:compile
+[INFO] |  |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  |  +- io.vertx:vertx-auth-common:jar:4.5.6:compile
+[INFO] |  |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  |  +- io.vertx:vertx-bridge-common:jar:4.5.6:compile
+[INFO] |  |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- (io.vertx:vertx-codegen:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-config:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-config-yaml:jar:4.5.6:compile
+[INFO] |  |  +- (io.vertx:vertx-config:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  |  +- org.yaml:snakeyaml:jar:2.0:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-service-proxy:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-web-proxy:jar:4.5.6:compile
+[INFO] |  |  +- (io.vertx:vertx-web:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  |  +- io.vertx:vertx-http-proxy:jar:4.5.6:compile
+[INFO] |  |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- org.reflections:reflections:jar:0.10.2:compile
+[INFO] |  |  +- org.javassist:javassist:jar:3.28.0-GA:compile
+[INFO] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.7:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.12.0:compile - omitted for duplicate)
+[INFO] |  +- com.melloware:commons-beanutils2:jar:2.0.0:compile
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.16.1:compile (version managed from 2.14.2)
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.16.1:compile
+[INFO] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.16.1:compile (version managed from 2.14.2)
+[INFO] |     +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile - omitted for duplicate)
+[INFO] |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.16.1:compile - version managed from 2.14.2; omitted for duplicate)
+[INFO] +- com.h2database:h2:jar:2.2.220:compile
+[INFO] +- com.zaxxer:HikariCP:jar:5.0.1:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.7:compile - version managed from 2.0.0-alpha1; omitted for duplicate)
+[INFO] +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[INFO] +- io.vertx:vertx-codegen:jar:4.5.6:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile
+[INFO] +- io.vertx:vertx-sql-client-templates:jar:4.5.6:compile
+[INFO] |  \- io.vertx:vertx-sql-client:jar:4.5.6:compile
+[INFO] |     \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] \- io.vertx:vertx-jdbc-client:jar:4.5.6:compile
+[INFO]    +- io.vertx:vertx-core:jar:4.5.6:compile
+[INFO]    |  +- io.netty:netty-common:jar:4.1.108.Final:compile
+[INFO]    |  +- io.netty:netty-buffer:jar:4.1.108.Final:compile
+[INFO]    |  |  \- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  +- io.netty:netty-transport:jar:4.1.108.Final:compile
+[INFO]    |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  \- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  +- io.netty:netty-handler:jar:4.1.108.Final:compile
+[INFO]    |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:compile
+[INFO]    |  |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  \- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  \- io.netty:netty-codec:jar:4.1.108.Final:compile
+[INFO]    |  |     +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |     +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |     \- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  +- io.netty:netty-handler-proxy:jar:4.1.108.Final:compile
+[INFO]    |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- io.netty:netty-codec-socks:jar:4.1.108.Final:compile
+[INFO]    |  |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  \- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  \- (io.netty:netty-codec-http:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  +- io.netty:netty-codec-http:jar:4.1.108.Final:compile
+[INFO]    |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  \- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  +- io.netty:netty-codec-http2:jar:4.1.108.Final:compile
+[INFO]    |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  \- (io.netty:netty-codec-http:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  +- io.netty:netty-resolver:jar:4.1.108.Final:compile
+[INFO]    |  |  \- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  +- io.netty:netty-resolver-dns:jar:4.1.108.Final:compile
+[INFO]    |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  +- io.netty:netty-codec-dns:jar:4.1.108.Final:compile
+[INFO]    |  |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  |  \- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  |  \- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO]    |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile - omitted for duplicate)
+[INFO]    +- (io.vertx:vertx-sql-client:jar:4.5.6:compile - omitted for duplicate)
+[INFO]    \- com.mchange:c3p0:jar:0.9.5.5:compile
+[INFO]       \- com.mchange:mchange-commons-java:jar:0.2.19:compile
+[INFO] 
+[INFO] ---------------------------< cn.qaiu:parser >---------------------------
+[INFO] Building parser 0.1.7                                              [4/5]
+[INFO]   from parser/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ parser ---
+[INFO] cn.qaiu:parser:jar:0.1.7
+[INFO] +- ch.qos.logback:logback-classic:jar:1.4.12:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.4.12:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.7:compile - omitted for conflict with 2.0.5)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.5:compile
+[INFO] +- io.vertx:vertx-web-client:jar:4.5.6:compile
+[INFO] |  +- io.vertx:vertx-uri-template:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-web-common:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  +- io.vertx:vertx-auth-common:jar:4.5.6:compile
+[INFO] |  |  \- (io.vertx:vertx-core:jar:4.5.6:compile - omitted for duplicate)
+[INFO] |  \- io.vertx:vertx-core:jar:4.5.6:compile
+[INFO] |     +- io.netty:netty-common:jar:4.1.108.Final:compile
+[INFO] |     +- io.netty:netty-buffer:jar:4.1.108.Final:compile
+[INFO] |     |  \- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-transport:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-handler:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:compile
+[INFO] |     |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  \- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- io.netty:netty-codec:jar:4.1.108.Final:compile
+[INFO] |     |     +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |     +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |     \- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-handler-proxy:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- io.netty:netty-codec-socks:jar:4.1.108.Final:compile
+[INFO] |     |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  \- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-codec-http:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-codec-http:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-codec-http2:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-codec-http:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-resolver:jar:4.1.108.Final:compile
+[INFO] |     |  \- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     +- io.netty:netty-resolver-dns:jar:4.1.108.Final:compile
+[INFO] |     |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-resolver:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  +- io.netty:netty-codec-dns:jar:4.1.108.Final:compile
+[INFO] |     |  |  +- (io.netty:netty-common:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-buffer:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  +- (io.netty:netty-transport:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  |  \- (io.netty:netty-codec:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     |  \- (io.netty:netty-handler:jar:4.1.108.Final:compile - omitted for duplicate)
+[INFO] |     \- com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile
+[INFO] +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[INFO] +- org.openjdk.nashorn:nashorn-core:jar:15.4:compile
+[INFO] |  +- org.ow2.asm:asm:jar:7.3.1:compile
+[INFO] |  +- org.ow2.asm:asm-commons:jar:7.3.1:compile
+[INFO] |  |  +- (org.ow2.asm:asm:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |  |  +- (org.ow2.asm:asm-tree:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |  |  \- org.ow2.asm:asm-analysis:jar:7.3.1:compile
+[INFO] |  |     \- (org.ow2.asm:asm-tree:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |  +- org.ow2.asm:asm-tree:jar:7.3.1:compile
+[INFO] |  |  \- (org.ow2.asm:asm:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |  \- org.ow2.asm:asm-util:jar:7.3.1:compile
+[INFO] |     +- (org.ow2.asm:asm:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |     +- (org.ow2.asm:asm-tree:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |     \- (org.ow2.asm:asm-analysis:jar:7.3.1:compile - omitted for duplicate)
+[INFO] \- junit:junit:jar:4.13.2:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] ------------------------< cn.qaiu:web-service >-------------------------
+[INFO] Building web-service 0.1.7                                         [5/5]
+[INFO]   from web-service/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ web-service ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] cn.qaiu:web-service:jar:0.1.7
+[INFO] +- cn.qaiu:core:jar:0.1.7:compile
+[INFO] |  +- io.vertx:vertx-web:jar:4.5.6:compile
+[INFO] |  |  +- io.vertx:vertx-web-common:jar:4.5.6:compile
+[INFO] |  |  +- io.vertx:vertx-auth-common:jar:4.5.6:compile
+[INFO] |  |  +- io.vertx:vertx-bridge-common:jar:4.5.6:compile
+[INFO] |  |  \- io.vertx:vertx-core:jar:4.5.6:compile
+[INFO] |  |     +- io.netty:netty-common:jar:4.1.108.Final:compile
+[INFO] |  |     +- io.netty:netty-buffer:jar:4.1.108.Final:compile
+[INFO] |  |     +- io.netty:netty-transport:jar:4.1.108.Final:compile
+[INFO] |  |     +- io.netty:netty-handler:jar:4.1.108.Final:compile
+[INFO] |  |     |  +- io.netty:netty-transport-native-unix-common:jar:4.1.108.Final:compile
+[INFO] |  |     |  \- io.netty:netty-codec:jar:4.1.108.Final:compile
+[INFO] |  |     +- io.netty:netty-handler-proxy:jar:4.1.108.Final:compile
+[INFO] |  |     |  \- io.netty:netty-codec-socks:jar:4.1.108.Final:compile
+[INFO] |  |     +- io.netty:netty-codec-http:jar:4.1.108.Final:compile
+[INFO] |  |     +- io.netty:netty-codec-http2:jar:4.1.108.Final:compile
+[INFO] |  |     +- io.netty:netty-resolver:jar:4.1.108.Final:compile
+[INFO] |  |     \- io.netty:netty-resolver-dns:jar:4.1.108.Final:compile
+[INFO] |  |        \- io.netty:netty-codec-dns:jar:4.1.108.Final:compile
+[INFO] |  +- io.vertx:vertx-codegen:jar:4.5.6:compile
+[INFO] |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.16.1:compile
+[INFO] |  +- io.vertx:vertx-config:jar:4.5.6:compile
+[INFO] |  +- io.vertx:vertx-config-yaml:jar:4.5.6:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:2.0:compile
+[INFO] |  +- io.vertx:vertx-service-proxy:jar:4.5.6:compile
+[INFO] |  +- io.vertx:vertx-web-proxy:jar:4.5.6:compile
+[INFO] |  |  \- io.vertx:vertx-http-proxy:jar:4.5.6:compile
+[INFO] |  +- org.reflections:reflections:jar:0.10.2:compile
+[INFO] |  |  +- org.javassist:javassist:jar:3.28.0-GA:compile
+[INFO] |  |  \- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.12.0:compile
+[INFO] |  +- com.melloware:commons-beanutils2:jar:2.0.0:compile
+[INFO] |  |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.16.1:compile
+[INFO] |  |  \- com.fasterxml.jackson.core:jackson-annotations:jar:2.16.1:compile
+[INFO] |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.16.1:compile
+[INFO] +- cn.qaiu:core-database:jar:0.1.7:compile
+[INFO] |  +- com.h2database:h2:jar:2.2.220:compile
+[INFO] |  +- com.zaxxer:HikariCP:jar:5.0.1:compile
+[INFO] |  +- io.vertx:vertx-sql-client-templates:jar:4.5.6:compile
+[INFO] |  |  \- io.vertx:vertx-sql-client:jar:4.5.6:compile
+[INFO] |  \- io.vertx:vertx-jdbc-client:jar:4.5.6:compile
+[INFO] |     \- com.mchange:c3p0:jar:0.9.5.5:compile
+[INFO] |        \- com.mchange:mchange-commons-java:jar:0.2.19:compile
+[INFO] +- cn.qaiu:parser:jar:0.1.7:compile
+[INFO] |  +- io.vertx:vertx-web-client:jar:4.5.6:compile
+[INFO] |  |  \- io.vertx:vertx-uri-template:jar:4.5.6:compile
+[INFO] |  \- org.openjdk.nashorn:nashorn-core:jar:15.4:compile
+[INFO] |     +- org.ow2.asm:asm:jar:7.3.1:compile
+[INFO] |     +- org.ow2.asm:asm-commons:jar:7.3.1:compile
+[INFO] |     |  \- org.ow2.asm:asm-analysis:jar:7.3.1:compile
+[INFO] |     +- org.ow2.asm:asm-tree:jar:7.3.1:compile
+[INFO] |     \- org.ow2.asm:asm-util:jar:7.3.1:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.26:provided
+[INFO] +- ch.qos.logback:logback-classic:jar:1.4.12:compile
+[INFO] |  \- ch.qos.logback:logback-core:jar:1.4.12:compile
+[INFO] +- org.fusesource.jansi:jansi:jar:1.17.1:compile
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.5:compile
+[INFO] \- junit:junit:jar:4.13.2:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for netdisk-fast-download 0.1.7:
+[INFO] 
+[INFO] netdisk-fast-download .............................. SUCCESS [  1.401 s]
+[INFO] core ............................................... SUCCESS [  1.360 s]
+[INFO] core-database ...................................... SUCCESS [  0.307 s]
+[INFO] parser ............................................. SUCCESS [  0.163 s]
+[INFO] web-service ........................................ SUCCESS [  1.487 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.466 s
+[INFO] Finished at: 2024-10-23T13:18:57Z
+[INFO] ------------------------------------------------------------------------

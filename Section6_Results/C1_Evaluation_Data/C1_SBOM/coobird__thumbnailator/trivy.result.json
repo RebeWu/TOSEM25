@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:d332b670-1504-4af3-a139-c03b39dddccd",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T08:17:52+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "34be8e2f-13ff-4d69-8b28-361039d246dd",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/coobird__thumbnailator",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "4a2284ad-3bbe-4adf-aafe-6d671a9a7a19",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.coobird/thumbnailator@0.4.20",
+      "type": "library",
+      "name": "net.coobird:thumbnailator",
+      "version": "0.4.20",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.coobird/thumbnailator@0.4.20",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.coobird:thumbnailator:0.4.20"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "34be8e2f-13ff-4d69-8b28-361039d246dd",
+      "dependsOn": [
+        "4a2284ad-3bbe-4adf-aafe-6d671a9a7a19"
+      ]
+    },
+    {
+      "ref": "4a2284ad-3bbe-4adf-aafe-6d671a9a7a19",
+      "dependsOn": [
+        "pkg:maven/net.coobird/thumbnailator@0.4.20"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.coobird/thumbnailator@0.4.20",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

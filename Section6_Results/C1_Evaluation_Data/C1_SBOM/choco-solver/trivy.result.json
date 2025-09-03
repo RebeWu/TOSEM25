@@ -1,0 +1,878 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:90259ee7-43f2-4856-922e-60b43d09dcc2",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2025-06-05T08:14:27+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "8aa6ea00-ea14-42fa-8b88-62754dd188c2",
+      "type": "application",
+      "name": "/home/dataset/rebuild250605_single/choco-solver",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "0e5e59e7-d734-49ab-baf5-a5888099a84f",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "3702acd7-1876-4c58-b81a-e922455ece97",
+      "type": "application",
+      "name": "examples/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "425a5fd6-0289-456b-8e6b-3c76f3332b29",
+      "type": "application",
+      "name": "solver/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "99363de8-60b6-49d0-9e2a-72182105bc67",
+      "type": "application",
+      "name": "parsers/src/main/minizinc/requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f915d57b-b554-486e-a5ad-979d21118be9",
+      "type": "application",
+      "name": "parsers/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/args4j/args4j@2.33",
+      "type": "library",
+      "name": "args4j:args4j",
+      "version": "2.33",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/args4j/args4j@2.33",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "args4j:args4j:2.33"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.ibm.icu/icu4j@69.1",
+      "type": "library",
+      "name": "com.ibm.icu:icu4j",
+      "version": "69.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Unicode/ICU License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.ibm.icu/icu4j@69.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.ibm.icu:icu4j:69.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+      "type": "library",
+      "name": "dk.brics.automaton:automaton",
+      "version": "1.11-8",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "dk.brics.automaton:automaton:1.11-8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/javax.json/javax.json-api@1.1.2",
+      "type": "library",
+      "name": "javax.json:javax.json-api",
+      "version": "1.1.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dual license consisting of the CDDL v1.1"
+          }
+        },
+        {
+          "license": {
+            "name": "GPL v2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/javax.json/javax.json-api@1.1.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "javax.json:javax.json-api:1.1.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/junit/junit@4.13.1",
+      "type": "library",
+      "name": "junit:junit",
+      "version": "4.13.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Eclipse Public License 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "junit:junit:4.13.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+      "type": "library",
+      "name": "net.sf.trove4j:trove4j",
+      "version": "3.0.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License 2.1"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.sf.trove4j:trove4j:3.0.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.abego.treelayout/org.abego.treelayout.core@1.0.3",
+      "type": "library",
+      "name": "org.abego.treelayout:org.abego.treelayout.core",
+      "version": "1.0.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD 3-Clause \"New\""
+          }
+        },
+        {
+          "license": {
+            "name": "\"Revised\" License (BSD-3-Clause)"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.abego.treelayout/org.abego.treelayout.core@1.0.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.abego.treelayout:org.abego.treelayout.core:1.0.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/ST4@4.3.1",
+      "type": "library",
+      "name": "org.antlr:ST4",
+      "version": "4.3.1",
+      "purl": "pkg:maven/org.antlr/ST4@4.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.antlr:ST4:4.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/antlr-runtime@3.5.2",
+      "type": "library",
+      "name": "org.antlr:antlr-runtime",
+      "version": "3.5.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD licence"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/antlr-runtime@3.5.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.antlr:antlr-runtime:3.5.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/antlr4-runtime@4.9.3",
+      "type": "library",
+      "name": "org.antlr:antlr4-runtime",
+      "version": "4.9.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "The BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/antlr4-runtime@4.9.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.antlr:antlr4-runtime:4.9.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.antlr/antlr4@4.9.3",
+      "type": "library",
+      "name": "org.antlr:antlr4",
+      "version": "4.9.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "The BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.antlr/antlr4@4.9.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.antlr:antlr4:4.9.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.choco-solver/choco-parsers@4.10.15-SNAPSHOT",
+      "type": "library",
+      "name": "org.choco-solver:choco-parsers",
+      "version": "4.10.15-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD 4-Clause License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.choco-solver/choco-parsers@4.10.15-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.choco-solver:choco-parsers:4.10.15-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+      "type": "library",
+      "name": "org.choco-solver:choco-solver",
+      "version": "4.10.15-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD 4-Clause License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.choco-solver:choco-solver:4.10.15-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.choco-solver/choco@4.10.15-SNAPSHOT",
+      "type": "library",
+      "name": "org.choco-solver:choco",
+      "version": "4.10.15-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD 4-Clause License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.choco-solver/choco@4.10.15-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.choco-solver:choco:4.10.15-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.choco-solver/examples@4.10.15-SNAPSHOT",
+      "type": "library",
+      "name": "org.choco-solver:examples",
+      "version": "4.10.15-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD 4-Clause License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.choco-solver/examples@4.10.15-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.choco-solver:examples:4.10.15-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ehcache/sizeof@0.4.3",
+      "type": "library",
+      "name": "org.ehcache:sizeof",
+      "version": "0.4.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ehcache/sizeof@0.4.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ehcache:sizeof:0.4.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.glassfish/javax.json@1.1.2",
+      "type": "library",
+      "name": "org.glassfish:javax.json",
+      "version": "1.1.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dual license consisting of the CDDL v1.1"
+          }
+        },
+        {
+          "license": {
+            "name": "GPL v2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.glassfish/javax.json@1.1.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.glassfish:javax.json:1.1.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3",
+      "type": "library",
+      "name": "org.hamcrest:hamcrest-core",
+      "version": "1.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "New BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.hamcrest:hamcrest-core:1.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.jgrapht/jgrapht-core@1.4.0",
+      "type": "library",
+      "name": "org.jgrapht:jgrapht-core",
+      "version": "1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License Version 2.1"
+          }
+        },
+        {
+          "license": {
+            "name": "February 1999"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License (EPL) 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jgrapht/jgrapht-core@1.4.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.jgrapht:jgrapht-core:1.4.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.jheaps/jheaps@0.11",
+      "type": "library",
+      "name": "org.jheaps:jheaps",
+      "version": "0.11",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jheaps/jheaps@0.11",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.jheaps:jheaps:0.11"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.knowm.xchart/xchart@3.8.3",
+      "type": "library",
+      "name": "org.knowm.xchart:xchart",
+      "version": "3.8.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.knowm.xchart/xchart@3.8.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.knowm.xchart:xchart:3.8.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.xcsp/xcsp3-tools@2.4",
+      "type": "library",
+      "name": "org.xcsp:xcsp3-tools",
+      "version": "2.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.xcsp/xcsp3-tools@2.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.xcsp:xcsp3-tools:2.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/nuitka@2.3.7",
+      "type": "library",
+      "name": "Nuitka",
+      "version": "2.3.7",
+      "purl": "pkg:pypi/nuitka@2.3.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/zstandard@0.22.0",
+      "type": "library",
+      "name": "zstandard",
+      "version": "0.22.0",
+      "purl": "pkg:pypi/zstandard@0.22.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "0e5e59e7-d734-49ab-baf5-a5888099a84f",
+      "dependsOn": [
+        "pkg:maven/args4j/args4j@2.33",
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+        "pkg:maven/org.antlr/antlr4-runtime@4.9.3",
+        "pkg:maven/org.antlr/antlr4@4.9.3",
+        "pkg:maven/org.choco-solver/choco-parsers@4.10.15-SNAPSHOT",
+        "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+        "pkg:maven/org.choco-solver/choco@4.10.15-SNAPSHOT",
+        "pkg:maven/org.choco-solver/examples@4.10.15-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "3702acd7-1876-4c58-b81a-e922455ece97",
+      "dependsOn": [
+        "pkg:maven/args4j/args4j@2.33",
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+        "pkg:maven/org.choco-solver/choco-parsers@4.10.15-SNAPSHOT",
+        "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+        "pkg:maven/org.choco-solver/examples@4.10.15-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "425a5fd6-0289-456b-8e6b-3c76f3332b29",
+      "dependsOn": [
+        "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+        "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+        "pkg:maven/org.ehcache/sizeof@0.4.3",
+        "pkg:maven/org.jgrapht/jgrapht-core@1.4.0",
+        "pkg:maven/org.knowm.xchart/xchart@3.8.3"
+      ]
+    },
+    {
+      "ref": "8aa6ea00-ea14-42fa-8b88-62754dd188c2",
+      "dependsOn": [
+        "0e5e59e7-d734-49ab-baf5-a5888099a84f",
+        "3702acd7-1876-4c58-b81a-e922455ece97",
+        "425a5fd6-0289-456b-8e6b-3c76f3332b29",
+        "99363de8-60b6-49d0-9e2a-72182105bc67",
+        "f915d57b-b554-486e-a5ad-979d21118be9"
+      ]
+    },
+    {
+      "ref": "99363de8-60b6-49d0-9e2a-72182105bc67",
+      "dependsOn": [
+        "pkg:pypi/nuitka@2.3.7",
+        "pkg:pypi/zstandard@0.22.0"
+      ]
+    },
+    {
+      "ref": "f915d57b-b554-486e-a5ad-979d21118be9",
+      "dependsOn": [
+        "pkg:maven/args4j/args4j@2.33",
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+        "pkg:maven/org.antlr/antlr4-runtime@4.9.3",
+        "pkg:maven/org.antlr/antlr4@4.9.3",
+        "pkg:maven/org.choco-solver/choco-parsers@4.10.15-SNAPSHOT",
+        "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+        "pkg:maven/org.xcsp/xcsp3-tools@2.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/args4j/args4j@2.33",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.ibm.icu/icu4j@69.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/javax.json/javax.json-api@1.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.1",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.abego.treelayout/org.abego.treelayout.core@1.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.antlr/ST4@4.3.1",
+      "dependsOn": [
+        "pkg:maven/org.antlr/antlr-runtime@3.5.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.antlr/antlr-runtime@3.5.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.antlr/antlr4-runtime@4.9.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.antlr/antlr4@4.9.3",
+      "dependsOn": [
+        "pkg:maven/com.ibm.icu/icu4j@69.1",
+        "pkg:maven/org.abego.treelayout/org.abego.treelayout.core@1.0.3",
+        "pkg:maven/org.antlr/ST4@4.3.1",
+        "pkg:maven/org.antlr/antlr-runtime@3.5.2",
+        "pkg:maven/org.antlr/antlr4-runtime@4.9.3",
+        "pkg:maven/org.glassfish/javax.json@1.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.choco-solver/choco-parsers@4.10.15-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/args4j/args4j@2.33",
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+        "pkg:maven/org.antlr/antlr4-runtime@4.9.3",
+        "pkg:maven/org.antlr/antlr4@4.9.3",
+        "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+        "pkg:maven/org.xcsp/xcsp3-tools@2.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/dk.brics.automaton/automaton@1.11-8",
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+        "pkg:maven/org.ehcache/sizeof@0.4.3",
+        "pkg:maven/org.jgrapht/jgrapht-core@1.4.0",
+        "pkg:maven/org.knowm.xchart/xchart@3.8.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.choco-solver/choco@4.10.15-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.choco-solver/examples@4.10.15-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/args4j/args4j@2.33",
+        "pkg:maven/net.sf.trove4j/trove4j@3.0.3",
+        "pkg:maven/org.choco-solver/choco-parsers@4.10.15-SNAPSHOT",
+        "pkg:maven/org.choco-solver/choco-solver@4.10.15-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ehcache/sizeof@0.4.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.glassfish/javax.json@1.1.2",
+      "dependsOn": [
+        "pkg:maven/javax.json/javax.json-api@1.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jgrapht/jgrapht-core@1.4.0",
+      "dependsOn": [
+        "pkg:maven/org.jheaps/jheaps@0.11"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jheaps/jheaps@0.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.knowm.xchart/xchart@3.8.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.xcsp/xcsp3-tools@2.4",
+      "dependsOn": [
+        "pkg:maven/javax.json/javax.json-api@1.1.2",
+        "pkg:maven/junit/junit@4.13.1",
+        "pkg:maven/org.glassfish/javax.json@1.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nuitka@2.3.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/zstandard@0.22.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

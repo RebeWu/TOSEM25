@@ -1,0 +1,122 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/pro3-sc",
+ "documentNamespace": "https://anchore.com/syft/dir/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/pro3-sc-6d5c056a-f4ba-4cc9-92d1-6c2ff3e44c5f",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-28T10:11:24Z"
+ },
+ "packages": [
+  {
+   "name": "pro3-sc",
+   "SPDXID": "SPDXRef-Package-java-archive-pro3-sc-b0bc072499a636a6",
+   "versionInfo": "1.0-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "13e0a4a7ad5725a5bbaa440562ec464b09af563d"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /target/pro3-sc-1.0-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:pro3-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:example:pro3_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:pro3-sc:pro3-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:pro3-sc:pro3_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:pro3_sc:pro3-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:pro3_sc:pro3_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:pro3:pro3-sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:pro3:pro3_sc:1.0-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.example/pro3-sc@1.0-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/pro3-sc",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-pro3-sc",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/target/pro3-sc-1.0-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-target-pro3-sc-1.0-SNAPSHOT.jar-b4227b28e2401ff2",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-pro3-sc-b0bc072499a636a6",
+   "relatedSpdxElement": "SPDXRef-File-target-pro3-sc-1.0-SNAPSHOT.jar-b4227b28e2401ff2",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-pro3-sc",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-pro3-sc-b0bc072499a636a6",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-source-toy-pro3-sc",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:cda17bfb-056f-4ad8-b3cb-08fa11a28015",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-28T10:14:17.025Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "org.example",
+      "name": "stringHeadle-sd",
+      "version": "1.0-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT?type=jar"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.example/stringHeadle-sd@1.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

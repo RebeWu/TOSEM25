@@ -1,0 +1,643 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Smart Engine                                                       [pom]
+[[1;34mINFO[m] Smart Engine Core                                                  [jar]
+[[1;34mINFO[m] Smart Engine Extension Storage Common                              [jar]
+[[1;34mINFO[m] Smart Engine Extension Storage Custom                              [jar]
+[[1;34mINFO[m] Smart Engine Extension Storage Mysql                               [jar]
+[[1;34mINFO[m] Smart Engine Extension Storage MongoDB                             [jar]
+[[1;34mINFO[m] Smart Engine Extension Retry Common                                [jar]
+[[1;34mINFO[m] Smart Engine Extension Retry Custom                                [jar]
+[[1;34mINFO[m] Smart Engine Extension Retry Mysql                                 [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------< [0;36mcom.alibaba.smart.framework:smart-engine[0;1m >--------------[m
+[[1;34mINFO[m] [1mBuilding Smart Engine 3.0.1                                        [1/9][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine:pom:3.0.1
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:provided
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] \- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------< [0;36mcom.alibaba.smart.framework:smart-engine-core[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Core 3.0.1                                   [2/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-core[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-core:jar:3.0.1
+[[1;34mINFO[m] +- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.13:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.13:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:test
+[[1;34mINFO[m] +- com.esotericsoftware:reflectasm:jar:shaded:1.11.3:compile
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:provided
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] \- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m]    \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--< [0;36mcom.alibaba.smart.framework:smart-engine-extension-storage-common[0;1m >--[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Extension Storage Common 3.0.1               [3/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-extension-storage-common[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-extension-storage-common:jar:3.0.1
+[[1;34mINFO[m] +- org.aspectj:aspectjweaver:jar:1.7.4:provided
+[[1;34mINFO[m] +- aopalliance:aopalliance:jar:1.0:provided
+[[1;34mINFO[m] +- org.aspectj:aspectjrt:jar:1.7.4:provided
+[[1;34mINFO[m] +- com.h2database:h2:jar:2.2.220:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.13:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.13:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:test
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:provided
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] \- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--< [0;36mcom.alibaba.smart.framework:smart-engine-extension-storage-custom[0;1m >--[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Extension Storage Custom 3.0.1               [4/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-extension-storage-custom[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-extension-storage-custom:jar:3.0.1
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile
+[[1;34mINFO[m] |  \- com.esotericsoftware:reflectasm:jar:shaded:1.11.3:compile
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-extension-storage-common:jar:3.0.1:compile
+[[1;34mINFO[m] +- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] +- org.aspectj:aspectjweaver:jar:1.7.4:provided
+[[1;34mINFO[m] +- aopalliance:aopalliance:jar:1.0:provided
+[[1;34mINFO[m] +- org.aspectj:aspectjrt:jar:1.7.4:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.13:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.13:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:test
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:provided
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] \- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m]    \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--< [0;36mcom.alibaba.smart.framework:smart-engine-extension-storage-mysql[0;1m >--[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Extension Storage Mysql 3.0.1                [5/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-extension-storage-mysql[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-extension-storage-mysql:jar:3.0.1
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile
+[[1;34mINFO[m] |  \- com.esotericsoftware:reflectasm:jar:shaded:1.11.3:compile
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-extension-storage-common:jar:3.0.1:compile
+[[1;34mINFO[m] +- com.alibaba:fastjson:jar:1.2.83:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.13:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.13:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:test
+[[1;34mINFO[m] +- org.aspectj:aspectjweaver:jar:1.7.4:provided
+[[1;34mINFO[m] +- aopalliance:aopalliance:jar:1.0:provided
+[[1;34mINFO[m] +- org.aspectj:aspectjrt:jar:1.7.4:provided
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.mybatis:mybatis:jar:3.5.6:provided
+[[1;34mINFO[m] +- org.mybatis:mybatis-spring:jar:1.3.1:provided
+[[1;34mINFO[m] +- mysql:mysql-connector-java:jar:8.0.28:test
+[[1;34mINFO[m] |  \- com.google.protobuf:protobuf-java:jar:3.11.4:test
+[[1;34mINFO[m] +- com.h2database:h2:jar:2.2.220:test
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:provided
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] \- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--< [0;36mcom.alibaba.smart.framework:smart-engine-extension-storage-mongodb[0;1m >--[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Extension Storage MongoDB 3.0.1              [6/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-extension-storage-mongodb[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-extension-storage-mongodb:jar:3.0.1
+[[1;34mINFO[m] +- org.mongodb:mongodb-driver:jar:3.8.2:provided
+[[1;34mINFO[m] |  +- org.mongodb:bson:jar:3.8.2:provided
+[[1;34mINFO[m] |  \- org.mongodb:mongodb-driver-core:jar:3.8.2:provided
+[[1;34mINFO[m] |     \- (org.mongodb:bson:jar:3.8.2:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework.data:spring-data-mongodb:jar:3.3.5:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-tx:jar:5.3.21:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-expression:jar:5.3.21:provided
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework.data:spring-data-commons:jar:2.6.5:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.13:provided - version managed from 1.7.32; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.mongodb:mongodb-driver-core:jar:4.4.2:provided - omitted for conflict with 3.8.2)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.13:provided - version managed from 1.7.32; scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile
+[[1;34mINFO[m] |  \- com.esotericsoftware:reflectasm:jar:shaded:1.11.3:compile
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-extension-storage-common:jar:3.0.1:compile
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.13:test
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.13:provided - version managed from 1.7.32; scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:test
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for conflict with 5.3.21)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-expression:jar:5.3.27:provided - omitted for conflict with 5.3.21)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for conflict with 5.3.21)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - version managed from 5.3.21; scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] \- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--< [0;36mcom.alibaba.smart.framework:smart-engine-extension-retry-common[0;1m >---[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Extension Retry Common 3.0.1                 [7/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-extension-retry-common[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-extension-retry-common:jar:3.0.1
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile
+[[1;34mINFO[m] |  \- com.esotericsoftware:reflectasm:jar:shaded:1.11.3:compile
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:provided
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] \- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--< [0;36mcom.alibaba.smart.framework:smart-engine-extension-retry-custom[0;1m >---[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Extension Retry Custom 3.0.1                 [8/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-extension-retry-custom[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-extension-retry-custom:jar:3.0.1
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-extension-retry-common:jar:3.0.1:compile
+[[1;34mINFO[m] |  \- (com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-extension-storage-custom:jar:3.0.1:compile
+[[1;34mINFO[m] |  +- (com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.alibaba.smart.framework:smart-engine-extension-storage-common:jar:3.0.1:compile
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile
+[[1;34mINFO[m] |  \- com.esotericsoftware:reflectasm:jar:shaded:1.11.3:compile
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:test
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:test
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:test
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] \- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---< [0;36mcom.alibaba.smart.framework:smart-engine-extension-retry-mysql[0;1m >---[m
+[[1;34mINFO[m] [1mBuilding Smart Engine Extension Retry Mysql 3.0.1                  [9/9][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36msmart-engine-extension-retry-mysql[0;1m ---[m
+[[1;34mINFO[m] com.alibaba.smart.framework:smart-engine-extension-retry-mysql:jar:3.0.1
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-extension-retry-common:jar:3.0.1:compile
+[[1;34mINFO[m] |  \- com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile
+[[1;34mINFO[m] |     \- com.esotericsoftware:reflectasm:jar:shaded:1.11.3:compile
+[[1;34mINFO[m] +- com.alibaba.smart.framework:smart-engine-extension-storage-mysql:jar:3.0.1:compile
+[[1;34mINFO[m] |  +- (com.alibaba.smart.framework:smart-engine-core:jar:3.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.alibaba.smart.framework:smart-engine-extension-storage-common:jar:3.0.1:compile
+[[1;34mINFO[m] +- org.projectlombok:lombok:jar:1.18.34:provided
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.13:provided
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-commons:jar:1.9.1:test
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.9.1:test
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.9.1:test
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.junit.platform:junit-platform-commons:jar:1.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.25.2:test
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:test
+[[1;34mINFO[m] |  \- (org.apache.commons:commons-math3:jar:3.6.1:test - version managed from 3.2; omitted for duplicate)
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:test
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-math3:jar:3.6.1:test
+[[1;34mINFO[m] +- org.springframework:spring-core:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- org.springframework:spring-jcl:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-jdbc:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-tx:jar:5.3.27:provided
+[[1;34mINFO[m] |     +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-beans:jar:5.3.27:provided
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.3.27:provided
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.3.27:provided
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-orm:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-jdbc:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-tx:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-context-support:jar:5.3.27:provided
+[[1;34mINFO[m] |  +- (org.springframework:spring-beans:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-instrument:jar:5.3.27:provided
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.3.27:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.3.27:provided - scope managed from test; omitted for duplicate)
+[[1;34mINFO[m] \- org.mvel:mvel2:jar:2.5.2.Final:provided
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for Smart Engine 3.0.1:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Smart Engine ....................................... [1;32mSUCCESS[m [  0.813 s]
+[[1;34mINFO[m] Smart Engine Core .................................. [1;32mSUCCESS[m [  0.057 s]
+[[1;34mINFO[m] Smart Engine Extension Storage Common .............. [1;32mSUCCESS[m [  0.045 s]
+[[1;34mINFO[m] Smart Engine Extension Storage Custom .............. [1;32mSUCCESS[m [  0.038 s]
+[[1;34mINFO[m] Smart Engine Extension Storage Mysql ............... [1;32mSUCCESS[m [  0.084 s]
+[[1;34mINFO[m] Smart Engine Extension Storage MongoDB ............. [1;32mSUCCESS[m [  0.127 s]
+[[1;34mINFO[m] Smart Engine Extension Retry Common ................ [1;32mSUCCESS[m [  0.018 s]
+[[1;34mINFO[m] Smart Engine Extension Retry Custom ................ [1;32mSUCCESS[m [  0.025 s]
+[[1;34mINFO[m] Smart Engine Extension Retry Mysql ................. [1;32mSUCCESS[m [  0.020 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  1.437 s
+[[1;34mINFO[m] Finished at: 2024-10-23T13:30:59Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

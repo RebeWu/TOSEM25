@@ -1,0 +1,976 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:525d4380-c5c0-41d3-8c17-3dc78ad7a5b7",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T15:33:41.590Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "publisher": "grt1228",
+      "group": "com.unfbx",
+      "name": "chatgpt-java",
+      "version": "1.1.6",
+      "description": "OpenAI Java SDK, OpenAI Api for Java. ChatGPT Java SDK .",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.unfbx/chatgpt-java@1.1.6?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://chatgpt-java.unfbx.com"
+        },
+        {
+          "type": "distribution",
+          "url": "https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/Grt1228/chatgpt-java"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/com.unfbx/chatgpt-java@1.1.6?type=jar"
+    }
+  },
+  "components": [
+    {
+      "group": "org.projectlombok",
+      "name": "lombok",
+      "version": "1.18.24",
+      "description": "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a1651eaa9c999c61131d32feab16fcde"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "13a394eed5c4f9efb2a6d956e2086f1d81e857d9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d3584bc2db03f059f984fb0a9c119aac1fa0da578a448e69fc3f68b36584c749"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8cc3aadb065b747bfe1b0741bb83ecdffe710692f31bd59e95907ff755d424c7586d3e532e7c5660509f610799f74d65956bdb5eba98a8871a449dd3d4cba061"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4201d85661dfdcd98e2094f093e9ffee1b6e4d0aa89062dcff01d7880c6933ae190e1d8a452502c206e912bb8880f119"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.projectlombok/lombok@1.18.24?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.projectlombok/lombok@1.18.24?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "2.0.6",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0dd65c386e8c5f4e6e014de3f7a7ae60"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "88c40d8b4f33326f19a7d3c0aaf2c7e8721d4953"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2f2a92d410b268139d7d63b75ed25e21995cfe4100c19bf23577cfdbc8077bda"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4f8bcafcbb105542ae9333a79f1779aa299570c129abc718331cb5969af52e06e53e645ba52e67ebbe822006ea95093186656742dd24a4b167e270ba9e55e1e1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "aae19620668b33d8a5837cd39bfd398644199693c08869812948b52eff238cd9d363cbe1a5bbdd25d6efaac4bd2caa67"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.6?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.6?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.13.3",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e35e2adf33b2eed8e9f538a911244175"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "56deb9ea2c93a7a556b3afbedd616d342963464e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6444bf08d8cd4629740afc3db1276938f494728deb663ce585c4e91f6b45eb84"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "dd6daeb7481bab4641adf71552774dd143039dc856aa6e3e5805c1964fecc69eb18a2fd8201e16ebebb92549edb7f10d1f9a50391ed9a120f867b675a6d4d4ff"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "38a8c81bc7a37315428697ab761f4c12b409046247414532fc68e37bb2a70e0d0a50b555dd20a251c6f63a85dfe536bc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.3?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-annotations",
+      "version": "2.13.3",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3fb8ee542a62a113fa7474fe88bb97e8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7198b3aac15285a49e218e08441c5f70af00fc51"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5326a6fbcde7cf8817f36c254101cd45f6acea4258518cd3c80ee5b89f4e4b9b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7f89b142068879b5fd96e4cb947313b3b39c1dbead43480307360a212fdb5347046b14fbc9b94c480034a4826fdd2a821686ebd121d774d55795326eaa1c95fd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "245c29f5dff5e7677c7f614df69de1072dbb56717fe88890128dfd6479994bb9a81a9917d41a2831a9a96e6d12aa3bb1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.3?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.13.3",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9a6679e6a2f7d601a9f212576fda550c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a27014716e4421684416e5fa83d896ddb87002da"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ab119a8ea3cc69472ebc0e870b849bfbbe536ad57d613dc38453ccd592ca6a3d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d5337db908b2c56dcb911e3d1a5f671456c13f254fe8d2a620823bc15b2db6aaa8325a86b436b5d181f2584b533158fd14d140b98305ac252f8dfd9a627da859"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7b96a15f15eb9a44795c632313503677e0e65615d31922861138ee059defb1db31dbd98144a6474c25fa69de1c60f7d7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.3?type=jar"
+    },
+    {
+      "group": "cn.hutool",
+      "name": "hutool-all",
+      "version": "5.8.12",
+      "description": "Hutool是一个小而全的Java工具类库，通过静态方法封装，降低相关API的学习成本，提高工作效率，使Java拥有函数式语言般的优雅，让Java语言也可以“甜甜的”。",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "da936ff42e608d4dadc2721fe54e9266"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f3688a319f505b367d286193bab7086286ed2ecf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "029136dbf3f3d6f8ea375591c1f741b93a0decfacebd706daed0112d914e2abf"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "37f772115e098941384219cb77c9debc01119da5ecf9fc3af505e0eff2a6991b826c64ba3396e57de733bc57acfd2b547d301c55578b19207752fe4c20af61b5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bdffc14d4ea139bfbb52105c1abaf594edfe81e7c192f92300654f5d7a491087e4261176024d96f230394d15fbf4f58d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Mulan Permissive Software License，Version 2",
+            "url": "https://license.coscl.org.cn/MulanPSL2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/cn.hutool/hutool-all@5.8.12?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/cn.hutool/hutool-all@5.8.12?type=jar"
+    },
+    {
+      "group": "com.squareup.okhttp3",
+      "name": "okhttp-sse",
+      "version": "3.14.9",
+      "description": "An HTTP+HTTP/2 client for Android and Java applications",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d98209a646a11404038459eb7ea81573"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6115d4d6969ddebc265233a0babd6ee3fc58dbd4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6f7345acba7b6f04b3258e21357c9f53172be262c6405f1578ff67a617e1c56a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fd1f79997121a49efd02dcae109cb467b2ed873152ba014420af7d1ec4d60924990d2f945e96b3da6612e272ef20c73939024f586a4fcfb078f80e263f1738e1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "596060605dbd3b80c7eddc3a4a5d9fac56ac9c82d24e7cd24745f020e48fcad7ef2edb2ed739b5daf0035db05717a9ed"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.okhttp3/okhttp-sse@3.14.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.okhttp3/okhttp-sse@3.14.9?type=jar"
+    },
+    {
+      "group": "com.squareup.okhttp3",
+      "name": "okhttp",
+      "version": "3.14.9",
+      "description": "An HTTP+HTTP/2 client for Android and Java applications",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "69e22f2ccb614cf1bcfcca5cf7711045"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3e6d101343c7ea687cd593e4990f73b25c878383"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2570fab55515cbf881d7a4ceef49fc515490bc027057e666776a2832465aeca0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "25a7282ba15ece63784e880520e2f1a6dde97712a7a596a96072ba1b4d9fb4e3e82879f2669289305bc9a2396aff5fe3f7dd2bb0b082f5e5fe32fe5bc65659b6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2fc5c21d4ba4769330b55db12231f33bb760b10eee787bd907ff5e915786604fd12f4cbf35cea15c5c3b8474c896a219"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.okhttp3/okhttp@3.14.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.okhttp3/okhttp@3.14.9?type=jar"
+    },
+    {
+      "group": "com.squareup.okio",
+      "name": "okio",
+      "version": "1.17.2",
+      "description": "A modern I/O API for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "54a6a8979bd8e64e1fbf21d511654737"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "78c7820b205002da4d2d137f6f312bd64b3d6049"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f80ce42d2ffac47ad4c47e1d6f980d604d247ceb1a886705cf4581ab0c9fe2b8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3ad9127705ad00962b96a10d134a06378a3ef5558b0c5955ace54e15a771027a11503981a8dcf0959fb806d35ba8da9b12282a5a2f3d6dd7c71266120a4e0b4d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "98a16e221860faf4ae809743fbc956614aa32b0d78b35703d8ceb78c42a42e9afe7f1b3c8c9df5c63b9ee6e0fcfcd98c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.okio/okio@1.17.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.okio/okio@1.17.2?type=jar"
+    },
+    {
+      "group": "com.squareup.okhttp3",
+      "name": "logging-interceptor",
+      "version": "3.14.9",
+      "description": "An HTTP+HTTP/2 client for Android and Java applications",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a4a7a01e41cdfd68ce6d9090c38102d2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7358b6fa1d6c1c8b8c01cb05acd74dbe6d680fb1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "68346e3613fcdb572427e2ed6b826582b174db3e20f84f485bc56f3923e2d4c5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8a6be6cd34a2f8f4f616cfe2d2b5f6783f744b4263ad8305cfb2e9f425912bc1dcab3ce0937a25dc1667ab7a39887dae00416082ab9d39f01f59137230d35fae"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ae1f34db0cf39be5ca765da33625c81ce8b33c19c516d8e8806cadb6f08db3d975a5312525044987aa562815d19a33c3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.okhttp3/logging-interceptor@3.14.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.okhttp3/logging-interceptor@3.14.9?type=jar"
+    },
+    {
+      "group": "com.squareup.retrofit2",
+      "name": "retrofit",
+      "version": "2.9.0",
+      "description": "A type-safe HTTP client for Android and Java.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "890d951895e6d080185377c741526002"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d8fdfbd5da952141a665a403348b74538efc05ff"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e6ea1929c46852f5bec66ab3357da383476cef4e8d1deefdbf195b79cc4d6581"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8abaaf318db60f5c85f7b6c0d0c6514cf3872f07961e731b6011dea99b1f6c75fdb9a54a841df6073f0dd81d433047dbb4ebba8551c98aecc8b63a38f2b01168"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "985cf8250284e75c9fe22210b9036924345bcfc7479b02082d029cb5a9f40a627a9ffbdacc8f38fbd6a7feaf4d5658f9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.retrofit2/retrofit@2.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.retrofit2/retrofit@2.9.0?type=jar"
+    },
+    {
+      "group": "com.squareup.retrofit2",
+      "name": "converter-jackson",
+      "version": "2.9.0",
+      "description": "A Retrofit Converter which uses Jackson for serialization.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cd5b07f9feb365f9d082cb1791e3fe86"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "19b4010914e747601e26f46c6a403044bbe0b2bf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7d94ccd114408ce1b1e30c52d0e412acf3285ea2d3debd734d17558a629c3b28"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "02602c4098227f0cd5e4d834647bf3b1cd276021902461662746c821497aca440187a10dc0be9dddebe85af17e447bf1f75ea454e51c72fca29efef208b9185f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9866f6cb1d29747ab7b7fedbf6ae05bff52f7cddeb61cb19e55ab1754a3399bf03d0101db113fcb5fba515c5b6622837"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.retrofit2/converter-jackson@2.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.retrofit2/converter-jackson@2.9.0?type=jar"
+    },
+    {
+      "group": "com.squareup.retrofit2",
+      "name": "adapter-rxjava2",
+      "version": "2.9.0",
+      "description": "A Retrofit CallAdapter for RxJava 2's stream types.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "308077b958859efc28f441708b01ce45"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "180ad7353dbf0480cabc215948b5a234e3692f0a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e8b76fa20c7a69d2069b72b3cc71c23c259b27e3b809fa67255a2921558cfb4b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "19feb70e8da077204766bde8d0456681ac0437b51fd15f77a1200aa494ea3b7c8e19e01724ec5c4c750df6c5be0cabad286fb60b1c133dc0d0499dfd36c75846"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "33c2ca418004c9b046ab3b0cc0bb04bf1be218244afff086ce6719d391f9c623624e331238116c75a2bd75804bb5360a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.retrofit2/adapter-rxjava2@2.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.retrofit2/adapter-rxjava2@2.9.0?type=jar"
+    },
+    {
+      "group": "io.reactivex.rxjava2",
+      "name": "rxjava",
+      "version": "2.0.0",
+      "description": "rxjava",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0209106666ef53ad953d1e935e6b5a6f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5151c737c01616c372c3d00ab145868ede10e826"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fa492356a24b8fde14e9b287c312e0914269d32f99bc673511909e94771c7b11"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "52b76c54ceaa2fe9c759ae8271e3c7826757b67cbc3246a9167994b020c727628969c3ac992f14242605d94f3e7ae9a1dea0335aabafd21b5d5963de7a47874e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5c78bdb3b84fd33cbaf95665f1e7fedfcc12acbcbf754ba2562b5189261eb9a3fd40ba21d13f351c8e9c38957e854902"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.reactivex.rxjava2/rxjava@2.0.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.reactivex.rxjava2/rxjava@2.0.0?type=jar"
+    },
+    {
+      "group": "org.reactivestreams",
+      "name": "reactive-streams",
+      "version": "1.0.3",
+      "description": "A Protocol for Asynchronous Non-Blocking Data Sequence",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "69122b098fff1c6b1bf2cd3b355e7e03"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d9fb7a7926ffa635b3dcaa5049fb2bfa25b3e7d0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1dee0481072d19c929b623e155e14d2f6085dc011529a0a0dbefc84cf571d865"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "aafc86186d82b4f3bd44ef7f955978481172eab267d208aa80b24f8ca218bd902d69b587fcae2fe44a888b7a9f81fc5a209e837958307fdc0ee815248f7065f9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dde10163531896f3b60261795a977cea1d0114514e8fc95f1ac4b6f34789c4b78c4c83ead210901a2edb3cae9f113ed4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "CC0-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.reactivestreams/reactive-streams@1.0.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.reactivestreams/reactive-streams@1.0.3?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.2",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d98a9a02a99a9acd22d7653cbcc1f31f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a31b9950f929a7e5a600d89787ef40e42a8a8e2392e210d0c0f45b3572937670a18a524f1815508cd1152cd1eaa7275cb7430ba45c053be365c83c231bccd3f0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9f85c56a77c699eb87630b9e8224068a34c296bcd9aadb52248dd4665036f5bf1048fe75e5cb590b59e7855ca716acae"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.2?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-simple",
+      "version": "2.0.6",
+      "description": "SLF4J Simple binding",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "20bfd59a085c41aefd95d6d0cf3d824d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "78c57967fe87a823697fe6cf0f5b394b0aa18337"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "547f06226cfcbcca198669e7498f6a6d2a55a84de5dd6eb46579f11fc40fc5d8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6195f80d22e78d2e794faadda14abe97c6087004e94cbb05527f444022cd7fa6b9749302cde2eab99a81d9baa04d392ffc0ff47bec1fb2d322a5535e3bf60e1a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d0a9f6accb9c59faa4500a26b7630000cb315851e9301e2e4c941ef59e849cf662447bff180d74a2013cda2cdd021424"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.6?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.6?type=jar"
+    },
+    {
+      "group": "org.jetbrains",
+      "name": "annotations",
+      "version": "26.0.1",
+      "description": "A set of annotations used for code inspection support and code documentation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ef0e782af9ee48fac1156485366d7cc9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c7ce3cdeda3d18909368dfe5977332dfad326c6d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2037be378980d3ba9333e97955f3b2cde392aa124d04ca73ce2eee6657199297"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c7be38957318874b837d029dc7b2a1f8b009feaa5362a56cba4f4c8a7d502993b3c900ee338eb9c9ee9494d7fd946bd280403eee28b244d213edb0b145a9ebfd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6a66cebde6fc0202399aab4cc1b84d50cdcc5906433cb71604e404525e10f2086900730449c00daf0a922a2036a35314"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jetbrains/annotations@26.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jetbrains/annotations@26.0.1?type=jar"
+    },
+    {
+      "group": "com.knuddels",
+      "name": "jtokkit",
+      "version": "0.6.1",
+      "description": "JTokkit is a Java tokenizer library designed for use with OpenAI models.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e4764a8938beef54e91585680b50fb0c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "56ef2cc4a58fcb046f3852880ab0ca2a9e5f358a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a168f86a23921ad2d6092d1fee52ce2103f42bc6e81af048dfc9232a82598e00"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a72d5163124b903cfa2ed7350d482a9c628090ee5372ca53f4cad4ba646879fb02f02529de38cef8bc4660f9a6ece79e89093f9922492fce2f5e205ceb90ece9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4906a41757aeecac23cb2dd45a0e195b5ef882a8d9e9614488f38cffa746ad7596c31ff34a520b21d025f4f6201375c1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.knuddels/jtokkit@0.6.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.knuddels/jtokkit@0.6.1?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.unfbx/chatgpt-java@1.1.6?type=jar",
+      "dependsOn": [
+        "pkg:maven/cn.hutool/hutool-all@5.8.12?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.3?type=jar",
+        "pkg:maven/com.knuddels/jtokkit@0.6.1?type=jar",
+        "pkg:maven/com.squareup.okhttp3/logging-interceptor@3.14.9?type=jar",
+        "pkg:maven/com.squareup.okhttp3/okhttp-sse@3.14.9?type=jar",
+        "pkg:maven/com.squareup.retrofit2/adapter-rxjava2@2.9.0?type=jar",
+        "pkg:maven/com.squareup.retrofit2/converter-jackson@2.9.0?type=jar",
+        "pkg:maven/com.squareup.retrofit2/retrofit@2.9.0?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.jetbrains/annotations@26.0.1?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.24?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.6?type=jar",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.6?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.projectlombok/lombok@1.18.24?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.3?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.3?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/cn.hutool/hutool-all@5.8.12?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.squareup.okhttp3/okhttp-sse@3.14.9?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.squareup.okhttp3/okhttp@3.14.9?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup.okhttp3/okhttp@3.14.9?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.squareup.okio/okio@1.17.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup.okio/okio@1.17.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.squareup.okhttp3/logging-interceptor@3.14.9?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.squareup.okhttp3/okhttp@3.14.9?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup.retrofit2/retrofit@2.9.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.squareup.okhttp3/okhttp@3.14.9?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup.retrofit2/converter-jackson@2.9.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.3?type=jar",
+        "pkg:maven/com.squareup.retrofit2/retrofit@2.9.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup.retrofit2/adapter-rxjava2@2.9.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.squareup.retrofit2/retrofit@2.9.0?type=jar",
+        "pkg:maven/io.reactivex.rxjava2/rxjava@2.0.0?type=jar",
+        "pkg:maven/org.reactivestreams/reactive-streams@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.reactivex.rxjava2/rxjava@2.0.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.reactivestreams/reactive-streams@1.0.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.reactivestreams/reactive-streams@1.0.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.6?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.6?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jetbrains/annotations@26.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.knuddels/jtokkit@0.6.1?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

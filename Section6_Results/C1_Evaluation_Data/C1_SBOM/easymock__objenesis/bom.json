@@ -1,0 +1,766 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:48e3b81d-0d59-434f-8302-5703578ba637",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:53:13.624Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "publisher": "Joe Walnes, Henri Tremblay, Leonardo Mesquita",
+      "group": "org.objenesis",
+      "name": "objenesis-website",
+      "version": "3.4",
+      "description": "A library for instantiating Java objects",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.objenesis/objenesis-website@3.4?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://objenesis.org/objenesis-website"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/easymock/objenesis/objenesis-website"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis-website@3.4?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "org.objenesis",
+      "name": "objenesis",
+      "version": "3.5-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-engine",
+      "version": "5.11.0",
+      "description": "Module \"junit-jupiter-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "add9626a4cad3ac2246ea6d88f39f719"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e0ef3a2222e000e0b5ab76fda0d38d011526f54c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7012423383d0c79d0347c5cf2bd1996c30a12240fb729e0cdfa954852ec693cc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "33393aca0046556a70296737b8896475aef538ddadf6584d65838e6f5fe5f9fe5432b3369569b1295749595901877e0b16799150853f7fc0b6873042506eb8bb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7075bbe8bcded648bc301b74569aad22c344cb7279fa5061ecc8f91121e77cb1fbb3e7c0e2d69539490d9240b95e9460"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-engine",
+      "version": "1.11.0",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "652737294f52a90d1b0048cd7b3ca081"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b981f322be92fe343d4a79f28208bb4475806019"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a7e67279c651c516949512b506916475a6d9e284cd4f4c30d029b4ad73a944d8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fdabaf2df1bfe7caf63cb0878f9bb6141f71803c5a554b3accf5816a6d1644b5fcc36b1d328875eb0a1c9d448ecea5237636faced8b25b77d70b3d046c82e014"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "708525856146b3df457b4872f6100496c5f3c7ddfef44e8d22e60724588bcff48e1c3b8dbf251cd42349618facd9fbc0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar"
+    },
+    {
+      "group": "org.opentest4j",
+      "name": "opentest4j",
+      "version": "1.3.0",
+      "description": "Open Test Alliance for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "03c404f727531f3fd3b4c73997899327"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "78fc698a7871bb50305e3657893c10500595f043348d875f57bc39ca4a6a51eda3967b7c8c8a7ec3e8f85f2171bca4aa98823e912e416e87e81c6ba5b70a37c3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "10398b6998c9202a0731e2e19ae1c3f9d8a83582c2663fe7bdda15794ee6fa816727dbd8f7c7164bd5395ee1cfe7c97e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-commons",
+      "version": "1.11.0",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "00f120150f50572c9a0500d3812a4cba"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9bb41eff52781584798c487b68782ae3b4126f14"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "609333a4545f9018eb0c59071efd30663a9e9fdce528121b65a04c27e5fc26a7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2ffa55c14ba25911852406e1974f11e956fd9afd6b4854f9c4db9b85f46e7f1678ab7ebc4780b26f1cb23b41abbf12e568e011d7f47e42b92622a838a8a0c4b0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4380108050b0837cb8b43c6e00fa9a49e8e4a74aa076c346a23b3dbbc06a79bdabdcc6d4e77cf66ed648df1472343e5c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-api",
+      "version": "5.11.0",
+      "description": "Module \"junit-jupiter-api\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fc81c1495c12380b4190f6b69d0be84a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "02093fd814e940224cfa5a1882d87cc9d81e25c3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "42aa202fc862f76cc5af65b47b1c0b1961cdd79cd2216405a6dfa2bd20b20974"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "628606a67a06a8c09aae02e4cbac49364e0dbfbedad550c5cd89d1b744bdba3edf2f4c71f1007dc285bb715952458eae4539775987522aa5617bbb325a4d23ac"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dd644a861be4dd375d2078cb5cd05b68b5730a6478fc658b4eefdeb26ddb3f1f9e0340a55d18f481795bc698a6aa4112"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.2",
+      "description": "@API Guardian",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8c7de3f82037fa4a2e8be2a2f13092af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7ccd0e7019f1a997de39d66dc0ad4efe150428fdd7f4c743c93884f1602a3e90135ad34baea96d5b6d925ad6c0c8487c8e78304f0a089a12383d4a62e2c9a61"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ae11cfedcee7da43a506a67946ddc8a7a2622284a924ba78f74541e9a22db6868a15f5d84edb91a541e38afded734ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+    },
+    {
+      "group": "org.objenesis",
+      "name": "objenesis-test",
+      "version": "3.5-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/org.objenesis/objenesis-test@3.5-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis-test@3.5-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.felix",
+      "name": "org.apache.felix.framework",
+      "version": "7.0.5",
+      "description": "Apache Felix is a community effort to implement the OSGi Framework and Service platform and other interesting OSGi-related technologies.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "82e51fdc1bde2a02d69d6310a02a4620"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dd4cb10c68d9ceb7897e561be7c4c16d25347193"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "aba72932c5ffe52d1ae9fb735415474bc8305fd04f050e851f3a8f67da1834fd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b632c8228e70f0917c1a2bda5dafceeff6582c5f3372b4000c7823018baefcfe695d108fa21820151b7b56f8fb24b0fb3876c3c966436bebba4cf5e759a2c51a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1d26a3265a6e16682e08cbdeffc554ed9b4d429430dd5a4c8ccb49f3e8f8be4103167c59cefe16a1165e2d353694fab7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.felix/org.apache.felix.framework@7.0.5?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.felix/org.apache.felix.framework@7.0.5?type=jar"
+    },
+    {
+      "publisher": "Codehaus",
+      "group": "org.codehaus.mojo",
+      "name": "animal-sniffer-annotations",
+      "version": "1.9",
+      "description": "Animal Sniffer Parent project.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "41f47a4c81b5a9f76bc7f12af69e4fbe"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c29299253a087898aaff7f4eac57effa46b1910a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cd96feeb47f34b2559704715db7b179a03a3721f9dc4092c345c718e29b42de4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "356031c835d382badbec0f9ee246e32510e62b932721b31165397f2cc04a72108365967e241809ec6d190de5628ce34a61803266fd3270126e388496c10c5ec6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8bd261da052c944631ba7a91db5bf0180b6ebe5709c9d52ef397d9b87b50b29099bd3b725c406e0592ebf9f69d503f06"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.9?type=jar"
+    },
+    {
+      "publisher": "Joe Walnes, Henri Tremblay, Leonardo Mesquita",
+      "group": "org.objenesis",
+      "name": "objenesis-exotic",
+      "version": "3.5-SNAPSHOT",
+      "description": "Instantiators that are not used by the standard strategies",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.objenesis/objenesis-exotic@3.5-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis-exotic@3.5-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "Joe Walnes, Henri Tremblay, Leonardo Mesquita",
+      "group": "org.objenesis",
+      "name": "objenesis-tck",
+      "version": "3.5-SNAPSHOT",
+      "description": "Objenesis' TCK",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.objenesis/objenesis-tck@3.5-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis-tck@3.5-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "Oracle",
+      "group": "org.openjdk.jmh",
+      "name": "jmh-core",
+      "version": "1.37",
+      "description": "The jmh is a Java harness for building, running, and analysing nano/micro/macro benchmarks written in Java and other languages targeting the JVM.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "db951a09b14a411f1b642dc6ddc39125"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "896f27e49105b35ea1964319c83d12082e7a79ef"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8e434cc89f7c8a3035e172675d9f914415039ad8dc403a9f4a306efbe3249c20da0343aa51ebf9e3b9f8ba6746e8544ac561fbcd62f29dbb163b7f10c96c1f34"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d90f632fccbe1511298a98bbf8757dc654fb4eb021acae9be1f8b679a20451c1e68a59e23f65b32a8f9499d0794a2fa4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar"
+    },
+    {
+      "group": "net.sf.jopt-simple",
+      "name": "jopt-simple",
+      "version": "5.0.4",
+      "description": "A Java library for parsing command line options",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "eb0d9dffe9b0eddead68fe678be76c49"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "cbc27e0b6da6ae4b6245353d6626d2e3c171c3026a555fa21e8ef61b30714e286db85086d1a57c167016e8a7f07be2a243e34b3ab504b1877806f3bcec5df986"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5911a03e11958951abf8450de13598f617471e53554ba79e203d6e7af1241022592cc97ad656650415d78c66d6882cfa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-math3",
+      "version": "3.6.1",
+      "description": "The Apache Commons Math project is a library of lightweight, self-contained mathematics and statistics components addressing the most common practical problems not immediately available in the Java programming language or commons-lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5b730d97e4e6368069de1983937c508e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8bc2438b3b4d9a6be4a47a58410b2d4d0e56e05787ab24badab8cbc9075d61857e8d2f0bffedad33f18f8a356541d00f80a8597b5dedb995be8480d693d03226"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "95d1186d9ca06a3ea2e6437ddec3a55698e2493d3e72f6f554746b74fa929892bd71a2ab501a4e7b1ce56b7cd64e7ab4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar"
+    },
+    {
+      "group": "org.openjdk.jmh",
+      "name": "jmh-generator-annprocess",
+      "version": "1.37",
+      "description": "JMH benchmark generator, based on annotation processors.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "68593f57af0d1bb87d857904e3cfc4f5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da93888682df163144edf9b13d2b78e54166063a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0e828c394e02ea1c3472cb3b334f4e13f9e7c2e237dd2915d895b277afbd52573ffc824a3850b0808f190407c8644625ea7d06d77e567fd09607514b4d87f77a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7f8e96e9de30082a1583cd9694f5bffb7c4222884b07db7ea1d2db461ef503985ef7b8eb6b8b52704c59d6b28addc7b4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar"
+    },
+    {
+      "group": "net.bytebuddy",
+      "name": "byte-buddy",
+      "version": "1.14.19",
+      "description": "Byte Buddy is a Java library for creating Java classes at run time. This artifact is a build of Byte Buddy with all ASM dependencies repackaged into its own name space.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "745f8db2db7678ff12cb654343cee830"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4c0c637b8f47dc08f89240e6f59900011752c97b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8415a44d841b2cdecdf5d73a05c29a8cf92dc2b60fca7ff7b3f21cd431b5a4ec"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b3b438c51836b316d504e30ec2d76924fb1961a25a0239c0c99ebe7a07d4fde3ffea8c64b91200c7f1d471302fcbf7e4eb4e3612642ba1518f4c87efa0d6a79c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "52e2eafd77548784c802a5b6f2cbdeb8ea10292d9ac319168125f6559689f5f2d4acb93af5664d06af82939c1bf86599"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis-website@3.4?type=pom",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis-test@3.5-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis-test@3.5-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis-tck@3.5-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.felix/org.apache.felix.framework@7.0.5?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis-test@3.5-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.felix/org.apache.felix.framework@7.0.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.9?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.9?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis-parent@3.5-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis-exotic@3.5-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis-tck@3.5-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis-test@3.5-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis-exotic@3.5-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis-test@3.5-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis-module-test@3.5-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis-benchmark@3.5-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.5-SNAPSHOT?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.37?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.37?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

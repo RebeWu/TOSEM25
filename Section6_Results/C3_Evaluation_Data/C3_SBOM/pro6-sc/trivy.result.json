@@ -1,0 +1,81 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:dbda8de7-7deb-4e49-84b4-c714f498d4de",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-28T10:12:58+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "5a8751fd-5f29-49dd-b5d2-e7568d331af9",
+      "type": "application",
+      "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/pro6-sc",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "dc147207-c121-47fe-85e1-00d31f79c5f4",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.example/pro6-sc@1.0-SNAPSHOT",
+      "type": "library",
+      "name": "org.example:pro6-sc",
+      "version": "1.0-SNAPSHOT",
+      "purl": "pkg:maven/org.example/pro6-sc@1.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.example:pro6-sc:1.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "5a8751fd-5f29-49dd-b5d2-e7568d331af9",
+      "dependsOn": [
+        "dc147207-c121-47fe-85e1-00d31f79c5f4"
+      ]
+    },
+    {
+      "ref": "dc147207-c121-47fe-85e1-00d31f79c5f4",
+      "dependsOn": [
+        "pkg:maven/org.example/pro6-sc@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.example/pro6-sc@1.0-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

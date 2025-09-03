@@ -1,0 +1,210 @@
+[INFO] Scanning for projects...
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.19/johnzon-maven-plugin-1.2.19.pom
+Progress (1): 3.6/4.0 kB
+Progress (1): 4.0 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.19/johnzon-maven-plugin-1.2.19.pom (4.0 kB at 5.4 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon/1.2.19/johnzon-1.2.19.pom
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon/1.2.19/johnzon-1.2.19.pom (0 B at 0 B/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.19/johnzon-maven-plugin-1.2.19.jar
+Progress (1): 3.6/36 kB
+Progress (1): 7.7/36 kB
+Progress (1): 12/36 kB 
+Progress (1): 16/36 kB
+Progress (1): 20/36 kB
+Progress (1): 24/36 kB
+Progress (1): 28/36 kB
+Progress (1): 32/36 kB
+Progress (1): 36 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/johnzon/johnzon-maven-plugin/1.2.19/johnzon-maven-plugin-1.2.19.jar (36 kB at 57 kB/s)
+[INFO] 
+[INFO] -------------------< com.site.blog.my.core:my-blog >--------------------
+[INFO] Building my-blog 4.0.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact com.atlassian.commonmark:commonmark:jar:0.17.0 has been relocated to org.commonmark:commonmark:jar:0.17.0
+[WARNING] The artifact com.atlassian.commonmark:commonmark-ext-gfm-tables:jar:0.17.0 has been relocated to org.commonmark:commonmark-ext-gfm-tables:jar:0.17.0
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.31 has been relocated to com.mysql:mysql-connector-j:jar:8.0.31
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.3.0:tree (default-cli) @ my-blog ---
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/microsoft/sqlserver/mssql-jdbc/10.2.1.jre8/mssql-jdbc-10.2.1.jre8.pom
+Progress (1): 3.6/19 kB
+Progress (1): 7.7/19 kB
+Progress (1): 12/19 kB 
+Progress (1): 16/19 kB
+Progress (1): 19 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/microsoft/sqlserver/mssql-jdbc/10.2.1.jre8/mssql-jdbc-10.2.1.jre8.pom (19 kB at 55 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/batch/spring-batch-infrastructure/4.3.7/spring-batch-infrastructure-4.3.7.pom
+Progress (1): 3.6/10 kB
+Progress (1): 7.7/10 kB
+Progress (1): 10 kB    
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/batch/spring-batch-infrastructure/4.3.7/spring-batch-infrastructure-4.3.7.pom (10 kB at 29 kB/s)
+[INFO] com.site.blog.my.core:my-blog:jar:4.0.0-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.7.5:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.7.5:compile (version managed from 2.7.5; scope not updated to compile)
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:2.7.5:compile (version managed from 2.7.5; scope not updated to compile)
+[INFO] |  |  |  +- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |  |  \- (org.springframework:spring-context:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.5:compile (version managed from 2.7.5; scope not updated to compile)
+[INFO] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.7.5:compile - version managed from 2.7.5; omitted for duplicate)
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.5:compile (version managed from 2.7.5)
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.11:compile (version managed from 1.2.11)
+[INFO] |  |  |  |  +- ch.qos.logback:logback-core:jar:1.2.11:compile (version managed from 1.2.11)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile (version managed from 2.17.2)
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.2:compile (version managed from 2.17.2)
+[INFO] |  |  |  |     \- (org.osgi:org.osgi.core:jar:4.3.1:provided - omitted for conflict with 6.0.0)
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile (version managed from 1.7.36)
+[INFO] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile (version managed from 1.3.5)
+[INFO] |  |  +- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.30:compile (version managed from 1.30)
+[INFO] |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile (version managed from 3.0.15.RELEASE)
+[INFO] |  |  +- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile (version managed from 3.0.15.RELEASE)
+[INFO] |  |  |  +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[INFO] |  |  |  +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile (version managed from 1.7.25; scope not updated to compile)
+[INFO] |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile (version managed from 3.0.4.RELEASE)
+[INFO] |     +- (org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile - version managed from 3.0.11.RELEASE; omitted for duplicate)
+[INFO] |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.25; omitted for duplicate)
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.7.5:compile
+[INFO] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.5:compile - version managed from 2.7.5; omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.5:compile (version managed from 2.7.5)
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.5:compile - version managed from 2.7.5; omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-web:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile (version managed from 2.13.4.2)
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile (version managed from 2.13.4)
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile (version managed from 2.13.4)
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.4:compile (version managed from 2.13.4)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.4; omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.4:compile (version managed from 2.13.4)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.4:compile - version managed from 2.13.4; omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.4; omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.4:compile (version managed from 2.13.4)
+[INFO] |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.4:compile - version managed from 2.13.4; omitted for duplicate)
+[INFO] |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.4.2:compile - version managed from 2.13.4; omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.5:compile (version managed from 2.7.5)
+[INFO] |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - version managed from 1.3.5; omitted for duplicate)
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.68:compile (version managed from 9.0.68)
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.68:compile (version managed from 9.0.68)
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.68:compile (version managed from 9.0.68)
+[INFO] |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.68:compile - version managed from 9.0.68; omitted for duplicate)
+[INFO] |  +- org.springframework:spring-web:jar:5.3.23:compile (version managed from 5.3.23)
+[INFO] |  |  +- org.springframework:spring-beans:jar:5.3.23:compile (version managed from 5.3.23)
+[INFO] |  |  |  \- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.3.23:compile (version managed from 5.3.23)
+[INFO] |     +- org.springframework:spring-aop:jar:5.3.23:compile (version managed from 5.3.23)
+[INFO] |     |  +- (org.springframework:spring-beans:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     |  \- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-beans:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     +- org.springframework:spring-context:jar:5.3.23:compile (version managed from 5.3.23; scope not updated to compile)
+[INFO] |     |  +- (org.springframework:spring-aop:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     |  +- (org.springframework:spring-beans:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     |  +- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     |  \- (org.springframework:spring-expression:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     +- org.springframework:spring-expression:jar:5.3.23:compile (version managed from 5.3.23)
+[INFO] |     |  \- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-web:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] +- org.springframework.session:spring-session-core:jar:2.7.0:compile
+[INFO] |  \- org.springframework:spring-jcl:jar:5.3.23:compile (version managed from 5.3.20)
+[INFO] +- org.mybatis.spring.boot:mybatis-spring-boot-starter:jar:2.2.2:compile
+[INFO] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.5:compile - version managed from 2.6.3; omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.7.5:compile (version managed from 2.6.3)
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.5:compile - version managed from 2.7.5; omitted for duplicate)
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:4.0.3:compile (version managed from 4.0.3)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.30; omitted for duplicate)
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:5.3.23:compile (version managed from 5.3.23; scope not updated to compile)
+[INFO] |  |     +- (org.springframework:spring-beans:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |     +- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |     \- org.springframework:spring-tx:jar:5.3.23:compile (version managed from 5.3.23)
+[INFO] |  |        +- (org.springframework:spring-beans:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  |        \- (org.springframework:spring-core:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO] |  +- org.mybatis.spring.boot:mybatis-spring-boot-autoconfigure:jar:2.2.2:compile
+[INFO] |  |  \- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.5:compile - version managed from 2.6.3; omitted for duplicate)
+[INFO] |  +- org.mybatis:mybatis:jar:3.5.9:compile
+[INFO] |  |  \- com.microsoft.sqlserver:mssql-jdbc:jar:10.2.1.jre8:provided (version managed from 9.4.1.jre8)
+[INFO] |  |     +- org.osgi:org.osgi.core:jar:6.0.0:provided
+[INFO] |  |     \- org.osgi:org.osgi.compendium:jar:5.0.0:provided
+[INFO] |  \- org.mybatis:mybatis-spring:jar:2.0.7:compile
+[INFO] |     +- (org.mybatis:mybatis:jar:3.5.9:provided - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-context:jar:5.3.23:provided - version managed from 5.3.15; omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-jdbc:jar:5.3.23:provided - version managed from 5.3.15; omitted for duplicate)
+[INFO] |     \- org.springframework.batch:spring-batch-infrastructure:jar:4.3.7:provided (version managed from 4.3.4)
+[INFO] |        +- org.springframework.retry:spring-retry:jar:1.3.4:provided (version managed from 1.3.3)
+[INFO] |        \- (org.springframework:spring-core:jar:5.3.23:provided - version managed from 5.3.23; omitted for duplicate)
+[INFO] +- cn.hutool:hutool-captcha:jar:5.8.7:compile
+[INFO] |  \- cn.hutool:hutool-core:jar:5.8.7:compile
+[INFO] +- org.commonmark:commonmark:jar:0.17.0:compile
+[INFO] +- org.commonmark:commonmark-ext-gfm-tables:jar:0.17.0:compile
+[INFO] |  \- (org.commonmark:commonmark:jar:0.17.0:compile - omitted for duplicate)
+[INFO] +- com.mysql:mysql-connector-j:jar:8.0.31:runtime
+[INFO] \- org.springframework.boot:spring-boot-starter-test:jar:2.7.5:test
+[INFO]    +- (org.springframework.boot:spring-boot-starter:jar:2.7.5:test - version managed from 2.7.5; omitted for duplicate)
+[INFO]    +- org.springframework.boot:spring-boot-test:jar:2.7.5:test (version managed from 2.7.5)
+[INFO]    |  \- (org.springframework.boot:spring-boot:jar:2.7.5:test - version managed from 2.7.5; omitted for duplicate)
+[INFO]    +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.7.5:test (version managed from 2.7.5)
+[INFO]    |  +- (org.springframework.boot:spring-boot:jar:2.7.5:test - version managed from 2.7.5; omitted for duplicate)
+[INFO]    |  +- (org.springframework.boot:spring-boot-test:jar:2.7.5:test - version managed from 2.7.5; omitted for duplicate)
+[INFO]    |  \- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.5:test - version managed from 2.7.5; omitted for duplicate)
+[INFO]    +- com.jayway.jsonpath:json-path:jar:2.7.0:test (version managed from 2.7.0)
+[INFO]    |  +- net.minidev:json-smart:jar:2.4.8:test (version managed from 2.4.7)
+[INFO]    |  |  \- net.minidev:accessors-smart:jar:2.4.8:test
+[INFO]    |  |     \- org.ow2.asm:asm:jar:9.1:test
+[INFO]    |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - version managed from 1.7.33; omitted for duplicate)
+[INFO]    +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:test (version managed from 2.3.3)
+[INFO]    |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:test (version managed from 1.2.2)
+[INFO]    +- org.assertj:assertj-core:jar:3.22.0:test (version managed from 3.22.0)
+[INFO]    +- org.hamcrest:hamcrest:jar:2.2:test (version managed from 2.2)
+[INFO]    +- org.junit.jupiter:junit-jupiter:jar:5.8.2:test (version managed from 5.8.2)
+[INFO]    |  +- org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test (version managed from 5.8.2)
+[INFO]    |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO]    |  |  +- org.junit.platform:junit-platform-commons:jar:1.8.2:test (version managed from 1.8.2)
+[INFO]    |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO]    |  +- org.junit.jupiter:junit-jupiter-params:jar:5.8.2:test (version managed from 5.8.2)
+[INFO]    |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - version managed from 5.8.2; omitted for duplicate)
+[INFO]    |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:test (version managed from 5.8.2)
+[INFO]    |     +- org.junit.platform:junit-platform-engine:jar:1.8.2:test (version managed from 1.8.2)
+[INFO]    |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO]    |     |  +- (org.junit.platform:junit-platform-commons:jar:1.8.2:test - version managed from 1.8.2; omitted for duplicate)
+[INFO]    |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - version managed from 5.8.2; omitted for duplicate)
+[INFO]    |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    +- org.mockito:mockito-core:jar:4.5.1:test (version managed from 4.5.1)
+[INFO]    |  +- net.bytebuddy:byte-buddy:jar:1.12.18:test (version managed from 1.12.9)
+[INFO]    |  |  +- net.java.dev.jna:jna:jar:5.12.1:test
+[INFO]    |  |  +- net.java.dev.jna:jna-platform:jar:5.12.1:test
+[INFO]    |  |  |  \- (net.java.dev.jna:jna:jar:5.12.1:test - omitted for duplicate)
+[INFO]    |  |  +- com.google.code.findbugs:findbugs-annotations:jar:3.0.1:test
+[INFO]    |  |  \- com.google.code.findbugs:jsr305:jar:3.0.2:test
+[INFO]    |  +- net.bytebuddy:byte-buddy-agent:jar:1.12.18:test (version managed from 1.12.9)
+[INFO]    |  |  +- (net.java.dev.jna:jna:jar:5.12.1:test - omitted for duplicate)
+[INFO]    |  |  +- (net.java.dev.jna:jna-platform:jar:5.12.1:test - omitted for duplicate)
+[INFO]    |  |  +- (com.google.code.findbugs:findbugs-annotations:jar:3.0.1:test - omitted for duplicate)
+[INFO]    |  |  \- (com.google.code.findbugs:jsr305:jar:3.0.2:test - omitted for duplicate)
+[INFO]    |  \- org.objenesis:objenesis:jar:3.2:test
+[INFO]    +- org.mockito:mockito-junit-jupiter:jar:4.5.1:test (version managed from 4.5.1)
+[INFO]    |  +- (org.mockito:mockito-core:jar:4.5.1:test - version managed from 4.5.1; omitted for duplicate)
+[INFO]    |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - version managed from 5.8.2; omitted for duplicate)
+[INFO]    +- org.skyscreamer:jsonassert:jar:1.5.1:test (version managed from 1.5.1)
+[INFO]    |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO]    +- org.springframework:spring-core:jar:5.3.23:compile (version managed from 5.3.23; scope not updated to compile)
+[INFO]    |  \- (org.springframework:spring-jcl:jar:5.3.23:compile - version managed from 5.3.23; omitted for duplicate)
+[INFO]    +- org.springframework:spring-test:jar:5.3.23:test (version managed from 5.3.23)
+[INFO]    |  \- (org.springframework:spring-core:jar:5.3.23:test - version managed from 5.3.23; omitted for duplicate)
+[INFO]    \- org.xmlunit:xmlunit-core:jar:2.9.0:test (version managed from 2.9.0)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.418 s
+[INFO] Finished at: 2024-10-23T17:56:03Z
+[INFO] ------------------------------------------------------------------------

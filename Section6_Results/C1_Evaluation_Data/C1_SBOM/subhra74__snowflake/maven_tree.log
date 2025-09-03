@@ -1,0 +1,84 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] muon                                                               [pom]
+[[1;34mINFO[m] muon-jediterm                                                      [jar]
+[[1;34mINFO[m] muon-app                                                           [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------------< [0;36mmuon:muon[0;1m >------------------------------[m
+[[1;34mINFO[m] [1mBuilding muon 0.0.1-SNAPSHOT                                       [1/3][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mmuon[0;1m ---[m
+[[1;34mINFO[m] muon:muon:pom:0.0.1-SNAPSHOT
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mmuon-jediterm:muon-jediterm[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding muon-jediterm 0.0.1-SNAPSHOT                              [2/3][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mmuon-jediterm[0;1m ---[m
+[[1;34mINFO[m] muon-jediterm:muon-jediterm:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- junit:junit:jar:3.8.1:test
+[[1;34mINFO[m] \- org.apache.logging.log4j:log4j-1.2-api:jar:2.13.0:compile
+[[1;34mINFO[m]    \- org.apache.logging.log4j:log4j-api:jar:2.13.0:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------------< [0;36mmuon-app:muon-app[0;1m >--------------------------[m
+[[1;34mINFO[m] [1mBuilding muon-app 0.0.1-SNAPSHOT                                   [3/3][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from personal: https://subhra74.github.io/extra-jars/muon-jediterm/muon-jediterm/0.0.1-SNAPSHOT/maven-metadata.xml
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/muon-jediterm/muon-jediterm/0.0.1-SNAPSHOT/maven-metadata.xml
+Downloading from jcenter: https://jcenter.bintray.com/muon-jediterm/muon-jediterm/0.0.1-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mmuon-app[0;1m ---[m
+[[1;34mINFO[m] muon-app:muon-app:jar:0.0.1-SNAPSHOT
+[[1;34mINFO[m] +- muon-jediterm:muon-jediterm:jar:0.0.1-SNAPSHOT:compile
+[[1;34mINFO[m] |  \- (org.apache.logging.log4j:log4j-1.2-api:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- junit:junit:jar:3.8.1:test
+[[1;34mINFO[m] +- org.apache.logging.log4j:log4j-core:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- org.apache.logging.log4j:log4j-api:jar:2.13.0:compile
+[[1;34mINFO[m] +- org.apache.logging.log4j:log4j-1.2-api:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- (org.apache.logging.log4j:log4j-api:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.30:compile
+[[1;34mINFO[m] +- com.fifesoft:rsyntaxtextarea:jar:2.6.1:compile
+[[1;34mINFO[m] +- commons-net:commons-net:jar:3.6:compile
+[[1;34mINFO[m] +- com.shinyhut:vernacular:jar:1.6:compile
+[[1;34mINFO[m] +- com.fasterxml.jackson.core:jackson-databind:jar:2.10.1:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.10.1:compile
+[[1;34mINFO[m] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.10.1:compile
+[[1;34mINFO[m] +- com.fifesoft:rstaui:jar:3.0.6:compile
+[[1;34mINFO[m] |  +- (com.fifesoft:rsyntaxtextarea:jar:3.0.8:compile - omitted for conflict with 2.6.1)
+[[1;34mINFO[m] |  \- com.fifesoft:autocomplete:jar:3.0.5:compile
+[[1;34mINFO[m] |     \- (com.fifesoft:rsyntaxtextarea:jar:3.0.8:compile - omitted for conflict with 2.6.1)
+[[1;34mINFO[m] +- org.bouncycastle:bcprov-jdk15on:jar:1.64:compile
+[[1;34mINFO[m] +- commons-io:commons-io:jar:2.6:compile
+[[1;34mINFO[m] +- org.tukaani:xz:jar:1.8:compile
+[[1;34mINFO[m] +- org.jvnet.com4j:com4j:jar:2.1:compile
+[[1;34mINFO[m] +- net.java.dev.jna:jna:jar:5.5.0:compile
+[[1;34mINFO[m] +- net.java.dev.jna:jna-platform:jar:5.5.0:compile
+[[1;34mINFO[m] |  \- (net.java.dev.jna:jna:jar:5.5.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- net.i2p.crypto:eddsa:jar:0.3.0:compile
+[[1;34mINFO[m] +- com.hierynomus:sshj:jar:0.28.0:compile
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.7:runtime - omitted for conflict with 1.7.30)
+[[1;34mINFO[m] |  +- (org.bouncycastle:bcprov-jdk15on:jar:1.65:runtime - omitted for conflict with 1.64)
+[[1;34mINFO[m] |  +- org.bouncycastle:bcpkix-jdk15on:jar:1.65:runtime
+[[1;34mINFO[m] |  |  \- (org.bouncycastle:bcprov-jdk15on:jar:1.65:runtime - omitted for conflict with 1.64)
+[[1;34mINFO[m] |  +- com.jcraft:jzlib:jar:1.1.3:runtime
+[[1;34mINFO[m] |  \- (net.i2p.crypto:eddsa:jar:0.3.0:runtime - omitted for duplicate)
+[[1;34mINFO[m] +- com.jcraft:jsch:jar:0.1.54:compile
+[[1;34mINFO[m] \- com.github.markusbernhardt:proxy-vole:jar:1.0.1:compile
+[[1;34mINFO[m]    +- org.ini4j:ini4j:jar:0.5.4:compile
+[[1;34mINFO[m]    +- (net.java.dev.jna:jna:jar:4.2.2:compile - omitted for conflict with 5.5.0)
+[[1;34mINFO[m]    \- (net.java.dev.jna:jna-platform:jar:4.2.2:compile - omitted for conflict with 5.5.0)
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for muon 0.0.1-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] muon ............................................... [1;32mSUCCESS[m [  0.546 s]
+[[1;34mINFO[m] muon-jediterm ...................................... [1;32mSUCCESS[m [  0.079 s]
+[[1;34mINFO[m] muon-app ........................................... [1;32mSUCCESS[m [04:24 min]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  04:25 min
+[[1;34mINFO[m] Finished at: 2024-10-24T08:14:10Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

@@ -1,0 +1,147 @@
+{
+	"spdxVersion": "SPDX-2.2",
+	"dataLicense": "CC0-1.0",
+	"SPDXID": "SPDXRef-DOCUMENT",
+	"name": "thumbnailator-0.4.20",
+	"documentNamespace": "http://spdx.org/spdxpackages/thumbnailator-0.4.20-a636e27f-f916-4def-a0a3-3be90406dfe4",
+	"creationInfo": {
+		"created": "2024-10-24T08:18:18Z",
+		"creators": [
+			"Tool: spdx-sbom-generator-v0.0.15"
+		]
+	},
+	"packages": [
+		{
+			"name": "thumbnailator",
+			"SPDXID": "SPDXRef-Package-thumbnailator",
+			"versionInfo": "0.4.20",
+			"supplier": "Person: Chris Kroells (coobirdnet@gmail.com)",
+			"downloadLocation": "https://github.com/coobird/thumbnailator",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "8ff44df8d69e480256753a4069ea5ad9f5e82283"
+				}
+			],
+			"homepage": "https://github.com/coobird/thumbnailator",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "mockito-core",
+			"SPDXID": "SPDXRef-Package-mockito-core-1.8.5",
+			"versionInfo": "1.8.5",
+			"supplier": "Organization: mockito-core",
+			"downloadLocation": "https://mvnrepository.com/artifact/org.mockito/mockito-core/1.8.5",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "abc6f10e49b33fe34b48c5e56ad3f1a8fa4d8e4e"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "junit",
+			"SPDXID": "SPDXRef-Package-junit-4.13.2",
+			"versionInfo": "4.13.2",
+			"supplier": "Organization: junit",
+			"downloadLocation": "https://mvnrepository.com/artifact/junit/junit/4.13.2",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "fdda4a4a842bd2bb90c6bd3c8076c777264fc204"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "hamcrest-core",
+			"SPDXID": "SPDXRef-Package-hamcrest-core-1.3",
+			"versionInfo": "1.3",
+			"supplier": "Organization: hamcrest-core",
+			"downloadLocation": "https://mvnrepository.com/artifact/org.hamcrest/hamcrest-core/1.3",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "740952b7992158338becf5fef9e2246da2d7927c"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "objenesis",
+			"SPDXID": "SPDXRef-Package-objenesis-1.0",
+			"versionInfo": "1.0",
+			"supplier": "Organization: objenesis",
+			"downloadLocation": "https://mvnrepository.com/artifact/org.objenesis/objenesis/1.0",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "337a95063a7b370d2102688790112b9f822ddd42"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		}
+	],
+	"relationships": [
+		{
+			"spdxElementId": "SPDXRef-DOCUMENT",
+			"relatedSpdxElement": "SPDXRef-Package-thumbnailator",
+			"relationshipType": "DESCRIBES"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-thumbnailator",
+			"relatedSpdxElement": "SPDXRef-Package-mockito-core-1.8.5",
+			"relationshipType": "DEPENDS_ON"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-thumbnailator",
+			"relatedSpdxElement": "SPDXRef-Package-junit-4.13.2",
+			"relationshipType": "DEPENDS_ON"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-thumbnailator",
+			"relatedSpdxElement": "SPDXRef-Package-hamcrest-core-1.3",
+			"relationshipType": "DEPENDS_ON"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-thumbnailator",
+			"relatedSpdxElement": "SPDXRef-Package-objenesis-1.0",
+			"relationshipType": "DEPENDS_ON"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-mockito-core-1.8.5",
+			"relatedSpdxElement": "SPDXRef-Package-objenesis-1.0",
+			"relationshipType": "DEPENDS_ON"
+		}
+	]
+}

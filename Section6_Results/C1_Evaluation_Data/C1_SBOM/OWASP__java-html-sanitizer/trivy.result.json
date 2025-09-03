@@ -1,0 +1,432 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:ef983b36-a1a4-4d3d-b5ac-f4f3eb1a3a07",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T14:20:03+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "97b0a3bf-b327-4602-902d-938bbd27a6a8",
+      "type": "application",
+      "name": "/home/dataset/build1/OWASP__java-html-sanitizer",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "0ff44521-2eea-43fc-ae0f-d855161ec33c",
+      "type": "application",
+      "name": "java10-shim/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "13a8f9c7-bcdf-493f-8162-398010a2be9a",
+      "type": "application",
+      "name": "empiricism/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1dd9a339-b447-4df4-b30f-7bf1d88e8af4",
+      "type": "application",
+      "name": "java8-shim/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "94096134-9163-4e79-a3ef-047bbcd96d6f",
+      "type": "application",
+      "name": "aggregate/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "efd51fdf-3f07-4756-9cb1-563cdff612ac",
+      "type": "application",
+      "name": "owasp-java-html-sanitizer/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f3b4d2d1-7f6f-492d-8a7d-1b9b8004b5e8",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/aggregate@20240325.2-SNAPSHOT",
+      "type": "library",
+      "name": "com.googlecode.owasp-java-html-sanitizer:aggregate",
+      "version": "20240325.2-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/aggregate@20240325.2-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.googlecode.owasp-java-html-sanitizer:aggregate:20240325.2-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT",
+      "type": "library",
+      "name": "com.googlecode.owasp-java-html-sanitizer:empiricism",
+      "version": "20240325.2-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.googlecode.owasp-java-html-sanitizer:empiricism:20240325.2-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT",
+      "type": "library",
+      "name": "com.googlecode.owasp-java-html-sanitizer:java10-shim",
+      "version": "20240325.2-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.googlecode.owasp-java-html-sanitizer:java10-shim:20240325.2-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+      "type": "library",
+      "name": "com.googlecode.owasp-java-html-sanitizer:java8-shim",
+      "version": "20240325.2-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.googlecode.owasp-java-html-sanitizer:java8-shim:20240325.2-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+      "type": "library",
+      "name": "com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer",
+      "version": "20240325.2-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20240325.2-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/parent@20240325.2-SNAPSHOT",
+      "type": "library",
+      "name": "com.googlecode.owasp-java-html-sanitizer:parent",
+      "version": "20240325.2-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/parent@20240325.2-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.googlecode.owasp-java-html-sanitizer:parent:20240325.2-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/javax.json/javax.json-api@1.0",
+      "type": "library",
+      "name": "javax.json:javax.json-api",
+      "version": "1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dual license consisting of the CDDL v1.1"
+          }
+        },
+        {
+          "license": {
+            "name": "GPL v2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/javax.json/javax.json-api@1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "javax.json:javax.json-api:1.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.glassfish/javax.json@1.0.4",
+      "type": "library",
+      "name": "org.glassfish:javax.json",
+      "version": "1.0.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dual license consisting of the CDDL v1.1"
+          }
+        },
+        {
+          "license": {
+            "name": "GPL v2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.glassfish/javax.json@1.0.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.glassfish:javax.json:1.0.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "0ff44521-2eea-43fc-ae0f-d855161ec33c",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "13a8f9c7-bcdf-493f-8162-398010a2be9a",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+        "pkg:maven/javax.json/javax.json-api@1.0",
+        "pkg:maven/org.glassfish/javax.json@1.0.4"
+      ]
+    },
+    {
+      "ref": "1dd9a339-b447-4df4-b30f-7bf1d88e8af4",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "94096134-9163-4e79-a3ef-047bbcd96d6f",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/aggregate@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/parent@20240325.2-SNAPSHOT",
+        "pkg:maven/javax.json/javax.json-api@1.0",
+        "pkg:maven/org.glassfish/javax.json@1.0.4"
+      ]
+    },
+    {
+      "ref": "97b0a3bf-b327-4602-902d-938bbd27a6a8",
+      "dependsOn": [
+        "0ff44521-2eea-43fc-ae0f-d855161ec33c",
+        "13a8f9c7-bcdf-493f-8162-398010a2be9a",
+        "1dd9a339-b447-4df4-b30f-7bf1d88e8af4",
+        "94096134-9163-4e79-a3ef-047bbcd96d6f",
+        "efd51fdf-3f07-4756-9cb1-563cdff612ac",
+        "f3b4d2d1-7f6f-492d-8a7d-1b9b8004b5e8"
+      ]
+    },
+    {
+      "ref": "efd51fdf-3f07-4756-9cb1-563cdff612ac",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "f3b4d2d1-7f6f-492d-8a7d-1b9b8004b5e8",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/parent@20240325.2-SNAPSHOT",
+        "pkg:maven/javax.json/javax.json-api@1.0",
+        "pkg:maven/org.glassfish/javax.json@1.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/aggregate@20240325.2-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/empiricism@20240325.2-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+        "pkg:maven/javax.json/javax.json-api@1.0",
+        "pkg:maven/org.glassfish/javax.json@1.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20240325.2-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java10-shim@20240325.2-SNAPSHOT",
+        "pkg:maven/com.googlecode.owasp-java-html-sanitizer/java8-shim@20240325.2-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/parent@20240325.2-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/javax.json/javax.json-api@1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.glassfish/javax.json@1.0.4",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

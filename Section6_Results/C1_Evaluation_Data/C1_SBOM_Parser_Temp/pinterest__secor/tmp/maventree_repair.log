@@ -1,0 +1,517 @@
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 1 modules...
+[INFO] Installing Nexus Staging features:
+[INFO]   ... total of 1 executions of maven-deploy-plugin replaced with nexus-staging-maven-plugin
+[INFO] 
+[INFO] ------------------------< com.pinterest:secor >-------------------------
+[INFO] Building secor 0.30-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from Twitter public Maven repo: https://maven.twttr.com/commons-codec/commons-codec/maven-metadata.xml
+Downloading from confluent: https://packages.confluent.io/maven/commons-codec/commons-codec/maven-metadata.xml
+Downloading from Typesafe public Maven repo: https://repo.typesafe.com/typesafe/releases/commons-codec/commons-codec/maven-metadata.xml
+[WARNING] Could not transfer metadata commons-codec:commons-codec/maven-metadata.xml from/to Twitter public Maven repo (https://maven.twttr.com): Transfer failed for https://maven.twttr.com/commons-codec/commons-codec/maven-metadata.xml
+Downloading from dynamodb-local-oregon: https://s3-us-west-2.amazonaws.com/dynamodb-local/release/net/minidev/json-smart/maven-metadata.xml
+Downloading from Typesafe public Maven repo: https://repo.typesafe.com/typesafe/releases/net/minidev/json-smart/maven-metadata.xml
+Downloading from Twitter public Maven repo: https://maven.twttr.com/net/minidev/json-smart/maven-metadata.xml
+[WARNING] Could not transfer metadata net.minidev:json-smart/maven-metadata.xml from/to Twitter public Maven repo (https://maven.twttr.com): Transfer failed for https://maven.twttr.com/net/minidev/json-smart/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ secor ---
+[INFO] artifact commons-codec:commons-codec: checking for updates from Twitter public Maven repo
+[WARNING] repository metadata for: 'artifact commons-codec:commons-codec' could not be retrieved from repository: Twitter public Maven repo due to an error: Transfer failed for https://maven.twttr.com/commons-codec/commons-codec/maven-metadata.xml
+[INFO] artifact commons-codec:commons-codec: checking for updates from Typesafe public Maven repo
+[INFO] artifact commons-codec:commons-codec: checking for updates from confluent
+[INFO] artifact commons-codec:commons-codec: checking for updates from aliyunmaven
+[INFO] artifact net.minidev:json-smart: checking for updates from Twitter public Maven repo
+[WARNING] repository metadata for: 'artifact net.minidev:json-smart' could not be retrieved from repository: Twitter public Maven repo due to an error: Transfer failed for https://maven.twttr.com/net/minidev/json-smart/maven-metadata.xml
+[INFO] artifact net.minidev:json-smart: checking for updates from Typesafe public Maven repo
+[INFO] artifact net.minidev:json-smart: checking for updates from confluent
+[INFO] artifact net.minidev:json-smart: checking for updates from aliyunmaven
+[INFO] artifact net.minidev:json-smart: checking for updates from dynamodb-local-oregon
+[INFO] artifact net.minidev:json-smart: checking for updates from apache.snapshots.https
+[WARNING] repository metadata for: 'artifact net.minidev:json-smart' could not be retrieved from repository: apache.snapshots.https due to an error: Transfer failed for https://repository.apache.org/content/repositories/snapshots/net/minidev/json-smart/maven-metadata.xml
+[INFO] artifact net.minidev:json-smart: checking for updates from repository.jboss.org
+[INFO] com.pinterest:secor:jar:0.30-SNAPSHOT
+[INFO] +- io.confluent:kafka-avro-serializer:jar:2.0.1:compile
+[INFO] |  +- (org.apache.avro:avro:jar:1.7.7:compile - omitted for conflict with 1.10.2)
+[INFO] |  +- io.confluent:kafka-schema-registry-client:jar:2.0.1:compile
+[INFO] |  |  +- (org.apache.avro:avro:jar:1.7.7:compile - omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile - version managed from 2.12.2; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-log4j12:jar:1.7.6:compile - omitted for conflict with 1.7.30)
+[INFO] |  \- io.confluent:common-config:jar:2.0.1:compile
+[INFO] |     \- io.confluent:common-utils:jar:2.0.1:compile
+[INFO] |        +- (org.slf4j:slf4j-log4j12:jar:1.7.6:compile - omitted for duplicate)
+[INFO] |        \- com.101tec:zkclient:jar:0.5:compile
+[INFO] |           +- (org.slf4j:slf4j-api:jar:1.6.1:compile - omitted for conflict with 1.6.4)
+[INFO] |           +- (org.slf4j:slf4j-log4j12:jar:1.6.1:compile - omitted for conflict with 1.7.6)
+[INFO] |           +- (log4j:log4j:jar:1.2.15:compile - omitted for conflict with 1.2.17)
+[INFO] |           \- (org.apache.zookeeper:zookeeper:jar:3.4.3:compile - omitted for conflict with 3.4.6)
+[INFO] +- org.apache.avro:avro:jar:1.10.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.12.3:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.12.3:compile - version managed from 2.8.4; omitted for duplicate)
+[INFO] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.12.3:compile - version managed from 2.11.0; omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-compress:jar:1.20:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.30:compile - omitted for duplicate)
+[INFO] +- org.apache.parquet:parquet-avro:jar:1.12.2:compile
+[INFO] |  +- (org.apache.parquet:parquet-column:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.parquet:parquet-hadoop:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.parquet:parquet-format-structures:jar:1.12.2:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  \- (javax.annotation:javax.annotation-api:jar:1.3.2:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.avro:avro:jar:1.10.1:compile - omitted for conflict with 1.10.2)
+[INFO] +- com.google.protobuf:protobuf-java:jar:3.18.2:compile
+[INFO] +- com.google.protobuf:protobuf-java-util:jar:3.20.0:compile
+[INFO] |  +- (com.google.protobuf:protobuf-java:jar:3.20.0:compile - omitted for conflict with 3.18.2)
+[INFO] |  +- (com.google.guava:guava:jar:30.1.1-android:compile - omitted for conflict with 30.1.1-jre)
+[INFO] |  +- com.google.errorprone:error_prone_annotations:jar:2.5.1:compile
+[INFO] |  +- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[INFO] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[INFO] |  \- com.google.code.gson:gson:jar:2.8.9:compile
+[INFO] +- com.amazonaws:aws-java-sdk-s3:jar:1.12.211:compile
+[INFO] |  +- com.amazonaws:aws-java-sdk-kms:jar:1.12.211:compile
+[INFO] |  |  +- (com.amazonaws:aws-java-sdk-core:jar:1.12.211:compile - omitted for duplicate)
+[INFO] |  |  \- (com.amazonaws:jmespath-java:jar:1.12.211:compile - omitted for duplicate)
+[INFO] |  +- com.amazonaws:aws-java-sdk-core:jar:1.12.211:compile
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[INFO] |  |  +- (commons-codec:commons-codec:jar:1.15:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.httpcomponents:httpclient:jar:4.5.13:compile - omitted for conflict with 4.5)
+[INFO] |  |  +- software.amazon.ion:ion-java:jar:1.0.2:compile
+[INFO] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile - version managed from 2.12.6.1; omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.dataformat:jackson-dataformat-cbor:jar:2.12.6:compile
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile - version managed from 2.12.6; omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.12.3:compile - version managed from 2.12.6; omitted for duplicate)
+[INFO] |  |  \- joda-time:joda-time:jar:2.8.1:compile
+[INFO] |  \- com.amazonaws:jmespath-java:jar:1.12.211:compile
+[INFO] |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile - version managed from 2.12.6.1; omitted for duplicate)
+[INFO] +- com.amazonaws:aws-java-sdk-sts:jar:1.12.166:compile
+[INFO] |  +- (com.amazonaws:aws-java-sdk-core:jar:1.12.166:compile - omitted for conflict with 1.12.211)
+[INFO] |  \- (com.amazonaws:jmespath-java:jar:1.12.166:compile - omitted for conflict with 1.12.211)
+[INFO] +- net.java.dev.jets3t:jets3t:jar:0.9.4:compile
+[INFO] |  +- org.apache.httpcomponents:httpcore:jar:4.4.1:compile
+[INFO] |  +- org.apache.httpcomponents:httpclient:jar:4.5:compile
+[INFO] |  |  +- (org.apache.httpcomponents:httpcore:jar:4.4.1:compile - omitted for duplicate)
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.2:compile - omitted for conflict with 1.1.3)
+[INFO] |  |  \- (commons-codec:commons-codec:jar:1.9:compile - omitted for conflict with 1.15)
+[INFO] |  +- commons-codec:commons-codec:jar:1.15:compile
+[INFO] |  +- org.codehaus.jackson:jackson-core-asl:jar:1.9.13:compile
+[INFO] |  +- org.codehaus.jackson:jackson-mapper-asl:jar:1.9.13:compile
+[INFO] |  |  \- (org.codehaus.jackson:jackson-core-asl:jar:1.9.13:compile - omitted for duplicate)
+[INFO] |  +- javax.activation:activation:jar:1.1.1:compile
+[INFO] |  +- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  +- org.bouncycastle:bcprov-jdk15on:jar:1.52:compile
+[INFO] |  \- com.jamesmurty.utils:java-xmlbuilder:jar:1.1:compile
+[INFO] |     \- net.iharder:base64:jar:2.3.8:compile
+[INFO] +- log4j:log4j:jar:1.2.17:compile
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.30:compile
+[INFO] +- org.slf4j:jcl-over-slf4j:jar:1.7.30:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.30:compile - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-log4j12:jar:1.7.30:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.30:compile - omitted for duplicate)
+[INFO] |  \- (log4j:log4j:jar:1.2.17:compile - omitted for duplicate)
+[INFO] +- commons-configuration:commons-configuration:jar:1.10:compile
+[INFO] |  +- commons-lang:commons-lang:jar:2.6:compile
+[INFO] |  \- (commons-logging:commons-logging:jar:1.1.1:compile - omitted for conflict with 1.2)
+[INFO] +- org.apache.hadoop:hadoop-common:jar:2.9.2:compile
+[INFO] |  +- org.apache.hadoop:hadoop-annotations:jar:2.9.2:compile
+[INFO] |  |  \- jdk.tools:jdk.tools:jar:1.8:system
+[INFO] |  +- (com.google.guava:guava:jar:11.0.2:compile - omitted for conflict with 30.1.1-android)
+[INFO] |  +- commons-cli:commons-cli:jar:1.2:compile
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.1.1:compile
+[INFO] |  +- xmlenc:xmlenc:jar:0.52:compile
+[INFO] |  +- (org.apache.httpcomponents:httpclient:jar:4.5.2:compile - omitted for conflict with 4.5)
+[INFO] |  +- (commons-codec:commons-codec:jar:1.15:compile - omitted for duplicate)
+[INFO] |  +- commons-io:commons-io:jar:2.4:compile
+[INFO] |  +- commons-net:commons-net:jar:3.1:compile
+[INFO] |  +- commons-collections:commons-collections:jar:3.2.2:compile
+[INFO] |  +- javax.servlet:servlet-api:jar:2.5:compile
+[INFO] |  +- org.mortbay.jetty:jetty:jar:6.1.26:compile
+[INFO] |  |  \- (org.mortbay.jetty:jetty-util:jar:6.1.26:compile - omitted for duplicate)
+[INFO] |  +- org.mortbay.jetty:jetty-util:jar:6.1.26:compile
+[INFO] |  +- org.mortbay.jetty:jetty-sslengine:jar:6.1.26:compile
+[INFO] |  |  \- (org.mortbay.jetty:jetty:jar:6.1.26:compile - omitted for duplicate)
+[INFO] |  +- javax.servlet.jsp:jsp-api:jar:2.1:runtime
+[INFO] |  +- com.sun.jersey:jersey-core:jar:1.9:compile
+[INFO] |  +- com.sun.jersey:jersey-json:jar:1.9:compile
+[INFO] |  |  +- org.codehaus.jettison:jettison:jar:1.1:compile
+[INFO] |  |  +- com.sun.xml.bind:jaxb-impl:jar:2.2.3-1:compile
+[INFO] |  |  |  \- (javax.xml.bind:jaxb-api:jar:2.2.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.jackson:jackson-core-asl:jar:1.8.3:compile - omitted for conflict with 1.9.13)
+[INFO] |  |  +- (org.codehaus.jackson:jackson-mapper-asl:jar:1.8.3:compile - omitted for conflict with 1.9.13)
+[INFO] |  |  +- org.codehaus.jackson:jackson-jaxrs:jar:1.8.3:compile
+[INFO] |  |  |  +- (org.codehaus.jackson:jackson-core-asl:jar:1.8.3:compile - omitted for conflict with 1.9.13)
+[INFO] |  |  |  \- (org.codehaus.jackson:jackson-mapper-asl:jar:1.8.3:compile - omitted for conflict with 1.9.13)
+[INFO] |  |  +- org.codehaus.jackson:jackson-xc:jar:1.8.3:compile
+[INFO] |  |  |  +- (org.codehaus.jackson:jackson-core-asl:jar:1.8.3:compile - omitted for conflict with 1.9.13)
+[INFO] |  |  |  \- (org.codehaus.jackson:jackson-mapper-asl:jar:1.8.3:compile - omitted for conflict with 1.9.13)
+[INFO] |  |  \- (com.sun.jersey:jersey-core:jar:1.9:compile - omitted for duplicate)
+[INFO] |  +- com.sun.jersey:jersey-server:jar:1.9:compile
+[INFO] |  |  +- asm:asm:jar:3.1:compile
+[INFO] |  |  \- (com.sun.jersey:jersey-core:jar:1.9:compile - omitted for duplicate)
+[INFO] |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[INFO] |  +- (log4j:log4j:jar:1.2.17:compile - omitted for duplicate)
+[INFO] |  +- (net.java.dev.jets3t:jets3t:jar:0.9.0:compile - omitted for conflict with 0.9.4)
+[INFO] |  +- (commons-lang:commons-lang:jar:2.6:compile - omitted for duplicate)
+[INFO] |  +- (commons-configuration:commons-configuration:jar:1.6:compile - omitted for conflict with 1.10)
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.4:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.25:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- (org.codehaus.jackson:jackson-core-asl:jar:1.9.13:compile - omitted for duplicate)
+[INFO] |  +- (org.codehaus.jackson:jackson-mapper-asl:jar:1.9.13:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.avro:avro:jar:1.7.7:compile - omitted for conflict with 1.10.2)
+[INFO] |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for conflict with 3.18.2)
+[INFO] |  +- (com.google.code.gson:gson:jar:2.2.4:compile - omitted for conflict with 2.8.9)
+[INFO] |  +- org.apache.hadoop:hadoop-auth:jar:2.9.2:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  +- (commons-codec:commons-codec:jar:1.15:compile - omitted for duplicate)
+[INFO] |  |  +- (log4j:log4j:jar:1.2.17:runtime - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.7.25:runtime - omitted for conflict with 1.7.30)
+[INFO] |  |  +- (org.apache.httpcomponents:httpclient:jar:4.5.2:compile - omitted for conflict with 4.5)
+[INFO] |  |  +- com.nimbusds:nimbus-jose-jwt:jar:4.41.1:compile
+[INFO] |  |  |  +- com.github.stephenc.jcip:jcip-annotations:jar:1.0-1:compile
+[INFO] |  |  |  \- (net.minidev:json-smart:jar:2.3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.directory.server:apacheds-kerberos-codec:jar:2.0.0-M15:compile
+[INFO] |  |  |  +- org.apache.directory.server:apacheds-i18n:jar:2.0.0-M15:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.5:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  |  +- org.apache.directory.api:api-asn1-api:jar:1.0.0-M20:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.5:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  |  +- org.apache.directory.api:api-util:jar:1.0.0-M20:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.5:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.5:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  +- (org.apache.zookeeper:zookeeper:jar:3.4.6:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.curator:curator-framework:jar:2.7.1:compile - omitted for conflict with 2.13.0)
+[INFO] |  |  \- (com.google.guava:guava:jar:11.0.2:compile - omitted for conflict with 30.1.1-android)
+[INFO] |  +- com.jcraft:jsch:jar:0.1.54:compile
+[INFO] |  +- (org.apache.curator:curator-client:jar:2.7.1:compile - omitted for conflict with 2.13.0)
+[INFO] |  +- org.apache.curator:curator-recipes:jar:2.7.1:compile
+[INFO] |  |  +- (org.apache.curator:curator-framework:jar:2.7.1:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.zookeeper:zookeeper:jar:3.4.6:compile - omitted for duplicate)
+[INFO] |  |  \- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 30.1.1-android)
+[INFO] |  +- (com.google.code.findbugs:jsr305:jar:3.0.0:compile - omitted for conflict with 3.0.2)
+[INFO] |  +- org.apache.htrace:htrace-core4:jar:4.1.0-incubating:compile
+[INFO] |  +- org.apache.zookeeper:zookeeper:jar:3.4.6:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.6.1:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  +- (org.slf4j:slf4j-log4j12:jar:1.6.1:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  +- (log4j:log4j:jar:1.2.16:compile - omitted for conflict with 1.2.17)
+[INFO] |  |  \- (io.netty:netty:jar:3.7.0.Final:compile - omitted for conflict with 3.6.2.Final)
+[INFO] |  +- (org.apache.commons:commons-compress:jar:1.4.1:compile - omitted for conflict with 1.20)
+[INFO] |  +- org.codehaus.woodstox:stax2-api:jar:3.1.4:compile
+[INFO] |  \- com.fasterxml.woodstox:woodstox-core:jar:5.0.3:compile
+[INFO] |     \- (org.codehaus.woodstox:stax2-api:jar:3.1.4:compile - omitted for duplicate)
+[INFO] +- org.apache.hadoop:hadoop-hdfs-client:jar:2.9.2:compile
+[INFO] |  \- com.squareup.okhttp:okhttp:jar:2.7.5:compile
+[INFO] |     \- com.squareup.okio:okio:jar:1.6.0:compile
+[INFO] +- org.apache.hadoop:hadoop-mapreduce-client-core:jar:2.9.2:compile
+[INFO] |  +- org.apache.hadoop:hadoop-yarn-client:jar:2.9.2:compile
+[INFO] |  |  +- (com.google.guava:guava:jar:11.0.2:compile - omitted for conflict with 30.1.1-android)
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[INFO] |  |  +- (commons-lang:commons-lang:jar:2.6:compile - omitted for duplicate)
+[INFO] |  |  +- (commons-cli:commons-cli:jar:1.2:compile - omitted for duplicate)
+[INFO] |  |  +- (log4j:log4j:jar:1.2.17:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.hadoop:hadoop-annotations:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.hadoop:hadoop-yarn-api:jar:2.9.2:compile
+[INFO] |  |  |  +- (commons-lang:commons-lang:jar:2.6:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.guava:guava:jar:11.0.2:compile - omitted for conflict with 30.1.1-android)
+[INFO] |  |  |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[INFO] |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.2.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.hadoop:hadoop-annotations:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for conflict with 3.18.2)
+[INFO] |  |  \- (org.apache.hadoop:hadoop-yarn-common:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.hadoop:hadoop-yarn-common:jar:2.9.2:compile
+[INFO] |  |  +- (org.apache.hadoop:hadoop-yarn-api:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  |  +- (javax.xml.bind:jaxb-api:jar:2.2.2:compile - omitted for conflict with 2.2.11)
+[INFO] |  |  +- (org.apache.commons:commons-compress:jar:1.4.1:compile - omitted for conflict with 1.20)
+[INFO] |  |  +- (commons-lang:commons-lang:jar:2.6:compile - omitted for duplicate)
+[INFO] |  |  +- (javax.servlet:servlet-api:jar:2.5:compile - omitted for duplicate)
+[INFO] |  |  +- (commons-codec:commons-codec:jar:1.15:compile - omitted for duplicate)
+[INFO] |  |  +- (org.mortbay.jetty:jetty-util:jar:6.1.26:compile - omitted for duplicate)
+[INFO] |  |  +- (com.sun.jersey:jersey-core:jar:1.9:compile - omitted for duplicate)
+[INFO] |  |  +- com.sun.jersey:jersey-client:jar:1.9:compile
+[INFO] |  |  |  \- (com.sun.jersey:jersey-core:jar:1.9:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.jackson:jackson-core-asl:jar:1.9.13:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.jackson:jackson-mapper-asl:jar:1.9.13:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.jackson:jackson-jaxrs:jar:1.9.13:compile - omitted for conflict with 1.8.3)
+[INFO] |  |  +- (org.codehaus.jackson:jackson-xc:jar:1.9.13:compile - omitted for conflict with 1.8.3)
+[INFO] |  |  +- (com.google.guava:guava:jar:11.0.2:compile - omitted for conflict with 30.1.1-android)
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[INFO] |  |  +- (commons-cli:commons-cli:jar:1.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.30)
+[INFO] |  |  +- (org.apache.hadoop:hadoop-annotations:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.inject.extensions:guice-servlet:jar:3.0:compile - omitted for duplicate)
+[INFO] |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for conflict with 3.18.2)
+[INFO] |  |  +- (commons-io:commons-io:jar:2.4:compile - omitted for duplicate)
+[INFO] |  |  +- com.google.inject:guice:jar:3.0:compile
+[INFO] |  |  |  +- javax.inject:javax.inject:jar:1:compile
+[INFO] |  |  |  \- aopalliance:aopalliance:jar:1.0:compile
+[INFO] |  |  +- (com.sun.jersey:jersey-server:jar:1.9:compile - omitted for duplicate)
+[INFO] |  |  +- (com.sun.jersey:jersey-json:jar:1.9:compile - omitted for duplicate)
+[INFO] |  |  +- com.sun.jersey.contribs:jersey-guice:jar:1.9:compile
+[INFO] |  |  |  +- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.inject:guice:jar:3.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.google.inject.extensions:guice-servlet:jar:3.0:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.sun.jersey:jersey-server:jar:1.9:compile - omitted for duplicate)
+[INFO] |  |  \- (log4j:log4j:jar:1.2.17:compile - omitted for duplicate)
+[INFO] |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for conflict with 3.18.2)
+[INFO] |  +- (org.apache.avro:avro:jar:1.7.7:compile - omitted for conflict with 1.10.2)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.25:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- (org.apache.hadoop:hadoop-annotations:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  +- com.google.inject.extensions:guice-servlet:jar:3.0:compile
+[INFO] |  |  \- (com.google.inject:guice:jar:3.0:compile - omitted for duplicate)
+[INFO] |  \- io.netty:netty:jar:3.6.2.Final:compile
+[INFO] +- org.apache.hadoop:hadoop-aws:jar:2.9.2:compile
+[INFO] |  \- (org.apache.commons:commons-lang3:jar:3.4:compile - omitted for duplicate)
+[INFO] +- org.apache.hadoop:hadoop-openstack:jar:2.9.2:compile
+[INFO] |  +- (org.apache.hadoop:hadoop-common:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.hadoop:hadoop-annotations:jar:2.9.2:compile - omitted for duplicate)
+[INFO] |  +- (org.codehaus.jackson:jackson-mapper-asl:jar:1.9.13:compile - omitted for duplicate)
+[INFO] |  +- (org.codehaus.jackson:jackson-core-asl:jar:1.9.13:compile - omitted for duplicate)
+[INFO] |  +- commons-httpclient:commons-httpclient:jar:3.1:compile
+[INFO] |  |  +- (commons-logging:commons-logging:jar:1.0.4:compile - omitted for conflict with 1.2)
+[INFO] |  |  \- (commons-codec:commons-codec:jar:1.15:compile - omitted for duplicate)
+[INFO] |  \- (commons-logging:commons-logging:jar:1.1.3:compile - omitted for conflict with 1.2)
+[INFO] +- org.apache.parquet:parquet-common:jar:1.12.2:compile
+[INFO] |  +- (org.apache.parquet:parquet-format-structures:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.30)
+[INFO] |  \- org.apache.yetus:audience-annotations:jar:0.12.0:compile
+[INFO] +- org.apache.parquet:parquet-encoding:jar:1.12.2:compile
+[INFO] |  \- (org.apache.parquet:parquet-common:jar:1.12.2:compile - omitted for duplicate)
+[INFO] +- org.apache.parquet:parquet-column:jar:1.12.2:compile
+[INFO] |  +- (org.apache.parquet:parquet-common:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.parquet:parquet-encoding:jar:1.12.2:compile - omitted for duplicate)
+[INFO] +- org.apache.parquet:parquet-hadoop:jar:1.12.2:compile
+[INFO] |  +- (org.apache.parquet:parquet-column:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.parquet:parquet-format-structures:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.parquet:parquet-jackson:jar:1.12.2:compile
+[INFO] |  +- org.xerial.snappy:snappy-java:jar:1.1.8:compile
+[INFO] |  +- commons-pool:commons-pool:jar:1.6:compile
+[INFO] |  \- com.github.luben:zstd-jni:jar:1.4.9-1:compile
+[INFO] +- org.apache.parquet:parquet-protobuf:jar:1.12.2:compile
+[INFO] |  +- (com.google.protobuf:protobuf-java:jar:3.5.1:compile - omitted for conflict with 3.18.2)
+[INFO] |  +- (org.apache.parquet:parquet-common:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.parquet:parquet-column:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.parquet:parquet-hadoop:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  \- com.twitter.elephantbird:elephant-bird-core:jar:4.4:compile
+[INFO] |     +- com.twitter.elephantbird:elephant-bird-hadoop-compat:jar:4.4:compile
+[INFO] |     +- (org.slf4j:slf4j-api:jar:1.6.4:compile - omitted for conflict with 1.7.30)
+[INFO] |     +- (commons-lang:commons-lang:jar:2.4:compile - omitted for conflict with 2.6)
+[INFO] |     +- (com.google.guava:guava:jar:11.0.1:compile - omitted for conflict with 30.1.1-android)
+[INFO] |     +- (com.google.protobuf:protobuf-java:jar:2.4.1:compile - omitted for conflict with 3.18.2)
+[INFO] |     +- (org.apache.thrift:libthrift:jar:0.7.0:compile - omitted for conflict with 0.12.0)
+[INFO] |     \- com.googlecode.json-simple:json-simple:jar:1.1:compile
+[INFO] +- org.apache.parquet:parquet-thrift:jar:1.12.2:compile
+[INFO] |  +- (org.apache.parquet:parquet-column:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.parquet:parquet-hadoop:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  +- (com.twitter.elephantbird:elephant-bird-core:jar:4.4:compile - omitted for duplicate)
+[INFO] |  +- com.twitter.elephantbird:elephant-bird-pig:jar:4.4:compile
+[INFO] |  |  \- (com.twitter.elephantbird:elephant-bird-core:jar:4.4:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.parquet:parquet-jackson:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |  \- org.apache.parquet:parquet-pig:jar:1.12.2:compile
+[INFO] |     +- (org.apache.parquet:parquet-column:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |     +- (org.apache.parquet:parquet-hadoop:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |     +- (org.apache.parquet:parquet-format-structures:jar:1.12.2:compile - omitted for duplicate)
+[INFO] |     \- (org.apache.parquet:parquet-jackson:jar:1.12.2:compile - omitted for duplicate)
+[INFO] +- org.apache.thrift:libthrift:jar:0.12.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- (org.apache.httpcomponents:httpclient:jar:4.5.6:compile - omitted for conflict with 4.5)
+[INFO] |  \- (org.apache.httpcomponents:httpcore:jar:4.4.1:compile - omitted for duplicate)
+[INFO] +- org.apache.curator:curator-client:jar:2.13.0:compile
+[INFO] |  +- (org.apache.zookeeper:zookeeper:jar:3.4.8:compile - omitted for conflict with 3.4.6)
+[INFO] |  +- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 30.1.1-android)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.6:compile - omitted for conflict with 1.7.30)
+[INFO] +- org.apache.curator:curator-framework:jar:2.13.0:compile
+[INFO] |  \- (org.apache.curator:curator-client:jar:2.13.0:compile - omitted for duplicate)
+[INFO] +- com.google.guava:guava:jar:30.1.1-jre:compile
+[INFO] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[INFO] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[INFO] |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  +- org.checkerframework:checker-qual:jar:3.8.0:compile
+[INFO] |  +- (com.google.errorprone:error_prone_annotations:jar:2.5.1:compile - omitted for duplicate)
+[INFO] |  \- (com.google.j2objc:j2objc-annotations:jar:1.3:compile - omitted for duplicate)
+[INFO] +- net.minidev:json-smart:jar:2.3:compile
+[INFO] |  \- net.minidev:accessors-smart:jar:1.2:compile
+[INFO] |     \- org.ow2.asm:asm:jar:5.0.4:compile
+[INFO] +- junit:junit:jar:4.13.2:test (scope not updated to compile)
+[INFO] |  \- (org.hamcrest:hamcrest-core:jar:1.3:compile - scope updated from test; omitted for duplicate)
+[INFO] +- org.mockito:mockito-core:jar:3.10.0:compile
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.11.0:compile
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.11.0:compile
+[INFO] |  \- org.objenesis:objenesis:jar:3.2:compile
+[INFO] +- org.powermock:powermock-api-mockito2:jar:2.0.9:compile
+[INFO] |  +- org.powermock:powermock-api-support:jar:2.0.9:compile
+[INFO] |  |  +- org.powermock:powermock-reflect:jar:2.0.9:compile
+[INFO] |  |  |  +- (org.objenesis:objenesis:jar:3.0.1:compile - omitted for conflict with 3.2)
+[INFO] |  |  |  +- (net.bytebuddy:byte-buddy:jar:1.10.14:compile - omitted for conflict with 1.11.0)
+[INFO] |  |  |  \- (net.bytebuddy:byte-buddy-agent:jar:1.10.14:compile - omitted for conflict with 1.11.0)
+[INFO] |  |  \- org.powermock:powermock-core:jar:2.0.9:compile
+[INFO] |  |     +- (org.powermock:powermock-reflect:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |  |     +- org.javassist:javassist:jar:3.27.0-GA:compile
+[INFO] |  |     +- (net.bytebuddy:byte-buddy:jar:1.10.14:compile - omitted for conflict with 1.11.0)
+[INFO] |  |     \- (net.bytebuddy:byte-buddy-agent:jar:1.10.14:compile - omitted for conflict with 1.11.0)
+[INFO] |  \- (org.mockito:mockito-core:jar:3.3.3:compile - omitted for conflict with 3.10.0)
+[INFO] +- org.powermock:powermock-module-junit4:jar:2.0.9:compile
+[INFO] |  +- org.powermock:powermock-module-junit4-common:jar:2.0.9:compile
+[INFO] |  |  +- (org.powermock:powermock-reflect:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |  |  +- (org.powermock:powermock-core:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |  |  +- (junit:junit:jar:4.12:compile - omitted for conflict with 4.13.2)
+[INFO] |  |  \- (org.hamcrest:hamcrest-core:jar:1.3:compile - omitted for duplicate)
+[INFO] |  +- (junit:junit:jar:4.12:compile - omitted for conflict with 4.13.2)
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:compile
+[INFO] +- org.msgpack:jackson-dataformat-msgpack:jar:0.8.24:compile
+[INFO] |  \- org.msgpack:msgpack-core:jar:0.8.24:compile
+[INFO] +- com.datadoghq:java-dogstatsd-client:jar:2.11.0:compile
+[INFO] |  \- com.github.jnr:jnr-unixsocket:jar:0.27:compile
+[INFO] |     +- com.github.jnr:jnr-ffi:jar:2.1.12:compile
+[INFO] |     |  +- com.github.jnr:jffi:jar:1.2.23:compile
+[INFO] |     |  +- com.github.jnr:jffi:jar:native:1.2.23:runtime
+[INFO] |     |  +- (org.ow2.asm:asm:jar:7.1:compile - omitted for conflict with 5.0.4)
+[INFO] |     |  +- org.ow2.asm:asm-commons:jar:7.1:compile
+[INFO] |     |  |  +- (org.ow2.asm:asm:jar:7.1:compile - omitted for conflict with 5.0.4)
+[INFO] |     |  |  +- (org.ow2.asm:asm-tree:jar:7.1:compile - omitted for duplicate)
+[INFO] |     |  |  \- (org.ow2.asm:asm-analysis:jar:7.1:compile - omitted for duplicate)
+[INFO] |     |  +- org.ow2.asm:asm-analysis:jar:7.1:compile
+[INFO] |     |  |  \- (org.ow2.asm:asm-tree:jar:7.1:compile - omitted for duplicate)
+[INFO] |     |  +- org.ow2.asm:asm-tree:jar:7.1:compile
+[INFO] |     |  |  \- (org.ow2.asm:asm:jar:7.1:compile - omitted for conflict with 5.0.4)
+[INFO] |     |  +- org.ow2.asm:asm-util:jar:7.1:compile
+[INFO] |     |  |  +- (org.ow2.asm:asm:jar:7.1:compile - omitted for conflict with 5.0.4)
+[INFO] |     |  |  +- (org.ow2.asm:asm-tree:jar:7.1:compile - omitted for duplicate)
+[INFO] |     |  |  \- (org.ow2.asm:asm-analysis:jar:7.1:compile - omitted for duplicate)
+[INFO] |     |  +- com.github.jnr:jnr-a64asm:jar:1.0.0:compile
+[INFO] |     |  \- com.github.jnr:jnr-x86asm:jar:1.0.2:compile
+[INFO] |     +- com.github.jnr:jnr-constants:jar:0.9.15:compile
+[INFO] |     +- com.github.jnr:jnr-enxio:jar:0.25:compile
+[INFO] |     |  +- (com.github.jnr:jnr-constants:jar:0.9.15:compile - omitted for duplicate)
+[INFO] |     |  \- (com.github.jnr:jnr-ffi:jar:2.1.12:compile - omitted for duplicate)
+[INFO] |     \- com.github.jnr:jnr-posix:jar:3.0.53:compile
+[INFO] |        +- (com.github.jnr:jnr-ffi:jar:2.1.12:compile - omitted for duplicate)
+[INFO] |        \- (com.github.jnr:jnr-constants:jar:0.9.14:compile - omitted for conflict with 0.9.15)
+[INFO] +- com.google.cloud:google-cloud-storage:jar:1.117.1:compile
+[INFO] |  +- (com.google.guava:guava:jar:30.1.1-android:compile - omitted for conflict with 30.1.1-jre)
+[INFO] |  +- (com.google.guava:failureaccess:jar:1.0.1:compile - omitted for duplicate)
+[INFO] |  +- (com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile - omitted for duplicate)
+[INFO] |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[INFO] |  +- org.checkerframework:checker-compat-qual:jar:2.5.5:compile
+[INFO] |  +- (com.google.errorprone:error_prone_annotations:jar:2.7.1:compile - omitted for conflict with 2.5.1)
+[INFO] |  +- (com.google.j2objc:j2objc-annotations:jar:1.3:compile - omitted for duplicate)
+[INFO] |  +- com.google.http-client:google-http-client:jar:1.39.2:compile
+[INFO] |  +- io.opencensus:opencensus-contrib-http-util:jar:0.28.0:compile
+[INFO] |  +- com.google.http-client:google-http-client-jackson2:jar:1.39.2:compile
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.12.3:compile - version managed from 2.12.6; omitted for duplicate)
+[INFO] |  +- com.google.api-client:google-api-client:jar:1.32.1:compile
+[INFO] |  +- com.google.oauth-client:google-oauth-client:jar:1.31.5:compile
+[INFO] |  +- com.google.http-client:google-http-client-gson:jar:1.39.2:compile
+[INFO] |  +- com.google.http-client:google-http-client-apache-v2:jar:1.39.2:compile
+[INFO] |  +- com.google.apis:google-api-services-storage:jar:v1-rev20210127-1.31.5:compile
+[INFO] |  +- (com.google.code.gson:gson:jar:2.8.7:compile - omitted for conflict with 2.8.9)
+[INFO] |  +- com.google.cloud:google-cloud-core:jar:1.95.4:compile
+[INFO] |  +- com.google.auto.value:auto-value-annotations:jar:1.8.1:compile
+[INFO] |  +- com.google.api.grpc:proto-google-common-protos:jar:2.3.2:compile
+[INFO] |  +- com.google.cloud:google-cloud-core-http:jar:1.95.4:compile
+[INFO] |  +- com.google.http-client:google-http-client-appengine:jar:1.39.2:compile
+[INFO] |  +- com.google.api:gax-httpjson:jar:0.83.0:compile
+[INFO] |  +- com.google.api:gax:jar:1.66.0:compile
+[INFO] |  +- com.google.auth:google-auth-library-credentials:jar:0.26.0:compile
+[INFO] |  +- com.google.auth:google-auth-library-oauth2-http:jar:0.26.0:compile
+[INFO] |  +- com.google.api:api-common:jar:1.10.4:compile
+[INFO] |  +- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[INFO] |  +- io.opencensus:opencensus-api:jar:0.28.0:compile
+[INFO] |  +- io.grpc:grpc-context:jar:1.39.0:compile
+[INFO] |  +- com.google.api.grpc:proto-google-iam-v1:jar:1.0.14:compile
+[INFO] |  +- (com.google.protobuf:protobuf-java:jar:3.17.3:compile - omitted for conflict with 3.18.2)
+[INFO] |  +- (com.google.protobuf:protobuf-java-util:jar:3.17.3:compile - omitted for conflict with 3.20.0)
+[INFO] |  \- org.threeten:threetenbp:jar:1.5.1:compile
+[INFO] +- com.microsoft.azure:azure-storage:jar:8.6.6:compile
+[INFO] |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.12.3:compile - version managed from 2.9.4; omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.12:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.4:compile - omitted for duplicate)
+[INFO] |  \- com.microsoft.azure:azure-keyvault-core:jar:1.2.4:compile
+[INFO] |     +- (org.apache.commons:commons-lang3:jar:3.8.1:compile - omitted for conflict with 3.4)
+[INFO] |     \- (com.google.guava:guava:jar:24.1.1-jre:compile - omitted for conflict with 30.1.1-jre)
+[INFO] +- org.apache.orc:orc-core:jar:1.6.9:compile
+[INFO] |  +- org.apache.orc:orc-shims:jar:1.6.9:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.5:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for conflict with 3.18.2)
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.12.0:compile - omitted for conflict with 3.4)
+[INFO] |  +- io.airlift:aircompressor:jar:0.19:compile
+[INFO] |  +- javax.xml.bind:jaxb-api:jar:2.2.11:compile
+[INFO] |  +- org.apache.hive:hive-storage-api:jar:2.7.1:compile
+[INFO] |  |  +- (commons-lang:commons-lang:jar:2.6:compile - omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.10:compile - omitted for conflict with 1.7.30)
+[INFO] |  +- org.jetbrains:annotations:jar:17.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:1.7.5:compile - omitted for conflict with 1.7.30)
+[INFO] |  \- org.threeten:threeten-extra:jar:1.5.0:compile
+[INFO] +- io.micrometer:micrometer-registry-jmx:jar:1.7.0:compile
+[INFO] |  +- io.micrometer:micrometer-core:jar:1.7.0:compile
+[INFO] |  |  +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[INFO] |  |  \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[INFO] |  \- io.dropwizard.metrics:metrics-jmx:jar:4.0.7:compile
+[INFO] |     +- io.dropwizard.metrics:metrics-core:jar:4.0.7:compile
+[INFO] |     |  \- (org.slf4j:slf4j-api:jar:1.7.26:compile - omitted for conflict with 1.7.30)
+[INFO] |     \- (org.slf4j:slf4j-api:jar:1.7.26:compile - omitted for conflict with 1.7.30)
+[INFO] +- io.micrometer:micrometer-registry-statsd:jar:1.7.0:compile
+[INFO] |  \- (io.micrometer:micrometer-core:jar:1.7.0:compile - omitted for duplicate)
+[INFO] +- io.micrometer:micrometer-registry-prometheus:jar:1.7.0:compile
+[INFO] |  +- (io.micrometer:micrometer-core:jar:1.7.0:compile - omitted for duplicate)
+[INFO] |  \- io.prometheus:simpleclient_common:jar:0.10.0:compile
+[INFO] |     \- io.prometheus:simpleclient:jar:0.10.0:compile
+[INFO] +- org.apache.kafka:kafka-clients:jar:2.3.1:compile
+[INFO] |  +- (com.github.luben:zstd-jni:jar:1.4.0-1:compile - omitted for conflict with 1.4.9-1)
+[INFO] |  +- org.lz4:lz4-java:jar:1.6.0:compile
+[INFO] |  +- (org.xerial.snappy:snappy-java:jar:1.1.7.3:compile - omitted for conflict with 1.1.8)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.26:compile - omitted for conflict with 1.7.30)
+[INFO] \- com.twitter:ostrich_2.11:jar:9.27.0:compile
+[INFO]    +- org.scala-lang:scala-library:jar:2.11.8:compile
+[INFO]    +- com.twitter:util-core_2.11:jar:6.43.0:compile
+[INFO]    |  +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  +- com.twitter:util-function_2.11:jar:6.43.0:compile
+[INFO]    |  |  \- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  +- org.scala-lang:scala-reflect:jar:2.11.8:compile
+[INFO]    |  |  \- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  \- org.scala-lang.modules:scala-parser-combinators_2.11:jar:1.0.4:compile
+[INFO]    |     \- (org.scala-lang:scala-library:jar:2.11.6:compile - omitted for conflict with 2.11.8)
+[INFO]    +- com.twitter:util-eval_2.11:jar:6.43.0:compile
+[INFO]    |  +- org.scala-lang:scala-compiler:jar:2.11.8:compile
+[INFO]    |  |  +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  |  +- (org.scala-lang:scala-reflect:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  |  +- org.scala-lang.modules:scala-xml_2.11:jar:1.0.4:compile
+[INFO]    |  |  |  \- (org.scala-lang:scala-library:jar:2.11.4:compile - omitted for conflict with 2.11.8)
+[INFO]    |  |  \- (org.scala-lang.modules:scala-parser-combinators_2.11:jar:1.0.4:compile - omitted for duplicate)
+[INFO]    |  +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  \- (com.twitter:util-core_2.11:jar:6.43.0:compile - omitted for duplicate)
+[INFO]    +- com.twitter:util-logging_2.11:jar:6.43.0:compile
+[INFO]    |  +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  +- (com.twitter:util-core_2.11:jar:6.43.0:compile - omitted for duplicate)
+[INFO]    |  +- com.twitter:util-app_2.11:jar:6.43.0:compile
+[INFO]    |  |  +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  |  +- (com.twitter:util-core_2.11:jar:6.43.0:compile - omitted for duplicate)
+[INFO]    |  |  +- com.twitter:util-registry_2.11:jar:6.43.0:compile
+[INFO]    |  |  |  +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  |  |  \- (com.twitter:util-core_2.11:jar:6.43.0:compile - omitted for duplicate)
+[INFO]    |  |  \- (com.google.guava:guava:jar:19.0:compile - omitted for conflict with 30.1.1-jre)
+[INFO]    |  \- com.twitter:util-stats_2.11:jar:6.43.0:compile
+[INFO]    |     +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |     +- (com.twitter:util-core_2.11:jar:6.43.0:compile - omitted for duplicate)
+[INFO]    |     +- com.twitter:util-lint_2.11:jar:6.43.0:compile
+[INFO]    |     |  \- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |     +- com.github.ben-manes.caffeine:caffeine:jar:2.3.4:compile
+[INFO]    |     \- (com.google.code.findbugs:jsr305:jar:2.0.1:compile - omitted for conflict with 3.0.2)
+[INFO]    +- com.twitter:util-jvm_2.11:jar:6.43.0:compile
+[INFO]    |  +- (org.scala-lang:scala-library:jar:2.11.8:compile - omitted for duplicate)
+[INFO]    |  +- (com.twitter:util-app_2.11:jar:6.43.0:compile - omitted for duplicate)
+[INFO]    |  \- (com.twitter:util-core_2.11:jar:6.43.0:compile - omitted for duplicate)
+[INFO]    +- com.fasterxml.jackson.core:jackson-annotations:jar:2.12.3:compile
+[INFO]    +- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile - version managed from 2.8.4; omitted for duplicate)
+[INFO]    \- com.fasterxml.jackson.module:jackson-module-scala_2.11:jar:2.11.3:compile (version managed from 2.8.4)
+[INFO]       +- (org.scala-lang:scala-library:jar:2.11.12:compile - omitted for conflict with 2.11.8)
+[INFO]       +- (com.fasterxml.jackson.core:jackson-core:jar:2.12.3:compile - version managed from 2.11.3; omitted for duplicate)
+[INFO]       +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.12.3:compile - version managed from 2.11.3; omitted for duplicate)
+[INFO]       +- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile - version managed from 2.11.3; omitted for duplicate)
+[INFO]       \- com.fasterxml.jackson.module:jackson-module-paranamer:jar:2.11.3:compile
+[INFO]          +- (com.fasterxml.jackson.core:jackson-databind:jar:2.11.0:compile - version managed from 2.11.3; omitted for duplicate)
+[INFO]          \- com.thoughtworks.paranamer:paranamer:jar:2.8:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  18:47 min
+[INFO] Finished at: 2024-10-24T12:01:34Z
+[INFO] ------------------------------------------------------------------------

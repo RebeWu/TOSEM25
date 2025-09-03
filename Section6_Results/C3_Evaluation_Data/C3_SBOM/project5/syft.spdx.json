@@ -1,0 +1,112 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/dyload_toy/project5",
+ "documentNamespace": "https://anchore.com/syft/dir/home/r5/Desktop/icse25/241024R1/toy/toy2/dyload_toy/project5-6086f14b-2346-415b-80db-f33c4b663a54",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-28T10:10:10Z"
+ },
+ "packages": [
+  {
+   "name": "hutool-core",
+   "SPDXID": "SPDXRef-Package-java-archive-hutool-core-9609470baaba7989",
+   "versionInfo": "5.8.16",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "cc706c4e3a9971d0e1af406cd7ca7d702919c9fd"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /lib/hutool-core-5.8.16.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hutool-core:hutool-core:5.8.16:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hutool-core:hutool_core:5.8.16:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hutool_core:hutool-core:5.8.16:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hutool_core:hutool_core:5.8.16:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hutool:hutool-core:5.8.16:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:hutool:hutool_core:5.8.16:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/cn.hutool/hutool-core@5.8.16"
+    }
+   ]
+  },
+  {
+   "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/dyload_toy/project5",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-dyload-toy-project5",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/lib/hutool-core-5.8.16.jar",
+   "SPDXID": "SPDXRef-File-lib-hutool-core-5.8.16.jar-5fc88dff6c780e58",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-hutool-core-9609470baaba7989",
+   "relatedSpdxElement": "SPDXRef-File-lib-hutool-core-5.8.16.jar-5fc88dff6c780e58",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-dyload-toy-project5",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-hutool-core-9609470baaba7989",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-r5-Desktop-icse25-241024R1-toy-toy2-dyload-toy-project5",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

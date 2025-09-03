@@ -1,0 +1,90 @@
+[INFO] Scanning for projects...
+[WARNING] The project org.awaitility:awaitility-parent:pom:4.2.3-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Awaitility Parent POM                                              [pom]
+[INFO] Awaitility Test Support                                            [jar]
+[INFO] Awaitility                                                         [jar]
+[INFO] Awaitility support for Scala                                       [jar]
+[INFO] Awaitility support for Groovy                                      [jar]
+[INFO] 
+[INFO] ------------------< org.awaitility:awaitility-parent >------------------
+[INFO] Building Awaitility Parent POM 4.2.3-SNAPSHOT                      [1/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ awaitility-parent ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.awaitility:awaitility-parent:pom:4.2.3-SNAPSHOT
+[INFO] 
+[INFO] ---------------< org.awaitility:awaitility-test-support >---------------
+[INFO] Building Awaitility Test Support 4.2.3-SNAPSHOT                    [2/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ awaitility-test-support ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.awaitility:awaitility-test-support:jar:4.2.3-SNAPSHOT
+[INFO] 
+[INFO] ---------------------< org.awaitility:awaitility >----------------------
+[INFO] Building Awaitility 4.2.3-SNAPSHOT                                 [3/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/org/awaitility/awaitility-test-support/4.2.3-SNAPSHOT/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ awaitility ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.awaitility:awaitility:jar:4.2.3-SNAPSHOT
+[INFO] +- org.hamcrest:hamcrest:jar:2.1:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] \- org.awaitility:awaitility-test-support:jar:4.2.3-SNAPSHOT:test
+[INFO] 
+[INFO] ------------------< org.awaitility:awaitility-scala >-------------------
+[INFO] Building Awaitility support for Scala 4.2.3-SNAPSHOT               [4/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/org/awaitility/awaitility/4.2.3-SNAPSHOT/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ awaitility-scala ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.awaitility:awaitility-scala:jar:4.2.3-SNAPSHOT
+[INFO] +- org.scala-lang:scala-library:jar:2.13.13:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] +- org.hamcrest:hamcrest:jar:2.1:compile
+[INFO] \- org.awaitility:awaitility:jar:4.2.3-SNAPSHOT:compile
+[INFO] 
+[INFO] ------------------< org.awaitility:awaitility-groovy >------------------
+[INFO] Building Awaitility support for Groovy 4.2.3-SNAPSHOT              [5/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.0.1:tree (default-cli) @ awaitility-groovy ---
+[INFO] Verbose not supported since maven-dependency-plugin 3.0
+[INFO] org.awaitility:awaitility-groovy:jar:4.2.3-SNAPSHOT
+[INFO] +- org.awaitility:awaitility:jar:4.2.3-SNAPSHOT:compile
+[INFO] |  \- org.hamcrest:hamcrest:jar:2.1:compile
+[INFO] +- org.apache.groovy:groovy:jar:4.0.19:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] +- org.spockframework:spock-core:jar:2.4-M2-groovy-4.0:test
+[INFO] |  +- org.junit.platform:junit-platform-engine:jar:1.10.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.2:test
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  \- io.leangen.geantyref:geantyref:jar:1.3.15:test
+[INFO] +- org.apache.groovy:groovy-json:jar:4.0.19:test
+[INFO] +- org.apache.groovy:groovy-nio:jar:4.0.19:test
+[INFO] +- org.apache.groovy:groovy-macro:jar:4.0.19:test
+[INFO] +- org.apache.groovy:groovy-templates:jar:4.0.19:test
+[INFO] +- org.apache.groovy:groovy-test:jar:4.0.19:test
+[INFO] +- org.apache.groovy:groovy-sql:jar:4.0.19:test
+[INFO] \- org.apache.groovy:groovy-xml:jar:4.0.19:test
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Awaitility Parent POM 4.2.3-SNAPSHOT:
+[INFO] 
+[INFO] Awaitility Parent POM .............................. SUCCESS [  0.441 s]
+[INFO] Awaitility Test Support ............................ SUCCESS [  0.004 s]
+[INFO] Awaitility ......................................... SUCCESS [  1.360 s]
+[INFO] Awaitility support for Scala ....................... SUCCESS [  0.756 s]
+[INFO] Awaitility support for Groovy ...................... SUCCESS [  0.037 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.806 s
+[INFO] Finished at: 2024-10-24T12:41:41Z
+[INFO] ------------------------------------------------------------------------

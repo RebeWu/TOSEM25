@@ -1,0 +1,81 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:7481a796-53d5-4942-8577-c750f7de0d61",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-28T10:13:18+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "24ed027d-6b96-4321-bc48-15e1870d3141",
+      "type": "application",
+      "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/catchGoogle-sc",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "357eba56-94d7-4fcb-a443-a8a77171f945",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.example/catchGoogle-sc@1.0-SNAPSHOT",
+      "type": "library",
+      "name": "org.example:catchGoogle-sc",
+      "version": "1.0-SNAPSHOT",
+      "purl": "pkg:maven/org.example/catchGoogle-sc@1.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.example:catchGoogle-sc:1.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "24ed027d-6b96-4321-bc48-15e1870d3141",
+      "dependsOn": [
+        "357eba56-94d7-4fcb-a443-a8a77171f945"
+      ]
+    },
+    {
+      "ref": "357eba56-94d7-4fcb-a443-a8a77171f945",
+      "dependsOn": [
+        "pkg:maven/org.example/catchGoogle-sc@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.example/catchGoogle-sc@1.0-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

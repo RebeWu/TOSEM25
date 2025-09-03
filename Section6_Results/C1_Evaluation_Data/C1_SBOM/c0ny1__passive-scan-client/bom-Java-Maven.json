@@ -1,0 +1,67 @@
+{
+	"spdxVersion": "SPDX-2.2",
+	"dataLicense": "CC0-1.0",
+	"SPDXID": "SPDXRef-DOCUMENT",
+	"name": "passive-scan-client-0.3.1",
+	"documentNamespace": "http://spdx.org/spdxpackages/passive-scan-client-0.3.1-20feefb0-f97e-400a-8aca-37be8d020dac",
+	"creationInfo": {
+		"created": "2024-10-24T13:04:31Z",
+		"creators": [
+			"Tool: spdx-sbom-generator-v0.0.15"
+		]
+	},
+	"packages": [
+		{
+			"name": "passive-scan-client",
+			"SPDXID": "SPDXRef-Package-passive-scan-client",
+			"versionInfo": "0.3.1",
+			"supplier": "Organization: me.gv7.tools.burpextend",
+			"downloadLocation": "https://mvnrepository.com/artifact/me.gv7.tools.burpextend",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "8c7ed575664cb635e492512a9b493aac23e2a016"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		},
+		{
+			"name": "burp-extender-api",
+			"SPDXID": "SPDXRef-Package-burp-extender-api-1.7.22",
+			"versionInfo": "1.7.22",
+			"supplier": "Organization: burp-extender-api",
+			"downloadLocation": "https://mvnrepository.com/artifact/net.portswigger.burp.extender/burp-extender-api/1.7.22",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "408556af355e65077482b6fb824e3bbd61c38f6a"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		}
+	],
+	"relationships": [
+		{
+			"spdxElementId": "SPDXRef-DOCUMENT",
+			"relatedSpdxElement": "SPDXRef-Package-passive-scan-client",
+			"relationshipType": "DESCRIBES"
+		},
+		{
+			"spdxElementId": "SPDXRef-Package-passive-scan-client",
+			"relatedSpdxElement": "SPDXRef-Package-burp-extender-api-1.7.22",
+			"relationshipType": "DEPENDS_ON"
+		}
+	]
+}

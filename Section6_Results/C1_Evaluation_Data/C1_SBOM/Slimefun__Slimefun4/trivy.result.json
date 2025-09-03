@@ -1,0 +1,179 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:081a02a4-9ca2-4dff-b12c-7606dd0187b8",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T16:22:57+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "e9742584-972e-4063-9411-6b6bf759d115",
+      "type": "application",
+      "name": "/home/dataset/build2/Slimefun__Slimefun4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "056757bf-58e2-43fd-90f9-42e2425a1b58",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.baked-libs.dough/dough-api@baf2d79f62",
+      "type": "library",
+      "name": "com.github.baked-libs.dough:dough-api",
+      "version": "baf2d79f62",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.baked-libs.dough/dough-api@baf2d79f62",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.baked-libs.dough:dough-api:baf2d79f62"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.slimefun/Slimefun@4.9-UNOFFICIAL",
+      "type": "library",
+      "name": "com.github.slimefun:Slimefun",
+      "version": "4.9-UNOFFICIAL",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License v3.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.slimefun/Slimefun@4.9-UNOFFICIAL",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.github.slimefun:Slimefun:4.9-UNOFFICIAL"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/commons-lang/commons-lang@2.6",
+      "type": "library",
+      "name": "commons-lang:commons-lang",
+      "version": "2.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-lang/commons-lang@2.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "commons-lang:commons-lang:2.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.papermc/paperlib@1.0.8",
+      "type": "library",
+      "name": "io.papermc:paperlib",
+      "version": "1.0.8",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.papermc/paperlib@1.0.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.papermc:paperlib:1.0.8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "056757bf-58e2-43fd-90f9-42e2425a1b58",
+      "dependsOn": [
+        "pkg:maven/com.github.baked-libs.dough/dough-api@baf2d79f62",
+        "pkg:maven/com.github.slimefun/Slimefun@4.9-UNOFFICIAL",
+        "pkg:maven/commons-lang/commons-lang@2.6",
+        "pkg:maven/io.papermc/paperlib@1.0.8"
+      ]
+    },
+    {
+      "ref": "e9742584-972e-4063-9411-6b6bf759d115",
+      "dependsOn": [
+        "056757bf-58e2-43fd-90f9-42e2425a1b58"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.baked-libs.dough/dough-api@baf2d79f62",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.github.slimefun/Slimefun@4.9-UNOFFICIAL",
+      "dependsOn": [
+        "pkg:maven/com.github.baked-libs.dough/dough-api@baf2d79f62",
+        "pkg:maven/commons-lang/commons-lang@2.6",
+        "pkg:maven/io.papermc/paperlib@1.0.8"
+      ]
+    },
+    {
+      "ref": "pkg:maven/commons-lang/commons-lang@2.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.papermc/paperlib@1.0.8",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

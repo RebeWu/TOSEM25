@@ -1,0 +1,170 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Operating System and Hardware Information                          [pom]
+[INFO] oshi-core                                                          [jar]
+[INFO] oshi-demo                                                          [jar]
+[INFO] oshi-core-java11                                                   [jar]
+[INFO] oshi-dist                                                          [pom]
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-site-plugin/3.20.0/maven-site-plugin-3.20.0.pom
+Progress (1): 3.6/22 kB
+Progress (1): 7.7/22 kB
+Progress (1): 12/22 kB 
+Progress (1): 16/22 kB
+Progress (1): 20/22 kB
+Progress (1): 22 kB   
+                   
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-site-plugin/3.20.0/maven-site-plugin-3.20.0.pom (22 kB at 23 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-site-plugin/3.20.0/maven-site-plugin-3.20.0.jar
+Progress (1): 3.6/117 kB
+Progress (1): 7.7/117 kB
+Progress (1): 12/117 kB 
+Progress (1): 16/117 kB
+Progress (1): 20/117 kB
+Progress (1): 24/117 kB
+Progress (1): 28/117 kB
+Progress (1): 32/117 kB
+Progress (1): 36/117 kB
+Progress (1): 40/117 kB
+Progress (1): 45/117 kB
+Progress (1): 49/117 kB
+Progress (1): 53/117 kB
+Progress (1): 57/117 kB
+Progress (1): 61/117 kB
+Progress (1): 65/117 kB
+Progress (1): 69/117 kB
+Progress (1): 73/117 kB
+Progress (1): 77/117 kB
+Progress (1): 81/117 kB
+Progress (1): 86/117 kB
+Progress (1): 90/117 kB
+Progress (1): 94/117 kB
+Progress (1): 98/117 kB
+Progress (1): 102/117 kB
+Progress (1): 106/117 kB
+Progress (1): 110/117 kB
+Progress (1): 114/117 kB
+Progress (1): 117 kB    
+                    
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-site-plugin/3.20.0/maven-site-plugin-3.20.0.jar (117 kB at 383 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-scm-publish-plugin/3.3.0/maven-scm-publish-plugin-3.3.0.pom
+Progress (1): 3.6/6.8 kB
+Progress (1): 6.8 kB    
+                    
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-scm-publish-plugin/3.3.0/maven-scm-publish-plugin-3.3.0.pom (6.8 kB at 17 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-scm-publish-plugin/3.3.0/maven-scm-publish-plugin-3.3.0.jar
+Progress (1): 3.6/37 kB
+Progress (1): 7.7/37 kB
+Progress (1): 12/37 kB 
+Progress (1): 16/37 kB
+Progress (1): 20/37 kB
+Progress (1): 24/37 kB
+Progress (1): 28/37 kB
+Progress (1): 32/37 kB
+Progress (1): 36/37 kB
+Progress (1): 37 kB   
+                   
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/apache/maven/plugins/maven-scm-publish-plugin/3.3.0/maven-scm-publish-plugin-3.3.0.jar (37 kB at 130 kB/s)
+[INFO] 
+[INFO] --------------------< com.github.oshi:oshi-parent >---------------------
+[INFO] Building Operating System and Hardware Information 6.6.4-SNAPSHOT  [1/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.8.0:tree (default-cli) @ oshi-parent ---
+[INFO] com.github.oshi:oshi-parent:pom:6.6.4-SNAPSHOT
+[INFO] 
+[INFO] ---------------------< com.github.oshi:oshi-core >----------------------
+[INFO] Building oshi-core 6.6.4-SNAPSHOT                                  [2/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.8.0:tree (default-cli) @ oshi-core ---
+[INFO] com.github.oshi:oshi-core:jar:6.6.4-SNAPSHOT
+[INFO] +- net.java.dev.jna:jna:jar:5.14.0:compile
+[INFO] +- net.java.dev.jna:jna-platform:jar:5.14.0:compile
+[INFO] |  \- (net.java.dev.jna:jna:jar:5.14.0:compile - version managed from 5.14.0; omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:test - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] \- org.hamcrest:hamcrest:jar:3.0:test
+[INFO] 
+[INFO] ---------------------< com.github.oshi:oshi-demo >----------------------
+[INFO] Building oshi-demo 6.6.4-SNAPSHOT                                  [3/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.8.0:tree (default-cli) @ oshi-demo ---
+[INFO] com.github.oshi:oshi-demo:jar:6.6.4-SNAPSHOT
+[INFO] +- com.github.oshi:oshi-core:jar:6.6.4-SNAPSHOT:compile
+[INFO] |  +- net.java.dev.jna:jna:jar:5.14.0:compile
+[INFO] |  +- net.java.dev.jna:jna-platform:jar:5.14.0:compile
+[INFO] |  |  \- (net.java.dev.jna:jna:jar:5.14.0:compile - omitted for duplicate)
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - omitted for duplicate)
+[INFO] \- org.jfree:jfreechart:jar:1.5.5:compile
+[INFO] 
+[INFO] ------------------< com.github.oshi:oshi-core-java11 >------------------
+[INFO] Building oshi-core-java11 6.6.4-SNAPSHOT                           [4/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.8.0:tree (default-cli) @ oshi-core-java11 ---
+[INFO] com.github.oshi:oshi-core-java11:jar:6.6.4-SNAPSHOT
+[INFO] +- net.java.dev.jna:jna-jpms:jar:5.14.0:compile
+[INFO] +- net.java.dev.jna:jna-platform-jpms:jar:5.14.0:compile
+[INFO] |  \- (net.java.dev.jna:jna-jpms:jar:5.14.0:compile - version managed from 5.14.0; omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.16:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:test - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] \- org.hamcrest:hamcrest:jar:3.0:test
+[INFO] 
+[INFO] ---------------------< com.github.oshi:oshi-dist >----------------------
+[INFO] Building oshi-dist 6.6.4-SNAPSHOT                                  [5/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.8.0:tree (default-cli) @ oshi-dist ---
+[INFO] com.github.oshi:oshi-dist:pom:6.6.4-SNAPSHOT
+[INFO] +- com.github.oshi:oshi-core:jar:6.6.4-SNAPSHOT:compile
+[INFO] |  +- net.java.dev.jna:jna:jar:5.14.0:compile
+[INFO] |  +- net.java.dev.jna:jna-platform:jar:5.14.0:compile
+[INFO] |  |  \- (net.java.dev.jna:jna:jar:5.14.0:compile - omitted for duplicate)
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- com.github.oshi:oshi-core-java11:jar:6.6.4-SNAPSHOT:compile
+[INFO] |  +- net.java.dev.jna:jna-jpms:jar:5.14.0:compile
+[INFO] |  +- net.java.dev.jna:jna-platform-jpms:jar:5.14.0:compile
+[INFO] |  |  \- (net.java.dev.jna:jna-jpms:jar:5.14.0:compile - omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - omitted for duplicate)
+[INFO] \- com.github.oshi:oshi-demo:jar:6.6.4-SNAPSHOT:compile
+[INFO]    +- (com.github.oshi:oshi-core:jar:6.6.4-SNAPSHOT:compile - omitted for duplicate)
+[INFO]    +- com.fasterxml.jackson.core:jackson-databind:jar:2.17.2:compile
+[INFO]    |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.17.2:compile
+[INFO]    |  \- com.fasterxml.jackson.core:jackson-core:jar:2.17.2:compile
+[INFO]    +- org.slf4j:slf4j-simple:jar:2.0.16:compile
+[INFO]    |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - omitted for duplicate)
+[INFO]    \- org.jfree:jfreechart:jar:1.5.5:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Operating System and Hardware Information 6.6.4-SNAPSHOT:
+[INFO] 
+[INFO] Operating System and Hardware Information .......... SUCCESS [  0.521 s]
+[INFO] oshi-core .......................................... SUCCESS [  0.027 s]
+[INFO] oshi-demo .......................................... SUCCESS [  0.025 s]
+[INFO] oshi-core-java11 ................................... SUCCESS [  0.010 s]
+[INFO] oshi-dist .......................................... SUCCESS [  0.011 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.026 s
+[INFO] Finished at: 2024-10-23T13:53:42Z
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,42 @@
+{
+	"spdxVersion": "SPDX-2.2",
+	"dataLicense": "CC0-1.0",
+	"SPDXID": "SPDXRef-DOCUMENT",
+	"name": "hello-sc-1.0-SNAPSHOT",
+	"documentNamespace": "http://spdx.org/spdxpackages/hello-sc-1.0-SNAPSHOT-6f17ceb3-44dc-4cc9-b8b5-9a132ae602aa",
+	"creationInfo": {
+		"created": "2024-10-28T10:12:29Z",
+		"creators": [
+			"Tool: spdx-sbom-generator-v0.0.15"
+		]
+	},
+	"packages": [
+		{
+			"name": "hello-sc",
+			"SPDXID": "SPDXRef-Package-hello-sc",
+			"versionInfo": "1.0-SNAPSHOT",
+			"supplier": "Organization: org.example",
+			"downloadLocation": "https://mvnrepository.com/artifact/org.example",
+			"filesAnalyzed": false,
+			"checksums": [
+				{
+					"algorithm": "SHA1",
+					"checksumValue": "3f90b1c0c6fece67ba9bffb328eafd8fd67793dd"
+				}
+			],
+			"homepage": "NOASSERTION",
+			"licenseConcluded": "NOASSERTION",
+			"licenseDeclared": "NOASSERTION",
+			"copyrightText": "NOASSERTION",
+			"licenseComments": "NOASSERTION",
+			"comment": "NOASSERTION"
+		}
+	],
+	"relationships": [
+		{
+			"spdxElementId": "SPDXRef-DOCUMENT",
+			"relatedSpdxElement": "SPDXRef-Package-hello-sc",
+			"relationshipType": "DESCRIBES"
+		}
+	]
+}

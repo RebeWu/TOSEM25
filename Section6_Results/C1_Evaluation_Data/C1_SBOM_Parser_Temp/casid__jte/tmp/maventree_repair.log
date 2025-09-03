@@ -1,0 +1,922 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] jte-parent                                                         [pom]
+[INFO] jte-runtime                                                        [jar]
+[INFO] jte-extension-api                                                  [jar]
+[INFO] jte                                                                [jar]
+[INFO] jte-kotlin                                                         [jar]
+[INFO] jte-extension-api-mocks                                            [jar]
+[INFO] jte-native-resources                                               [jar]
+[INFO] jte-maven-plugin                                          [maven-plugin]
+[INFO] jte-models                                                         [jar]
+[INFO] jte-watcher                                                        [jar]
+[INFO] jte-jsp-converter                                                  [jar]
+[INFO] jte-jsp-converter-jakarta                                          [jar]
+[INFO] jte-spring-boot-starter-2                                          [jar]
+[INFO] jte-spring-boot-starter-3                                          [jar]
+[INFO] jte-runtime-test                                                   [jar]
+[INFO] jte-runtime-test-kotlin                                            [jar]
+[INFO] jte-runtime-cp-test                                                [jar]
+[INFO] jte-hotreload-test                                                 [jar]
+[INFO] jte-runtime-cp-test-models                                         [jar]
+[INFO] jte-test-report                                                    [pom]
+[INFO] jte-deploy-nexus                                                   [pom]
+[INFO] 
+[INFO] -------------------------< gg.jte:jte-parent >--------------------------
+[INFO] Building jte-parent 3.1.13-SNAPSHOT                               [1/21]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-parent ---
+[INFO] gg.jte:jte-parent:pom:3.1.13-SNAPSHOT
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] -------------------------< gg.jte:jte-runtime >-------------------------
+[INFO] Building jte-runtime 3.1.13-SNAPSHOT                              [2/21]
+[INFO]   from jte-runtime/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-runtime ---
+[INFO] gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] ----------------------< gg.jte:jte-extension-api >----------------------
+[INFO] Building jte-extension-api 3.1.13-SNAPSHOT                        [3/21]
+[INFO]   from jte-extension-api/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-extension-api ---
+[INFO] gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] -----------------------------< gg.jte:jte >-----------------------------
+[INFO] Building jte 3.1.13-SNAPSHOT                                      [4/21]
+[INFO]   from jte/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte ---
+[INFO] gg.jte:jte:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] -------------------------< gg.jte:jte-kotlin >--------------------------
+[INFO] Building jte-kotlin 3.1.13-SNAPSHOT                               [5/21]
+[INFO]   from jte-kotlin/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-kotlin ---
+[INFO] gg.jte:jte-kotlin:jar:3.1.13-SNAPSHOT
+[INFO] +- org.jetbrains.kotlin:kotlin-compiler-embeddable:jar:1.9.10:compile
+[INFO] |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.10:runtime
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.9.10:runtime
+[INFO] |  |  \- org.jetbrains:annotations:jar:13.0:runtime
+[INFO] |  +- org.jetbrains.kotlin:kotlin-script-runtime:jar:1.9.10:runtime
+[INFO] |  +- org.jetbrains.kotlin:kotlin-reflect:jar:1.6.10:runtime
+[INFO] |  +- org.jetbrains.kotlin:kotlin-daemon-embeddable:jar:1.9.10:runtime
+[INFO] |  \- org.jetbrains.intellij.deps:trove4j:jar:1.0.20200330:runtime
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] -------------------< gg.jte:jte-extension-api-mocks >-------------------
+[INFO] Building jte-extension-api-mocks 3.1.13-SNAPSHOT                  [6/21]
+[INFO]   from jte-extension-api-mocks/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-extension-api-mocks ---
+[INFO] gg.jte:jte-extension-api-mocks:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] --------------------< gg.jte:jte-native-resources >---------------------
+[INFO] Building jte-native-resources 3.1.13-SNAPSHOT                     [7/21]
+[INFO]   from jte-native-resources/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-native-resources ---
+[INFO] gg.jte:jte-native-resources:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] ----------------------< gg.jte:jte-maven-plugin >-----------------------
+[INFO] Building jte-maven-plugin 3.1.13-SNAPSHOT                         [8/21]
+[INFO]   from jte-maven-plugin/pom.xml
+[INFO] ----------------------------[ maven-plugin ]----------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-maven-plugin ---
+[INFO] gg.jte:jte-maven-plugin:maven-plugin:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- gg.jte:jte-kotlin:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- org.jetbrains.kotlin:kotlin-compiler-embeddable:jar:1.9.10:compile
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.10:runtime
+[INFO] |  |  |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.9.10:runtime
+[INFO] |  |  |  \- org.jetbrains:annotations:jar:13.0:runtime
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-script-runtime:jar:1.9.10:runtime
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-reflect:jar:1.6.10:runtime
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-daemon-embeddable:jar:1.9.10:runtime
+[INFO] |  |  \- org.jetbrains.intellij.deps:trove4j:jar:1.0.20200330:runtime
+[INFO] |  \- (gg.jte:jte:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.apache.maven:maven-plugin-api:jar:3.9.0:provided
+[INFO] |  +- org.apache.maven:maven-model:jar:3.9.0:provided
+[INFO] |  |  \- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-artifact:jar:3.9.0:provided
+[INFO] |  |  +- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-lang3:jar:3.8.1:provided - omitted for duplicate)
+[INFO] |  +- org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.3.5:provided
+[INFO] |  |  +- javax.annotation:javax.annotation-api:jar:1.2:provided
+[INFO] |  |  +- (org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.3.5:provided - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-component-annotations:jar:1.5.5:provided - omitted for conflict with 2.1.0)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-classworlds:jar:2.5.2:provided - omitted for conflict with 2.6.0)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-utils:jar:3.0.24:provided - omitted for conflict with 3.4.2)
+[INFO] |  +- org.codehaus.plexus:plexus-utils:jar:3.4.2:provided
+[INFO] |  \- org.codehaus.plexus:plexus-classworlds:jar:2.6.0:provided
+[INFO] +- org.apache.maven:maven-core:jar:3.9.0:provided
+[INFO] |  +- (org.apache.maven:maven-model:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-settings:jar:3.9.0:provided
+[INFO] |  |  \- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-settings-builder:jar:3.9.0:provided
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (javax.inject:javax.inject:jar:1:provided - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.26:provided - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  \- org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:provided
+[INFO] |  |     +- (org.codehaus.plexus:plexus-utils:jar:3.4.1:provided - omitted for conflict with 3.4.2)
+[INFO] |  |     +- org.codehaus.plexus:plexus-cipher:jar:2.0:provided
+[INFO] |  |     |  \- (javax.inject:javax.inject:jar:1:provided - omitted for duplicate)
+[INFO] |  |     \- (javax.inject:javax.inject:jar:1:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-builder-support:jar:3.9.0:provided
+[INFO] |  +- org.apache.maven:maven-repository-metadata:jar:3.9.0:provided
+[INFO] |  |  \- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-artifact:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-plugin-api:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model-builder:jar:3.9.0:provided
+[INFO] |  |  +- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.26:provided - omitted for duplicate)
+[INFO] |  |  +- (javax.inject:javax.inject:jar:1:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-artifact:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  \- (org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.3.5:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-resolver-provider:jar:3.9.0:provided
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model-builder:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-repository-metadata:jar:3.9.0:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-impl:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  |  \- (javax.inject:javax.inject:jar:1:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-impl:jar:1.9.4:provided
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-named-locks:jar:1.9.4:provided
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.12.0:provided - omitted for conflict with 3.8.1)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-api:jar:1.9.4:provided
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-spi:jar:1.9.4:provided
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-util:jar:1.9.4:provided
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:1.9.4:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven.shared:maven-shared-utils:jar:3.3.4:provided
+[INFO] |  +- (org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.3.5:provided - omitted for duplicate)
+[INFO] |  +- org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.3.5:provided
+[INFO] |  +- com.google.inject:guice:jar:5.1.0:provided
+[INFO] |  |  +- (javax.inject:javax.inject:jar:1:provided - omitted for duplicate)
+[INFO] |  |  \- aopalliance:aopalliance:jar:1.0:provided
+[INFO] |  +- com.google.guava:guava:jar:30.1-jre:provided
+[INFO] |  +- com.google.guava:failureaccess:jar:1.0.1:provided
+[INFO] |  +- javax.inject:javax.inject:jar:1:provided
+[INFO] |  +- (org.codehaus.plexus:plexus-utils:jar:3.4.2:provided - omitted for duplicate)
+[INFO] |  +- (org.codehaus.plexus:plexus-classworlds:jar:2.6.0:provided - omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-interpolation:jar:1.26:provided
+[INFO] |  +- org.codehaus.plexus:plexus-component-annotations:jar:2.1.0:provided
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.8.1:provided
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.36:provided
+[INFO] +- org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.8.2:provided
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] -------------------------< gg.jte:jte-models >--------------------------
+[INFO] Building jte-models 3.1.13-SNAPSHOT                               [9/21]
+[INFO]   from jte-models/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-models ---
+[INFO] gg.jte:jte-models:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- gg.jte:jte-extension-api-mocks:jar:3.1.13-SNAPSHOT:test
+[INFO] |  +- (gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] |  \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- (gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] -------------------------< gg.jte:jte-watcher >-------------------------
+[INFO] Building jte-watcher 3.1.13-SNAPSHOT                             [10/21]
+[INFO]   from jte-watcher/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-watcher ---
+[INFO] gg.jte:jte-watcher:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- io.methvin:directory-watcher:jar:0.16.1:compile
+[INFO] |  +- net.java.dev.jna:jna:jar:5.12.1:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] ----------------------< gg.jte:jte-jsp-converter >----------------------
+[INFO] Building jte-jsp-converter 3.1.13-SNAPSHOT                       [11/21]
+[INFO]   from jte-jsp-converter/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-jsp-converter ---
+[INFO] gg.jte:jte-jsp-converter:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.eclipse.jetty:apache-jsp:jar:9.4.31.v20200723:compile
+[INFO] |  +- org.eclipse.jetty:jetty-util:jar:9.4.31.v20200723:compile
+[INFO] |  +- org.eclipse.jetty.toolchain:jetty-schemas:jar:3.1.2:compile
+[INFO] |  +- (javax.servlet:javax.servlet-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- org.mortbay.jasper:apache-jsp:jar:8.5.54:compile
+[INFO] |  |  +- (org.eclipse.jetty.toolchain:jetty-schemas:jar:3.1.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.mortbay.jasper:apache-el:jar:8.5.54:compile
+[INFO] |  |  \- org.eclipse.jdt:ecj:jar:3.19.0:compile
+[INFO] |  \- org.eclipse.jetty:jetty-annotations:jar:9.4.31.v20200723:compile
+[INFO] |     +- org.eclipse.jetty:jetty-plus:jar:9.4.31.v20200723:compile
+[INFO] |     |  +- (org.eclipse.jetty:jetty-webapp:jar:9.4.31.v20200723:compile - omitted for duplicate)
+[INFO] |     |  \- org.eclipse.jetty:jetty-jndi:jar:9.4.31.v20200723:compile
+[INFO] |     |     \- (org.eclipse.jetty:jetty-util:jar:9.4.31.v20200723:compile - omitted for duplicate)
+[INFO] |     +- org.eclipse.jetty:jetty-webapp:jar:9.4.31.v20200723:compile
+[INFO] |     |  +- org.eclipse.jetty:jetty-xml:jar:9.4.31.v20200723:compile
+[INFO] |     |  |  \- (org.eclipse.jetty:jetty-util:jar:9.4.31.v20200723:compile - omitted for duplicate)
+[INFO] |     |  \- org.eclipse.jetty:jetty-servlet:jar:9.4.31.v20200723:compile
+[INFO] |     |     \- org.eclipse.jetty:jetty-security:jar:9.4.31.v20200723:compile
+[INFO] |     |        \- org.eclipse.jetty:jetty-server:jar:9.4.31.v20200723:compile
+[INFO] |     |           +- (javax.servlet:javax.servlet-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |     |           +- org.eclipse.jetty:jetty-http:jar:9.4.31.v20200723:compile
+[INFO] |     |           |  +- (org.eclipse.jetty:jetty-util:jar:9.4.31.v20200723:compile - omitted for duplicate)
+[INFO] |     |           |  \- (org.eclipse.jetty:jetty-io:jar:9.4.31.v20200723:compile - omitted for duplicate)
+[INFO] |     |           \- org.eclipse.jetty:jetty-io:jar:9.4.31.v20200723:compile
+[INFO] |     |              \- (org.eclipse.jetty:jetty-util:jar:9.4.31.v20200723:compile - omitted for duplicate)
+[INFO] |     +- javax.annotation:javax.annotation-api:jar:1.3:compile
+[INFO] |     +- org.ow2.asm:asm:jar:7.3.1:compile
+[INFO] |     \- org.ow2.asm:asm-commons:jar:7.3.1:compile
+[INFO] |        +- (org.ow2.asm:asm:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |        +- org.ow2.asm:asm-tree:jar:7.3.1:compile
+[INFO] |        |  \- (org.ow2.asm:asm:jar:7.3.1:compile - omitted for duplicate)
+[INFO] |        \- org.ow2.asm:asm-analysis:jar:7.3.1:compile
+[INFO] |           \- (org.ow2.asm:asm-tree:jar:7.3.1:compile - omitted for duplicate)
+[INFO] +- javax.servlet:javax.servlet-api:jar:3.1.0:compile
+[INFO] +- org.apache.ant:ant:jar:1.10.11:compile
+[INFO] |  \- org.apache.ant:ant-launcher:jar:1.10.11:compile
+[INFO] +- javax.servlet:jstl:jar:1.2:runtime
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] ------------------< gg.jte:jte-jsp-converter-jakarta >------------------
+[INFO] Building jte-jsp-converter-jakarta 3.1.13-SNAPSHOT               [12/21]
+[INFO]   from jte-jsp-converter-jakarta/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-jsp-converter-jakarta ---
+[INFO] gg.jte:jte-jsp-converter-jakarta:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.eclipse.jetty:apache-jsp:jar:11.0.20:compile
+[INFO] |  +- org.eclipse.jetty:jetty-util:jar:11.0.20:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:compile - omitted for duplicate)
+[INFO] |  +- org.eclipse.jetty.toolchain:jetty-jakarta-servlet-api:jar:5.0.2:compile
+[INFO] |  +- org.mortbay.jasper:apache-jsp:jar:10.0.27:compile
+[INFO] |  |  +- org.eclipse.jetty.toolchain:jetty-schemas:jar:5.2:compile
+[INFO] |  |  +- org.mortbay.jasper:apache-el:jar:10.0.27:compile
+[INFO] |  |  \- org.eclipse.jdt:ecj:jar:3.33.0:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.9:compile
+[INFO] +- jakarta.servlet:jakarta.servlet-api:jar:6.0.0:provided (scope not updated to runtime)
+[INFO] +- org.apache.ant:ant:jar:1.10.11:compile
+[INFO] |  \- org.apache.ant:ant-launcher:jar:1.10.11:compile
+[INFO] +- jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:jar:3.0.0:runtime
+[INFO] |  +- (jakarta.servlet:jakarta.servlet-api:jar:6.0.0:runtime - omitted for duplicate)
+[INFO] |  \- jakarta.el:jakarta.el-api:jar:5.0.0:runtime
+[INFO] +- org.glassfish.web:jakarta.servlet.jsp.jstl:jar:3.0.1:test
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] ------------------< gg.jte:jte-spring-boot-starter-2 >------------------
+[INFO] Building jte-spring-boot-starter-2 3.1.13-SNAPSHOT               [13/21]
+[INFO]   from jte-spring-boot-starter-2/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-spring-boot-starter-2 ---
+[INFO] gg.jte:jte-spring-boot-starter-2:jar:3.1.13-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.8:compile
+[INFO] |  \- org.springframework.boot:spring-boot:jar:2.7.8:compile
+[INFO] |     +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-context:jar:5.3.25:compile - omitted for duplicate)
+[INFO] +- org.springframework:spring-webmvc:jar:5.3.25:compile
+[INFO] |  +- org.springframework:spring-aop:jar:5.3.25:compile
+[INFO] |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-beans:jar:5.3.25:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-context:jar:5.3.25:compile
+[INFO] |  |  +- (org.springframework:spring-aop:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-expression:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-core:jar:5.3.25:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.3.25:compile
+[INFO] |  +- org.springframework:spring-expression:jar:5.3.25:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  \- org.springframework:spring-web:jar:5.3.25:compile
+[INFO] |     +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] +- org.springframework:spring-webflux:jar:5.3.25:compile
+[INFO] |  +- (org.springframework:spring-beans:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-web:jar:5.3.25:compile - omitted for duplicate)
+[INFO] |  \- io.projectreactor:reactor-core:jar:3.4.26:compile
+[INFO] |     \- org.reactivestreams:reactive-streams:jar:1.0.4:compile
+[INFO] +- javax.servlet:javax.servlet-api:jar:4.0.1:compile
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test (version managed from 5.9.2)
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.8.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.8.2:test (version managed from 5.9.2)
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - version managed from 5.9.2; omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:test (version managed from 5.9.2)
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.8.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.8.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test - version managed from 5.9.2; omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.22:test (version managed from 1.12.21)
+[INFO] 
+[INFO] ------------------< gg.jte:jte-spring-boot-starter-3 >------------------
+[INFO] Building jte-spring-boot-starter-3 3.1.13-SNAPSHOT               [14/21]
+[INFO]   from jte-spring-boot-starter-3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-spring-boot-starter-3 ---
+[INFO] gg.jte:jte-spring-boot-starter-3:jar:3.1.13-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-autoconfigure:jar:3.0.2:compile
+[INFO] |  \- org.springframework.boot:spring-boot:jar:3.0.2:compile
+[INFO] |     +- (org.springframework:spring-core:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-context:jar:6.0.4:compile - omitted for duplicate)
+[INFO] +- org.springframework:spring-webmvc:jar:6.0.4:compile
+[INFO] |  +- org.springframework:spring-aop:jar:6.0.4:compile
+[INFO] |  |  +- (org.springframework:spring-beans:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-beans:jar:6.0.4:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-context:jar:6.0.4:compile
+[INFO] |  |  +- (org.springframework:spring-aop:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-beans:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-core:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-expression:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-core:jar:6.0.4:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:6.0.4:compile
+[INFO] |  +- org.springframework:spring-expression:jar:6.0.4:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  \- org.springframework:spring-web:jar:6.0.4:compile
+[INFO] |     +- (org.springframework:spring-beans:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-core:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |     \- io.micrometer:micrometer-observation:jar:1.10.3:compile
+[INFO] |        \- io.micrometer:micrometer-commons:jar:1.10.3:compile
+[INFO] +- org.springframework:spring-webflux:jar:6.0.4:compile
+[INFO] |  +- (org.springframework:spring-beans:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-web:jar:6.0.4:compile - omitted for duplicate)
+[INFO] |  \- io.projectreactor:reactor-core:jar:3.5.2:compile
+[INFO] |     \- org.reactivestreams:reactive-streams:jar:1.0.4:compile
+[INFO] +- jakarta.servlet:jakarta.servlet-api:jar:5.0.0:compile
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.22:test (version managed from 1.12.21)
+[INFO] 
+[INFO] ----------------------< gg.jte:jte-runtime-test >-----------------------
+[INFO] Building jte-runtime-test 3.1.13-SNAPSHOT                        [15/21]
+[INFO]   from test/jte-runtime-test/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-runtime-test ---
+[INFO] gg.jte:jte-runtime-test:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.23.1:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.10:test
+[INFO] 
+[INFO] -------------------< gg.jte:jte-runtime-test-kotlin >-------------------
+[INFO] Building jte-runtime-test-kotlin 3.1.13-SNAPSHOT                 [16/21]
+[INFO]   from test/jte-runtime-test-kotlin/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-runtime-test-kotlin ---
+[INFO] gg.jte:jte-runtime-test-kotlin:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.9.10:compile
+[INFO] |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.10:compile
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.9.10:compile
+[INFO] |  |  \- org.jetbrains:annotations:jar:13.0:compile
+[INFO] |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.9.10:compile
+[INFO] |     \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.10:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] ---------------------< gg.jte:jte-runtime-cp-test >---------------------
+[INFO] Building jte-runtime-cp-test 3.1.13-SNAPSHOT                     [17/21]
+[INFO]   from test/jte-runtime-cp-test/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-runtime-cp-test ---
+[INFO] gg.jte:jte-runtime-cp-test:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.23.1:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.10:test
+[INFO] 
+[INFO] ---------------------< gg.jte:jte-hotreload-test >----------------------
+[INFO] Building jte-hotreload-test 3.1.13-SNAPSHOT                      [18/21]
+[INFO]   from test/jte-hotreload-test/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-hotreload-test ---
+[INFO] gg.jte:jte-hotreload-test:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.23.1:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.10:test
+[INFO] 
+[INFO] -----------------< gg.jte:jte-runtime-cp-test-models >------------------
+[INFO] Building jte-runtime-cp-test-models 3.1.13-SNAPSHOT              [19/21]
+[INFO]   from test/jte-runtime-cp-test-models/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-runtime-cp-test-models ---
+[INFO] gg.jte:jte-runtime-cp-test-models:jar:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- gg.jte:jte-models:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  |  \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     +- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |     \- (gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.23.1:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.10:test
+[INFO] 
+[INFO] -----------------------< gg.jte:jte-test-report >-----------------------
+[INFO] Building jte-test-report 3.1.13-SNAPSHOT                         [20/21]
+[INFO]   from test/jte-test-report/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-test-report ---
+[INFO] gg.jte:jte-test-report:pom:3.1.13-SNAPSHOT
+[INFO] +- gg.jte:jte:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile
+[INFO] |     \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile
+[INFO] +- gg.jte:jte-kotlin:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- org.jetbrains.kotlin:kotlin-compiler-embeddable:jar:1.9.10:compile
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.10:runtime
+[INFO] |  |  |  +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.9.10:runtime
+[INFO] |  |  |  \- org.jetbrains:annotations:jar:13.0:runtime
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-script-runtime:jar:1.9.10:runtime
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-reflect:jar:1.6.10:runtime
+[INFO] |  |  +- org.jetbrains.kotlin:kotlin-daemon-embeddable:jar:1.9.10:runtime
+[INFO] |  |  \- org.jetbrains.intellij.deps:trove4j:jar:1.0.20200330:runtime
+[INFO] |  \- (gg.jte:jte:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- gg.jte:jte-watcher:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- (gg.jte:jte:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- io.methvin:directory-watcher:jar:0.16.1:compile
+[INFO] |     +- net.java.dev.jna:jna:jar:5.12.1:compile
+[INFO] |     \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] +- gg.jte:jte-models:jar:3.1.13-SNAPSHOT:compile
+[INFO] |  +- (gg.jte:jte-extension-api:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- (gg.jte:jte:jar:3.1.13-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- gg.jte:jte-runtime-test:jar:3.1.13-SNAPSHOT:test
+[INFO] |  \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] +- gg.jte:jte-runtime-cp-test:jar:3.1.13-SNAPSHOT:test
+[INFO] |  \- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] +- gg.jte:jte-runtime-test-kotlin:jar:3.1.13-SNAPSHOT:test
+[INFO] |  +- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.9.10:test
+[INFO] |     +- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.10:test - omitted for duplicate)
+[INFO] |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.9.10:test
+[INFO] |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.9.10:test - omitted for duplicate)
+[INFO] +- gg.jte:jte-hotreload-test:jar:3.1.13-SNAPSHOT:test
+[INFO] |  \- (gg.jte:jte:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] +- gg.jte:jte-runtime-cp-test-models:jar:3.1.13-SNAPSHOT:test
+[INFO] |  +- (gg.jte:jte-runtime:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] |  \- (gg.jte:jte-models:jar:3.1.13-SNAPSHOT:test - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] 
+[INFO] ----------------------< gg.jte:jte-deploy-nexus >-----------------------
+[INFO] Building jte-deploy-nexus 3.1.13-SNAPSHOT                        [21/21]
+[INFO]   from jte-deploy-nexus/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jte-deploy-nexus ---
+[INFO] gg.jte:jte-deploy-nexus:pom:3.1.13-SNAPSHOT
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.9.2:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.9.2:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.9.2:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.9.2:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.9.2:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.24.2:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.12.21:test
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for jte-parent 3.1.13-SNAPSHOT:
+[INFO] 
+[INFO] jte-parent ......................................... SUCCESS [  0.408 s]
+[INFO] jte-runtime ........................................ SUCCESS [  0.009 s]
+[INFO] jte-extension-api .................................. SUCCESS [  0.011 s]
+[INFO] jte ................................................ SUCCESS [  0.007 s]
+[INFO] jte-kotlin ......................................... SUCCESS [  0.022 s]
+[INFO] jte-extension-api-mocks ............................ SUCCESS [  0.006 s]
+[INFO] jte-native-resources ............................... SUCCESS [  0.016 s]
+[INFO] jte-maven-plugin ................................... SUCCESS [  0.277 s]
+[INFO] jte-models ......................................... SUCCESS [  0.008 s]
+[INFO] jte-watcher ........................................ SUCCESS [  0.009 s]
+[INFO] jte-jsp-converter .................................. SUCCESS [  0.112 s]
+[INFO] jte-jsp-converter-jakarta .......................... SUCCESS [  0.063 s]
+[INFO] jte-spring-boot-starter-2 .......................... SUCCESS [  0.044 s]
+[INFO] jte-spring-boot-starter-3 .......................... SUCCESS [  0.031 s]
+[INFO] jte-runtime-test ................................... SUCCESS [  0.028 s]
+[INFO] jte-runtime-test-kotlin ............................ SUCCESS [  0.006 s]
+[INFO] jte-runtime-cp-test ................................ SUCCESS [  0.004 s]
+[INFO] jte-hotreload-test ................................. SUCCESS [  0.003 s]
+[INFO] jte-runtime-cp-test-models ......................... SUCCESS [  0.007 s]
+[INFO] jte-test-report .................................... SUCCESS [  0.011 s]
+[INFO] jte-deploy-nexus ................................... SUCCESS [  0.003 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.433 s
+[INFO] Finished at: 2024-10-23T16:24:32Z
+[INFO] ------------------------------------------------------------------------

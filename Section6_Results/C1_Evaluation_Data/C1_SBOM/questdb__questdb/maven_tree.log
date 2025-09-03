@@ -1,0 +1,343 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] QuestDB                                                            [jar]
+[[1;34mINFO[m] JMH benchmarks for QuestDB                                         [jar]
+[[1;34mINFO[m] Command line utils for QuestDB                                     [jar]
+[[1;34mINFO[m] Examples for QuestDB                                               [jar]
+[[1;34mINFO[m] Compatibility tests for QuestDB                                    [jar]
+[[1;34mINFO[m] QuestDB                                                            [pom]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.questdb:questdb[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding QuestDB 8.1.1-SNAPSHOT                                    [1/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mquestdb[0;1m ---[m
+[[1;34mINFO[m] org.questdb:questdb:jar:8.1.1-SNAPSHOT
+[[1;34mINFO[m] +- junit:junit:jar:4.13.2:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.postgresql:postgresql:jar:42.5.4:test
+[[1;34mINFO[m] |  \- org.checkerframework:checker-qual:jar:3.5.0:test
+[[1;34mINFO[m] \- org.jetbrains:annotations:jar:16.0.2:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36mio.questdb:benchmarks[0;1m >------------------------[m
+[[1;34mINFO[m] [1mBuilding JMH benchmarks for QuestDB 8.1.1-SNAPSHOT                 [2/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mbenchmarks[0;1m ---[m
+[[1;34mINFO[m] io.questdb:benchmarks:jar:8.1.1-SNAPSHOT
+[[1;34mINFO[m] +- com.chrisnewland:jitwatch:jar:1.1.5:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[[1;34mINFO[m] |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[[1;34mINFO[m] |  |  +- (ch.qos.logback:logback-core:jar:1.2.3:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- ch.qos.logback:logback-core:jar:1.2.3:compile
+[[1;34mINFO[m] |  \- com.oracle:tools:jar:1.8:system
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-core:jar:1.35:compile
+[[1;34mINFO[m] |  +- net.sf.jopt-simple:jopt-simple:jar:5.0.4:compile
+[[1;34mINFO[m] |  \- org.apache.commons:commons-math3:jar:3.2:compile
+[[1;34mINFO[m] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.35:provided
+[[1;34mINFO[m] |  \- (org.openjdk.jmh:jmh-core:jar:1.35:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.questdb:questdb:jar:8.1.1-SNAPSHOT:compile
+[[1;34mINFO[m] +- org.apache.logging.log4j:log4j-core:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- org.apache.logging.log4j:log4j-api:jar:2.18.0:compile
+[[1;34mINFO[m] +- com.lmax:disruptor:jar:3.4.4:compile
+[[1;34mINFO[m] +- io.prometheus:simpleclient:jar:0.10.0:compile
+[[1;34mINFO[m] +- io.prometheus:simpleclient_common:jar:0.10.0:compile
+[[1;34mINFO[m] |  \- (io.prometheus:simpleclient:jar:0.10.0:compile - omitted for duplicate)
+[[1;34mINFO[m] \- org.jetbrains:annotations:jar:16.0.2:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------------< [0;36mio.questdb:utils[0;1m >--------------------------[m
+[[1;34mINFO[m] [1mBuilding Command line utils for QuestDB 8.1.1-SNAPSHOT             [3/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mutils[0;1m ---[m
+[[1;34mINFO[m] io.questdb:utils:jar:8.1.1-SNAPSHOT
+[[1;34mINFO[m] +- junit:junit:jar:4.13.2:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- com.google.code.gson:gson:jar:2.9.1:compile
+[[1;34mINFO[m] +- org.questdb:questdb:jar:8.1.1-SNAPSHOT:compile
+[[1;34mINFO[m] +- org.postgresql:postgresql:jar:42.5.4:test
+[[1;34mINFO[m] |  \- org.checkerframework:checker-qual:jar:3.5.0:test
+[[1;34mINFO[m] \- org.jetbrains:annotations:jar:16.0.2:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36mio.questdb:examples[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding Examples for QuestDB 8.1.1-SNAPSHOT                       [4/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mexamples[0;1m ---[m
+[[1;34mINFO[m] io.questdb:examples:jar:8.1.1-SNAPSHOT
+[[1;34mINFO[m] \- org.questdb:questdb:jar:8.1.1-SNAPSHOT:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------------< [0;36mio.questdb:compat[0;1m >--------------------------[m
+[[1;34mINFO[m] [1mBuilding Compatibility tests for QuestDB 8.1.1-SNAPSHOT            [5/6][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mcompat[0;1m ---[m
+[[1;34mINFO[m] io.questdb:compat:jar:8.1.1-SNAPSHOT
+[[1;34mINFO[m] +- junit:junit:jar:4.13.2:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.questdb:questdb:jar:8.1.1-SNAPSHOT:test
+[[1;34mINFO[m] +- org.eclipse.jetty:jetty-server:jar:9.4.54.v20240208:test
+[[1;34mINFO[m] |  +- javax.servlet:javax.servlet-api:jar:3.1.0:test
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-http:jar:9.4.54.v20240208:test
+[[1;34mINFO[m] |  |  +- org.eclipse.jetty:jetty-util:jar:9.4.54.v20240208:test
+[[1;34mINFO[m] |  |  \- (org.eclipse.jetty:jetty-io:jar:9.4.54.v20240208:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.eclipse.jetty:jetty-io:jar:9.4.54.v20240208:test
+[[1;34mINFO[m] |     \- (org.eclipse.jetty:jetty-util:jar:9.4.54.v20240208:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.slf4j:slf4j-simple:jar:2.0.11:test
+[[1;34mINFO[m] |  \- org.slf4j:slf4j-api:jar:2.0.11:test
+[[1;34mINFO[m] +- org.influxdb:influxdb-java:jar:2.24:test
+[[1;34mINFO[m] |  +- com.squareup.retrofit2:retrofit:jar:2.9.0:test
+[[1;34mINFO[m] |  +- com.squareup.retrofit2:converter-moshi:jar:2.9.0:test
+[[1;34mINFO[m] |  |  +- (com.squareup.retrofit2:retrofit:jar:2.9.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- com.squareup.moshi:moshi:jar:1.8.0:test
+[[1;34mINFO[m] |  +- org.msgpack:msgpack-core:jar:0.9.6:test
+[[1;34mINFO[m] |  +- com.squareup.okhttp3:okhttp:jar:4.12.0:test
+[[1;34mINFO[m] |  |  +- com.squareup.okio:okio:jar:3.6.0:test
+[[1;34mINFO[m] |  |  |  \- com.squareup.okio:okio-jvm:jar:3.6.0:test
+[[1;34mINFO[m] |  |  |     +- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.9.10:test - omitted for conflict with 1.8.21)
+[[1;34mINFO[m] |  |  |     \- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.9.10:test
+[[1;34mINFO[m] |  |  \- org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.8.21:test
+[[1;34mINFO[m] |  |     +- org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:test
+[[1;34mINFO[m] |  |     |  +- (org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.8.21:test - omitted for conflict with 1.9.10)
+[[1;34mINFO[m] |  |     |  \- (org.jetbrains:annotations:jar:13.0:test - omitted for conflict with 16.0.2)
+[[1;34mINFO[m] |  |     \- org.jetbrains.kotlin:kotlin-stdlib-jdk7:jar:1.8.21:test
+[[1;34mINFO[m] |  |        \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.8.21:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.squareup.okhttp3:logging-interceptor:jar:4.12.0:test
+[[1;34mINFO[m] |     +- (com.squareup.okhttp3:okhttp:jar:4.12.0:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.jetbrains.kotlin:kotlin-stdlib-jdk8:jar:1.8.21:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.parquet:parquet-avro:jar:1.13.1:test
+[[1;34mINFO[m] |  +- org.apache.parquet:parquet-column:jar:1.13.1:test
+[[1;34mINFO[m] |  |  +- (org.apache.parquet:parquet-common:jar:1.13.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.parquet:parquet-encoding:jar:1.13.1:test
+[[1;34mINFO[m] |  |  |  +- (org.apache.parquet:parquet-common:jar:1.13.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  +- org.apache.yetus:audience-annotations:jar:0.13.0:test
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  +- org.apache.parquet:parquet-hadoop:jar:1.13.1:test
+[[1;34mINFO[m] |  |  +- (org.apache.parquet:parquet-column:jar:1.13.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.parquet:parquet-format-structures:jar:1.13.1:test
+[[1;34mINFO[m] |  |  +- (org.apache.parquet:parquet-common:jar:1.13.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.parquet:parquet-jackson:jar:1.13.1:test
+[[1;34mINFO[m] |  |  +- org.xerial.snappy:snappy-java:jar:1.1.8.3:test
+[[1;34mINFO[m] |  |  +- io.airlift:aircompressor:jar:0.21:test
+[[1;34mINFO[m] |  |  +- commons-pool:commons-pool:jar:1.6:test
+[[1;34mINFO[m] |  |  +- com.github.luben:zstd-jni:jar:1.5.0-1:test
+[[1;34mINFO[m] |  |  +- (org.slf4j:slf4j-api:jar:1.7.22:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  \- (org.apache.yetus:audience-annotations:jar:0.13.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.parquet:parquet-common:jar:1.13.1:test
+[[1;34mINFO[m] |  |  +- (org.apache.parquet:parquet-format-structures:jar:1.13.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  +- org.apache.avro:avro:jar:1.11.1:test
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-core:jar:2.12.7:test
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.12.7:test
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.commons:commons-compress:jar:1.21:test
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.22:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] +- org.apache.hadoop:hadoop-client:jar:3.3.6:test
+[[1;34mINFO[m] |  +- org.apache.hadoop:hadoop-common:jar:3.3.6:test
+[[1;34mINFO[m] |  |  +- org.apache.hadoop.thirdparty:hadoop-shaded-protobuf_3_7:jar:1.1.1:test
+[[1;34mINFO[m] |  |  +- (org.apache.hadoop:hadoop-annotations:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.hadoop.thirdparty:hadoop-shaded-guava:jar:1.1.1:test
+[[1;34mINFO[m] |  |  +- com.google.guava:guava:jar:27.0-jre:test
+[[1;34mINFO[m] |  |  |  +- com.google.guava:failureaccess:jar:1.0:test
+[[1;34mINFO[m] |  |  |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:test
+[[1;34mINFO[m] |  |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.checkerframework:checker-qual:jar:2.5.2:test
+[[1;34mINFO[m] |  |  |  +- com.google.j2objc:j2objc-annotations:jar:1.1:test
+[[1;34mINFO[m] |  |  |  \- org.codehaus.mojo:animal-sniffer-annotations:jar:1.17:test
+[[1;34mINFO[m] |  |  +- commons-cli:commons-cli:jar:1.2:test
+[[1;34mINFO[m] |  |  +- org.apache.commons:commons-math3:jar:3.1.1:test
+[[1;34mINFO[m] |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.13:test
+[[1;34mINFO[m] |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.13:test
+[[1;34mINFO[m] |  |  |  +- (commons-logging:commons-logging:jar:1.2:test - omitted for conflict with 1.1.3)
+[[1;34mINFO[m] |  |  |  \- (commons-codec:commons-codec:jar:1.11:test - omitted for conflict with 1.15)
+[[1;34mINFO[m] |  |  +- commons-codec:commons-codec:jar:1.15:test
+[[1;34mINFO[m] |  |  +- commons-io:commons-io:jar:2.8.0:test
+[[1;34mINFO[m] |  |  +- commons-net:commons-net:jar:3.9.0:test
+[[1;34mINFO[m] |  |  +- commons-collections:commons-collections:jar:3.2.2:test
+[[1;34mINFO[m] |  |  +- jakarta.activation:jakarta.activation-api:jar:1.2.1:test
+[[1;34mINFO[m] |  |  +- org.eclipse.jetty:jetty-servlet:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |  +- org.eclipse.jetty:jetty-security:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |  \- org.eclipse.jetty:jetty-util-ajax:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  +- org.eclipse.jetty:jetty-webapp:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |  +- org.eclipse.jetty:jetty-xml:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |  \- (org.eclipse.jetty:jetty-servlet:jar:9.4.51.v20230217:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- javax.servlet.jsp:jsp-api:jar:2.1:test
+[[1;34mINFO[m] |  |  +- com.sun.jersey:jersey-servlet:jar:1.19.4:test
+[[1;34mINFO[m] |  |  +- commons-logging:commons-logging:jar:1.1.3:test
+[[1;34mINFO[m] |  |  +- ch.qos.reload4j:reload4j:jar:1.2.22:test
+[[1;34mINFO[m] |  |  +- commons-beanutils:commons-beanutils:jar:1.9.4:test
+[[1;34mINFO[m] |  |  |  +- (commons-logging:commons-logging:jar:1.2:test - omitted for conflict with 1.1.3)
+[[1;34mINFO[m] |  |  |  \- (commons-collections:commons-collections:jar:3.2.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.commons:commons-configuration2:jar:2.8.0:test
+[[1;34mINFO[m] |  |  |  +- (org.apache.commons:commons-text:jar:1.9:test - omitted for conflict with 1.10.0)
+[[1;34mINFO[m] |  |  |  \- (commons-logging:commons-logging:jar:1.2:test - omitted for conflict with 1.1.3)
+[[1;34mINFO[m] |  |  +- org.apache.commons:commons-lang3:jar:3.12.0:test
+[[1;34mINFO[m] |  |  +- org.apache.commons:commons-text:jar:1.10.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apache.commons:commons-lang3:jar:3.12.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  +- org.slf4j:slf4j-reload4j:jar:1.7.36:test
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  |  \- (ch.qos.reload4j:reload4j:jar:1.2.19:test - omitted for conflict with 1.2.22)
+[[1;34mINFO[m] |  |  +- (org.apache.avro:avro:jar:1.7.7:test - omitted for conflict with 1.11.1)
+[[1;34mINFO[m] |  |  +- com.google.re2j:re2j:jar:1.1:test
+[[1;34mINFO[m] |  |  +- com.google.protobuf:protobuf-java:jar:2.5.0:test
+[[1;34mINFO[m] |  |  +- com.google.code.gson:gson:jar:2.9.0:test
+[[1;34mINFO[m] |  |  +- org.apache.hadoop:hadoop-auth:jar:3.3.6:test
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  |  +- (commons-codec:commons-codec:jar:1.15:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (ch.qos.reload4j:reload4j:jar:1.2.22:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-reload4j:jar:1.7.36:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.httpcomponents:httpclient:jar:4.5.13:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- com.nimbusds:nimbus-jose-jwt:jar:9.8.1:test
+[[1;34mINFO[m] |  |  |  |  \- com.github.stephenc.jcip:jcip-annotations:jar:1.0-1:test
+[[1;34mINFO[m] |  |  |  +- (io.dropwizard.metrics:metrics-core:jar:3.2.4:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.curator:curator-framework:jar:5.2.0:test
+[[1;34mINFO[m] |  |  |  |  \- (org.apache.curator:curator-client:jar:5.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- org.apache.kerby:kerb-simplekdc:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |  +- org.apache.kerby:kerb-client:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |  |  +- org.apache.kerby:kerby-config:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  |  |  |  +- (org.apache.kerby:kerb-core:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  +- org.apache.kerby:kerb-common:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |  |  |  +- (org.apache.kerby:kerby-config:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  |  +- org.apache.kerby:kerb-crypto:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |  |  |  |  +- (org.apache.kerby:kerby-util:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  |  |  \- (org.apache.kerby:kerb-core:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  |  \- (commons-io:commons-io:jar:2.5:test - omitted for conflict with 2.8.0)
+[[1;34mINFO[m] |  |  |  |  |  +- org.apache.kerby:kerb-util:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |  |  |  +- (org.apache.kerby:kerby-config:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  |  +- (org.apache.kerby:kerb-core:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  |  \- (org.apache.kerby:kerb-crypto:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |  \- org.apache.kerby:token-provider:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |  |     +- (org.apache.kerby:kerb-core:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  |     \- (com.nimbusds:nimbus-jose-jwt:jar:3.10:test - omitted for conflict with 9.8.1)
+[[1;34mINFO[m] |  |  |  |  \- org.apache.kerby:kerb-admin:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |     +- org.apache.kerby:kerb-server:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |     |  +- (org.apache.kerby:kerb-common:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |  \- org.apache.kerby:kerb-identity:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  |     |     +- (org.apache.kerby:kerby-config:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     |     \- (org.apache.kerby:kerb-core:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     +- (org.apache.kerby:kerb-util:jar:1.0.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |     \- org.apache.kerby:kerby-xdr:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  \- (org.apache.hadoop.thirdparty:hadoop-shaded-guava:jar:1.1.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.curator:curator-client:jar:5.2.0:test
+[[1;34mINFO[m] |  |  +- org.apache.curator:curator-recipes:jar:5.2.0:test
+[[1;34mINFO[m] |  |  |  \- (org.apache.curator:curator-framework:jar:5.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.google.code.findbugs:jsr305:jar:3.0.2:test
+[[1;34mINFO[m] |  |  +- io.dropwizard.metrics:metrics-core:jar:3.2.4:test
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  +- (org.apache.commons:commons-compress:jar:1.21:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.kerby:kerb-core:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |  \- org.apache.kerby:kerby-pkix:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |     +- org.apache.kerby:kerby-asn1:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |     +- org.apache.kerby:kerby-util:jar:1.0.1:test
+[[1;34mINFO[m] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.25:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.12.7.1:test - omitted for conflict with 2.12.7)
+[[1;34mINFO[m] |  |  +- org.codehaus.woodstox:stax2-api:jar:4.2.1:test
+[[1;34mINFO[m] |  |  +- com.fasterxml.woodstox:woodstox-core:jar:5.4.0:test
+[[1;34mINFO[m] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2:test - omitted for conflict with 4.2.1)
+[[1;34mINFO[m] |  |  +- dnsjava:dnsjava:jar:2.1.7:test
+[[1;34mINFO[m] |  |  \- (org.xerial.snappy:snappy-java:jar:1.1.8.2:test - omitted for conflict with 1.1.8.3)
+[[1;34mINFO[m] |  +- org.apache.hadoop:hadoop-hdfs-client:jar:3.3.6:test
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.12.7:test
+[[1;34mINFO[m] |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.12.7.1:test - omitted for conflict with 2.12.7)
+[[1;34mINFO[m] |  +- org.apache.hadoop:hadoop-yarn-api:jar:3.3.6:test
+[[1;34mINFO[m] |  |  +- (org.apache.hadoop.thirdparty:hadoop-shaded-guava:jar:1.1.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- javax.xml.bind:jaxb-api:jar:2.2.11:test
+[[1;34mINFO[m] |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.apache.hadoop.thirdparty:hadoop-shaded-protobuf_3_7:jar:1.1.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.fasterxml.jackson.core:jackson-annotations:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.hadoop:hadoop-yarn-client:jar:3.3.6:test
+[[1;34mINFO[m] |  |  +- (org.apache.hadoop.thirdparty:hadoop-shaded-guava:jar:1.1.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.eclipse.jetty.websocket:websocket-client:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |  +- org.eclipse.jetty:jetty-client:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |  |  +- (org.eclipse.jetty:jetty-http:jar:9.4.51.v20230217:test - omitted for conflict with 9.4.54.v20240208)
+[[1;34mINFO[m] |  |  |  |  \- (org.eclipse.jetty:jetty-io:jar:9.4.51.v20230217:test - omitted for conflict with 9.4.54.v20240208)
+[[1;34mINFO[m] |  |  |  +- (org.eclipse.jetty:jetty-util:jar:9.4.51.v20230217:test - omitted for conflict with 9.4.54.v20240208)
+[[1;34mINFO[m] |  |  |  +- (org.eclipse.jetty:jetty-io:jar:9.4.51.v20230217:test - omitted for conflict with 9.4.54.v20240208)
+[[1;34mINFO[m] |  |  |  \- org.eclipse.jetty.websocket:websocket-common:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |     +- org.eclipse.jetty.websocket:websocket-api:jar:9.4.51.v20230217:test
+[[1;34mINFO[m] |  |  |     +- (org.eclipse.jetty:jetty-util:jar:9.4.51.v20230217:test - omitted for conflict with 9.4.54.v20240208)
+[[1;34mINFO[m] |  |  |     \- (org.eclipse.jetty:jetty-io:jar:9.4.51.v20230217:test - omitted for conflict with 9.4.54.v20240208)
+[[1;34mINFO[m] |  |  \- org.jline:jline:jar:3.9.0:test
+[[1;34mINFO[m] |  +- org.apache.hadoop:hadoop-mapreduce-client-core:jar:3.3.6:test
+[[1;34mINFO[m] |  |  +- (org.apache.hadoop:hadoop-yarn-client:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.apache.hadoop:hadoop-yarn-common:jar:3.3.6:test
+[[1;34mINFO[m] |  |  |  +- (org.apache.hadoop:hadoop-hdfs-client:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.hadoop:hadoop-yarn-api:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.hadoop:hadoop-auth:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (javax.xml.bind:jaxb-api:jar:2.2.11:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.commons:commons-compress:jar:1.21:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (javax.servlet:javax.servlet-api:jar:3.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (commons-codec:commons-codec:jar:1.15:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.eclipse.jetty:jetty-util:jar:9.4.51.v20230217:test - omitted for conflict with 9.4.54.v20240208)
+[[1;34mINFO[m] |  |  |  +- com.sun.jersey:jersey-core:jar:1.19.4:test
+[[1;34mINFO[m] |  |  |  |  \- javax.ws.rs:jsr311-api:jar:1.1.1:test
+[[1;34mINFO[m] |  |  |  +- com.sun.jersey:jersey-client:jar:1.19.4:test
+[[1;34mINFO[m] |  |  |  |  \- (com.sun.jersey:jersey-core:jar:1.19.4:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.hadoop.thirdparty:hadoop-shaded-guava:jar:1.1.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (commons-cli:commons-cli:jar:1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (commons-io:commons-io:jar:2.8.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (ch.qos.reload4j:reload4j:jar:1.2.22:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.12.7.1:test - omitted for conflict with 2.12.7)
+[[1;34mINFO[m] |  |  |  +- com.fasterxml.jackson.module:jackson-module-jaxb-annotations:jar:2.12.7:test
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.2:test
+[[1;34mINFO[m] |  |  |  |  |  \- (jakarta.activation:jakarta.activation-api:jar:1.2.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (jakarta.activation:jakarta.activation-api:jar:1.2.1:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- com.fasterxml.jackson.jaxrs:jackson-jaxrs-json-provider:jar:2.12.7:test
+[[1;34mINFO[m] |  |  |     +- com.fasterxml.jackson.jaxrs:jackson-jaxrs-base:jar:2.12.7:test
+[[1;34mINFO[m] |  |  |     |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |     \- (com.fasterxml.jackson.module:jackson-module-jaxb-annotations:jar:2.12.7:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.apache.hadoop:hadoop-hdfs-client:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.12.7.1:test - omitted for conflict with 2.12.7)
+[[1;34mINFO[m] |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-reload4j:jar:1.7.36:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.apache.hadoop:hadoop-mapreduce-client-jobclient:jar:3.3.6:test
+[[1;34mINFO[m] |  |  +- org.apache.hadoop:hadoop-mapreduce-client-common:jar:3.3.6:test
+[[1;34mINFO[m] |  |  |  +- (org.apache.hadoop:hadoop-yarn-common:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.hadoop:hadoop-yarn-client:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.apache.hadoop:hadoop-mapreduce-client-core:jar:3.3.6:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-reload4j:jar:1.7.36:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for conflict with 2.0.11)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-reload4j:jar:1.7.36:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.apache.hadoop:hadoop-annotations:jar:3.3.6:test
+[[1;34mINFO[m] \- org.jetbrains:annotations:jar:16.0.2:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36morg.questdb:questdb-parent[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding QuestDB 8.1.1-SNAPSHOT                                    [6/6][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mquestdb-parent[0;1m ---[m
+[[1;34mINFO[m] org.questdb:questdb-parent:pom:8.1.1-SNAPSHOT
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for QuestDB 8.1.1-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] QuestDB ............................................ [1;32mSUCCESS[m [  0.380 s]
+[[1;34mINFO[m] JMH benchmarks for QuestDB ......................... [1;32mSUCCESS[m [  0.110 s]
+[[1;34mINFO[m] Command line utils for QuestDB ..................... [1;32mSUCCESS[m [  0.018 s]
+[[1;34mINFO[m] Examples for QuestDB ............................... [1;32mSUCCESS[m [  0.014 s]
+[[1;34mINFO[m] Compatibility tests for QuestDB .................... [1;32mSUCCESS[m [  1.011 s]
+[[1;34mINFO[m] QuestDB ............................................ [1;32mSUCCESS[m [  0.015 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  1.758 s
+[[1;34mINFO[m] Finished at: 2024-10-24T11:31:54Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

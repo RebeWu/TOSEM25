@@ -1,0 +1,157 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:67e57366-2b2c-45c1-a04b-77eb042b8f9d",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T11:41:10.118Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "info.picocli",
+      "name": "picocli",
+      "version": "4.0.0-alpha-3",
+      "description": "Java command line parser with both an annotations API and a programmatic API. Usage help with ANSI styles and colors. Autocomplete. Nested subcommands. Easily included as source to avoid adding a dependency.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/info.picocli/picocli@4.0.0-alpha-3?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://picocli.info"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/remkop/picocli/tree/main"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/info.picocli/picocli@4.0.0-alpha-3?type=jar"
+    }
+  },
+  "components": [
+    {
+      "group": "info.picocli",
+      "name": "picocli",
+      "version": "4.7.6",
+      "description": "Java command line parser with both an annotations API and a programmatic API. Usage help with ANSI styles and colors. Autocomplete. Nested subcommands. Easily included as source to avoid adding a dependency.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9a7b7c667004d652bcc5a8f7df2118b7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "77c2cb87814b6a03d431fc856024a9f8ff605ad4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ed441183f309b93f104ca9e071e314a4062a893184e18a3c7ad72ec9cba12ba0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5df28c4ca965533f70ad2fbc115899773da05a3d02693b70984310ad997c846b8cb0836998fc8695796b1bb6c341a6b389ca89809744eed05ab35f4a4aa91c00"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0876567a9878aba26b9b168d01a474062ca675e1857199c000c96a0d138e8fa9a8ac557bab3c8c1fd95f42d9a0fa793e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/info.picocli/picocli@4.7.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/info.picocli/picocli@4.7.6?type=jar"
+    },
+    {
+      "group": "info.picocli",
+      "name": "picocli-codegen",
+      "version": "4.7.6",
+      "description": "Picocli Code Generation - Tools to generate documentation, configuration, source code and other files from a picocli model.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1ea9aadee0866fccd4120dd983c41bcd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c36d09aee9ded3685ceac45de8c1e02623158920"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "245a2e5d7fc1f8c06b37b7aa0fc1781d47110cc7b4ec77dc3583cc505f99d827"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ce86519299a36780cf9a2877d1d488d19c78a230ee5fb3212f861aef450b7e48aedfab9ebd08c86aa0aea44f6c90fd58490b6a6e091a899c597682e293b09d4c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4e6b541f76bfd5acbd73fafe1b1d839d209124b2ccdb04d91f21f296325baf41d999c316fb3373991c7f16ec3afab1ed"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/info.picocli/picocli-codegen@4.7.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/info.picocli/picocli-codegen@4.7.6?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/info.picocli/picocli@4.0.0-alpha-3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.myorg.myproject/myapp@1.0-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli-codegen@4.7.6?type=jar",
+        "pkg:maven/info.picocli/picocli@4.7.6?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/info.picocli/picocli@4.7.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/info.picocli/picocli-codegen@4.7.6?type=jar",
+      "dependsOn": [
+        "pkg:maven/info.picocli/picocli@4.7.6?type=jar"
+      ]
+    }
+  ]
+}

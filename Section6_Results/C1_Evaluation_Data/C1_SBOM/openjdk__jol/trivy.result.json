@@ -1,0 +1,423 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:58f092d7-5dc2-4958-832e-f5e9e45f8204",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:54:57+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "6f253da3-85a2-4289-a13c-a158ccecff17",
+      "type": "application",
+      "name": "/home/dataset/build2/openjdk__jol",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "00d763c1-cdce-4f99-abbd-9d5e6cfa2823",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b613ddc7-ec55-46a2-8d5a-6bee71a5c69d",
+      "type": "application",
+      "name": "jol-core/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f1f44bbf-dbd5-4479-96a1-62160e5e2ea3",
+      "type": "application",
+      "name": "jol-benchmarks/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f2035a7b-c5f4-4d6a-9a16-5c7c6b47e7e1",
+      "type": "application",
+      "name": "jol-cli/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f207c92d-44c8-4fb1-b7f8-09ce96bd1aad",
+      "type": "application",
+      "name": "jol-samples/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+      "type": "library",
+      "name": "net.sf.jopt-simple:jopt-simple",
+      "version": "4.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.sf.jopt-simple:jopt-simple:4.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "type": "library",
+      "name": "org.apache.commons:commons-math3",
+      "version": "3.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-math3:3.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2",
+      "type": "library",
+      "name": "org.openjdk.jmh:jmh-core",
+      "version": "1.25.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2"
+          }
+        },
+        {
+          "license": {
+            "name": "with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.jmh:jmh-core:1.25.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT",
+      "type": "library",
+      "name": "org.openjdk.jol:jol-benchmarks",
+      "version": "0.18-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2"
+          }
+        },
+        {
+          "license": {
+            "name": "with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.jol:jol-benchmarks:0.18-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT",
+      "type": "library",
+      "name": "org.openjdk.jol:jol-cli",
+      "version": "0.18-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2"
+          }
+        },
+        {
+          "license": {
+            "name": "with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.jol:jol-cli:0.18-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT",
+      "type": "library",
+      "name": "org.openjdk.jol:jol-core",
+      "version": "0.18-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2"
+          }
+        },
+        {
+          "license": {
+            "name": "with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.jol:jol-core:0.18-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-parent@0.18-SNAPSHOT",
+      "type": "library",
+      "name": "org.openjdk.jol:jol-parent",
+      "version": "0.18-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2"
+          }
+        },
+        {
+          "license": {
+            "name": "with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-parent@0.18-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.jol:jol-parent:0.18-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT",
+      "type": "library",
+      "name": "org.openjdk.jol:jol-samples",
+      "version": "0.18-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2"
+          }
+        },
+        {
+          "license": {
+            "name": "with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.jol:jol-samples:0.18-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "00d763c1-cdce-4f99-abbd-9d5e6cfa2823",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2",
+        "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT",
+        "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT",
+        "pkg:maven/org.openjdk.jol/jol-parent@0.18-SNAPSHOT",
+        "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "6f253da3-85a2-4289-a13c-a158ccecff17",
+      "dependsOn": [
+        "00d763c1-cdce-4f99-abbd-9d5e6cfa2823",
+        "b613ddc7-ec55-46a2-8d5a-6bee71a5c69d",
+        "f1f44bbf-dbd5-4479-96a1-62160e5e2ea3",
+        "f2035a7b-c5f4-4d6a-9a16-5c7c6b47e7e1",
+        "f207c92d-44c8-4fb1-b7f8-09ce96bd1aad"
+      ]
+    },
+    {
+      "ref": "b613ddc7-ec55-46a2-8d5a-6bee71a5c69d",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "f1f44bbf-dbd5-4479-96a1-62160e5e2ea3",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2",
+        "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "f2035a7b-c5f4-4d6a-9a16-5c7c6b47e7e1",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+        "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "f207c92d-44c8-4fb1-b7f8-09ce96bd1aad",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT",
+        "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+        "pkg:maven/org.apache.commons/commons-math3@3.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-parent@0.18-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,76 @@
+[INFO] Scanning for projects...
+[WARNING] The project org.openjdk.jol:jol-parent:pom:0.18-SNAPSHOT uses prerequisites which is only intended for maven-plugin projects but not for non maven-plugin projects. For such purposes you should use the maven-enforcer-plugin. See https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Java Object Layout: Parent                                         [pom]
+[INFO] Java Object Layout: Core                                           [jar]
+[INFO] Java Object Layout: Commmand Line Interface                        [jar]
+[INFO] Java Object Layout: Samples                                        [jar]
+[INFO] Java Object Layout: Benchmarks                                     [jar]
+[INFO] 
+[INFO] ---------------------< org.openjdk.jol:jol-parent >---------------------
+[INFO] Building Java Object Layout: Parent 0.18-SNAPSHOT                  [1/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jol-parent ---
+[INFO] org.openjdk.jol:jol-parent:pom:0.18-SNAPSHOT
+[INFO] 
+[INFO] ----------------------< org.openjdk.jol:jol-core >----------------------
+[INFO] Building Java Object Layout: Core 0.18-SNAPSHOT                    [2/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jol-core ---
+[INFO] org.openjdk.jol:jol-core:jar:0.18-SNAPSHOT
+[INFO] +- junit:junit:jar:4.12:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- org.ow2.asm:asm:jar:5.0.3:test
+[INFO] \- com.approvaltests:approvaltests:jar:13.4.0:test
+[INFO]    \- com.approvaltests:approvaltests-util:jar:13.4.0:test
+[INFO]       +- com.sun.mail:javax.mail:jar:1.6.2:test
+[INFO]       |  \- javax.activation:activation:jar:1.1:test
+[INFO]       \- org.apache.commons:commons-lang3:jar:3.12.0:test
+[INFO] 
+[INFO] ----------------------< org.openjdk.jol:jol-cli >-----------------------
+[INFO] Building Java Object Layout: Commmand Line Interface 0.18-SNAPSHOT [3/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jol-cli ---
+[INFO] org.openjdk.jol:jol-cli:jar:0.18-SNAPSHOT
+[INFO] +- org.openjdk.jol:jol-core:jar:0.18-SNAPSHOT:compile
+[INFO] \- net.sf.jopt-simple:jopt-simple:jar:4.6:compile
+[INFO] 
+[INFO] --------------------< org.openjdk.jol:jol-samples >---------------------
+[INFO] Building Java Object Layout: Samples 0.18-SNAPSHOT                 [4/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jol-samples ---
+[INFO] org.openjdk.jol:jol-samples:jar:0.18-SNAPSHOT
+[INFO] \- org.openjdk.jol:jol-core:jar:0.18-SNAPSHOT:compile
+[INFO] 
+[INFO] -------------------< org.openjdk.jol:jol-benchmarks >-------------------
+[INFO] Building Java Object Layout: Benchmarks 0.18-SNAPSHOT              [5/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ jol-benchmarks ---
+[INFO] org.openjdk.jol:jol-benchmarks:jar:0.18-SNAPSHOT
+[INFO] +- org.openjdk.jmh:jmh-core:jar:1.25.2:compile
+[INFO] |  +- net.sf.jopt-simple:jopt-simple:jar:4.6:compile
+[INFO] |  \- org.apache.commons:commons-math3:jar:3.2:compile
+[INFO] +- org.openjdk.jmh:jmh-generator-annprocess:jar:1.25.2:provided
+[INFO] |  \- (org.openjdk.jmh:jmh-core:jar:1.25.2:provided - omitted for duplicate)
+[INFO] \- org.openjdk.jol:jol-core:jar:0.18-SNAPSHOT:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Java Object Layout: Parent 0.18-SNAPSHOT:
+[INFO] 
+[INFO] Java Object Layout: Parent ......................... SUCCESS [  0.500 s]
+[INFO] Java Object Layout: Core ........................... SUCCESS [  0.216 s]
+[INFO] Java Object Layout: Commmand Line Interface ........ SUCCESS [  0.029 s]
+[INFO] Java Object Layout: Samples ........................ SUCCESS [  0.004 s]
+[INFO] Java Object Layout: Benchmarks ..................... SUCCESS [  0.056 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.977 s
+[INFO] Finished at: 2024-10-23T17:54:35Z
+[INFO] ------------------------------------------------------------------------

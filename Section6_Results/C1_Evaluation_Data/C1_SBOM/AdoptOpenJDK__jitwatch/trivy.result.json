@@ -1,0 +1,227 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:cc7965f2-5383-42ff-ac72-338ab42965df",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T12:51:02+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "557e33dc-fcf1-48a2-b8f5-ac6667a61476",
+      "type": "application",
+      "name": "/home/dataset/build1/AdoptOpenJDK__jitwatch",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "71b5848b-2f6e-4bd2-8c77-4a6290f88626",
+      "type": "application",
+      "name": "core/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "830bd4c8-da61-49e6-aac3-bd43f9cf512a",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "fe9268ef-cccd-4621-84fa-665f1a0a2548",
+      "type": "application",
+      "name": "ui/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+      "type": "library",
+      "name": "com.chrisnewland:FreeLogJ",
+      "version": "0.0.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Simplified BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.chrisnewland:FreeLogJ:0.0.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9",
+      "type": "library",
+      "name": "com.chrisnewland:jitwatch-core",
+      "version": "1.4.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "Simplified BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.chrisnewland:jitwatch-core:1.4.9"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.chrisnewland/jitwatch-parent@1.4.9",
+      "type": "library",
+      "name": "com.chrisnewland:jitwatch-parent",
+      "version": "1.4.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "Simplified BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/jitwatch-parent@1.4.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.chrisnewland:jitwatch-parent:1.4.9"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9",
+      "type": "library",
+      "name": "com.chrisnewland:jitwatch-ui",
+      "version": "1.4.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "Simplified BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.chrisnewland:jitwatch-ui:1.4.9"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "557e33dc-fcf1-48a2-b8f5-ac6667a61476",
+      "dependsOn": [
+        "71b5848b-2f6e-4bd2-8c77-4a6290f88626",
+        "830bd4c8-da61-49e6-aac3-bd43f9cf512a",
+        "fe9268ef-cccd-4621-84fa-665f1a0a2548"
+      ]
+    },
+    {
+      "ref": "71b5848b-2f6e-4bd2-8c77-4a6290f88626",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+        "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9"
+      ]
+    },
+    {
+      "ref": "830bd4c8-da61-49e6-aac3-bd43f9cf512a",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+        "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9",
+        "pkg:maven/com.chrisnewland/jitwatch-parent@1.4.9",
+        "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9"
+      ]
+    },
+    {
+      "ref": "fe9268ef-cccd-4621-84fa-665f1a0a2548",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+        "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9",
+        "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.chrisnewland/jitwatch-parent@1.4.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9",
+      "dependsOn": [
+        "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+        "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

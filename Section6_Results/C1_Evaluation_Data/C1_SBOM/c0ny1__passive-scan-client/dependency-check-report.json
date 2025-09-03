@@ -1,0 +1,370 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "c0ny1__passive-scan-client",
+    "reportDate" : "2024-10-24T13:04:35.721Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "passive-scan-client-0.3.1-jar-with-dependencies.jar (shaded: net.portswigger.burp.extender:burp-extender-api:1.7.22)",
+    "filePath" : "/home/dataset/rebuild2/c0ny1__passive-scan-client/target/passive-scan-client-0.3.1-jar-with-dependencies.jar/META-INF/maven/net.portswigger.burp.extender/burp-extender-api/pom.xml",
+    "md5" : "103e9c89605303f2404e9a4644e3a135",
+    "sha1" : "42e5cd75c592ca919cd554c723c25f9e2e91e39c",
+    "sha256" : "041cfd8ea1c791b7f96526af7b2af4e046a0acb8ae43cd7945be16403c6044e9",
+    "description" : "API to reference when building extensions for Burp Suite Pro.",
+    "license" : "Burp Suite Professional Licence Agreement: https://raw.githubusercontent.com/PortSwigger/burp-extender-api/master/LICENSE",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "burp-extender-api"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "adam.piper@portswigger.net"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Adam Piper"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "PortSwigger Ltd."
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "http://portswigger.net"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.portswigger.burp.extender"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "burp-extender-api"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://portswigger.net/burp/extender/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "burp-extender-api"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "adam.piper@portswigger.net"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Adam Piper"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "PortSwigger Ltd."
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "http://portswigger.net"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.portswigger.burp.extender"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "burp-extender-api"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://portswigger.net/burp/extender/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.7.22"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:burp_project:burp:1.7.22:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aburp_project&cpe_product=cpe%3A%2F%3Aburp_project%3Aburp&cpe_version=cpe%3A%2F%3Aburp_project%3Aburp%3A1.7.22"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2017-18284",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 3.6,
+        "accessVector" : "LOCAL",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "LOW",
+        "version" : "2.0",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "4.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.1,
+        "attackVector" : "LOCAL",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "LOW",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "1.8",
+        "impactScore" : "5.2",
+        "version" : "3.0"
+      },
+      "cwes" : [ "CWE-732" ],
+      "description" : "The Gentoo app-backup/burp package before 2.1.32 sets the ownership of the PID file directory to the burp account, which might allow local users to kill arbitrary processes by leveraging access to this account for PID file modification before a root script sends a SIGKILL.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://bugs.gentoo.org/628770",
+        "name" : "ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://security.gentoo.org/glsa/201806-03",
+        "name" : "VENDOR_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:burp_project:burp:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2.1.32"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2017-18285",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 3.6,
+        "accessVector" : "LOCAL",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "NONE",
+        "severity" : "LOW",
+        "version" : "2.0",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "4.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.1,
+        "attackVector" : "LOCAL",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "LOW",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "1.8",
+        "impactScore" : "5.2",
+        "version" : "3.0"
+      },
+      "cwes" : [ "CWE-732" ],
+      "description" : "The Gentoo app-backup/burp package before 2.1.32 has incorrect group ownership of the /etc/burp directory, which might allow local users to obtain read and write access to arbitrary files by leveraging access to a certain account for a burp-server.conf change.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://security.gentoo.org/glsa/201806-03",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://bugs.gentoo.org/641842",
+        "name" : "ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://security.gentoo.org/glsa/201904-05"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:burp_project:burp:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2.1.32"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "passive-scan-client-0.3.1-jar-with-dependencies.jar",
+    "filePath" : "/home/dataset/rebuild2/c0ny1__passive-scan-client/target/passive-scan-client-0.3.1-jar-with-dependencies.jar",
+    "md5" : "1bbd89b383badf6f28755cb8f7a09028",
+    "sha1" : "e783d2d4544fb3aaeec1be44a21d43889bfd35fb",
+    "sha256" : "f247858861d5b83671c479932df25cd83b5f468b08423dccb6f170019879c52c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "passive-scan-client"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "burp"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "passive-scan-client"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "passive-scan-client"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.3.1"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "passive-scan-client-0.3.1.jar",
+    "filePath" : "/home/dataset/rebuild2/c0ny1__passive-scan-client/target/passive-scan-client-0.3.1.jar",
+    "md5" : "6f57e1b287ee53e18f831c4cf2411a42",
+    "sha1" : "c2b086027e1d5baa9b0bf7a01456ec10d7a2b049",
+    "sha256" : "72ba4a2d907a737e3707b63f2780f0026959f55424e3b211e53090fcaaa23de1",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "passive-scan-client"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "burp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "passive-scan-client"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "me.gv7.tools.burpextend"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "passive-scan-client"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "passive-scan-client"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "me.gv7.tools.burpextend"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "0.3.1"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.3.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  } ]
+}

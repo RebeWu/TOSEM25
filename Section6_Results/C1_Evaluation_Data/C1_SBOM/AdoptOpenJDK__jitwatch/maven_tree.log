@@ -1,0 +1,67 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] JITWatch Parent                                                    [pom]
+[[1;34mINFO[m] JITWatch Core                                                      [jar]
+[[1;34mINFO[m] JITWatch UI                                                        [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------< [0;36mcom.chrisnewland:jitwatch-parent[0;1m >------------------[m
+[[1;34mINFO[m] [1mBuilding JITWatch Parent 1.4.9                                     [1/3][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.6.0:tree[m [1m(default-cli)[m @ [36mjitwatch-parent[0;1m ---[m
+[[1;34mINFO[m] com.chrisnewland:jitwatch-parent:pom:1.4.9
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36mcom.chrisnewland:jitwatch-core[0;1m >-------------------[m
+[[1;34mINFO[m] [1mBuilding JITWatch Core 1.4.9                                       [2/3][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.6.0:tree[m [1m(default-cli)[m @ [36mjitwatch-core[0;1m ---[m
+[[1;34mINFO[m] com.chrisnewland:jitwatch-core:jar:1.4.9
+[[1;34mINFO[m] +- com.chrisnewland:FreeLogJ:jar:0.0.1:compile
+[[1;34mINFO[m] \- junit:junit:jar:4.13.2:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mcom.chrisnewland:jitwatch-ui[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding JITWatch UI 1.4.9                                         [3/3][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.6.0:tree[m [1m(default-cli)[m @ [36mjitwatch-ui[0;1m ---[m
+[[1;34mINFO[m] com.chrisnewland:jitwatch-ui:jar:1.4.9
+[[1;34mINFO[m] +- com.chrisnewland:jitwatch-core:jar:1.4.9:compile
+[[1;34mINFO[m] |  \- (com.chrisnewland:FreeLogJ:jar:0.0.1:compile - omitted for duplicate)
+[[1;34mINFO[m] +- junit:junit:jar:4.13.2:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- com.chrisnewland:FreeLogJ:jar:0.0.1:compile
+[[1;34mINFO[m] +- org.openjfx:javafx-controls:jar:19.0.2.1:compile
+[[1;34mINFO[m] |  +- org.openjfx:javafx-controls:jar:linux:19.0.2.1:compile
+[[1;34mINFO[m] |  |  \- (org.openjfx:javafx-graphics:jar:19.0.2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.openjfx:javafx-graphics:jar:19.0.2.1:compile
+[[1;34mINFO[m] |     +- org.openjfx:javafx-graphics:jar:linux:19.0.2.1:compile
+[[1;34mINFO[m] |     |  \- (org.openjfx:javafx-base:jar:19.0.2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- org.openjfx:javafx-base:jar:19.0.2.1:compile
+[[1;34mINFO[m] |        \- org.openjfx:javafx-base:jar:linux:19.0.2.1:compile
+[[1;34mINFO[m] +- org.openjfx:javafx-web:jar:19.0.2.1:compile
+[[1;34mINFO[m] |  +- org.openjfx:javafx-web:jar:linux:19.0.2.1:compile
+[[1;34mINFO[m] |  |  \- (org.openjfx:javafx-media:jar:19.0.2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.openjfx:javafx-controls:jar:19.0.2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.openjfx:javafx-media:jar:19.0.2.1:compile
+[[1;34mINFO[m] |     +- org.openjfx:javafx-media:jar:linux:19.0.2.1:compile
+[[1;34mINFO[m] |     \- (org.openjfx:javafx-graphics:jar:19.0.2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] \- org.openjfx:javafx-swing:jar:19.0.2.1:compile
+[[1;34mINFO[m]    +- org.openjfx:javafx-swing:jar:linux:19.0.2.1:compile
+[[1;34mINFO[m]    |  \- (org.openjfx:javafx-graphics:jar:19.0.2.1:compile - omitted for duplicate)
+[[1;34mINFO[m]    \- (org.openjfx:javafx-graphics:jar:19.0.2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for JITWatch Parent 1.4.9:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] JITWatch Parent .................................... [1;32mSUCCESS[m [  0.713 s]
+[[1;34mINFO[m] JITWatch Core ...................................... [1;32mSUCCESS[m [  0.030 s]
+[[1;34mINFO[m] JITWatch UI ........................................ [1;32mSUCCESS[m [  0.029 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  0.995 s
+[[1;34mINFO[m] Finished at: 2024-10-23T12:50:46Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

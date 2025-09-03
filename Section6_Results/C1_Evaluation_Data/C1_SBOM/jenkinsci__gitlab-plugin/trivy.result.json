@@ -1,0 +1,240 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:7a278e0d-238d-4036-8bd9-0df94de4d76f",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T15:50:47+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "64790f14-665f-4119-9592-818423fafc13",
+      "type": "application",
+      "name": "/home/dataset/build1/jenkinsci__gitlab-plugin",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "fc9eff19-bea4-4699-abf7-ba275bd011fd",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/junit/junit@4.13.2",
+      "type": "library",
+      "name": "junit:junit",
+      "version": "4.13.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Eclipse Public License 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "junit:junit:4.13.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@2.2",
+      "type": "library",
+      "name": "org.hamcrest:hamcrest-core",
+      "version": "2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License 3"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@2.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.hamcrest:hamcrest-core:2.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest@2.2",
+      "type": "library",
+      "name": "org.hamcrest:hamcrest",
+      "version": "2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License 3"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest@2.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.hamcrest:hamcrest:2.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.jboss.resteasy/resteasy-client@3.15.6.Final",
+      "type": "library",
+      "name": "org.jboss.resteasy:resteasy-client",
+      "version": "3.15.6.Final",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jboss.resteasy/resteasy-client@3.15.6.Final",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.jboss.resteasy:resteasy-client:3.15.6.Final"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.jboss.resteasy/resteasy-jaxrs@3.15.6.Final",
+      "type": "library",
+      "name": "org.jboss.resteasy:resteasy-jaxrs",
+      "version": "3.15.6.Final",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jboss.resteasy/resteasy-jaxrs@3.15.6.Final",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.jboss.resteasy:resteasy-jaxrs:3.15.6.Final"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.jenkins-ci.plugins/gitlab-plugin@1.9.1-SNAPSHOT",
+      "type": "library",
+      "name": "org.jenkins-ci.plugins:gitlab-plugin",
+      "version": "1.9.1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL v2.0 License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jenkins-ci.plugins/gitlab-plugin@1.9.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.jenkins-ci.plugins:gitlab-plugin:1.9.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "64790f14-665f-4119-9592-818423fafc13",
+      "dependsOn": [
+        "fc9eff19-bea4-4699-abf7-ba275bd011fd"
+      ]
+    },
+    {
+      "ref": "fc9eff19-bea4-4699-abf7-ba275bd011fd",
+      "dependsOn": [
+        "pkg:maven/org.jboss.resteasy/resteasy-client@3.15.6.Final",
+        "pkg:maven/org.jenkins-ci.plugins/gitlab-plugin@1.9.1-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.2",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@2.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@2.2",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest@2.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest@2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jboss.resteasy/resteasy-client@3.15.6.Final",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2",
+        "pkg:maven/org.jboss.resteasy/resteasy-jaxrs@3.15.6.Final"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jboss.resteasy/resteasy-jaxrs@3.15.6.Final",
+      "dependsOn": [
+        "pkg:maven/junit/junit@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jenkins-ci.plugins/gitlab-plugin@1.9.1-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.jboss.resteasy/resteasy-client@3.15.6.Final"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

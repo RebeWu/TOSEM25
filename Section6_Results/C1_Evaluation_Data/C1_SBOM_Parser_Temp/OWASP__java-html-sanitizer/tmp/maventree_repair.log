@@ -1,0 +1,94 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] OWASP Java HTML Sanitizer Project Parent                           [pom]
+[INFO] Java 8 Shim                                                        [jar]
+[INFO] Java 10 Shim                                                       [jar]
+[INFO] OWASP Java HTML Sanitizer                                       [bundle]
+[INFO] empiricism                                                         [jar]
+[INFO] 
+[INFO] ----------< com.googlecode.owasp-java-html-sanitizer:parent >-----------
+[INFO] Building OWASP Java HTML Sanitizer Project Parent 20240325.2-SNAPSHOT [1/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ parent ---
+[INFO] com.googlecode.owasp-java-html-sanitizer:parent:pom:20240325.2-SNAPSHOT
+[INFO] 
+[INFO] --------< com.googlecode.owasp-java-html-sanitizer:java8-shim >---------
+[INFO] Building Java 8 Shim 20240325.2-SNAPSHOT                           [2/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ java8-shim ---
+[INFO] com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] --------< com.googlecode.owasp-java-html-sanitizer:java10-shim >--------
+[INFO] Building Java 10 Shim 20240325.2-SNAPSHOT                          [3/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ java10-shim ---
+[INFO] com.googlecode.owasp-java-html-sanitizer:java10-shim:jar:20240325.2-SNAPSHOT
+[INFO] +- com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile
+[INFO] \- junit:junit:jar:4.13.1:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] --< com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer >--
+[INFO] Building OWASP Java HTML Sanitizer 20240325.2-SNAPSHOT             [4/5]
+[INFO] -------------------------------[ bundle ]-------------------------------
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/commons-codec/commons-codec/maven-metadata.xml
+Progress (1): 874 B
+                   
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/commons-codec/commons-codec/maven-metadata.xml (874 B at 1.2 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/jsr305/maven-metadata.xml
+Progress (1): 462 B
+                   
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/jsr305/maven-metadata.xml (462 B at 1.2 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/annotations/maven-metadata.xml
+Progress (1): 502 B
+                   
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/annotations/maven-metadata.xml (502 B at 2.2 kB/s)
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/com/google/code/findbugs/jsr305/maven-metadata.xml
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ owasp-java-html-sanitizer ---
+[INFO] com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:bundle:20240325.2-SNAPSHOT
+[INFO] +- com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile
+[INFO] +- com.googlecode.owasp-java-html-sanitizer:java10-shim:jar:20240325.2-SNAPSHOT:compile
+[INFO] |  \- (com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- commons-codec:commons-codec:jar:1.17.1:test
+[INFO] +- com.google.code.findbugs:jsr305:jar:3.0.1:provided
+[INFO] +- com.google.code.findbugs:annotations:jar:3.0.1u2:provided
+[INFO] |  +- net.jcip:jcip-annotations:jar:1.0:provided
+[INFO] |  \- (com.google.code.findbugs:jsr305:jar:3.0.1:provided - omitted for duplicate)
+[INFO] +- junit:junit:jar:4.13.1:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] \- nu.validator.htmlparser:htmlparser:jar:1.4:test
+[INFO] 
+[INFO] --------< com.googlecode.owasp-java-html-sanitizer:empiricism >---------
+[INFO] Building empiricism 20240325.2-SNAPSHOT                            [5/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ empiricism ---
+[INFO] com.googlecode.owasp-java-html-sanitizer:empiricism:jar:20240325.2-SNAPSHOT
+[INFO] +- com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:jar:20240325.2-SNAPSHOT:compile
+[INFO] |  +- (com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- com.googlecode.owasp-java-html-sanitizer:java10-shim:jar:20240325.2-SNAPSHOT:compile
+[INFO] |     \- (com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile - omitted for duplicate)
+[INFO] +- com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile
+[INFO] +- javax.json:javax.json-api:jar:1.0:compile
+[INFO] \- org.glassfish:javax.json:jar:1.0.4:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for OWASP Java HTML Sanitizer Project Parent 20240325.2-SNAPSHOT:
+[INFO] 
+[INFO] OWASP Java HTML Sanitizer Project Parent ........... SUCCESS [  0.550 s]
+[INFO] Java 8 Shim ........................................ SUCCESS [  0.035 s]
+[INFO] Java 10 Shim ....................................... SUCCESS [  0.020 s]
+[INFO] OWASP Java HTML Sanitizer .......................... SUCCESS [  2.698 s]
+[INFO] empiricism ......................................... SUCCESS [  0.022 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.552 s
+[INFO] Finished at: 2024-10-23T14:19:44Z
+[INFO] ------------------------------------------------------------------------

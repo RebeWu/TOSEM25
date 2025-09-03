@@ -1,0 +1,1579 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:55be5474-11d3-4fd9-b32e-cdfe5eeb42f7",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T08:14:31.898Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "muon",
+      "name": "muon",
+      "version": "0.0.1-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/muon/muon@0.0.1-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/muon/muon@0.0.1-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "muon-jediterm",
+      "name": "muon-jediterm",
+      "version": "0.0.1-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/muon-jediterm/muon-jediterm@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/muon-jediterm/muon-jediterm@0.0.1-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "3.8.1",
+      "description": "JUnit is a regression testing framework written by Erich Gamma and Kent Beck. It is used by the developer who implements unit tests in Java.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1f40fb782a4f2cf78f161d32670f7a3a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "99129f16442844f6a4a11ae22fbbee40b14d774f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b58e459509e190bed737f3592bc1950485322846cf10e78ded1d065153012d70"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8e6f9fa5eb3ba93a8b1b5a39e01a81c142b33078264dbd0a2030d60dd26735407249a12e66f5cdcab8056e93a5687124fe66e741c233b4c7a06cc8e49f82e98b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dc2d56e8a39724d0755da793b7fe16a6e0d095a26d4ce54914e9ae12e722868bf075014fd668910d524fcb4b031a082f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a08c7cec0855ca049d7f97cc2f361fe9f11d25641f447909db456d511aeba11fa14f491a8f0974f979d3d785c3e6eb47"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d4b66ce18259eae66bc0c90abe87aab211cf53932b43d95e1671482f377bf863"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "837a25d647ca209a4636a9ee1baa04054b55a5bd40b52f69a72660faa5bccec5d6da38784ef50e04918f0b150e73780a601b24efa1f479a7abe11ff142e00e8e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Common Public License Version 1.0",
+            "url": "http://www.opensource.org/licenses/cpl1.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@3.8.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@3.8.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-1.2-api",
+      "version": "2.13.0",
+      "description": "The Apache Log4j 1.x Compatibility API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b3ee46d06d9506020b175f5ae4770d85"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b406e5776a90ac87483fd86a5fba869854733a1a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7ded4f1e211be9a10d4e2e0958f1e452a7af9b8939cc2cbda676bc9500a909f7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f85a823bb79bcc806a859f20b6adf73beca3007a63f2f4726e9942a706c54ac562980a8d9b25d9b6c5e6c027a9021bb77b3d4643e2a5d7c66bfaa9eb87d375d5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "641aea6e475b269fcf70255d07a54bb2fbe0d59817ffe97bd68e9861c360975cdc5de7f6d007a74fa771256ea8395276"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4e4dc8dfcd0f03763ba473451855546bd0466e08ec0b273c042c05b0377813e43cec005b6a81a91c3d852f11cd0b819a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "ea1b7e5c32e61ad900cf7bb8372837348374c88df380bc4b3b27fe5bcb52b956"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "46d2441b48e220fa3d042309607fb953e6ddc94ab0f50a9efb889e0d0214898233726a0955cf83856fdf42b2fedb81b27b95d923486288a0f9743ffb4abed837"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.13.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.13.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-api",
+      "version": "2.13.0",
+      "description": "The Apache Log4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f238eeb84b7b6d591239515a0af1aff2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0adaee84c60e0705cf39df8b9fedfab100d3faf2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5650d84d57373de6295934fa02b2022020567082cceb50fbb34fcb7ce9a52d1f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "27a8f57ab7a66ca6331ebbaad266905c656b812fc4eb5d3c503252b1735e8cfe1defd725aa4a14f2c7e76e1424f0d60390a30f6a29040702f4cea5653b4a0043"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9ab06698238453049c76de43ca89fd5e0a4924483a6c0ade8cd1d39d338e98284b14b94bbf0b451ef6839df4e5d24d20"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9e650582186b482948fddaf76a79932f96fc633bb72c68d94b238aae92fd753216deac68ed442d9a99f90a83c16a9e37"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "9a6b17dcf5b3e36b0e148bd55fabbcaff99c05fe367187af83f804b7ed3341d1"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "13332a6113ebefcea32096abdcdf235acc63afb006365b218c580840da0ed0ce8ccae0167d722fd7f159e7b0ad04900033324187d69dcf876cd8d849f0b8c1f9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.13.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.13.0?type=jar"
+    },
+    {
+      "group": "muon-app",
+      "name": "muon-app",
+      "version": "0.0.1-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/muon-app/muon-app@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/muon-app/muon-app@0.0.1-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-core",
+      "version": "2.13.0",
+      "description": "The Apache Log4j Implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b71a13fd5df251694fca116240003b22"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "57b8b57dac4c87696acb4b8457fd8cbf4273d40d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "82e91afe0c5628b32ae99dd6965878402c668773fbd49b45b2b8c06a426c5bbb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9f45db9af17c0f2be277d5d8471cb03131134c0730a5f4a00ccbf0eba2f4156970c859455b6a5364d214e81c431f6623cc5fbcdab24c4ff265684b7da80828ab"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "866bf254b1bdd8df911c5b431d7afd53f718fa8c4a0d16b3193f7d87b3a2e8a80e72509ad63ba6e53722797b5764c1a7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "342f3fa5b9083dc980c54bf33fdf8547d50d625f4a2dedf5191dfada68c8eb963090dced57334d17a7e21992176a7bd8"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "184a1fe04b0599addf06025f2a2f8e9a7b533dd46ddd370f541705fefa193165"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f754fc87f3d045ccdb11a48aa3168c4c6be27e9bf42aafcb5c7ff10fdfb940e566941c21696eabb9921084480cea29a2bafa10cb8eccc9e89016fb8587efd2a6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.13.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.13.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.30",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f8be00da99bc4ab64c79ab1e2be7cb7c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b5a4b6d16ab13e34a88fae84c35cd5d68cac922c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cdba07964d1bb40a0761485c6b1e8c2f8fd9eb1d19c53928ac0d7f9510105c57"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e5435852569dda596ba46138af8ee9c4ecba8a7a43f4f1e7897aeb4430523a0f037088a7b63877df5734578f19d331f03d7b0f32d5ae6c425df211947b3e6173"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d8061c2f86f33b813cb86d3d54c615d26aa89afb43cabf8d828ff6a3f4f8e63d4a3b27355033f67ba60c2cdf2558d9de"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9f0fcb3bab20dce3b4cd094145976ce7c9da8702c891ff6f3882072c5a0acc763aeb11c446ef08a80e1bec695b11cb60"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "7fd51c94b174d462a8c7ce103ea7b1858e2c0943da8d21b4407f71a250377c8e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "a51d2d7d68a41e0ef1430c90d5b4f182d34be2233b92ad6fc32c1def5504b5089afcbda3349fd401df5d8accdbb0571096e91b2badadcec275bcf3bb0cacc7f7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar"
+    },
+    {
+      "group": "com.fifesoft",
+      "name": "rsyntaxtextarea",
+      "version": "2.6.1",
+      "description": "RSyntaxTextArea is the syntax highlighting text editor for Swing applications. Features include syntax highlighting for 40+ languages, code folding, code completion, regex find and replace, macros, code templates, undo/redo, line numbering and bracket matching.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cf5a26609efa7e834df891e54abf0634"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f12ae07aafc7fdc6939203b19b0bed8b1de32671"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2395b5714109f66c363972e0d31cecf29563bd41f9a5c684bcae845c89f221af"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5cd84236ebbefbb238bc4bc9ac5f702bc45e9f2cb494f7d6a8159fe141c35dc45fee24dea5843ec01384ff81944203c09d026697c4bdd9db568861b8c238bd13"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "129b2c3081d3e75886aec4159b0fe6964bb4810bac662a59671de32d972097e2f06698deac75eacd2f6af1d23a05282c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "1ca73f997e45de326615dd98078ab67eab9197ad51efdda5b4a162bc52108ea3fd36c192262565d074bc615e935f4daf"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f6c3b8a2d40e1b74dc39e119f6f793e890341cd22b64a81306afedca3403f5d2"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "569f4d5d4ba9118e82e351280a137235d2aad3fe5c90593a0d458c5c09609b0edaef0900895e6cb89dcd138759996d92b900e8d8745c1bcbfc9f652d309439dc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fifesoft/rsyntaxtextarea@2.6.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fifesoft/rsyntaxtextarea@2.6.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-net",
+      "name": "commons-net",
+      "version": "3.6",
+      "description": "Apache Commons Net library contains a collection of network utilities and protocol implementations. Supported protocols include: Echo, Finger, FTP, NNTP, NTP, POP3(S), SMTP(S), Telnet, Whois",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b46661b01cc7aeec501f1cd3775509f1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b71de00508dcb078d2b24b5fa7e538636de9b3da"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d3b3866c61a47ba3bf040ab98e60c3010d027da0e7a99e1755e407dd47bc2702"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "dba414cea9fb4b47dfe6d20c347bd91052185dd958996bfdd1e709f66b5fa7812ebb0dad80c47e72bcc0075b3b5526c705216efe771cac1cc53b2f7923124faf"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "da4e47cc5b90fdb04f76ec59d9e1c17dcb6c85507fa0867dbfea02ec8b7788fb9c7a8cfa13064675004805ec476f4802"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "8afdb2f0b22a357bd7bd554a8583eaf4c2ec385288abe06cf4da66d3d4af3e66bee242104a4e0252e3af7964a9c4d426"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a031d0a8e3deff004c46b903e8a12995f80f1e161893f596bde45d5a2b06c870"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5e55185f5cebb4763a44cb6672c181e0cf804ae3bfd90db8ba86207502ddd7bd99c6c60aabb0d1dcce8b77f9961ccf02db1f6414eeb23bbe62f5ad29a0f84c7d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-net/commons-net@3.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-net/commons-net@3.6?type=jar"
+    },
+    {
+      "group": "com.shinyhut",
+      "name": "vernacular",
+      "version": "1.6",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1d67d9bdb091573ab8feb601d59644c1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "38bd218e4836133e36e2f40d3123d62ac6623edc"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fbec0ab73b7887bb5d8f03c2cc861050801ced050e429a41d7cd22ad2e6629e3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bee028a5afd733dbd0be032e50e82dec5c7c078e83d241e311fc13f3c7f3b3e3a9a6c2245f7f472896a8081edff81586a6d3b8263c404802b7b4d65778adb0c5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f6189c66ed41c57350131cf24c25d119c3465ee3a4c400944c1564feff9112484182216cb71f72a6529ee9986edbb2a8"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "70338f6c205215f11248329b43596d8ebcf614977870f3e169ab33f8964cf8ca3e19e0098cec54f901ac2aab0b9ac534"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f69b1af8b7640abdfdcab026099893b77e35d1af093a7f05ec72abc0d29f75ea"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "d0757ed8154734a5c070d8b824d6f4a445ad2da9bb7c13b86ee5e70f2435b8768c9ba1a33afd45278a57975e870988f8d017c65ad2e80cec40091fe0d146aa7c"
+        }
+      ],
+      "licenses": [],
+      "purl": "pkg:maven/com.shinyhut/vernacular@1.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.shinyhut/vernacular@1.6?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.10.1",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5be002ede268ddc0a2ea1b9bc5baceb8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "18eee15ffc662d27538d5b6ee84e4c92c0a9d03e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2d23f47001492233565adf5a34f225f2ae89564cee08024873ec36b7842ede46"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c7b37c6574d3617763ee31bbf0387a953964d63e2392216d7b934379b8513c29c3a5c2a0c704abc32e6c352437e9b2abf6effe22ca67813fc61644663e80f2a8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "48a01208d052471177b3f307526db4df782c823ca04f391c4ac83a6a154af8b505c62213ce38ce55305fe71c8b1b106c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a67453b08443e2a5297a4ba51eeebbaf622cea44537e0655efc307b013a9f2c6f3b64d1119618c1281f0beaa4b43a9c2"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cb325d66e792c0cbc033ae61fd480c197ccf94d2e774406e98cd994087fdecb1"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "ac5cdfbc7cdfb81b2bd6bf692169c5a8cfe1a7c2739c39e054d6cb88aca6b2278917aa6311c94b86b824c1084f31cef1bb3920f07da7ce60c78063f0fd4590bc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.10.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.10.1?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-annotations",
+      "version": "2.10.1",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "49683a3cf8e92c00c24262e8fac64ee5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "54d72475c0d6819f2d0e9a09d25c3ed876a4972f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "673f8ae16becea4fa937404b3a851417faf42df3bbc592028bbe2bfe0cc9d8cb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4bfecbbb6d98bbeb5d42ec549740944ba0313c9917621d2567cf58a8f1bf4f4435b5f7773e2d0ba3542a71a01c92b62a57e6757e77b21c2138822ef794010fc8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f65285b3dcc4f58f4b7b16c48441202065ea736ff1e1b415245abc6ccf8066e17fcf817e8108ad072d60fd1688c1a857"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "12d99097c0f5c8eef3a0a2bd82be5f269c2bc62a20254700b88b7adae56b64eae9defaa893b2d74731461e8a31e95392"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "fa8bdfe16e3091ac0ccedbffb60b0fb8b0fea2937446571133612a20981b115f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1a6eb0e453496e824783ec044426ecf963c1df7b873eff9eb2940348296bb63fea826ab96429d9c50873ad95d652986f210f5086afa0e3b73353d2f9ee7ad810"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.10.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.10.1?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.10.1",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5bc20efba282bb641e3b42de153e45bc"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2c8b5e26ba40e5f91eb37a24075a2028b402c5f9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "79bffbdcd349f69a5ac252e2b4096131704386af4fa14d95395ea9a0e423cf33"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "34a22d04848fed91e94f6ab8b5771f2eb83ca90034858d33f721d938cbdd1835a5eea952242c1d6ee3b0f4f90d23643ab00a67bf3e8631d27c2452c654723e65"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "49a43f11fef6b6799caaa3895af009dd408ed68fada82b47680177ed89d5ff6e83427cb0f093ac7ed89f91ca51803b48"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "87a910626d5383ce9845971543b73524e6c0f70086c859ee9f08c70e5e28f99fc48b52d1f75838271b35d89b932fd949"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "31e74f35abf177171f8608c2a29dfafec633d73cdcc3f184f90b27219a749747"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "3cfd36664cfef265102825fb59981f52eda7a091c03c3568d534d336d06e82b49f6cdf20e14dab6978800c4f8965c7acbba54f5e43196afee7c8dd7cfd0f30c6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.10.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.10.1?type=jar"
+    },
+    {
+      "group": "com.fifesoft",
+      "name": "rstaui",
+      "version": "3.0.6",
+      "description": "RSTAUI is an add-on library for RSyntaxTextArea that provides pre-build dialog boxes commonly needed in text editing applications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "567793622cf54a6878c03710f375f2bb"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4739f4da9e4e47d4e8fbde0be9bb5f01d5999e8a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e6e1ec8fc68f1d37018f640e622087d8ebeb15b524ed5f3ef3cd80e1cda78db8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "017c3f7f561a5fcfa709d13478402b73ed8447c97a43af8267854ade708139a3e00d2a711b72b532c2508bc2a7d700891ef0006315986535c6d801c8c93c96bc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a062685cf64da9835af69c0a99a7be8693caf62c8a3d618a4e4316eeec4898dab2eadb5428fb28fd92e641ad0377c408"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "34da4b8e12d92b884bb3ffdb68338554370bbe3fa7f47f8f3b36e8e83301439b9783bba4eb09d44c62adc9fe6ae82398"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f7dddedd802a10164bd85850d07848821139e80d33b499b3805bf8c15be041a8"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8fe738c706d175fbb5d01c13e48d198d24408e91e8a8f37494dfd4006fe0057b5b58fae01ade895a86238cdf813b4367ca23525bde55cf9a40c293073d9c77ef"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fifesoft/rstaui@3.0.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fifesoft/rstaui@3.0.6?type=jar"
+    },
+    {
+      "group": "com.fifesoft",
+      "name": "autocomplete",
+      "version": "3.0.5",
+      "description": "AutoComplete is a library allowing you to add IDE-like auto-completion (aka \"code completion\" or \"Intellisense\") to any Swing JTextComponent. Special integration is added for RSyntaxTextArea, since this feature is commonly needed when editing source code. Features include: Drop-down completion choice list. Optional companion \"description\" window, complete with full HTML support and navigable with hyperlinks. Optional parameter completion assistance for functions and methods, ala Eclipse and NetBeans. Completion information is typically specified in an XML file, but can even be dynamic.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9ac0c55106f7c7196a9a7fea8e9c6f00"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e083dfeb1854daa32be140475d5063cf5fc187eb"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "553c2ce0af8068f6e1fbc842b71594f005cc64dad5819c3e6a6bfb8c732a8f3d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "776bf3992d136b562fdad9f7f62c9b97f08dcec695009b833eeb2f2578d7845dacf5eff2b67b4f9fbf36a041269f1e866d702c4b05267830077e9a0e316bd8d7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8613dda0a56ccd5d7b39a63a877dd944fa2bf98fa3dbd362b41f6e80b8eb1c37af8b63a1cfd382a396d3bad21f79843c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ed2a564a2deabd59de998096ba7271e91f03767a2449eaffedd0fc326b34d560e947a19defe6529010997be8d6954e29"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "622b45a611b5792735e6552b0cc0e6d6de1796172566f78362631f743949a554"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "84a81a93becd2ae3f5e5cf947b7b29ab36ba8dc1e936544a491609a0eb46bd0178dce8d7dcc47bf7e775b28c0b4893d9dd046c34a438d0313c0d77410eb6bea7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fifesoft/autocomplete@3.0.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fifesoft/autocomplete@3.0.5?type=jar"
+    },
+    {
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk15on",
+      "version": "1.64",
+      "description": "The Bouncy Castle Crypto package is a Java implementation of cryptographic algorithms. This jar contains JCE provider and lightweight API for the Bouncy Castle Cryptography APIs for Java 5 to Java 11.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1d172df000184d005b49bc6d30892a05"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1467dac1b787b5ad2a18201c0c281df69882259e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a4f463ce552b908a722fa198ef4892a226b3225e453f8df10d5c0a5bfe5db6b6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a5a0671342c6496e0266fe194423285201ca7dcad732b498d206330ba0a754860ca394f0e873f7c837bb705db679986e4167096a5d1898846812bffc33986838"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ecb25bbe1532fa171028cb8e7f34c03b0f523c1cce660419a21f3f27fe03f912891ec58a7abdeef0bad3a035ca1b5f3"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "8afd80b2b0233ce88f035aaf1883576be6cee794c1ba322f5bd2afc6db0bcdcd206c442154f96e0d7701199b8e42cd51"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "78b0c3cd7ebf72d5518e1bf19aaac9e022ab5fefd0a9b146aac450e83ccc0525"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "c21b6603d0985a6ad73a33f4e4acbb84afb217d0626326b7f22151f1a9cde6892448ace7aaa1d0fdba0c5b9cb2bf3ba0a971d97b214074c73f68364e0c04d582"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence",
+            "url": "https://www.bouncycastle.org/licence.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.64?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.64?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-io",
+      "name": "commons-io",
+      "version": "2.6",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters, file comparators, endian transformation classes, and much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "467c2a1f64319c99b5faf03fc78572af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "815893df5f31da2ece4040fe0a12fd44b577afaf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f877d304660ac2a142f3865badfc971dec7ed73c747c7f8d5d2f5139ca736513"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4de22e2a50711f756a5542474395d8619dca0a8be0407b722605005a1167f8c306bc5eef7f0b8252f5508c817c1ceb759171e4e18d4eb9697dfdd809ac39673f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1efcb8c663fff4cf7f2bc86e1a367b5f88819a6a2f80341fd5d41ad82eb0adda9f34a05c20115f461bee64d1ab487e3c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "47f8067345da2e60493ced8f5852b5a9ee5fd1ee141c03177f132f97fa4beccd3c3f649276cbcb06a3fa2d0b39e20369"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "12e088d6b2f63a97e29d4cf1a81dbe311a0110e784677698a2eaa0b63785dc6e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "82e8aa5fb7b8801b94c83f912dc863ff1b569a281081d33ca7e512a694202aebb60101b54bc9ba0a3b6a769221667a3d222b67102377d554603678798ca22d07"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-io/commons-io@2.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.6?type=jar"
+    },
+    {
+      "group": "org.tukaani",
+      "name": "xz",
+      "version": "1.8",
+      "description": "XZ data compression",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5f982127e0de85b785c4b2abad21aa2e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c4f7d054303948eb6a4066194253886c8af07128"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8c7964b36fe3f0cbe644b04fcbff84e491ce81917db2f5bfa0cba8e9548aff5d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8cf42ae7d57c2115b9d86dc22eb782f0e0b3348a3927d013ef6a04cf444074592a4614f5e43328f6a55560b90945381a697fa01c47faf54be5b0ef202472ad0d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "999d842552a2a07f2e8cf84931ed8c3314d995b8f076abb61169ff5e13a732049ff192e56d2d456962832abc2ff10259"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a5326ba46259b17a1f27a839972247212d891c5c88c29f13baa9d5541a5b2cc6961c7132d79bc295c33d6f17c9cf2d44"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "159a019e46e775f006bbc7b8fafd5224220b86f00b3f77b0374bb383be81b665"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "7a73042ad6954158e47ee24b23427300f6324fd75c036c80f4acdba0a7a0d23843eb92a2a00c33e97d8384ab337a709d26ee0301e6af9189e43d520877bba79e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.tukaani/xz@1.8?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.tukaani/xz@1.8?type=jar"
+    },
+    {
+      "group": "org.jvnet.com4j",
+      "name": "com4j",
+      "version": "2.1",
+      "description": "Type-safe Java/COM bridge",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d1f7861657ecdd90a392878c750acc55"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "eb68debf665fbf044fa95301e134016d892624ae"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b3830d2fa18f0eec16b1a91c6355ba76c2f71d12433a207fef4c781a9004688f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4e4e235f69e9be64514cd849a89b2475bdd185cb5eed84ac55629e9946d80c1bea87e8d1e533d2dbd483cd277fde69785273218c03803dd0807ca9d8d7508301"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "646c9179726b4e410ed38f69089e3295f935a1494625f0cb817c890fb7bfd17b24d2408317ab8370a58ba6e10d4849f5"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "559b113c889ee1e1b34b9a0d2dfe8a7b092f0273c2d4bb362f08f2ec87414829b536c845097fa76719d114a4a84d34ea"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "fd7ac4bfa4a7e7ebc42b76ea34a67028eb0b992982f993fea6e89808513d8239"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "3b15c71239555526f238b4dfab77d33dbc2a7a23196ba8dad5ba312c27887774285a42fcbdb102f3137c95b5a110d2f357dc1b92a51ad9ba11028f1d0ebe88dc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jvnet.com4j/com4j@2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jvnet.com4j/com4j@2.1?type=jar"
+    },
+    {
+      "group": "net.java.dev.jna",
+      "name": "jna",
+      "version": "5.5.0",
+      "description": "Java Native Access",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "acfb5b5fd9ee10bf69497792fd469f85"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0e0845217c4907822403912ad6828d8e0b256208"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b308faebfe4ed409de8410e0a632d164b2126b035f6eacff968d3908cafb4d9e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e52575f58a195ceb3bd16b9740eadf5bc5b1d4d63c0734e8e5fd1d1776aa2d068d2e4c7173b83803f95f72c0a6759ae1c9b65773c734250d4cfcdf47a19f82aa"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9fab5e0a992959f723a5fcea5b88e0a05e593b4472df397f326a4d467973496ff955e32871f4909f38e0006f728b2731"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "338a740fb868809b9eabee64183b359c74b9cc0723dd5158c73fd48c9a9a8ab778918b47e7016b727f735c153c44436b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "8ea0f28658b8c1f08c9a616e68c62738eecfa12d7e35f5b8f1985e2d22c1b1c2"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b59deeb847dda02fa9660dd9b869320f0eabb94e4321e46805fa3fc8eb3e251575b2d0f8ddaac9ea4b656523734a81cbc0d8abcad1f2a8b434f6298823f3f670"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL, version 2.1",
+            "url": "http://www.gnu.org/licenses/licenses.html"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna@5.5.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna@5.5.0?type=jar"
+    },
+    {
+      "group": "net.java.dev.jna",
+      "name": "jna-platform",
+      "version": "5.5.0",
+      "description": "Java Native Access Platform",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2f4a99c2758e72ee2b59a73586a2322f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "af38e7c4d0fc73c23ecd785443705bfdee5b90bf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "24d81621f82ac29fcdd9a74116031f5907a2343158e616f4573bbfa2434ae0d5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b860459a0d3bf7ccb600a03aa1d2ac0358619ee89b2b96ed723541e182b6fdab53aefef7992acb4e03fca67aa47cbe3907b1e6060a60b57ed96c4e00c35c7494"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "53eb1f295c87dd49dd846f3bc594db1e58f6641519c2f840569a4a9be9ff4872d0910e0318ffdaedacba83afbdd6b70d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "5006cce2274e4d77ae84a0c2607d8e87d38138c69cfe1657061c01bea6aec480520d236caff53c71327eb597bf6f5ee4"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "58137f90c368268556773a60e7fbdfa024fd0974d5fea16945b373fe9bed0c4e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "c7d176fc1d99f928729c2accb139160a11d346aa7059e1882bc0c5434778d017288346041be645053c5217e4efc2bc44f603fd5b7cf2e9727fb6557e77fe0b53"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL, version 2.1",
+            "url": "http://www.gnu.org/licenses/licenses.html"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.java.dev.jna/jna-platform@5.5.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna-platform@5.5.0?type=jar"
+    },
+    {
+      "group": "net.i2p.crypto",
+      "name": "eddsa",
+      "version": "0.3.0",
+      "description": "Implementation of EdDSA in Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ee7de3b6f19de76a06e465efc978f669"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1901c8d4d8bffb7d79027686cfb91e704217c3e1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4dda1120db856640dbec04140ed23242215a075fe127bdefa0dcfa29fb31267d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "637e75ef4b58b280af057546afc176dbf3becf2b69f7dd31a716a90e01c01d7b1bcd400b29efeeea6b34df9ade7922c0665a000a3a2db5a446df293f8d1429cc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e13f22b10a675c9a4180ac051c7e07b839e2131188837071e8760162377c649d7c56e64e279f5ff990547495535b4632"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "fa7f056ced9efd6cd90b124ef97a63007d9fe68ffd954c9bbdc15229af958807122460a79aa46f1bcbfff0036afc71d4"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "852e263100c291206a8a2afa9a2d9e6f486d3ef40a7fe3b1c3d58e5a8a2c8b60"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "0a8c062bec2abdbf97028611b5001b392a433183c1467383e61deab3bf4481f3766c3c7290cdca8bd02a007d7dcd8f2ace99a6c07eb3f74aac48ecd139ba3884"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "CC0-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.i2p.crypto/eddsa@0.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.i2p.crypto/eddsa@0.3.0?type=jar"
+    },
+    {
+      "group": "com.hierynomus",
+      "name": "sshj",
+      "version": "0.28.0",
+      "description": "SSHv2 library for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1ac3afd5aa5a5d072f373d6299e9dab3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b41f2de70dc89c0df91e1bb091831e7be557bafa"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3f5ede382c411b88948908b365dbb45b12fc26c666abe4761c584095ad762820"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8859ba961265dd54b5767089991a992edd3c904db0625c3a627cd45f1e47383af5534d9e71a76bc35739f865afaab8ffbafe592b185677cb5b18da2cc136fd5d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0b06b6d16bade6bbbbafe09769292d3931a2ae35167fe4c1ca058ad8789963a31e0d840d8dde1f0879153fdb7a657598"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "f485b3b53d69ed7bd925b27f701285a06c43956f9b090bdd485738a0a43f679373fc8fc9420b8a8a2925ff0df981980e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "ae962996af61d58af3f8534f4a798964c41aeb046fd7bcf21fe688855a643b40"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "fce554712b0c525fc405cfacdaa18aa60750605180d264bf7562259d6ecabbe98d2e70dc328c7ac6338c93915ea3f9125aa9ca50dc96e956d3bc1c9a62b10777"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.hierynomus/sshj@0.28.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hierynomus/sshj@0.28.0?type=jar"
+    },
+    {
+      "group": "org.bouncycastle",
+      "name": "bcpkix-jdk15on",
+      "version": "1.65",
+      "description": "The Bouncy Castle Java APIs for CMS, PKCS, EAC, TSP, CMP, CRMF, OCSP, and certificate generation. This jar contains APIs for JDK 1.5 to JDK 1.8. The APIs can be used in conjunction with a JCE/JCA provider such as the one provided with the Bouncy Castle Cryptography APIs.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3364a7fa22395551658c1da1a88945d4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c9507d93e4b453320b57d9ac21bdd67d65a00bbc"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "268c47ea7a45ffdaead2c2a4840a249fef9e80bf9d69815a1a389d93862f879e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ccac59f5696198d77e54bd6d78a9b395cd26d82a4e74ddc3f6d0af5c25977e4ac387fe3053d243a50cae7f87a8e525b3b22b038569ff45a6d77e724300fa8f88"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "88de51fc87d93154b5fea0a11c1fd3efac1a7831e6e29ed3aa63a5ab1a6a440f7eb617eb4f4e4d9a7981047aa8a1aae5"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "353f88a571a223c4d981c199e757ed445f29a6ccf4f25fcbadfd1b7f343ae88d87ef5d11bd4c9a4c3226bbdeaef31b03"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "31b63866e2534eea4abc17d56002a7a96cd72ef45ba8d2c99d904a2da8ba3744"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "0334236bbe540e5f5b7b0216b49a4809fc6d20eb3a13687d549d4549a05660204a73413d365e351a857dd8d16168762aa553e6c402edc7ac6942da359119e80e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence",
+            "url": "http://www.bouncycastle.org/licence.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.65?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.65?type=jar"
+    },
+    {
+      "publisher": "jcraft",
+      "group": "com.jcraft",
+      "name": "jzlib",
+      "version": "1.1.3",
+      "description": "JZlib is a re-implementation of zlib in pure Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "386d3714fef534d21175d8885ae48bf7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c01428efa717624f7aabf4df319939dda9646b2d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "89b1360f407381bf61fde411019d8cbd009ebb10cff715f3669017a031027560"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "339793df0001214aaadac2a5456c3cd54a0c09ba2c9e73cf13155adbfdf1c2a953f7336903e45e76a52ce6b48c5b7c78436667d7836e7354e02e85ba0908afd3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e0fe861e00a6136b1c97ae781ef56068b0e30c22a64ba4186b1703fd543878920e809f32756323f0fa68afc25f64653e"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "48f4e07ed293214fedb6ed444886131225f20e591ab0ac8236f64498b2f9aae067d0cb92c8e100263e6e9ccad8074c52"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "1a141fb006354f69bbf72a11e15c716be8260f7670ceff4ca764394e4473a91e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "90236a8e878a8838ddc5f3129a1a9ab84d0849702bc4b8ec02d6c5dc09271927359d7da1121f55f36c16bd7d371b6fc631d5439cdd93d9a30ab248dcd84d4618"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.jcraft/jzlib@1.1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.jcraft/jzlib@1.1.3?type=jar"
+    },
+    {
+      "publisher": "JCraft,Inc.",
+      "group": "com.jcraft",
+      "name": "jsch",
+      "version": "0.1.54",
+      "description": "JSch is a pure Java implementation of SSH2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "56a6c6fc5819e21c665355b39b9097d8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da3584329a263616e277e15462b387addd1b208d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "92eb273a3316762478fdd4fe03a0ce1842c56f496c9c12fe1235db80450e1fdb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "97ec6de64f4870ee3c84f883bd3664562bfd600ca9f3364966e7dbee7e4e8520647c03f9f81d6808e330052ca1333e37f497d6252cd26fe721a90f573cbe2036"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f18a28efc1b7869c57f679ada330a889f748f782dbe2dfc403aa55ef65de76fdfb779541dc7b59ace118cc8dbfc49e9f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "5a55e9af0daa852cba4e8bad1028baadcc3c7963e63f523a829e9e783934d5fa335f0bbcf4cc0a582bd8c9ce63810cfb"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "87625beb207f951fa4dfa826a7276ab886fa45a2971319a0da8701984a36ccec"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1f9a0621a9f004714dce44790b67f48f7d6e02550e12789ed65ebe961d4bf8de148d6955dcf76972fc2605cced7cdc33e7b9b71d9f3a8db0b4f8dd075992b91d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.jcraft/jsch@0.1.54?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.jcraft/jsch@0.1.54?type=jar"
+    },
+    {
+      "group": "com.github.markusbernhardt",
+      "name": "proxy-vole",
+      "version": "1.0.1",
+      "description": "Proxy Vole is a Java library to auto detect the platform network proxy settings.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9a62c602cdb61a4f3293f9dd2363bce6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d08ab44943cab9f84936c289c1a28a64577895ed"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e0b362dc204d39c9cbbafe7763baf374eefee4388c1bdea9b3c20c50d5132272"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "78e603fc95f370e4e9cd08541f5385009f4cb1a50f975b57edcedd3b43f3513ef3d450e2cc5b66b36e70e3b470e60364c5d437fc04ed2a2733fcc097be73ebcf"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "908430f6f6d450bff9e1e614fef125eebc7cbf9c14df9da5051b4198b5a524b8b709dda4a476128da35881339f999c8b"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "de09bb916d837b861a950c4bdb53bf98827ceb2a986b1cb89c8eba7db007e650770aa6265b964846abd13cc74b5ea663"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "494f96c039f4de7d9f1606f653455fb602a560803e7bd73487e1201f5cadea5c"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "30bddec8ef694822ef84e900b9596b76930d52fbab9da98865ab9a33c7eaeaeb23302e5274409366a0e8032b0305eeec7ccc568e57feeddfeaa67acf591081ac"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.markusbernhardt/proxy-vole@1.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.markusbernhardt/proxy-vole@1.0.1?type=jar"
+    },
+    {
+      "group": "org.ini4j",
+      "name": "ini4j",
+      "version": "0.5.4",
+      "description": "Java API for handling configuration files in Windows .ini format. The library includes its own Map based API, Java Preferences API and Java Beans API for handling .ini files. Additionally, the library includes a feature rich (variable/macro substitution, multiply property values, etc) java.util.Properties replacement.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b117a54eef58b4511aae3bb5882e0d8b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4a3ee4146a90c619b20977d65951825f5675b560"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "aad60635eee567254ed29f18fb18c0f9e4c4dacf51c8229128203183bb35e2dd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bd4aaf68be5ddb2d6ae1a1a1a51c239fc99d172b573f32af25e6e26ac5b2eef4e0c5841b5b9b6ebfe1517aaa6f62bbe5f1a8d3bab9de784179ef6f450561906e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fd8cda16f50b3f2b504a8fd289dde69dc76d9f3b2b1f2a5d28db2e2a0f91fe2552ea2743ea067a891fc1c8ab688937d9"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a8ef49792a04bacad9928cf6a56f1ab72f6646a356b9f1fc242a29104ead4b1b8320d5c104c73d6dfcefc050333846ee"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0d92a8c2fffece9436702cc687df78383cac4cb57307be7ea09de0efa61410c4"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1f45799c9caa2efa0b2092f4e615faee09d25ecba621d08d9f22d36a60835b65acc7b33282b37868e45deace2c8dd2db46ce375b367d28cbca865c6283e41f68"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ini4j/ini4j@0.5.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ini4j/ini4j@0.5.4?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/muon/muon@0.0.1-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/muon-app/muon-app@0.0.1-SNAPSHOT?type=jar",
+        "pkg:maven/muon-jediterm/muon-jediterm@0.0.1-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/muon-jediterm/muon-jediterm@0.0.1-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/junit/junit@3.8.1?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.13.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/junit/junit@3.8.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.13.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.13.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.13.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/muon-app/muon-app@0.0.1-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.10.1?type=jar",
+        "pkg:maven/com.fifesoft/rstaui@3.0.6?type=jar",
+        "pkg:maven/com.fifesoft/rsyntaxtextarea@2.6.1?type=jar",
+        "pkg:maven/com.github.markusbernhardt/proxy-vole@1.0.1?type=jar",
+        "pkg:maven/com.hierynomus/sshj@0.28.0?type=jar",
+        "pkg:maven/com.jcraft/jsch@0.1.54?type=jar",
+        "pkg:maven/com.shinyhut/vernacular@1.6?type=jar",
+        "pkg:maven/commons-io/commons-io@2.6?type=jar",
+        "pkg:maven/commons-net/commons-net@3.6?type=jar",
+        "pkg:maven/junit/junit@3.8.1?type=jar",
+        "pkg:maven/muon-jediterm/muon-jediterm@0.0.1-SNAPSHOT?type=jar",
+        "pkg:maven/net.i2p.crypto/eddsa@0.3.0?type=jar",
+        "pkg:maven/net.java.dev.jna/jna-platform@5.5.0?type=jar",
+        "pkg:maven/net.java.dev.jna/jna@5.5.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.13.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.13.0?type=jar",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.64?type=jar",
+        "pkg:maven/org.jvnet.com4j/com4j@2.1?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+        "pkg:maven/org.tukaani/xz@1.8?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.13.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.13.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fifesoft/rsyntaxtextarea@2.6.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-net/commons-net@3.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.shinyhut/vernacular@1.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.10.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.10.1?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.10.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.10.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.10.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fifesoft/rstaui@3.0.6?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fifesoft/autocomplete@3.0.5?type=jar",
+        "pkg:maven/com.fifesoft/rsyntaxtextarea@2.6.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fifesoft/autocomplete@3.0.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fifesoft/rsyntaxtextarea@2.6.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.64?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.tukaani/xz@1.8?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jvnet.com4j/com4j@2.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna@5.5.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna-platform@5.5.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna@5.5.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.i2p.crypto/eddsa@0.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hierynomus/sshj@0.28.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.jcraft/jzlib@1.1.3?type=jar",
+        "pkg:maven/net.i2p.crypto/eddsa@0.3.0?type=jar",
+        "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.65?type=jar",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.64?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.65?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.64?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.jcraft/jzlib@1.1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.jcraft/jsch@0.1.54?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.github.markusbernhardt/proxy-vole@1.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.java.dev.jna/jna-platform@5.5.0?type=jar",
+        "pkg:maven/net.java.dev.jna/jna@5.5.0?type=jar",
+        "pkg:maven/org.ini4j/ini4j@0.5.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ini4j/ini4j@0.5.4?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

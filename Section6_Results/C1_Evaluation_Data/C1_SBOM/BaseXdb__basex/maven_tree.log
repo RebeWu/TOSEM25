@@ -1,0 +1,143 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] BaseX                                                              [pom]
+[[1;34mINFO[m] BaseX Core                                                         [jar]
+[[1;34mINFO[m] BaseX API                                                          [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36morg.basex:basex-parent[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding BaseX 11.5-SNAPSHOT                                       [1/3][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.7.1:tree[m [1m(default-cli)[m @ [36mbasex-parent[0;1m ---[m
+[[1;34mINFO[m] org.basex:basex-parent:pom:11.5-SNAPSHOT
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------------< [0;36morg.basex:basex[0;1m >---------------------------[m
+[[1;34mINFO[m] [1mBuilding BaseX Core 11.5-SNAPSHOT                                  [2/3][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.7.1:tree[m [1m(default-cli)[m @ [36mbasex[0;1m ---[m
+[[1;34mINFO[m] org.basex:basex:jar:11.5-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter:jar:5.10.0:provided
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:provided
+[[1;34mINFO[m] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:provided
+[[1;34mINFO[m] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.0; scope managed from compile)
+[[1;34mINFO[m] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:provided
+[[1;34mINFO[m] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:provided
+[[1;34mINFO[m] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:provided
+[[1;34mINFO[m] |     +- org.junit.platform:junit-platform-engine:jar:1.10.0:provided
+[[1;34mINFO[m] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:provided - omitted for duplicate)
+[[1;34mINFO[m] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.0; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[[1;34mINFO[m] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:provided - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:provided - omitted for duplicate)
+[[1;34mINFO[m] +- jp.sourceforge.igo:igo:jar:0.4.3:runtime
+[[1;34mINFO[m] +- org.apache:lucene-stemmers:jar:3.4.0:runtime
+[[1;34mINFO[m] +- org.ccil.cowan.tagsoup:tagsoup:jar:1.2.1:compile
+[[1;34mINFO[m] +- jline:jline:jar:2.14.6:compile
+[[1;34mINFO[m] +- org.relaxng:jing:jar:20220510:runtime
+[[1;34mINFO[m] +- de.bottlecaps:markup-blitz:jar:1.4:compile
+[[1;34mINFO[m] \- com.ibm.icu:icu4j:jar:75.1:provided
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36morg.basex:basex-api[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding BaseX API 11.5-SNAPSHOT                                   [3/3][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from basex: https://files.basex.org/maven/org/basex/basex/11.5-SNAPSHOT/maven-metadata.xml
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/org/basex/basex/11.5-SNAPSHOT/maven-metadata.xml
+Progress (1): 974 B                   Downloaded from basex: https://files.basex.org/maven/org/basex/basex/11.5-SNAPSHOT/maven-metadata.xml (974 B at 757 B/s)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:3.7.1:tree[m [1m(default-cli)[m @ [36mbasex-api[0;1m ---[m
+[[1;34mINFO[m] org.basex:basex-api:jar:11.5-SNAPSHOT
+[[1;34mINFO[m] +- org.basex:basex:jar:11.5-SNAPSHOT:compile
+[[1;34mINFO[m] +- net.xqj:basex-xqj:jar:11.0:compile
+[[1;34mINFO[m] |  +- javax.xml.xquery:xqj-api:jar:1.0:compile
+[[1;34mINFO[m] |  +- com.xqj2:xqj2:jar:0.2.0:compile
+[[1;34mINFO[m] |  |  \- (javax.xml.xquery:xqj-api:jar:1.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.thoughtworks.xstream:xstream:jar:1.4.20:optional
+[[1;34mINFO[m] |     \- io.github.x-stream:mxparser:jar:1.2.2:runtime
+[[1;34mINFO[m] |        \- xmlpull:xmlpull:jar:1.1.3.1:runtime
+[[1;34mINFO[m] +- org.xmldb:xmldb-api:jar:1.0:compile
+[[1;34mINFO[m] +- org.eclipse.jetty:jetty-server:jar:11.0.24:provided
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-http:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  +- (org.eclipse.jetty:jetty-io:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.eclipse.jetty:jetty-util:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-io:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  +- (org.eclipse.jetty:jetty-util:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.eclipse.jetty.toolchain:jetty-jakarta-servlet-api:jar:5.0.2:provided
+[[1;34mINFO[m] |  \- org.slf4j:slf4j-api:jar:2.0.9:compile
+[[1;34mINFO[m] +- org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-security:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  +- (org.eclipse.jetty:jetty-server:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.eclipse.jetty:jetty-servlets:jar:11.0.24:provided
+[[1;34mINFO[m] |  +- (org.eclipse.jetty:jetty-http:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.eclipse.jetty:jetty-io:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-util:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.eclipse.jetty:jetty-webapp:jar:11.0.24:provided
+[[1;34mINFO[m] |  +- (org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-xml:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  +- (org.eclipse.jetty:jetty-util:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] +- org.eclipse.jetty.websocket:websocket-jetty-server:jar:11.0.24:provided
+[[1;34mINFO[m] |  +- (org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.eclipse.jetty:jetty-webapp:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.eclipse.jetty.toolchain:jetty-jakarta-servlet-api:jar:5.0.2:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.eclipse.jetty.websocket:websocket-jetty-api:jar:11.0.24:provided
+[[1;34mINFO[m] |  +- org.eclipse.jetty.websocket:websocket-jetty-common:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  +- org.eclipse.jetty.websocket:websocket-core-common:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  |  +- (org.eclipse.jetty:jetty-http:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (org.eclipse.jetty:jetty-io:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.eclipse.jetty.websocket:websocket-jetty-api:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.eclipse.jetty.websocket:websocket-servlet:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  +- (org.eclipse.jetty:jetty-servlet:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m] |  |  +- org.eclipse.jetty.websocket:websocket-core-server:jar:11.0.24:provided
+[[1;34mINFO[m] |  |  |  +- (org.eclipse.jetty:jetty-server:jar:11.0.24:provided - version managed from 11.0.24; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (org.eclipse.jetty.websocket:websocket-core-common:jar:11.0.24:provided - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:2.0.9:provided - omitted for duplicate)
+[[1;34mINFO[m] +- com.ettrema:milton-api:jar:1.8.1.4:compile
+[[1;34mINFO[m] |  +- org.jdom:jdom:jar:1.1:compile
+[[1;34mINFO[m] |  +- commons-codec:commons-codec:jar:1.4:compile
+[[1;34mINFO[m] |  +- commons-io:commons-io:jar:1.4:compile
+[[1;34mINFO[m] |  \- eu.medsea.mimeutil:mime-util:jar:2.1.3:compile
+[[1;34mINFO[m] +- org.slf4j:slf4j-simple:jar:2.0.16:compile
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - omitted for conflict with 2.0.9)
+[[1;34mINFO[m] \- org.junit.jupiter:junit-jupiter:jar:5.10.0:test
+[[1;34mINFO[m]    +- org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test
+[[1;34mINFO[m]    |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[[1;34mINFO[m]    |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.0; scope managed from compile)
+[[1;34mINFO[m]    |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m]    |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[[1;34mINFO[m]    +- org.junit.jupiter:junit-jupiter-params:jar:5.10.0:test
+[[1;34mINFO[m]    |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m]    |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m]    \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.0:test
+[[1;34mINFO[m]       +- org.junit.platform:junit-platform-engine:jar:1.10.0:test
+[[1;34mINFO[m]       |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[[1;34mINFO[m]       |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.0; scope managed from compile; omitted for duplicate)
+[[1;34mINFO[m]       |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m]       +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.0:test - omitted for duplicate)
+[[1;34mINFO[m]       \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for BaseX 11.5-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] BaseX .............................................. [1;32mSUCCESS[m [  0.564 s]
+[[1;34mINFO[m] BaseX Core ......................................... [1;32mSUCCESS[m [  0.074 s]
+[[1;34mINFO[m] BaseX API .......................................... [1;32mSUCCESS[m [  1.575 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  2.552 s
+[[1;34mINFO[m] Finished at: 2024-10-24T08:09:58Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

@@ -1,0 +1,3028 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:5bff9249-19a2-4897-bba3-fe7874a21c9e",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:59:11.092Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "org.ofdrw",
+      "name": "ofdrw",
+      "version": "2.3.2",
+      "description": "Open Fixed layout Document Reader And Writer Libary(OFD-RW) provider developers to generate ofd document and edit it.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw@2.3.2?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ofdrw/ofdrw"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/ofdrw/ofdrw.git"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw@2.3.2?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-gv",
+      "version": "2.3.2",
+      "description": "OFD Reader and Writer 全局变量",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-core",
+      "version": "2.3.2",
+      "description": "根据《GB/T 33190-2016 电子文件存储与交换格式版式文档》实现的OFD文档结构。",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-api",
+      "version": "5.5.2",
+      "description": "Module \"junit-jupiter-api\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e0ea07a4127286faa05206da0c482e28"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6393db7e4c0265152d8fc4ff146633d1a7d36c47"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "249a2fdbd3931987c0298d00ca08ed248496e0fc11e0463c08c4f82e0cc79b1c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "48ff2733f0c4c9a47c532ff5ead91aa4c49e2a35ff368414d4bc920541e3889dd81b68ab7e2a76a836ce2d30faa55e11496b188e30f13911d9b667ddf670ad7a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1c2e84907232fa579bdc4128f411a978d788f84c3a87b44097c5f4a12b1743eaacbe14585972ef3c9324ec34fc4b3ec3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.0",
+      "description": "@API Guardian",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "944805817b648e558ed6be6fc7f054f3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fc9dff4bb36d627bdc553de77e1f17efd790876c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a9aae9ff8ae3e17a2a18f79175e82b16267c246fbbd3ca9dfbbb290b08dcfdd4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "eb05878cf282e971a7fff0ff4a1b7b90d61e6405ea368b19832177269b21f66ad4de211f6abdd762165a72e1c19781a6df1187e6c1cce1ae2cbf0e913fc5f504"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f454c66833bd270ec9b1c11fee9c3670241172933f545975db298a0708f65753d2cf738aa928fd1f91c6a13d5872b5ff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.0?type=jar"
+    },
+    {
+      "group": "org.opentest4j",
+      "name": "opentest4j",
+      "version": "1.2.0",
+      "description": "Open Test Alliance for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "45c9a837c21f68e8c93e85b121e2fb90"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "28c11eb91f9b6d8e200631d46e20a7f407f2a046"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "58812de60898d976fb81ef3b62da05c6604c18fd4a249f5044282479fc286af2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "17f77797a260eb2bd1666a90e25efc79a5413afa9df1c1cb6c4cd1949d61c38b241e3bb20956396b5f54d144720303d72a2ac00bc5bf245a260a3c3099e01c74"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ef25f5dd948c9ab7256e896da994871c1645b22a8d2d83f1e9ff7c6562b62acb70fcf0bb976a9580fb955a8e8b9c43dd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-commons",
+      "version": "1.5.2",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "804e62bf239fd8bea94104474ae251a7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9703df63b65d415b2a027d43ce908c625b3aedce"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fc44afdfc0f20c85e71a66e7943281aef3bc1e0fd62d2d69a36cb6901e682c10"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "edf559f50aa67d85deaecf8d45463bdbf6669b3a1ab7ccfb4bbaf2aa9a88cfe0fae79585592c793d7b0cd0975a8a140d3573ad39782f3fb2789e8105cdcd5eaf"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "04adf4db567d87c2dd32c806b45ce3b606f3ed9e262bb15ed7684edf0195353731228a9a6dc3b37329fb92fc99c3f153"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-commons@1.5.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.5.2?type=jar"
+    },
+    {
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk15on",
+      "version": "1.68",
+      "description": "The Bouncy Castle Crypto package is a Java implementation of cryptographic algorithms. This jar contains JCE provider and lightweight API for the Bouncy Castle Cryptography APIs for JDK 1.5 and up.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f34043ac8be2793843364b4406a15543"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "46a080368d38b428d237a59458f9bc915222894d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f732a46c8de7e2232f2007c682a21d1f4cc8a8a0149b6b7bd6aa1afdc65a0f8d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b2d267e5d198a4c51318a53fa3cac5a769521f217ea69dd40c3d2372ea3a00d1245585f8916cad77c9a11d561aed04840c73c6095d785b598a385561f99af8ac"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1c96f7a21077be42a61bf82f1ab9eb7550bc0c1b352569672080463f1385012a9c0bdfd00c8ebba3805be2575abf82b9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence",
+            "url": "http://www.bouncycastle.org/licence.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar"
+    },
+    {
+      "publisher": "The Jaxen Project",
+      "group": "jaxen",
+      "name": "jaxen",
+      "version": "1.2.0",
+      "description": "Jaxen is a universal XPath engine for Java.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c32cf69356254b8f5050fce6e86358e9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c10535a925bd35129a4329bc75065cc6b5293f2c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "70feef9dd75ad064def05a3ce8975aeba515ee7d1be146d12199c8828a64174c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "cad582fc12d0741e9e6fd7e0cf80a50feb04f5ef42043df96f8a5b78476c77695d8b43836d2241f76b35676ea759921edd25eaeb2c04ec916eb138aa2901ce5f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8932691b6f88cc0f78a18a995200606713a5a58bcdf1573c78ba856425ce9aed550b90658e1f9a0b13763f2468f7dadf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License 2.0",
+            "url": "https://raw.githubusercontent.com/jaxen-xpath/jaxen/master/LICENSE.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jaxen/jaxen@1.2.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jaxen/jaxen@1.2.0?type=jar"
+    },
+    {
+      "group": "org.dom4j",
+      "name": "dom4j",
+      "version": "2.1.4",
+      "description": "flexible XML framework for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8246840e53db2781ca941e4d3f9ad715"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "35c16721b88cf17b8279fcb134c0abb161cc0e9b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "235a9167a8a199be04b5326d92927ca0adeb90d11f69fe2e821b34ce8433b591"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b647a1c9cbd8e8e0a855160b8522fff8e1d4df95e54e116a1cfe66d17083ff8b8ca6fe706d6aeea6e7d3e0116212af9a5f6c7fade642869a33fc7a971d116af9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b85b6c9a7a89af8f44a3373a92e3b231932fb7ee6860b387ad2e383ad266cc6b613cc8128eeb324487ab44cbc99a5d22"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Plexus",
+            "url": "https://fedoraproject.org/wiki/Licensing/Plexus_Classworlds_License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.dom4j/dom4j@2.1.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.dom4j/dom4j@2.1.4?type=jar"
+    },
+    {
+      "group": "org.jetbrains",
+      "name": "annotations",
+      "version": "21.0.1",
+      "description": "A set of annotations used for code inspection support and code documentation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "876009d4236adac5a5b175faf6ddd8d8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3d8aebff2ddbcdcfab2c29e5975fc4cdf3bb9640"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "23b6424aebaf11ff82ec308cffa0ead4c365e2100c278c45050789799e1a32b8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "29cbe01a1298b06c2455e74790560d01194998667ad767c0b4178e7310c5f83e885e5abce03b62e75f65a8cc57ee2340dca8fe01e0bb53d503ef4dddd0ae1154"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1fc6ad82241e1d4540fe6236eb6b1157c12b8c6d08f43566c6b9ae6e06a5a1fed3d2ab8da9217cfc8e4132846cc0fc3c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jetbrains/annotations@21.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jetbrains/annotations@21.0.1?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-pkg",
+      "version": "2.3.2",
+      "description": "OFD文件的容器以及用于文档的打包",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar"
+    },
+    {
+      "group": "net.lingala.zip4j",
+      "name": "zip4j",
+      "version": "2.11.3",
+      "description": "Zip4j - A Java library for zip files and streams",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "198b71bf6e8d82ca7672202abe902876"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "69ba6834145a866483e0c69599ff1c91372511b9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fc224f0e2845a4b84a15a113b2e2445ce862fe455633193e2dfde28638e8acff"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bc11306b1007e7a5070768998ffb460a3de8388504074bfb2fcdda2a0fc12b35fc2059765b91f29468f4a1d6bae01bfd478df8b2b1144932ea68268a58df40db"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0f9f5e1dd309978c4f97a41b8b4e6e0691413f9af98a2b3d150ddd3969e33b1024e307f09669c5897e924b5202c18158"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.lingala.zip4j/zip4j@2.11.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.lingala.zip4j/zip4j@2.11.3?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-io",
+      "name": "commons-io",
+      "version": "2.16.1",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters, file comparators, endian transformation classes, and much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ed8191a5a217940140001b0acfed18d9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "377d592e740dc77124e0901291dbfaa6810a200e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "97eab31b073c5c57c8bcfaa2fec7b481a15a9a1f9ed864dfdc63b57f062b230557caa734c3133aca1165facb588c58db0185c07832241d70159e87a4bcf48008"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bd78e2eb3d005046d1329557d3a77529e98384d4d87940374eef432d73d5a06ef20fb7b0c44389de64496fe134dcf199"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.16.1?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-gm",
+      "version": "2.3.2",
+      "description": "符合《GMT 0031-2014 安全电子签章密码技术规范》与 《GB/T 38540-2020 信息安全技术 安全电子签章密码技术规范》的ASN1数据结构。",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar"
+    },
+    {
+      "group": "org.bouncycastle",
+      "name": "bcpkix-jdk15on",
+      "version": "1.68",
+      "description": "The Bouncy Castle Java APIs for CMS, PKCS, EAC, TSP, CMP, CRMF, OCSP, and certificate generation. This jar contains APIs for JDK 1.5 and up. The APIs can be used in conjunction with a JCE/JCA provider such as the one provided with the Bouncy Castle Cryptography APIs.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "37e058210e056a04d4521d8185fb0051"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "81da950604ff0b2652348cbd2b48fde46ced9867"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fb8d0f8f673ad6e16c604732093d7aa31b26ff4e0bd9cae1d7f99984c06b8a0f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1d18b43537370e0c7eb29332c9f9a4f0162f9bf68a79d6df3fb76080a8b96e1e378537e5a7aff481f2e1390cf45558b18679a1557ffd3c3b670b7ba1d625e8dd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "964091a9942de802ef279f650e07bdd9ec116eaf5eaf5f8e4f616e54fc48437ef0ff4d1401361d2644c05b4c2d6c31df"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence",
+            "url": "http://www.bouncycastle.org/licence.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.68?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.68?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-reader",
+      "version": "2.3.2",
+      "description": "OFD 文件解析器，用于解析文件内容，为修改和签名提供基本的API访问能力。",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-compress",
+      "version": "1.27.1",
+      "description": "Apache Commons Compress defines an API for working with compression and archive formats. These include bzip2, gzip, pack200, LZMA, XZ, Snappy, traditional Unix Compress, DEFLATE, DEFLATE64, LZ4, Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1db4bd87b0082044c6e7a6af0b977a3e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a19151084758e2fbb6b41eddaa88e7b8ff4e6599"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "293d80f54b536b74095dcd7ea3cf0a29bbfc3402519281332495f4420d370d16"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5e1fcf9f552ab86beceef6743609e97d700dcbaa5b5ee58858e765c1238cd4dbca2852e1eb415bc2a09dad478d31197ddf09b2ba148dd30be8c9ecd565775226"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "307707c885a45c1725e940b9e42d75871d47442fcc31ec9d8fa56af2e1a2372eed178ebf86c61b5a577465a2674c0f1f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-codec",
+      "name": "commons-codec",
+      "version": "1.17.1",
+      "description": "The Apache Commons Codec component contains encoders and decoders for various formats such as Base16, Base32, Base64, digest, and Hexadecimal. In addition to these widely used encoders and decoders, the codec package also maintains a collection of phonetic encoding utilities.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7b3438ab4c6d91e0066d410947e43f3e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "973638b7149d333563584137ebf13a691bb60579"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f9f6cb103f2ddc3c99a9d80ada2ae7bf0685111fd6bffccb72033d1da4e6ff23"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a7db98db470e6ad338266ff442fbdfbc277ba1d07a591336f7d15dc49fdac884da7dac04d806628b12437f993d8b5e6a4b800a66590ff11936dbf8bedcd8e860"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ef0b8e0fbea5ee057b2c39114ff862a057d207d4dd6b4fd2f5ca96bfc039e76274f1dd02ddf985f1fa965736a522f5c5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.16.0",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang. The code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17 and 21 currently. See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml Please ensure your build environment is up-to-date and kindly report any build issues.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "67bc6dbd753fc276d69aeb4cfa205e15"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3eb54effe40946dfb06dc5cd6c7ce4116cd51ea4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "08709dd74d602b705ce4017d26544210056a4ba583d5b20c09373406fe7a00f8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2dcb5b9403ae6de1be75d06d10b3c0af34465199781878dd4161d00c30eb47a63e7c5cce0317fb301646aac7dc9cb0a6e197e66b45a1177f2c235342d9bb2732"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a2bd4e9d396145632bca41fa383ebae67a7c76b44cb01b7f37394b73fa615634d270fa573ce3028d5b12fb20de431f74"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.pdfbox",
+      "name": "jbig2-imageio",
+      "version": "3.0.3",
+      "description": "Java Image I/O plugin for reading JBIG2-compressed image data. Formerly known as the levigo JBig2 ImageIO plugin (com.levigo.jbig2:levigo-jbig2-imageio).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3c19c78788d7669c1caf2ee8ccb84a54"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1719861ff0b86162c5b391fb4d1084c05ff72b35"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c80110fda57128563d3d0656bff78da8bf35a934cf54edfa10e8b76fc6389929"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4485a6d3c5a80e700a8af37efc9261180af564e2547886c875bd6c7e94bee104266f917f221912254e8b792d6e126391b63f2de4de7e5674f01bea25d97dd17f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3607ebf5412fc154ad219b3944dbea6147f6e1e3eb75d0210a438a87db132d6bd852413a66eee2f621a336b84884fda4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.pdfbox/jbig2-imageio@3.0.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.pdfbox/jbig2-imageio@3.0.3?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-font",
+      "version": "2.3.2",
+      "description": "Open Fixed layout Document Reader And Writer Libary(OFD-RW) provider developers to generate ofd document and edit it.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-font@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-font@2.3.2?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-layout",
+      "version": "2.3.2",
+      "description": "OFD 布局应用库",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-layout@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-layout@2.3.2?type=jar"
+    },
+    {
+      "group": "com.twelvemonkeys.imageio",
+      "name": "imageio-tiff",
+      "version": "3.5",
+      "description": "ImageIO plugin for Aldus/Adobe Tagged Image File Format (TIFF).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6a98f19b25c47fa3cc9c9665be2bac57"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "445a2a1ea4ba359df394961dc5a7dbd74b683230"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8d14bab1f613f75a06d23482e62e9c5a6e1c47b1ef4e01c11ebd074a89ed9106"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "237950404a9074fc96d560cbbb6e02e73b6e44ebb123c82b4c500044388d1579ae054798cd2637a6f819a4ab7ba1a266d25989ce516e34a2941d75f55c766ee3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "19137d14b19d58e97ef239ca04f36124018c823536a6f15dd2aeeebd54aec8866443b8e9f32ff63f00fc7fd7480166ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.twelvemonkeys.imageio/imageio-tiff@3.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.twelvemonkeys.imageio/imageio-tiff@3.5?type=jar"
+    },
+    {
+      "group": "com.twelvemonkeys.imageio",
+      "name": "imageio-core",
+      "version": "3.5",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "950d5a319bc3213998d58a2fb491bd70"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6eb2fb39fdc880d4265846b0cd01b44eee99012f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f34bfc748b7562215ea6576f193b9c201dc4f6829e9205bbe6d760eeb45c0d3b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6f97b50b46d9e7ffeec70eb172681109eae9e657cfcd8601a123835c1811d765c24ede49ead9394c2afd5b71982550b421f7f447b5387a91d26c4d1065be9d85"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c37a4f7b95e02c1847fb7d536c5a14fa85339bc36df7cd2971fe586c23742f5e9e06eaa9618b8d31e66dc7b2ea9025d6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.twelvemonkeys.imageio/imageio-core@3.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.twelvemonkeys.imageio/imageio-core@3.5?type=jar"
+    },
+    {
+      "group": "com.twelvemonkeys.imageio",
+      "name": "imageio-metadata",
+      "version": "3.5",
+      "description": "ImageIO metadata module.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3a54f0838a3f72418f01085f15d9d291"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3f1422319fbc471c2692416dde24b5f03fa3918f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b483de4cba6b948421b7427d4cd6859395138acdc73c1266907a8ac1a99215c5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "50ea30de3fb78d8fc9912125713056cf969778cd19421a84a35a5b826732437ec8f28a26a2dc2a7c39be097f9cf6f849457e424cad607dff352034ccde611f9e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "51482cbfc643c27efeee72956bac48267471b6f4b3911719de7300395a1b8bb6aba1d01b60a643bd2aa2a8d8e1b5ce32"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.twelvemonkeys.imageio/imageio-metadata@3.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.twelvemonkeys.imageio/imageio-metadata@3.5?type=jar"
+    },
+    {
+      "group": "com.twelvemonkeys.common",
+      "name": "common-lang",
+      "version": "3.5",
+      "description": "The TwelveMonkeys Common Language support",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4ca67305d49c8a8d023e00d371d65f54"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "789ba97b7915b8b4f2fb34786a11d5c00d6c3419"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f6a8de99341137f2dc34f8dbde9b0c1d1bb8daa6693bc82d05c56da78cc2d93d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1e0b71b45ae4fef87f0da00c9e3bae59752b30b72976ef4ec8f2ffef70aeb233c8954be9cb281dedfbf9de903ea05bb4b2daa91dc17582c52c9d72b0c806296f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4e552aa617b767c51d5af5be2dc792d7bc2a4e60f0067978ccda6c5c82b2beed17f1f525721f78465ee770951c12a672"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar"
+    },
+    {
+      "group": "com.twelvemonkeys.common",
+      "name": "common-io",
+      "version": "3.5",
+      "description": "The TwelveMonkeys Common IO support",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ce21f72998edf860df2d8e4d0e6c4042"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "10afc6ff476eec98070e5903c47f6dacfe9c4fef"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5a9754eb2768dde9c64b1844028903f3a4de865011533e78c0fd0674098c4060"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "98edb43feb423b565d6396cd8d72902207556f34386c0ac0f760b3dc6df3a855a02dac61d2a130811d54410db4f20b0d7224d2f13c75431342687c432ecc4ac9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0d9a1be3e428e254e1e2e93aaa26d7070dc1429222ab699813304091086bfb77057fbfe90e360b749d66b104b2441ef9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.twelvemonkeys.common/common-io@3.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.twelvemonkeys.common/common-io@3.5?type=jar"
+    },
+    {
+      "group": "com.twelvemonkeys.common",
+      "name": "common-image",
+      "version": "3.5",
+      "description": "The TwelveMonkeys Common Image support",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "45e60bf5846d5155e869bf8de15289b1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7ddd02597e20063e35b1a6ca40c5430af79262ce"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "79c3941aca2f8dc183426534e3ee3d1cdb7e11044533ee1218a6176186a49a20"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "554db01a477604a850172ae36e7ba9ea591cb8800fccde0edddb0ce2035a5ce56666ead94f24bba595a714574efbd9957032e6b663aeac00e79ba7fa44f17ebd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1f5387eb08544ea34c6a4052dea14441612921767fdb7453cd11be68145e86b0115576fe7b42b768178d1f4d5af4dc3f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.twelvemonkeys.common/common-image@3.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.twelvemonkeys.common/common-image@3.5?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-sign",
+      "version": "2.3.2",
+      "description": "Open Fixed layout Document Reader And Writer Libary(OFD-RW) provider developers to generate ofd document and edit it.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-sign@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-sign@2.3.2?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-graphics2d",
+      "version": "2.3.2",
+      "description": "OFD Reader and Writer AWT graphics 2D 实现，通过AWT API生成OFD。",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-graphics2d@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-graphics2d@2.3.2?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-converter",
+      "version": "2.3.2",
+      "description": "OFD转换为图片、SVG、PDF",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-converter@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-converter@2.3.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.pdfbox",
+      "name": "fontbox",
+      "version": "2.0.27",
+      "description": "The Apache FontBox library is an open source Java tool to obtain low level information from font files. FontBox is a subproject of Apache PDFBox.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "587744efe2a82d3584c2f3969fa4dca0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d08c064d18b2b149da937d15c0d1708cba03f29d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dc7429868aaf3d313c524b9aab846a405e89ca4927f35762ca4d1a60bce1d7f4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "38c8a1edb8c1c92a598c82fc7dd283c50feeac975ef75513c8d048e8c4b41b3ec2c941688b5fc54b8dee461edfd1174ae8457f48f5e3c365065810b3623e90e8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1aee555e5da732fc621dcf621bf0b243f3a72528feaff9a5ff9da8416054f34f3223a0bc7d938a2db6d49f316ef6703b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.pdfbox/fontbox@2.0.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.pdfbox/fontbox@2.0.27?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-logging",
+      "name": "commons-logging",
+      "version": "1.2",
+      "description": "Apache Commons Logging is a thin adapter allowing configurable bridging to other, well known logging systems.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "040b4b4d8eac886f6b4a2a3bd2f31b00"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4bfc12adfe4842bf07b657f0369c4cb522955686"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "daddea1ea0be0f56978ab3006b8ac92834afeefbd9b7e4e6316fca57df0fa636"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ed00dbfabd9ae00efa26dd400983601d076fe36408b7d6520084b447e5d1fa527ce65bd6afdcb58506c3a808323d28e88f26cb99c6f5db9ff64f6525ecdfa557"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ac20720d7156131478205f1b454395abf84cfc8da2f163301af32f63bd3c4764bd26cb54ed53800f33193ae591f3ce9c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-logging/commons-logging@1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-logging/commons-logging@1.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.pdfbox",
+      "name": "pdfbox",
+      "version": "2.0.27",
+      "description": "The Apache PDFBox library is an open source Java tool for working with PDF documents.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ddd46402b1692eed9e5c73b4a94c45d8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "416a9dfce3714116bfdf793b15368df04266845f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a25ad2a0be6b0bf9eb0e972abd09c34c0e797a3ce2a980d5ff035ff4cf078037"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e49f3c7c8d58d9aeecebcce052ec5915de4e67f9f81f5a23c295127d284e7ac69c74a0239d3b1db2d65e23f3d1d8a0baf39645dfa1f85c1955cfaca04b0128b6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "11deab76835643b5eb44c29d36c6fceb2fac1f9aca6474d3a82ebe74e61487cbf55430723dcb77a244406cef9be68908"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.pdfbox/pdfbox@2.0.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.pdfbox/pdfbox@2.0.27?type=jar"
+    },
+    {
+      "publisher": "Universal Java Matrix Package",
+      "group": "org.ujmp",
+      "name": "ujmp-core",
+      "version": "0.3.0",
+      "description": "Main package of UJMP containing dense and sparse matrix implementations and functions",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1933febec4e5cd10b6c3914f7b742cd8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d905a56bcf623358ea93e6d64dda15b3e7fd99a6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e5cf6dbb7b7ebc6b4eb088a6f6f76162fd8c1ad8d222bf5777b59de8ea7e47a7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7167978c6ed51a179f1f1cc89d8a6842cef68a4845ed02728152e8627220d92dc4403b74f1c1d63d4811b5d584021ba4f18930e370d54871f4cc00deb50207b1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "80efe1acf22e5ef4994a1eda9f76c4d5998e8ec8b66e9a53ed920725d4ec45f438a388e566a8da91deaa6624946d1631"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU LESSER GENERAL PUBLIC LICENSE",
+            "url": "http://www.gnu.org/licenses/lgpl-3.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ujmp/ujmp-core@0.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ujmp/ujmp-core@0.3.0?type=jar"
+    },
+    {
+      "group": "org.json",
+      "name": "json",
+      "version": "20141113",
+      "description": "JSON is a light-weight, language independent, data interchange format. See http://www.JSON.org/ The files in this package implement JSON encoders/decoders in Java. It also includes the capability to convert between JSON and XML, HTTP headers, Cookies, and CDL. This is a reference implementation. There is a large number of JSON packages in Java. Perhaps someday the Java community will standardize on one. Until then, choose carefully. The license includes this restriction: \"The software shall be used for good, not evil.\" If your conscience cannot live with that, then choose a different package. The package compiles on Java 1.2 thru Java 1.4.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7ac73e62c86241ab7e9cc58174d3a161"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c590c04911645db2f53b9bbefd5c3fcd8ca5581d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "87bbe48a7e93d6bcfe91c36f4e73a4a670b3843e0cc10aaf48a23ba40a99671b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0f224870ba275c96831c4fadb783394de190e7e532dfd362936d8865ffe1eeb8710ea3becececd19cb4b148f058f8d72738cb63e0a2eb7dad53c5258383c3bfb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5f14b59e1a5eb33a5ba03dda6db3cfd3a2fd74cc9e42e0e251627ac21ff7ebe15b9b0b37a1b19952ac18537211af9f1f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "JSON"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.json/json@20141113?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.json/json@20141113?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-slf4j-impl",
+      "version": "2.16.0",
+      "description": "The Apache Log4j SLF4J API binding to Log4j 2 Core",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "05e1ad2e42e2228da25c853512c9eaa7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d4cc7712ebb4744681db815679248e4312f61b32"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c35ad67a6887e90b8ec4827e8b893d5dd5171d2445fc9da6ebb07578346df3f4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5a110fbeba10fcace1175bcd4ed4eaedfd717adb8baaed82653803630a67a3004820e21cd6f67f0d5a4ab4f22359be34263612ab85c944826c6c754ed5317c64"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8cfbf58722e21c0cd53fdb36c5f3679af55395fbc7f8475070891e8483b0cb2f5ab98b6db2c3b8643fbd3d3de93ae54c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.16.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.16.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.25",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "caafe376afb7086dcbee79f780394ca3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da76ca59f6a57ee3102f8f9bd9cee742973efa8a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5dd6271fd5b34579d8e66271bab75c89baca8b2ebeaa9966de391284bd08f2d720083c6e0e1edda106ecf8a04e9a32116de6873f0f88c19c049c0fe27e5d820b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f2791380e87fccb18519efd016c03be11206984f4765586d348e57e2f33756b21ed51a95fa09679e1473a5bf5d2d76e1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-api",
+      "version": "2.16.0",
+      "description": "The Apache Log4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ade293913c90e835c2deb56cbfa2229b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4727d93a76616ffc4149dffac5801827c0f4ac71"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cbbcef7b57fef115a788395e6e11cdf92c01c1d606652c493d40d3c81766b9fc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "50452fe00bb8dd194e294fbf81bdd1644416e2387520de2b116d075252cb5ad1de4b11d4f1190c80c15b237c98c427cb7debe083fa2b35c7087cd979cc92aeda"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2f2bb07f4f6ae0f5e0252c9ae8dd99a215acb9cc70cad2c8849f89f9ff6fdb8b98bb80992a6160741133fbc1a9cb05d4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.16.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.16.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-core",
+      "version": "2.16.0",
+      "description": "The Apache Log4j Implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9f41928a418200de2232dd326e522cc7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ca12fb3902ecfcba1e1357ebfc55407acec30ede"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5d241620b10e3f1475320bc9552cf7bcfa27eeb9b1b6a891449e76db4b4a02a8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1b114599fb315091aa3655ef2a522d0ed1acd04da0c2b197b4c51cad54821de5145617af2cf4feafd39b2c2f315b5dfa0f8c35a78eb21038c42440e9e7779e86"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b28627eec1a5f1fb7fa56f07369e6214204dca805b0bd11cd80762be1d8031d013928caafbc9e6123b47918e419f665f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.16.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.16.0?type=jar"
+    },
+    {
+      "publisher": "iText Group NV",
+      "group": "com.itextpdf",
+      "name": "kernel",
+      "version": "7.1.13",
+      "description": "A Free Java-PDF library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f7ae33621c2a76c8572f20804a1fbb5d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2e3be92994d11546706948474442b9ebf18d7723"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6f1699c4d9dd0f88ba04462735390ab1864d24d653721faaabdf92ff6fba08dd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5a123da8314a5d2ad3f2660436afe2c73621cb9e6ce6070a269061e7c28787e38a33b1852a1b197409e7043bbf1beccba7ff4dcde7322a593e2c8a5e55c0d37"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "701121490c87e0c7687d21cf1537ce3b1dca47d62d877620c3102b56ccf132cfd24d8c5594b492ef71c03a32e6dc0d21"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Affero General Public License v3",
+            "url": "http://www.fsf.org/licensing/licenses/agpl-3.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.itextpdf/kernel@7.1.13?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.itextpdf/kernel@7.1.13?type=jar"
+    },
+    {
+      "publisher": "iText Group NV",
+      "group": "com.itextpdf",
+      "name": "io",
+      "version": "7.1.13",
+      "description": "A Free Java-PDF library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "35741c38701e3b769af18d24385b3b22"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fc561dc9ffd18f9fb0f06557718e054e7f59f69c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "09de8ab264041d2c7d30fc8f01918a02cc4759046bb20f459446cfa2b69b95b0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "067230f8646b6815d9a9b7925e19ad77f92243f902ca8d5fc5c85baab0d37c0e6a2a57111dbc0d13752354ce898e6907ae2bc413e69ac74730f593680c930b5a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "511a03d45d1089070af45d7deb202f68e8cffdfda9ba16e53445ada0b50064bc0bacacf296b32f0fcb40860e8e0a1c18"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Affero General Public License v3",
+            "url": "http://www.fsf.org/licensing/licenses/agpl-3.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.itextpdf/io@7.1.13?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.itextpdf/io@7.1.13?type=jar"
+    },
+    {
+      "publisher": "iText Group NV",
+      "group": "com.itextpdf",
+      "name": "layout",
+      "version": "7.1.13",
+      "description": "A Free Java-PDF library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b82b3ba1230f75b3a2fe4776415e2a13"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "09651052d58f1b27e2f088ba790df4ff7ca4bec8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6902a489571aec05328f1b75c8b1f6eab8cb35348fc27ffee8228983cc5185b0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "df90a4b65b574e6a30139ad7acf897165d4e29324440c5f0e696376bd1729bebf47e06163a689a598308e635e24bf86d7e678784b40d5ec0dcd387cad07e085b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "597aa55a68d24c4ce729958953a7a147e1584c2f8df4412f14caf216857ce1975c8a0252b29d48de1a2de6549c23173e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Affero General Public License v3",
+            "url": "http://www.fsf.org/licensing/licenses/agpl-3.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.itextpdf/layout@7.1.13?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.itextpdf/layout@7.1.13?type=jar"
+    },
+    {
+      "publisher": "iText Group NV",
+      "group": "com.itextpdf",
+      "name": "font-asian",
+      "version": "7.1.13",
+      "description": "iText Asian fonts for use in conjunction with iText 7, a free Java-PDF library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "95e3e1d490114a8ff2010a50952c28f4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "40d139b1a6bab673ad3ca238dc6c89cd370921f8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3c7e5de1de4c2ee66244fa7a8b6a400a70c26458ed98e45d00c1e4d75bee86bb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5102576d05d9d28846b31cc114987c598a33b06b04341cbc62edb9f734bfdce8d019bfbd3e0e03c4ba1ac38e02c8d4c2d9a517b3430d3082449b63abfaff0344"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1f3314fde018724e7ba51735adff08ead11c9903a29765795590948a85b5536185e620b3ff4bb92b76b591633b4728d7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Various licenses (see individual files)"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.itextpdf/font-asian@7.1.13?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.itextpdf/font-asian@7.1.13?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-transcoder",
+      "version": "1.17",
+      "description": "Batik SVG transcoder",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3b641288570014cc8dfcd67f57ebfe4e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "59714b2b8848f0ade8de47ca555f9a75d5191834"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1f69e986b46e91f707cf13143f4e2e930b9f60a697858dbabdbab5cb86cd5a0f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f1c9870c0e125316c7bec8c9a44f59e74b819b37d184f8f42755e638fd1ad83b2694ab18e913895cdf2014ed8a70a129779723921d1f0aefc8bade56b4735b82"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "35b8876b74d8f66f084a1ea9319bc616a4f8b38c2fdee530b32f6480c6e04a01378a9599e0a5e80080cf7faeb2b50b33"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-transcoder@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-transcoder@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-anim",
+      "version": "1.17",
+      "description": "Batik animation engine",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cce78d82fdfb72eca1548253d1e99f8d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "89e5d61a4328d6755dd7903fb5e7f0b265ff8fbe"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "67d9d691ecec857ac3628fbd2167c201940d3c4b65ab7386484ac730cb8cf9ea"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f927f1e42e68364b6bfd00b7f0d685712b5f12b535647f5e118ae4369951451a8c74aeb5bf02d5de40801a28c890f3ab75ddde9fee6640886350893510bcb789"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f8fd3fb24a68a6e93c5cce3bab7ce89cdfb0c88439ae006a654e4cd7fe423daa4ce769d6017d0728f6363e6ab9397b94"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-anim@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-anim@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-css",
+      "version": "1.17",
+      "description": "Batik CSS engine",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b1b046ef30c8b779093a5f53ccea593e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d5ff4e0463af8a0ea5ab8d782c5418bab2f45c4d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dcf9a902bd0c4b1a84ac0561d7b66052bc93381c4923a5bc5602290c1c82b779"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6c61d831dba764491641ef7533010838b8f74afffa2b5f80b99101cf03c740d6156166df8aa9a669f5ee78d0957616f347d35474665fd5eafe93ce6765fcd112"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "84c12329baed416325cc678f930891803c40910ab4d0aecf179c76fd8a6a4fccb28d829e4fd77ae7d7ad8d81dbc58d27"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-css@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-css@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-ext",
+      "version": "1.17",
+      "description": "Batik external code",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "27602a8b9693b77f8adcb506a96de0e5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fd2e4166a14f8bbe099162ad88cfe64be09d35a2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8267fc60b4a5b0f2afa7dcfdad40beb0e723d6a19b66b8e24bc37c2ec6dc5450"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b6a33dd4db570e1ac72b52a9f25f850d9547b6d79521e9e5ee589edf16f2e7d3a96b31b694467faa382acca48e02db62056ea77c9f31c26d6645ffca5de10215"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5d6f840b1f9f66cbb8e14575f5e274eebd6c3263f2f66a7aaf8fc925b8a4da36c01cb14bffb832461a81cb8d69b463bd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-ext@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-ext@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-parser",
+      "version": "1.17",
+      "description": "Batik SVG microsyntax parser",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6741bd653bef804842752750a61b82f4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da9d3057be108e6ac8799cc8efed1e2b490ba37c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5e448bbfaf6127567f41f698ee25ad79b844363071c12d1175896c78891717d7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ca746639c599a70e151418b7ae05177aae20d2f6215dfd029f5b8e0e7a16d3f803d4716688002e81adc6dbca59793c589b0194a8b69e3ef1b206850f81c9bf0b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "650bf052731bb164eea60b2f332b6cfcfc56665c56a57f313d02cadca8f414b8ad16081e5267dfd4d9a713f0948cb7de"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-parser@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-parser@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-svg-dom",
+      "version": "1.17",
+      "description": "Batik SVG DOM implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "001b2fb1ccbe27f894b30173837cacc2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "54a25b9b691bcc302c0dd36d80f56e81a9ebed91"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "19347218a490670c4b9d2cd15a45155c1af9f41e77f7eada99eb94dbb90be8e3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c9b9d602a592ee4caec345f87cef49ecfdd200c75829817fb51fcbe4de95f51a92acbbc262b13d2e7785a9d9eee72d3dd583ff9c22c70ba140a4f68193625fe6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "67c1e2ccf88248de03a5ec15107e145e836480f3b5320ac4bb2020480489c5d7dcb6603b72bc0e259fbedc1b5216f0e9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-svg-dom@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-svg-dom@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-awt-util",
+      "version": "1.17",
+      "description": "Batik AWT utilities",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5c9f34b96b97266521ebf8347bd553c4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0e3f71c6f07da863228b64a59bf059c4611c3952"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7fe38f9451eb94575214323261c8192b63f1dfd2610659255fbbbbfde94a2a66"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a7a16c26e3d436287de6ba79490aee0f76033aa667e01a865c068abb67a016ab81809cbaa8e5a9ba3814bdf77c6468fb7e8392aef578f2fd2d0f552bccc015ca"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7a9eb967682c9c0f527edd852f9b5f65383bd19f62c7f4aa57ec01979629f449e8e9518423aae2000aec81f06993f395"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "xmlgraphics-commons",
+      "version": "2.9",
+      "description": "Apache XML Graphics Commons is a library that consists of several reusable components used by Apache Batik and Apache FOP. Many of these components can easily be used separately outside the domains of SVG and XSL-FO.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f398edbe3eb048508d88158378b55c48"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "de2d1bd8d40474bbe876bb269410c750489f08e5"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2ebd333ab2a624514793c336e3af086608673286fe37ba1e639e0ac3e1b58be2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "397dcfaa12b6e0e3906fd2cc400b58e123c4d8c874b44888b1aed58abd022fb836543047e2684c6c5490824526f34d4aebe651cb16ee6753373880a312086df0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8354a8e4d013f9467acdab7c477d609c715a784d8ba81f68b6aba19637c5378fc126c5953d6a83f8986e53d06f72dc52"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/xmlgraphics-commons@2.9?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/xmlgraphics-commons@2.9?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-bridge",
+      "version": "1.17",
+      "description": "Batik bridge",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "500b1cd69e73cbd90a98d46477fecc0d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d8246a26d8e0503fc30822fed2a8595b3659af90"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3bd027e19a0be2496c2c3950152525c91461a7d081edbd828bb3d2d269ec5870"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b218e2b7a14e0a8275a72705956b25788dd0191c4c951e730b7e750652305e6d592d0eb4f9e34c435f553f471458a03c935981abef01bc36d0c0172ebd1a6f12"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "15904f806a9ed8e36d52344d1d5e62f3b345dddb50390600951f1442cb5481f76a1301a3e9b2707e817317ad44400921"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-bridge@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-bridge@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-script",
+      "version": "1.17",
+      "description": "Batik script language support",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8eda4f615442add85df22ca19f4eec8b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "958bad8baa3a77a73152281418256b608801232d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2ccbb4bd6d5a630fb7d26f0dd3118d4742f7bae0e972ee672130e803f672950c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "79d72fd49047c3c068d2de4bcd58753e87b3ea529963b86375f4e3b53e3bd12aeeb276356eb4ccffaac4e5161aecfc4e83be933be86921606d132e807fcc29ec"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "15667f4d7eec7b40b96b599039693b00b839c2f15f54722c31e9108a8a8515ea78bbc1205472a8a019e3db8b7a50f8ab"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-script@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-script@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-dom",
+      "version": "1.17",
+      "description": "Batik DOM implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fbd60443aa1ab34d49c6aecefba03479"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "efcb39f1007187565c264a5f1d12ebcf67efb761"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f242ddb05b268b15ff055d1d1aaf2dc9c3418e842ba806731408a984d4e3240c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "05aa51f15ca4ddc20dec98c4c7df7308ec9ced6dc4deefb266ddc50d600acdd2a1601785016b411f34ad3ff628c2d502c0ad2954d1fe9986f6c6d9015f1df5e7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e097a48ab18de23fd930f35a7a5f20c50188f40c564974ccc68ac51d2226608f4cad6c6104abb4fd487172bafddc0f83"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar"
+    },
+    {
+      "group": "xml-apis",
+      "name": "xml-apis",
+      "version": "1.4.01",
+      "description": "xml-commons provides an Apache-hosted set of DOM, SAX, and JAXP interfaces for use in other xml-based projects. Our hope is that we can standardize on both a common version and packaging scheme for these critical XML standards interfaces to make the lives of both our developers and users easier. The External Components portion of xml-commons contains interfaces that are defined by external standards organizations. For DOM, that's the W3C; for SAX it's David Megginson and sax.sourceforge.net; for JAXP it's Sun.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7eaad6fea5925cca6c36ee8b3e02ac9d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3789d9fada2d3d458c4ba2de349d48780f381ee3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a840968176645684bb01aed376e067ab39614885f9eee44abe35a5f20ebe7fad"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8db0283b6840cd6407957d296b802e3edf90653e2722f8e29f86c1c0b60996c4b43e9e065e6864dab89b2138ddb0174d9b4fdda4a93f94eeb884783db82f3268"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bce0ec0f0f692213a1110197c4a11c333673ae0630481255d12b441a8cba70aecfaf104c3d8d9b500ed2a0a19a2bfcce"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "SAX-PD",
+            "url": "http://www.saxproject.org/copying.html"
+          }
+        },
+        {
+          "license": {
+            "name": "The W3C License",
+            "url": "http://www.w3.org/TR/2004/REC-DOM-Level-3-Core-20040407/java-binding.zip"
+          }
+        }
+      ],
+      "purl": "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-gvt",
+      "version": "1.17",
+      "description": "Batik Graphics Vector Tree (GVT)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "50c7e65cee8e63ba42e9c43e6d4b783a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "33f70788de9f7d31d69db22c0afaf304424ff799"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "93f4e4a844cafc5b3d5731a299bc00cf14404026ddcb1d749d29ca79486b4b90"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "319d35f269616c6336067881e957ec3a536d3e43b9b274f8cfb13eba1f616b74ca0ef068b66976fa99051b0f60a99a99587858e55345848bbac4fd2b47b55096"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d5a23550772daae9ea491e8c1dfbe2ba095d74543568b72bd727e1e034f66c11021287592cf3487e83c5b1643e55187c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-gvt@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-gvt@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-shared-resources",
+      "version": "1.17",
+      "description": "Batik Shared Resources",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "59f84de4324c9e33fa823d99c99622e9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2862b81d9dc63990cb5586323b4a2410fc1f2249"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5d74182b9ca19ecd8d4814f2ff4b42a4aeea6e18977e905cc84e8a6f81940c9f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ab12db3ab9c99a6756d61d614aa19c4647439135b1e5a49409e2ca2f47500117e43436e388176b1377fd90e2939b49bb70c59a4c3b7c2d81a403feb20be798cd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "78610c728b0225ec5958e5b4c46d8f15bb2c0fe030c8f851db32d6406b88244856e020fee7cac432762f138e00b5a3f8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-svggen",
+      "version": "1.17",
+      "description": "Batik Java2D SVG generator",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d046a35fe073d3fbf26ef8422d49941b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2ecd4a5ab064e89172fbdd025c422e04a57a1024"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "108f725ffe135dca566d925f3ace26a5f80399f288ca190561805dec28005d63"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "84460b0cb433dcd673c0373a0d19e09bdbce9320d393a3f65e4d2b50f933579a70c8d08a959347c53e36ce7516d18ae79ab3fcde019f2d840d3b0155ddcdc585"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "60f1973c04e59003580ef772831840d15c8c8379d9911685d88467510aec7e1cd3ef01d9b7e32c4f52b2db7e96b183e3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-svggen@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-svggen@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-util",
+      "version": "1.17",
+      "description": "Batik utility library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "27e4b764585781f8d8db4ce2d617b143"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "83ef2a8b449444a1d57e91e938522899317a8672"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a1e4f743c8b80ac682edd4b397faa4ac42de591343036324c80ee8f22973c976"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d18316d086042baa4f664ef635c7b8e6a376b5ef40fca2f5015d7ddac7b6873001d2d695f750cdba4287964f0a047c837ec716c07294295962dee8ed6e90c71e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cd886db9f7efed4cbb70e022bcf670e3d11c5815094523f92bb43436a43a34de2c7b70266ceb4b51c977e087dcd07f27"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-constants",
+      "version": "1.17",
+      "description": "Batik constants library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "25af6878d4a0c41eac9e95b7859dcdf5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "22bf8b4c207dc46859db0269853186d8dfc8cb9a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "75db00180bde4ef5caee3916d6f65e5045051d59cf51d57e673c03969d7bbbcd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4e3f5684f5439d2d3c64c8578b89270257c5ce8b0445129e734203f8b2f95f03642cc16e2e95b997e839912909b20ba8a1893f2ef5eca0958c2a3eb9484ee9c2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "aa6cd06a07a73bc335465d9875a04d2f103cdffd8db8f7c1cce2c24faa0469c1ab2179509254a93ffe919d81d3982d50"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-constants@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-constants@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-i18n",
+      "version": "1.17",
+      "description": "Batik i18n library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "10ba9936f23cfab12698ae80618660a9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "39b233a71430ffa9d0282d47789a58fa8bf4f861"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d5a64680363e7b36b3f28c34a3a536d76e847f77cec0740aab7c799a67b52d8b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "014461687f1de3b3cd3e2051317f9b84a880a60ebfd67c7237c0c8f3148c90ff85b2e55197ada43cad3e10c59e58b636ced2721e4cd9cb136bff8ae009baec8e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "53d9a624355b1eb6b6121e2b8c098565b2182bc7cada9e93b4c71da544f619e93a7462f1adc12c05b6ffe6e7cf23e289"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-i18n@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-i18n@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-xml",
+      "version": "1.17",
+      "description": "Batik XML utilities",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4416fbd8c81ea80efa76b4e56d0cf847"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "15a0b4ba6260f3430632e4b1dad95383196107a8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fbcc2300066ac4042876c52c327acdf0b515962f1690400ed7a78ed2c0d4c1b4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6ac0b0a1e9501e24a9ee3e0049618efe8ab5cf453026b7c3d0b6ff1a8059f2f511ec367cae71c8afe968fb98be82ab9658388082312fd7875d1234db0ad7a43c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3b2f74440f99ffa60e687d82265d863a6eb9351b8ff92a5326d424a24aa4740af1ac3326da908b2e8786b347dbaaf44e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-xml@1.17?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.xmlgraphics/batik-xml@1.17?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "xml-apis",
+      "name": "xml-apis-ext",
+      "version": "1.3.04",
+      "description": "xml-commons provides an Apache-hosted set of DOM, SAX, and JAXP interfaces for use in other xml-based projects. Our hope is that we can standardize on both a common version and packaging scheme for these critical XML standards interfaces to make the lives of both our developers and users easier. The External Components portion of xml-commons contains interfaces that are defined by external standards organizations. For DOM, that's the W3C; for SAX it's David Megginson and sax.sourceforge.net; for JAXP it's Sun.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "bcb07d3b8d2397db7a3013b6465d347b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "41a8b86b358e87f3f13cf46069721719105aff66"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d0b4887dc34d57de49074a58affad439a013d0baffa1a8034f8ef2a5ea191646"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ac0896b9a3fea71644330daef4eccb33005b5b7ac1e1d1d73eed2b2a1f4b2282057f3c0f3698b899e1c76b19c09c69bf4cd0ee548427b9bcc676b791db5c36bc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b41128c5a90ed02edb4fb902e6bb64fb9cddb5939764b281a953ad6af56510705ff40a9ae960d5574e0187f1652a75fd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-tool",
+      "version": "2.3.2",
+      "description": "OFD Reader and Writer 文档操作工具，提供如文档合并等操作。",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-tool@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-tool@2.3.2?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-full",
+      "version": "2.3.2",
+      "description": "Open Fixed layout Document Reader And Writer Libary(OFD-RW) provider developers to generate ofd document and edit it.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-full@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-full@2.3.2?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.13",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a5168034046d95e07f4aae3f5e2d1c67"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7fcf30c25b8f4a9379b9dad0d3f487b25272c026"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "20d68d0c2e4fb984ffc164852b8b68df49a2b8716076f576881bcef7649a0e35"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a5757241daa34a9643802d864aa61c381e5351556f3b38e4055116355484575300b0477a45c73b7cab67cc33951741db8579f72c8d63330782733c631c6d6f4e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c08d076307f81b74225c67ee426c52c02dec0c629a5e8f61332983e53df2a4d59b009f201def263bb6334f0d528fac2d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar"
+    },
+    {
+      "group": "org.ofdrw",
+      "name": "ofdrw-crypto",
+      "version": "2.3.2",
+      "description": "依照《GM/T 0099-2020 开放板式文档密码应用技术规范》实现OFD加解密、完整性保护等密码操作。",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ofdrw/ofdrw-crypto@2.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ofdrw/ofdrw-crypto@2.3.2?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw@2.3.2?type=pom",
+      "dependsOn": [
+        "pkg:maven/org.ofdrw/ofdrw-converter@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-crypto@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-font@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-full@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-graphics2d@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-layout@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-sign@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-tool@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/jaxen/jaxen@1.2.0?type=jar",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+        "pkg:maven/org.dom4j/dom4j@2.1.4?type=jar",
+        "pkg:maven/org.jetbrains/annotations@21.0.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.0?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.5.2?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.5.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jaxen/jaxen@1.2.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.dom4j/dom4j@2.1.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jetbrains/annotations@21.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+        "pkg:maven/net.lingala.zip4j/zip4j@2.11.3?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.lingala.zip4j/zip4j@2.11.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.68?type=jar",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+        "pkg:maven/org.jetbrains/annotations@21.0.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.68?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar",
+        "pkg:maven/org.apache.pdfbox/jbig2-imageio@3.0.3?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-compress@1.27.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar",
+        "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/commons-codec/commons-codec@1.17.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.pdfbox/jbig2-imageio@3.0.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-font@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-layout@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.twelvemonkeys.imageio/imageio-tiff@3.5?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-font@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.twelvemonkeys.imageio/imageio-tiff@3.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.twelvemonkeys.common/common-image@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.common/common-io@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.imageio/imageio-core@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.imageio/imageio-metadata@3.5?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.twelvemonkeys.imageio/imageio-core@3.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.twelvemonkeys.common/common-image@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.common/common-io@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.twelvemonkeys.common/common-io@3.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.twelvemonkeys.common/common-image@3.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.twelvemonkeys.common/common-io@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.twelvemonkeys.imageio/imageio-metadata@3.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.twelvemonkeys.common/common-image@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.common/common-io@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.common/common-lang@3.5?type=jar",
+        "pkg:maven/com.twelvemonkeys.imageio/imageio-core@3.5?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-sign@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-graphics2d@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-converter@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.itextpdf/font-asian@7.1.13?type=jar",
+        "pkg:maven/com.itextpdf/kernel@7.1.13?type=jar",
+        "pkg:maven/com.itextpdf/layout@7.1.13?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.16.0?type=jar",
+        "pkg:maven/org.apache.pdfbox/fontbox@2.0.27?type=jar",
+        "pkg:maven/org.apache.pdfbox/pdfbox@2.0.27?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-transcoder@1.17?type=jar",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-graphics2d@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-layout@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar",
+        "pkg:maven/org.ujmp/ujmp-core@0.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.pdfbox/fontbox@2.0.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-logging/commons-logging@1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/commons-logging/commons-logging@1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.pdfbox/pdfbox@2.0.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-logging/commons-logging@1.2?type=jar",
+        "pkg:maven/org.apache.pdfbox/fontbox@2.0.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ujmp/ujmp-core@0.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.json/json@20141113?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.json/json@20141113?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.16.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.16.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.16.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.16.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.16.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.16.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.itextpdf/kernel@7.1.13?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.itextpdf/io@7.1.13?type=jar",
+        "pkg:maven/org.bouncycastle/bcpkix-jdk15on@1.68?type=jar",
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.itextpdf/io@7.1.13?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.itextpdf/layout@7.1.13?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.itextpdf/kernel@7.1.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.itextpdf/font-asian@7.1.13?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-transcoder@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-anim@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-bridge@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-gvt@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-svggen@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-xml@1.17?type=jar",
+        "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-anim@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-css@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-ext@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-parser@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-svg-dom@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/xmlgraphics-commons@2.9?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-constants@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-i18n@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-constants@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-i18n@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/xmlgraphics-commons@2.9?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+        "pkg:maven/commons-logging/commons-logging@1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-css@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/xmlgraphics-commons@2.9?type=jar",
+        "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-css@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-ext@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-xml@1.17?type=jar",
+        "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar",
+        "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-ext@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-xml@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/xml-apis/xml-apis@1.4.01?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-parser@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-xml@1.17?type=jar",
+        "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-svg-dom@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-css@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-ext@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-parser@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-bridge@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-anim@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-css@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-gvt@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-parser@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-script@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-svg-dom@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-xml@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/xmlgraphics-commons@2.9?type=jar",
+        "pkg:maven/xml-apis/xml-apis-ext@1.3.04?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-gvt@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-script@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-anim@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.xmlgraphics/batik-svggen@1.17?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.xmlgraphics/batik-awt-util@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-shared-resources@1.17?type=jar",
+        "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-tool@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-layout@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-full@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-io/commons-io@2.16.1?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-converter@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-core@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-font@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-graphics2d@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-layout@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-pkg@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-sign@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-tool@2.3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ofdrw/ofdrw-crypto@2.3.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.68?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.5.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gm@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-gv@2.3.2?type=jar",
+        "pkg:maven/org.ofdrw/ofdrw-reader@2.3.2?type=jar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:ce93e770-e7c8-4514-9d43-8b00e2ec31ce",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T10:07:50.289Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.uber",
+      "name": "jvm-profiler",
+      "version": "1.0.0",
+      "description": "Uber JVM Profiler",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.uber/jvm-profiler@1.0.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.uber/jvm-profiler@1.0.0?type=jar"
+    }
+  },
+  "components": [
+    {
+      "group": "org.apache.kafka",
+      "name": "kafka-clients",
+      "version": "0.11.0.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5568b7f2a2ab93b646b06ebb9b62ca25"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4ce451d7d244fd6455d2fe73cc25b05ff2e4e6dd"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d3fa64afcb23bcc4c588108294109533185a274f91c1ea7caf14a497b7e3b722"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b92d52e0233c7279c728ca4e6e373ab5a946b73cfe0a0f1b00bfef096fc693c1bff9fa38b71af39193051edb2e3ec66766364cfaf23b8662cbbb5d80867bbf2e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9bbf774d4a79d6c73f7162f334bb18669a371530e7a0d8971c98fa91f695c7aece75b694fdabc7ed72bd9c5218af02d3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.kafka/kafka-clients@0.11.0.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.kafka/kafka-clients@0.11.0.2?type=jar"
+    },
+    {
+      "group": "net.jpountz.lz4",
+      "name": "lz4",
+      "version": "1.3.0",
+      "description": "Java ports and bindings of the LZ4 compression algorithm and the xxHash hashing algorithm",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "13deb68e0fb236a9f9e07dccaa4dfabd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c708bb2590c0652a642236ef45d9f99ff842a2ce"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b877a4d4a3a0140486d3d0f83d9058e7c0ff6ca80b00d2f7b77145935b385b56"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b33f1ffb395fc37ec76dce30cf670ff4d8b37bfb433b014ef01f9c5c4ae4f16535bad85830d930fefa905a3bd84d726bfe302a56f0bbd5a3dfceb7c63161dea1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f27497ea198e88fcea846f0ff562eabb1a462185a1927ee90a98256bd65938fa4ab1e3749897ce1df3ab847bdd1071f1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.jpountz.lz4/lz4@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.jpountz.lz4/lz4@1.3.0?type=jar"
+    },
+    {
+      "publisher": "xerial.org",
+      "group": "org.xerial.snappy",
+      "name": "snappy-java",
+      "version": "1.1.2.6",
+      "description": "snappy-java: A fast compression/decompression library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "238af9ae1f62970d9176fa0c4f6387fe"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "48d92871ca286a47f230feb375f0bbffa83b85f6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "61f7bc4076be0320ab4ef076fb6d83e3f649c3caf9ffb6031654a73f9c23732f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ef7d0d8391aedabbf62240fdeb8861de2bbb86635889769b2be19781b0cda79c8495393642bb0d25b0d8c60ee6e7ece599d69fc1785b4953bbe03afef47b7ca4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "06c9e2d795822040fa087a2e861b466337fe1a27eb4725e91453f0bc2c582c997c8a6efc99fd3cc4fbdfa95c0fb7f2b8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.xerial.snappy/snappy-java@1.1.2.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.2.6?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.25",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "caafe376afb7086dcbee79f780394ca3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da76ca59f6a57ee3102f8f9bd9cee742973efa8a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5dd6271fd5b34579d8e66271bab75c89baca8b2ebeaa9966de391284bd08f2d720083c6e0e1edda106ecf8a04e9a32116de6873f0f88c19c049c0fe27e5d820b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f2791380e87fccb18519efd016c03be11206984f4765586d348e57e2f33756b21ed51a95fa09679e1473a5bf5d2d76e1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.5",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "780b5a8b72eebe6d0dbff1c11b5658fa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6c6c702c89bfff3cd9e80b04d668c5e190d588c6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8ac96fc686512d777fca85e144f196cd7cfe0c0aec23127229497d1a38ff651c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9e6ff20e891b6835d5926c90f237d55931e75723c8b88d6417926393e077e71013dab006372d34a6b5801e6ca3ce080a00f202cba700cab5aabfc17bbbdcab36"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7f2b9465c12f8220e45965acbe84597575d19eb267b39f4dc9b2d049ca686c3866bcc7fa8bba9e6c7cf6fc437e6c4baa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.5?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.5?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.8.11",
+      "description": "Core Jackson abstractions, basic JSON streaming API implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "bd45703517b88bbf63dbf7f1d2a6002c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "876ead1db19f0c9e79c9789273a3ef8c6fd6c29b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b51bf33caa83a10b67a30fceb3111a58df1089cc1b59c23f0442661ecbef7f22"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e77cff727fad79aa547b47bb201e665ec8cb811876c9f274dc776ed4c4dfa96c77fa6bad63de855759ef49bd1089ad07429f00ee5d9a229735f8502f162c0df6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "59bad92eb86d483c8ee797a8fdf0e134f2936a7f69abf9225d58b6cceddd06e5b48adf4f42de858685c158cff5d3bf55"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.11?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.11?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.9.10.5",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1d44f0d3a438c84e13a49c6db107d6d8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "676c202a516e7d759624aa826904c12fde4de123"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2a10966c8ee38bf3949d6e35e65556eebb7935db0832b9e4414aa31427e73f18"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8b60c0fc5e5a1972b9d9a634c2e9369df6872f5319353e6f969c6733b22acff96355aa051878a96d85cdac0649e0ba82629f90dcf09e1b1003953f1d3745d759"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7ec783c08736f97fb3f984d1f30d87f4b51571538a8feb829537ec6ab7c4b28a98475e41f011beaa1af2eecaf1be91e0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.5?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-annotations",
+      "version": "2.9.10",
+      "description": "Core annotations used for value types, used by Jackson data binding package.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "26c2b6f7bc704ccadc64c83995e0ff7f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "53ab2f0f92e87ea4874c8c6997335c211d81e636"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c876f2e85d0f108a34cdd11ccc9d8d7875697367efc75bf10a89c2c26aee994c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6b1ae1d7036ce2fff81bf8fc2a3a55e4ea7eb081de806ad05301d2eb126bed1dda487027f3ccfa618c488e680e2f5ff22bc3f106e7c0af27b34d327d83083b46"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "558025c95151985777def5221719a2f7db7257db584cef8bc72add4d37ab4b5147c3b529462db2327a885564e0222f3e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.9.10?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.9.10?type=jar"
+    },
+    {
+      "publisher": "Shigeru Chiba, www.javassist.org",
+      "group": "org.javassist",
+      "name": "javassist",
+      "version": "3.21.0-GA",
+      "description": "Javassist (JAVA programming ASSISTant) makes Java bytecode manipulation simple. It is a class library for editing bytecodes in Java.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3dba2305f842c2891df0a0926e18bcfa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "598244f595db5c5fb713731eddbb1c91a58d959b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7aa59e031f941984af07dacc6ca85e6dc9bd3a485e9aa2494cbc034efa1225d0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "28b0c1ab9d5e74d0b5045f152e7ef6fc29bf6c27c085f6b874dadddacb7e68f49c1d9a5e97cf5002ee5076a63ce55a5c297f0427345728244efe0c8971155bd0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0dbc4a6fafe6dcbbb8914cb27460af9fed505ebb8b7a1a2b403fd82f580ff6d58d8b7f3f94b3b1ec8e3b755c093ca5e4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-1.1"
+          }
+        },
+        {
+          "license": {
+            "id": "LGPL-2.1-only"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar"
+    },
+    {
+      "group": "org.yaml",
+      "name": "snakeyaml",
+      "version": "1.18",
+      "description": "YAML 1.1 parser and emitter for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "47ea0e09d8172b827a3d5fac687c93a1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e4a441249ade301985cb8d009d4e4a72b85bf68e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "81bf4c29d0275dace75fadb5febf5384553422816256023efa83b2b15a9ced60"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "520aff95a2f2e6959033ba773b3d45ce1c2ac6ce3729081dd3c23df3357228fcd1272c4858261e9e5a1c0ddf86de8dfbf0a5b462b999e5738dd94744094b5b23"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ca792a7bdf0a9aba285d7a6c677ef29a065dd48b0e7101d9b79134b1c8a08df7995546dfcd6a94d1fb1831d23a4a124a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.yaml/snakeyaml@1.18?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@1.18?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.httpcomponents",
+      "name": "httpclient",
+      "version": "4.3.6",
+      "description": "HttpComponents Client",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2d29a27bb6c6b44bc8a608a0e5d09735"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4c47155e3e6c9a41a28db36680b828ced53b8af4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "79838d9eaef73d4f852c63a480830c3a2d4b590f0ab3ae815a489463e4714004"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3a2978faa894cb2c104b65ace76936a702e6fbb0b75f3ca53abe947e636656b2f62b16d5320e4e0d6d954dd07005649c4c40d8b4ca7744b2ea91e8df1e96a1c2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9e180f692863afdd914ca6d39177d12a96adb8e0924f4189af4c745c028754175aab922e7625e21255a1a40d95f9d54f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.httpcomponents/httpclient@4.3.6?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents/httpclient@4.3.6?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.httpcomponents",
+      "name": "httpcore",
+      "version": "4.3.3",
+      "description": "HttpComponents Core (blocking I/O)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c26171852f9810cd3d2416604a387e71"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f91b7a4aadc5cf486df6e4634748d7dd7a73f06d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5285de80af1651c489313b91a9f40c65a4cdcb6b3bde716fcc028d16869a5a93"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3a29bcdea57838fa460e4eb10232e6e84da3ebdc6e48fa97b3a8c6d291ba1c98973bc3aeb2acf5f4b9fdfc9be8540eafd47e9bc8213735079b882d049369fa04"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "805317beee2b91ebf4abd8e074ec51b4002a7334ea4a3563a6d29a567490f870aec4c82e4f89fce6f3583e6dacf70e69"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.httpcomponents/httpcore@4.3.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents/httpcore@4.3.3?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-logging",
+      "name": "commons-logging",
+      "version": "1.1.3",
+      "description": "Commons Logging is a thin adapter allowing configurable bridging to other, well known logging systems.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "92eb5aabc1b47287de53d45c086a435c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f6f66e966c70a83ffbdb6f17a0919eaf7c8aca7f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "70903f6fc82e9908c8da9f20443f61d90f0870a312642991fe8462a0b9391784"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e5d1fc8ec4544e1fa0f7c4aae8dbcca466c4987bc92fbbc430b054b10d646b745add4a754b1be9d50edd64330c798c53173a97289db57a966312e16f934e9d1f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "00dc41783f4081585e20adcfe83fd4dbb6b5a27236ee633d7e53dedcbca83ba5e5f0ca68d31f95e9c724b365e4c67499"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-logging/commons-logging@1.1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-logging/commons-logging@1.1.3?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-codec",
+      "name": "commons-codec",
+      "version": "1.6",
+      "description": "The codec package contains simple encoder and decoders for various formats such as Base64 and Hexadecimal. In addition to these widely used encoders and decoders, the codec package also maintains a collection of phonetic encoding utilities.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5970f54883b4831b24b97f1125ba27e6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b7f0fc8f61ecadeb3695f0b9464755eee44374d4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "54b34e941b8e1414bd3e40d736efd3481772dc26db3296f6aa45cec9f6203d86"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "752fca09371e0e228432155533a9b84f0442cafd7f25ebf0c6c2024d541fbba80882e71aee047ec94cd22c0d8114942e967652913412f5cbcf9b816c0e1fc1ad"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "69530856e712c83ea92056ad23fa14424e83507ff4935ce74b7595ad71f53b56a6b049b4a6f1fc6408541da1095097b9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-codec/commons-codec@1.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-codec/commons-codec@1.6?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.1",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "83d91f209ddcb104776fa41c448c7ee2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "cdd00374f1fee76b11e2a9d127405aa3f6be5b6a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c30719db974d6452793fe191b3638a5777005485bae145924044530ffa5f6122"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "29769fb462c7db2fcca6de3a24b445ae252a7570950f9a2163e14c478f854e47056444d90b2d40f4cf4e3f37c03faacf694c2db12763e173c44362af50176b1f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f98da9852bdc5fc022399a85c1fa234ba80d3bf8f492034971175f70464cd9f2d08d65954f92f33ae250050d9f5ae160"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.1?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.uber/jvm-profiler@1.0.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.11?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.5?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.5?type=jar",
+        "pkg:maven/org.apache.httpcomponents/httpclient@4.3.6?type=jar",
+        "pkg:maven/org.apache.kafka/kafka-clients@0.11.0.2?type=jar",
+        "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar",
+        "pkg:maven/org.yaml/snakeyaml@1.18?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.kafka/kafka-clients@0.11.0.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.jpountz.lz4/lz4@1.3.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar",
+        "pkg:maven/org.xerial.snappy/snappy-java@1.1.2.6?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.jpountz.lz4/lz4@1.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.2.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.5?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.11?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.9.10?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.11?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.9.10?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.yaml/snakeyaml@1.18?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.httpcomponents/httpclient@4.3.6?type=jar",
+      "dependsOn": [
+        "pkg:maven/commons-codec/commons-codec@1.6?type=jar",
+        "pkg:maven/commons-logging/commons-logging@1.1.3?type=jar",
+        "pkg:maven/org.apache.httpcomponents/httpcore@4.3.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.httpcomponents/httpcore@4.3.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-logging/commons-logging@1.1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-codec/commons-codec@1.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:0911189d-21ae-4c56-a72b-8a8b9f517e9c",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:54:51.334Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "org.openjdk.jol",
+      "name": "jol-parent",
+      "version": "0.18-SNAPSHOT",
+      "description": "JOL is the set of tools for examining field and object layouts in JVM.",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-parent@0.18-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/openjdk/jol/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/openjdk/jol/"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-parent@0.18-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "org.openjdk.jol",
+      "name": "jol-core",
+      "version": "0.18-SNAPSHOT",
+      "description": "JOL is the set of tools for examining field and object layouts in JVM.",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.12",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5b38c40c97fbd0adee29f91e60405584"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2973d150c0dc1fefe998f834810d68f278ea58ec"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "59721f0805e223d84b90677887d9ff567dc534d7c502ca903c0c2b17f05c116a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5974670c3d178a12da5929ba5dd9b4f5ff461bdc1b92618c2c36d53e88650df7adbf3c1684017bb082b477cb8f40f15dcf7526f06f06183f93118ba9ebeaccce"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e2f0c2db405e282d0f84a1766b9e8d9736d4377e292a5ef8457aec10384f9077005865167025b2779634d75bcb4d62cd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.12?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.12?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    },
+    {
+      "publisher": "ObjectWeb",
+      "group": "org.ow2.asm",
+      "name": "asm",
+      "version": "5.0.3",
+      "description": "A very small and fast Java bytecode manipulation framework",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ccebee99fb8cdd50e1967680a2eac0ba"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dcc2193db20e19e1feca8b1240dbbc4e190824fa"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "71c4f78e437b8fdcd9cc0dfd2abea8c089eb677005a6a5cff320206cc52b46cc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d35bda1ecf09753572fd0582d2e79f07bbd563ca936d1238690d4bedaf57c68512580c49aba75d03fda41db27b84fc5cb276b8cfd990167ccc9dbecbc69f388d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1421b54bd826aae1712c0e676cd7a02fe599baefeb8bfe9b7f57a58ebdad051de01972797f3a0d694ebb82622c2bbf49"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@5.0.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@5.0.3?type=jar"
+    },
+    {
+      "group": "com.approvaltests",
+      "name": "approvaltests",
+      "version": "13.4.0",
+      "description": "Unit testing asserts can be difficult to use. Approval tests simplify this by taking a snapshot of the results, and confirming that they have not changed.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1e53aba89f05ef0deea18e18199428b2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e0840b1ddf6240008f376124644776c1d0c773ff"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "37cca78b3c473fc40a1e2ffd70f89c4e3f0aeb87bc433e76dc69ca091eb8ea47"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7f538c022c8e201cbf7be918b97ecba9eb2dd02e29bf5e16efef0c73b8d0a1df30d249f7022694faba83a4098b8c44af66017825ed8221f93e9ff5e3ebb85780"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bc5fe572c5623cc251820ce2a709b504f101f82d3c0264d224a08725c41842c0d7802d3779cda7570722e936d163c828"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.approvaltests/approvaltests@13.4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.approvaltests/approvaltests@13.4.0?type=jar"
+    },
+    {
+      "group": "com.approvaltests",
+      "name": "approvaltests-util",
+      "version": "13.4.0",
+      "description": "Unit testing asserts can be difficult to use. Approval tests simplify this by taking a snapshot of the results, and confirming that they have not changed.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "73fcd233fd50a06f4ed651eb6c08fd5a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e2b5d0a293bc5f36be302984fedfefb0bb2f5e1d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b5b9dba93a49455476e73005338be5032dbdaf030912dfbda116fa746f19ad0d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ab3b7a99ba234dcfeeead12fe7fdfbdc00ffd370ec116b40bfb60ae05224878d51a39fc483301035baf575d443685a8b6cc0bf401e42b2193dbdbc299c389287"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dd46f61f6036e211919e7e4efba6e728c811dddf187ebcbbcf1103a285e770424e5a7281a770713fe56468e4186a8e96"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.approvaltests/approvaltests-util@13.4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.approvaltests/approvaltests-util@13.4.0?type=jar"
+    },
+    {
+      "publisher": "Oracle",
+      "group": "com.sun.mail",
+      "name": "javax.mail",
+      "version": "1.6.2",
+      "description": "JavaMail API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0b81d022797740d72d21620781841374"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "935151eb71beff17a2ffac15dd80184a99a0514f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "45b515e7104944c09e45b9c7bb1ce5dff640486374852dd2b2e80cc3752dfa11"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d76243093d93c556ae399ce9b65ea35bc5a7e12703110108cf8eaa314d8f9b094034dd530438189775f61f0994727cac6f68efb8eab2f13349922b08eb00d4ec"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "44300db745c6a065b5ca907e04d06bc42e42d4bf59470b24d2c40f889cf8fc79f0793997321874b2c25bc269900f9c51"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "(CDDL-1.0 OR GPL-2.0-with-classpath-exception)"
+        }
+      ],
+      "purl": "pkg:maven/com.sun.mail/javax.mail@1.6.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.sun.mail/javax.mail@1.6.2?type=jar"
+    },
+    {
+      "group": "javax.activation",
+      "name": "activation",
+      "version": "1.1",
+      "description": "JavaBeans Activation Framework (JAF) is a standard extension to the Java platform that lets you take advantage of standard services to: determine the type of an arbitrary piece of data; encapsulate access to it; discover the operations available on it; and instantiate the appropriate bean to perform the operation(s).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8ae38e87cd4f86059c0294a8fe3e0b18"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e6cb541461c2834bdea3eb920f1884d1eb508b50"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2881c79c9d6ef01c58e62beea13e9d1ac8b8baa16f2fc198ad6e6776defdcdd3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c0ff5bf3ace7acc1b31fcc109cee48d9eb8f025ae15a31dc91eca760933bdb97c93f05d61e95af1e317859d72e5f179f897f5bf3df0e3810f4212d43bacee4bd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c4ee54d80a2e67e819700051d6cfa01a17631c89f942b8690afb601e491f02d7497fe57bd5c70edfb9b444ae8222b846"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "CDDL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/javax.activation/activation@1.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/javax.activation/activation@1.1?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.12.0",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "19fe50567358922bdad277959ea69545"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c6842c86792ff03b9f1d1fe2aab8dc23aa6c6f0e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fbdbc0943cb3498b0148e86a39b773f97c8e6013740f72dbc727faeabea402073e2cc8c4d68198e5fc6b08a13b7700236292e99d4785f2c9989f2e5fac11fd81"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c34b8a0e0eba2168ad56fedeb7a1d710b6f1d3f1ce6aae99a4e0247bd120efbbadc8dcb2f731045b8a16e3efd30604dc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.12.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0?type=jar"
+    },
+    {
+      "group": "org.openjdk.jol",
+      "name": "jol-cli",
+      "version": "0.18-SNAPSHOT",
+      "description": "JOL is the set of tools for examining field and object layouts in JVM.",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "net.sf.jopt-simple",
+      "name": "jopt-simple",
+      "version": "4.6",
+      "description": "A Java library for parsing command line options",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "13560a58a79b46b82057686543e8d727"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "306816fb57cf94f108a43c95731b08934dcae15c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3fcfbe3203c2ea521bf7640484fd35d6303186ea2e08e72f032d640ca067ffda"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "18bf59191d7a456e7675c841df8411ebe425da40532e103db95483be5d2a75510d8a38ad9755cdd4e0be27afe7cfd0b358599388a84fcec1ee27e89caa37f5af"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "501ae288afa2a2cafe2b01e8927d7a31b887c891dc1fb37eafbf525c675161b7af14dba1359db686a104881c3944736e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar"
+    },
+    {
+      "group": "org.openjdk.jol",
+      "name": "jol-samples",
+      "version": "0.18-SNAPSHOT",
+      "description": "JOL is the set of tools for examining field and object layouts in JVM.",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "org.openjdk.jol",
+      "name": "jol-benchmarks",
+      "version": "0.18-SNAPSHOT",
+      "description": "JOL is the set of tools for examining field and object layouts in JVM.",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "Oracle",
+      "group": "org.openjdk.jmh",
+      "name": "jmh-core",
+      "version": "1.25.2",
+      "description": "The jmh is a Java harness for building, running, and analysing nano/micro/macro benchmarks written in Java and other languages targeting the JVM.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d28a9957de12d9def934bb42d5ee80d4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7be00d3e68e87ea68801847e6af23c8d0e59e558"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1456b5c89944c26444fa04c5942cf496213432c299344b1b04128c1d5993d5e0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "da713e91daa0449d8f6c7d1ade2e4a175353769b033ff971d38cb20eb24dbfd9d0ffd63a227977086467f0d14ae872e7a87017d1d088a21e805278b82bc5f762"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f7504ff91892631d20e9995a6bcbbb0483c930ee71d9e857b39432cc84c6883190e0fd3efc9c40c6aafa30ed28dcbf1b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-math3",
+      "version": "3.2",
+      "description": "The Math project is a library of lightweight, self-contained mathematics and statistics components addressing the most common practical problems not immediately available in the Java programming language or commons-lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "aaa32530c0f744813570ff73db018698"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ec2544ab27e110d2d431bdad7d538ed509b21e62"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6268a9a0ea3e769fc493a21446664c0ef668e48c93d126791f6f3f757978fee2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "80fb66a51688c4247b957f9787921e5acb9144d71a4ab0b03b2c30f46427e50c53e6e31ca5ddb04dab2cf5e7c0eedae168103c719f8074be464918ab2e4d6e6d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3aea6a3c2bb79e64b96086bc6b7679780594ea1731f24ae7541e294595275150a12bd63bd4dfb3ddff29e1b672f68664"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-math3@3.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math3@3.2?type=jar"
+    },
+    {
+      "group": "org.openjdk.jmh",
+      "name": "jmh-generator-annprocess",
+      "version": "1.25.2",
+      "description": "JMH benchmark generator, based on annotation processors.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9631d73ea01d89ce24c6bb1f2f9786d8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "52a06d84f909355cbac116932f000fbcd8790e28"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "23b0cda89c144a6b9d2b962fc0550a21d0a01dd595d49844eff13548e2a48ba0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6e0030c9bd29e644404b7837804c1665fdb5936359dae767d2b9895e38aaec6ae550e41ecc821746f3ac1711edaf315302d7d76c7a5ef3a0491f49aa3b0c6976"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "85c8aa31a4195fc640a64a49c9949d0bcf8b73c52e2d6de6c09388d773c8eb5dd2e8f6ee1cfff4c6328056872b00510d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-parent@0.18-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT?type=jar",
+        "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT?type=jar",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?type=jar",
+        "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.approvaltests/approvaltests@13.4.0?type=jar",
+        "pkg:maven/junit/junit@4.12?type=jar",
+        "pkg:maven/org.ow2.asm/asm@5.0.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.12?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@5.0.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.approvaltests/approvaltests@13.4.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.approvaltests/approvaltests-util@13.4.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.approvaltests/approvaltests-util@13.4.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.sun.mail/javax.mail@1.6.2?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.sun.mail/javax.mail@1.6.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/javax.activation/activation@1.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/javax.activation/activation@1.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-cli@0.18-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-samples@0.18-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jol/jol-benchmarks@0.18-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jol/jol-core@0.18-SNAPSHOT?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math3@3.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar"
+      ]
+    }
+  ]
+}

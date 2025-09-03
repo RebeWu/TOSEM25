@@ -1,0 +1,3727 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:960f9067-b7cf-4262-9c97-2601896be7d7",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T18:54:11.467Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.actiontech",
+      "name": "dble",
+      "version": "9.9.9.9",
+      "description": "The project of dble-server",
+      "licenses": [],
+      "purl": "pkg:maven/com.actiontech/dble@9.9.9.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.actiontech/dble@9.9.9.9?type=jar"
+    }
+  },
+  "components": [
+    {
+      "group": "org.iq80.leveldb",
+      "name": "leveldb",
+      "version": "0.7",
+      "description": "Port of LevelDB to Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e1561c35829011a5daea1e5bbda9286b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "77df3093388129dea3b2b8758ddd3c7bf36bc22c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b8e12eeb9be993913dc12e98ad7dbc163a88e4752bc88ab5eb40c9a585cd2dfa"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c2d37ff52812940e150607d9693b35a3c3b8a9c129acc3946c40cce1de7f56f375c904ae86529273a247050b4ecb3efbb1718acd6adf0955e9aae3be1be15335"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9598685805b79546e42b9da45445c873568713d58d55e09ab11f9d4ea17fdaffd606d49686d49a8c3122e46e5ec8eedf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.iq80.leveldb/leveldb@0.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.iq80.leveldb/leveldb@0.7?type=jar"
+    },
+    {
+      "group": "org.iq80.leveldb",
+      "name": "leveldb-api",
+      "version": "0.7",
+      "description": "High level Java API for LevelDB",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8214e10266d5eda7f26d77b9feca9445"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e620acc87a8162f668a5ea62cbe0561560c50044"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "249080e1286e738329f3c74d8c3aa7846273e49cdb6ada8a7c73d7f19c7776bd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "246d928b9edfd10b49d42471818b3bc9185c86da4010233ad25518ad2efb5b8cf2026c5f176433bd8636762b035ab77ad540422236996005ca54a9492636fdd4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "332a92b73fe7fee88404a2e90593b4f1489a3792ff9e650982ee6f02b31afa608c2839c94007aceefe4ec8698686419e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.iq80.leveldb/leveldb-api@0.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.iq80.leveldb/leveldb-api@0.7?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "29.0-jre",
+      "description": "Guava is a suite of core and expanded libraries that include utility classes, google's collections, io classes, and much much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c87962fe0522b105531f37fe351b3b0c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "801142b4c3d0f0770dd29abea50906cacfddd447"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b22c5fb66d61e7b9522531d04b2f915b5158e80aa0b40ee7282c8bfb07b0da25"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4d2fe3d5ea032f4717fbdb6855e341a24295cb351387a1255bd4224ab2a46c7c78f5a339a5d42a9b829a5420a66353f1d937d7ef87378b1f23028dcfef717f02"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "205e5f8cf87ddd36af26ffe36190ac34e967e53af7c6d37ac6ad19238f3dafd67b31da41a008b9ba205a645c2049398e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@29.0-jre?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "failureaccess",
+      "version": "1.0.1",
+      "description": "Contains com.google.common.util.concurrent.internal.InternalFutureFailureAccess and InternalFutures. Most users will never need to use this artifact. Its classes is conceptually a part of Guava, but they're in this separate artifact so that Android libraries can use them without pulling in all of Guava (just as they can use ListenableFuture by depending on the listenablefuture artifact).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "091883993ef5bfa91da01dcc8fc52236"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1dcf1de382a0bf95a3d8b0849546c88bac1292c9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f8d59b808d6ba617252305b66d5590937da9b2b843d492d06b8d0b1b1f397e39f360d5817707797b979a5bf20bf21987b35333e7a15c44ed7401fea2d2119cae"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "67659dbd9647ec303d7f15128dc9dba19b98fd8d74758ee3b602451e32c855e236ccaafe08edf4bbfa245f981268440f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava",
+      "description": "An empty artifact that Guava depends on to signal that it is providing ListenableFuture -- but is also available in a second \"version\" that contains com.google.common.util.concurrent.ListenableFuture class, without any other Guava classes. The idea is: - If users want only ListenableFuture, they depend on listenablefuture-1.0. - If users want all of Guava, they depend on guava, which, as of Guava 27.0, depends on listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-... version number is enough for some build systems (notably, Gradle) to select that empty artifact over the \"real\" listenablefuture-1.0 -- avoiding a conflict with the copy of ListenableFuture in guava itself. If users are using an older version of Guava or a build system other than Gradle, they may see class conflicts. If so, they can solve them by manually excluding the listenablefuture artifact or manually forcing their build systems to use 9999.0-....",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d094c22570d65e132c19cea5d352e381"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b421526c5f297295adef1c886e5246c39d4ac629"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5987a979174cbacae2e78b319f080420cc71bcdbcf7893745731eeb93c23ed13bff8d4599441f373f3a246023d33df03e882de3015ee932a74a774afdd0782f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "caff9b74079f95832ca7f6029346b34b606051cc8c5a4389fac263511d277ada0c55f28b0d43011055b268c6eb7184d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar"
+    },
+    {
+      "group": "com.google.code.findbugs",
+      "name": "jsr305",
+      "version": "3.0.2",
+      "description": "JSR305 Annotations for Findbugs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "dd83accb899363c32b07d7a1b2e4ce40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bb09db62919a50fa5b55906013be6ca4fc7acb2e87455fac5eaf9ede2e41ce8bbafc0e5a385a561264ea4cd71bbbd3ef5a45e02d63277a201d06a0ae1636f804"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ca0b169d3eb2d0922dc031133a021f861a043bb3e405a88728215fd6ff00fa52fdc7347842dcc2031472e3726164bdc4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar"
+    },
+    {
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "2.11.1",
+      "description": "Checker Qual is the set of annotations (qualifiers) and supporting classes used by the Checker Framework to type check Java source code. Please see artifact: org.checkerframework:checker",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "936884d7b04ee8f064df137bcdfe470d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8c43bf8f99b841d23aadda6044329dad9b63c185"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "015224a4b1dc6de6da053273d4da7d39cfea20e63038169fc45ac0d1dc9c5938"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "aa541c66272d8f5320849cafadaadfa36a9fcf169e103e01fe1e77292e91670e254e405d3ca9aa7ad47ff04894e9474fe388c68e5da24c0638e8b77c0ef880c0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "74e08672ea70930e8bcbc3883a8d0732d20324bb6e0c7a58c1be0e305be6133b67f1c5d6fd8ce199948553d05ceafb33"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar"
+    },
+    {
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.3.4",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "67beeee58df00366100061c7da82f4c2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dac170e4594de319655ffb62f41cbd6dbb5e601e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "baf7d6ea97ce606c53e11b6854ba5f2ce7ef5c24dddf0afa18d1260bd25b002c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d48080d877aa121a7e46323f0af3581c583c6375ad3b4632332a63290c0a4bd454f908caf777448ba83288968d532fcdb5400ea2a84bc0549f4fd4c38a9bfd7a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f034bbbaad111dc7935696875e09d103ae0e4d2e6ae1dab7f69cc93c6d1ebf48d73e7f42c5f7c0610fb43cf528c32049"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar"
+    },
+    {
+      "group": "com.google.j2objc",
+      "name": "j2objc-annotations",
+      "version": "1.3",
+      "description": "A set of annotations that provide additional information to the J2ObjC translator to modify the result of translation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5fa4ec4ec0c5aa70af8a7d4922df1931"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ba035118bc8bac37d7eff77700720999acd9986d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "21af30c92267bd6122c0e0b4d20cccb6641a37eaf956c6540ec471d584e64a7b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "51ea975179f809cb260751d11a513881b643bf016d15949bcb63b57d3c8868a2197e0620ccbaa5739e032797ec6faa3aa6d64606e999fce32930314780ca4115"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d2a54e4bb17793a98f85fb8f91138cd3b3d311385b7fb2c09d05c3112d42218a6da29154ba184f00031919548022aa71"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar"
+    },
+    {
+      "group": "com.alibaba",
+      "name": "druid",
+      "version": "1.2.6",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9130e2f7b11d6b734babf9450acb013f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c06ad210f56d63ebac26f5508c2ba75e3e4f0ed4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "469ce10f3df6f0afe6b7776755406cf94684821722a10a1ce50a3de1e41ba136"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "97a6aa3f83214e80713fcc34c0e2ad6be04422df6014b2203cb8427825f1502a4ca829e878161d850e87c3d4f5fd61b28c1de45e24c0302eb12f109fa371e8e2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e8698388c17b2ff22f0a177fde0558eb65d18345001d3015a2cd3d1d3a71a70614469ac71ba69a1f2886d5feac7ac848"
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba/druid@1.2.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba/druid@1.2.6?type=jar"
+    },
+    {
+      "publisher": "Terracotta, Inc.",
+      "group": "org.quartz-scheduler",
+      "name": "quartz",
+      "version": "2.3.2",
+      "description": "Enterprise Job Scheduler",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d7299dbaec0e0ed7af281b07cc40c8c1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "18a6d6b5a40b77bd060b34cb9f2acadc4bae7c8a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "639c6a675bc472e1568df9d8c954ff702da6f83ed27da0ff9a7bd12ed73b8bf0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d9154efdf419e9b9a521970cb6fc63697541424387a2c0b3e8343e3a5daf74fc532ba3da8f4bf557a42557ad820e03992377183422df2d3e1e6e2e1b284799ca"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "97bbf915b5053bd11fa082b2145c8e068efdaf1f9905202f67a8662f9983d2305f43df65222fe9b82d1fc36ad333b76b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.quartz-scheduler/quartz@2.3.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.quartz-scheduler/quartz@2.3.2?type=jar"
+    },
+    {
+      "publisher": "Terracotta, Inc.",
+      "group": "net.sf.ehcache",
+      "name": "ehcache-core",
+      "version": "2.6.11",
+      "description": "This is the ehcache core module. Pair it with other modules for added functionality.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "81840aace00ec514154d6dac91ba43e5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fae7f84a5ffabe1b814e40190650c0ad5aeda5b1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ffe3580aadb6e07f86e49e326f3402fe8dfbf3470eb2782d68507bd31d75af88"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9ab604a898a9aae0700af7885bc98ab3f665b7512f330e8b93c1f7c965ffef7526e55f6794619ce412889a15fae6f0d46b0c02f5ee4f3667d0c8ce531f3435a4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cd77611320e0a93a6005e9e836c85c7f56d6adeff4ef9b743ac181d4049ef748373c5c7a165127d2c4e569c3ed632e15"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.ehcache/ehcache-core@2.6.11?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sf.ehcache/ehcache-core@2.6.11?type=jar"
+    },
+    {
+      "group": "org.mapdb",
+      "name": "mapdb",
+      "version": "1.0.7",
+      "description": "MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap memory. It is a fast, scalable and easy to use embedded Java database.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "354e04bf6c554e33ff414e09e33b8744"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a4d6cad9402e671b0a547275dee40294eba8a5c5"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8ed81d4cd86829c1995fe58bceb242c41a9241bc675f767bfd73ed08cf5a45b6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4ffba039616b1c6a37b440e2b0981a893e12d8953a220c92deef811a3a75207eaa7cefabf547bc03f5680ab49a5abd089fd7e773a72869e964d4bdd8768812e3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "27f2dedabb76599279337f005ae995079fd94a2037227b5e87817da698961341dd64d49797f60f17452ee88abe460f50"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mapdb/mapdb@1.0.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mapdb/mapdb@1.0.7?type=jar"
+    },
+    {
+      "group": "org.rocksdb",
+      "name": "rocksdbjni",
+      "version": "5.14.2",
+      "description": "RocksDB fat jar that contains .so files for linux32 and linux64, jnilib files for Mac OSX, and a .dll for Windows x64.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1a05345055f0d1a5e771afe006a64c98"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a6087318fab540ba0b4c6ff68475ffbedc0b3d10"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "34b7e45d18bca957e38cad0c3269dd36c9df81313f2ff41171ec2a96a3736c7f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "986d18754d7cc30b2a897ab0a60e5c2966dc3f2ddc1377d68d6a0da46a4083b17b2d46e09b834f91126d3d44aa9b09de0136170a766d2b84f89ceff9d5cffdec"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9fc133c7c7e0295091a23fef0af629f0e0de02cebbfe83a4eb3f584f6c80fa0cef3938afee1e9db6ecb82fc5f759f89a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GNU General Public License, version 2",
+            "url": "http://www.gnu.org/licenses/gpl-2.0.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.rocksdb/rocksdbjni@5.14.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.rocksdb/rocksdbjni@5.14.2?type=jar"
+    },
+    {
+      "group": "de.ruedigermoeller",
+      "name": "fst",
+      "version": "2.57",
+      "description": "A fast java serialization drop in-replacement and some serialization based utils such as Structs and OffHeap Memory.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cd629c69486e21f7818f5f3df75c84fd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "70583ffcab07a0c756428811dd108a342b575d2e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ba57fdc0673ec3726921e5f113d906587d7f7000ba3981dfb79cc082929af3c1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "81b7e1c22056309b4b9cbe24b6f8424b1a5bf1032db4ba2a9b5a7a4ba02e02c73d3400fb6f96ceb7cf96c6aacc574c744852b5c5b067d020268dd53da48d3fb7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5a14e009a0c09bab8c98d3ba5729b6cff7371fbd398c071245f646facd893fff56edf0468d21b41479a286e3718b0071"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/de.ruedigermoeller/fst@2.57?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/de.ruedigermoeller/fst@2.57?type=jar"
+    },
+    {
+      "publisher": "FasterXML",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.8.8",
+      "description": "Core Jackson abstractions, basic JSON streaming API implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f85e0e9af65d644d909fe2d6acc0e64c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d478fb6de45a7c3d2cad07c8ad70c7f0a797a020"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d9bde8c72c22202bf17b05c7811db4964ff8e843d97c00a9bfb048c0fe7a726b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bbb71cefad399808316132e3777d6a5ab3247748f5254327ef7b30fdac951e60bd8c4a6741b711daf2f90ac067ca2acda79200e91f9d9593b75c1dccb85e699a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ab7abbb129a9566a47a5b412bbb906aa5d7e2c44bf8cecdcb40e7de8dbffb590de4db64cae8426dc834f051eeea33cf9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.8?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.8?type=jar"
+    },
+    {
+      "publisher": "Shigeru Chiba, www.javassist.org",
+      "group": "org.javassist",
+      "name": "javassist",
+      "version": "3.21.0-GA",
+      "description": "Javassist (JAVA programming ASSISTant) makes Java bytecode manipulation simple. It is a class library for editing bytecodes in Java.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3dba2305f842c2891df0a0926e18bcfa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "598244f595db5c5fb713731eddbb1c91a58d959b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7aa59e031f941984af07dacc6ca85e6dc9bd3a485e9aa2494cbc034efa1225d0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "28b0c1ab9d5e74d0b5045f152e7ef6fc29bf6c27c085f6b874dadddacb7e68f49c1d9a5e97cf5002ee5076a63ce55a5c297f0427345728244efe0c8971155bd0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0dbc4a6fafe6dcbbb8914cb27460af9fed505ebb8b7a1a2b403fd82f580ff6d58d8b7f3f94b3b1ec8e3b755c093ca5e4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-1.1"
+          }
+        },
+        {
+          "license": {
+            "id": "LGPL-2.1-only"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar"
+    },
+    {
+      "publisher": "Joe Walnes, Henri Tremblay, Leonardo Mesquita",
+      "group": "org.objenesis",
+      "name": "objenesis",
+      "version": "2.5.1",
+      "description": "A library for instantiating Java objects",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "84b9e3191629e53abbb05a92c683c617"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "272bab9a4e5994757044d1fc43ce480c8cb907a4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b043f03e466752f7f03e2326a3b13a49b7c649f8f2a2dc87715827e24f73d9c6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "074166c44d2c828bb32822ca5b5efa16fcc251c2ad850b14f33527038245528bc7e9f0fd7e361752ff5c888943a5bfa9f7af263e4736680e343acbe16536a24e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9d955bebbc79966aaabe536069ba1e94d4c4d8b3b0c236d5029f352209d831b9d3c86b950e15ad4b4fe9c110f930aa2a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.objenesis/objenesis@2.5.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis@2.5.1?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.1",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "83d91f209ddcb104776fa41c448c7ee2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "cdd00374f1fee76b11e2a9d127405aa3f6be5b6a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c30719db974d6452793fe191b3638a5777005485bae145924044530ffa5f6122"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "29769fb462c7db2fcca6de3a24b445ae252a7570950f9a2163e14c478f854e47056444d90b2d40f4cf4e3f37c03faacf694c2db12763e173c44362af50176b1f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f98da9852bdc5fc022399a85c1fa234ba80d3bf8f492034971175f70464cd9f2d08d65954f92f33ae250050d9f5ae160"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.1?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    },
+    {
+      "group": "com.lmax",
+      "name": "disruptor",
+      "version": "3.3.6",
+      "description": "Disruptor - Concurrent Programming Framework",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ed59630d15765aeaede66d67669086c5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "09bfca4ee4f691f3737b3f4f006d0c4770f178eb"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8c5df12a17f614464ccacc9b7c4935e5f16e694b7788e714cde4b7587d5dd266"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7667483f314840eae6d5a8bc15d02396c5fc3430941d2e42317704c647776c781bedf0a6abc7fa20940c61f88a04033f9913791e8000376d260153d6a005eca"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2a6abd9a21e9c5e466650b956c9242d5f7c18c9efd7d2bde474c474ed0ebd75809facf732c0112c80a57d8fe650dbdcf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.lmax/disruptor@3.3.6?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/com.lmax/disruptor@3.3.6?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-slf4j-impl",
+      "version": "2.18.0",
+      "description": "The Apache Log4j SLF4J API binding to Log4j 2 Core",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "77009f08840ab4d5401918d8c7642fe0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e0ea6ef49f1349bb30e8c6e8a7052d0f3ee7a719"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ee5515b51c81ed3f01cf357016cf33b710f5bc33fde354b8c93dda6099250dec"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2d4026d0559cd98fe9f77356f9b42048671d565103b9df2902fbbde4170d23ef4cf8885dabc7052ec1db524065abcf31304f9f583f5b776e634c6ecc3c1c5fa9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c2cdfdea739d3ce78a174aa57599c980e275db24b7c32d7c6b12efbc576a677cc03d921bac83a3062b090fad2c476495"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.18.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.18.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.25",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "caafe376afb7086dcbee79f780394ca3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "da76ca59f6a57ee3102f8f9bd9cee742973efa8a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5dd6271fd5b34579d8e66271bab75c89baca8b2ebeaa9966de391284bd08f2d720083c6e0e1edda106ecf8a04e9a32116de6873f0f88c19c049c0fe27e5d820b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f2791380e87fccb18519efd016c03be11206984f4765586d348e57e2f33756b21ed51a95fa09679e1473a5bf5d2d76e1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-api",
+      "version": "2.18.0",
+      "description": "The Apache Log4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "38d29af13312d716f8d1d8fd79736f05"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c72ad9b1d8d42e4ea7befd8248bf05877af4c63d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b977057233153b242ac58cc5b7d3121136b9c34c86c1e191c042ba4a828144c5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2d96625cb1ad07d7f30edc488506481a199fab30bdfcdb253af28661ce4a442164af3ddd421ac85c154707d5c91009d3ec91ee31d9c46467865370042ccb2455"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "434791c20db5028fae6310a51d0c3c9950f4ec5eb18049bf9bfeb95a051d753b42fa07ffff53eac7205b3778af4ac3c0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-core",
+      "version": "2.18.0",
+      "description": "The Apache Log4j Implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8869945da3b66916542b9fdd2e2605f2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "07c1882ede137548925eadb750615edab2f6e13c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ec7a23bfaf4d8ddf3394671561dd4a0f35b69d6fa6918734e3e8bc4066f741c4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3f323284793d663bd82811b8a1fb45b6617ac70047fea3410c5403a0b1935e0cf53aa6936cf9986d38936e93c10235eb5a61e1c6ff87fda08c33bb8469a70e0f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1d8f02496df1e6c0bc0e169337b3e45812297b15e099d3f244bf59ca7b00e0d0f8f94692ab4fc4531dd889b1e13a0ff9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.18.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.18.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-1.2-api",
+      "version": "2.18.0",
+      "description": "The Apache Log4j 1.x Compatibility API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4c9e4f6cdcd994c0ab315b0ba25aa77e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "09b1039c025e0d9a792daf1af0eac564e7181210"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7234c10ed107643b060f04b4cec16411beaf99ff85f2fbd107c567abaf0c07f3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2f75942969ccdd3302cfd38c55227a834bd6284a592f21f28ffef6955af8d0df630b130d8e99f11a77cd478a4a418980ef01b2ce3aeb24b90bb53fe1b0a10f78"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b61af323407242ce17dd5c9d6a96d0e1baec3d198f170d44244eabf2939c13231e44d77cfcfee3c9642e1e8f1b83eeff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.18.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.18.0?type=jar"
+    },
+    {
+      "publisher": "Univocity Software Pty Ltd",
+      "group": "com.univocity",
+      "name": "univocity-parsers",
+      "version": "2.8.3",
+      "description": "univocity's open source parsers for processing different text formats using a consistent API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7f2618691b423c92776e9ccfb8e3c07d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ca2eebe61015d900f3085fdfdd31b227e53ed225"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b1100dec73c0e2535b964858e286f52de0b3a9950ccaae2a38bdba34e26099a1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "eedeb26c001e35a05c5e5d9c6973be05787b72e04f3545cd4598d672036b97413a0dd1c180b21791f6423e75c1aa8e64031da6ea9d694a96bfdead90e1d53a17"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fdaa7c6bad333e94adb5d246ea226d64afc14a3b6bdaefbbceef2c9f00844e559b69464e6e4953fc29749d44c18d042c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.univocity/univocity-parsers@2.8.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.univocity/univocity-parsers@2.8.3?type=jar"
+    },
+    {
+      "group": "com.google.code.gson",
+      "name": "gson",
+      "version": "2.8.9",
+      "description": "Gson JSON library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e67627f67e03301092dc7de0a2d7cef8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8a432c1d6825781e21a02db2e2c33c5fde2833b9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d3999291855de495c94c743761b8ab5176cfeabe281a5ab0d8e8d45326fd703e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "46501e4dd34c9a6f33ff63aeeec45b049579365c5273490e5dfd5ea4effaeced907d0fc728204c619aa136e867ad826204582ff9ba3080d06693c1c675c8473f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2f2897912784595e52d3f8e57741aed7dd866f16a69562d57e0604d85e2fef08b2a32e58afd00d264f66cc6ec775dc79"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-netty",
+      "version": "1.53.0",
+      "description": "gRPC: Netty",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0612489f847b4ab8d22e50faa1be0e3d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0dd6088f048629487133ca3549264938d8d7443f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "582c5bc57d5e3aa6169dee2618561ec63779a2cdbd5e076de9a0998cd5357c4b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f370bbc9c61be450fd52495ee3adc6a73b09c8b76d880dfcc90e4ef9392362fe4e9e3d8214447af0d4e330ca29076b6b913c9625d0d469bdf7c78bde9666b6ed"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a47930e86dbf023f86c4d62eae166f37c8d3d721f624598c72829cab216994abf238373e2ef6d1770d61b3a72f6037ef"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.grpc/grpc-netty@1.53.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.grpc/grpc-netty@1.53.0?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-core",
+      "version": "1.53.0",
+      "description": "gRPC: Core",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e5069b43415741c0fea7930e01554f52"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "be781334b80a78f11044813fba123826d2df4b6b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0077b9ff9a3b1a6ba3fad2e559c821e8f5176981068a6923647c7486b598aa03"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7831bad29efe40e405c39ce8428ea71d42e54e3b836576e2f9a171da14147f19aa51e58a3137c31aa0793a0ae6307a7eafcbae37349a4462fca372be609bf4c8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6f38214cddcae6779fbce9e251f08c789246135bc82a777f37ecb40aa2728eee3e04d35be0efcebb8888f9e0c6766527"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.grpc/grpc-core@1.53.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-core@1.53.0?type=jar"
+    },
+    {
+      "group": "com.google.android",
+      "name": "annotations",
+      "version": "4.1.1.4",
+      "description": "A library jar that provides annotations for the Google Android Platform.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c2cdd26a6ae577f24775e8ce75da1fdc"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a1678ba907bf92691d879fef34e1a187038f9259"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ba734e1e84c09d615af6a09d33034b4f0442f8772dec120efb376d86a565ae15"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "530bfa9e7aea7b2dc2e8776f083705f12772045f6f4bbe235a1c3e97646bd0b0a367358aab0f129058d1899573f4bce97d7db3dfff96dfdabc99377c5d837222"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0771b9b0125353a343bbb5a6eb4de4410d142fd97141b813455ff1aa701074bd40f3b9049068b6053ccccdd99a2d992e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.android/annotations@4.1.1.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.android/annotations@4.1.1.4?type=jar"
+    },
+    {
+      "publisher": "MojoHaus",
+      "group": "org.codehaus.mojo",
+      "name": "animal-sniffer-annotations",
+      "version": "1.21",
+      "description": "Animal Sniffer Parent POM.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8e018b5f98c87e95dc13662c05a3b447"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "419a9acd297cb6fe6f91b982d909f2c20e9fa5c0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2f25841c937e24959a57b630e2c4b8525b3d0f536f2e511c9b2bed30b1651d54"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "db6abfceac2989a938cad0c6caed795cdf59895c59c0a6baa3dd3d3486914bfa8e08435ae7b85ec6f4511f70c42d300275364203c7c7dc744c782c2adbb0c399"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8a0ef1dc306d36bec1b6e472350c58423113bf44618f0cd173a7fe3a7c3503479a4ec40ed5f95ed59ddbad04092bdcd6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.21?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.21?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-codec-http2",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "de5ded1260e7895117e5a0ccb4c3f3f6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0eeffab0cd5efb699d5e4ab9b694d32fef6694b3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9e767a904b0aab9c44aaac947abf0911055f341459520b2503c7014a4635c7f8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3487dc5c1da14e0d66e7e9bf947d6a4b026635383425824207cac2c664be91a2aa959a97d2d92dacd750edf4b73b12e8d0b9f28130986ee443748a27f96deafb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b5b689bae88b9d6549d4fda2f545035df15cc44a8b78af6d310815adc74b0032267979a497e37cd536e518968b590a7a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-codec-http2@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-http2@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-common",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fb43be43a2697a4d0435644ac36266c7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2814bd465731355323aba0fdd22163bfce638a75"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1a0da37e96dbc41bbe56fc11e621a1718ef2b31f6bcc3f489ba2d22c235e6a3c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b8e581a1cb84983fb74602c5fd9fe3dedfb1db50fb1e929e695851e47812d31f0b5b8c28d0177a1a59208570745cd20ab507d7a02a8bb9a9129a9fab22fa5d6f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "82bd3f8fa011ca529e0a0af5d4717bf1dc18a9650b3838868290d9704779378d86fd3d37c44a797d6a2a01ab9921add9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-buffer",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d8c586a7873d5b734ba9665e66fe8c3c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6c014412b599489b1db27c6bc08d8a46da94e397"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "53b3c99c025f7344960d8a410df5792caba4444dd82c18606a572f7361127f98"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ff7bbceb8283640a87af8ebdb2de32d554f8b3a569756209f25747a7b630187315eccd2b08ef4bd9dd09947a0ace059838ac9b723eec81bd6770a639a027f57c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "954fd02b9b34d69184aea668253e5358922c3372ec37c0acd74f2d50198f8e55c0717f87dcd5b55eb6415ead82ff26f3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-transport",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "dca471ef0f0131c5b79f9bb9f1dbce95"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6cc2b49749b4fbcc39c687027e04e65e857552a9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "71cf99b6c3685b64af9b1de161b23f107d7ce8077a95921f7dc70ca25838f034"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "11a39f8b908f6fb3e233b7480958d301c78f3d608d10e5acaf3ee967135a2af5de800a835a4211d998afb283e54e9cd47f113cfec217145b93f29966e54d0c93"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e8e73ed389c65e03f84ae44eb3bc62523dc9b05e64a9a11c509dfa401831b129ae8b6c1bf79926fc1d9967519ad6fc31"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-resolver",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "45901d5c1835d858ae7dd7d873b6418f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "55ecb1ff4464b56564a90824a741c3911264aaa4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c6c111a337bb6b3a889ceab321e9473da49a4e261dcf422fca22284064e38130"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "54296fe95d86a0893113807522af24b39811a0ec08fd8c6c94dcdbd5382911425aa0825c13dcb4c5287c6b242f693dc9a6b38a1fa91c17ad26eff07649be014c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "177da31375e65480f31bd0380e90231dc6d5d97925f0d825e28535adad43e857df2746b7826eb86ef46519539ca6d38f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-resolver@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-resolver@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-codec",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "671a3bf162c2615635dd0ab683cf2699"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "18f5b02af7ca611978bc28f2cb58cbb3b9b0f0ef"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a80dcb79077d217a30d8c9e43c1da577b642f1e6fb1aa80bc22b3eb872b565de"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "02643f222c1d57b2db7ecb16382db39b411b26baf2ef010712795888a20433db0eeda20c5f3ea56f07cc3ec801e37215132c7c3916ab0ebbbe15362bb8cc15b4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7ac7f6f862ceb808f808e698278011ab72f563fb56293db8547ecc33e5beb9ab1776f964979ce3beaad078bebaaf1a33"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-handler",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d1af07cda0c9326442dc270b22173035"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2dc22423c8ed19906615fb936a5fcb7db14a4e6c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b61f5630af6b3cd4e18885c5fde2f8643a98fe03e529e05f88bfe80ae3cbd71e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b328c62bcf0d8372c599db6c65f5d97c7ca1fbb2aaa23c9d6f01c2b4904d7fc0f4d17b7b5e3372692f7de55eefa2863948c121da879584d6333a1c87b860eb1c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "92cca7723545b7603182a3611b77a889b5ec8fbbec4f139d8273cf6f37a3a6bf9a4e27b9b7048d70e23ae2cc08bc474b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-handler@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-handler@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-codec-http",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "79b7fcae9c7be084a04c4665fe68bb56"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "882c70bc0a30a98bf3ce477f043e967ac026044c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "16e785040f8d0c39e9ae5194b6527c89f5e15116bba4ad7f4fc776cdb1b92918"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9169ecff66bb86e89e7a35c69cf57ce602837df732259ced29b39f8fc2669a73845e3df2034d9166a7ae0d928cfedf834bcb5e82ec4b67e34453dfdfdad8e50f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "93ee5b081406d8a59ed046c9ff7d2b22ac9ef9d6519b806b090dbeffd9c81cc0aee851b35007573bde0212f7fa0ebb77"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-codec-http@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-http@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-handler-proxy",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b35622afce4cf79321b58e189901a1bd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "054aace8683de7893cf28d4aab72cd60f49b5700"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "99a6ee5ff3eb38caa5c5b215826606856b56dc040d888f69116d9c6db88709ae"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c37100e768936ea5cf371d74f4ef3ad51036f97f25acce148979b197d27d135e486a8d6202983d0e20e6b7a86a7d03794fe9e80e5b7a86c1bf4685202b5484bb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "93cc3c7c2b78c39e5cd151d43c7709d62e4bd3c6614fdb9f7c215e48a7d178dd1bdd394a0dd8ebc44be94af4f5ea719f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-handler-proxy@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-handler-proxy@4.1.79.Final?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-codec-socks",
+      "version": "4.1.79.Final",
+      "description": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers and clients.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "16c69f406ccbaa674007adf9149db83c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "794a5937cdb1871c4ae350610752dec2929dc1d6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "618fde253dda73a039b9b7ae813c34570c4ec7cd95142c2a44602a988b789f00"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7272a28b729aeeb8bdee456f36ac78c867fb7c24c99a6cddda8d6a8bc75528e417f3927615e9eb28c7a375560213f2ac5ad123bd2b85bd945b00f430984cf9b8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8f8e0e2cdd742c4a881b81327f5086ec1807f0939e4246011650598a81f845ae19650ce3481234642b413becaa100d28"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-codec-socks@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-socks@4.1.79.Final?type=jar"
+    },
+    {
+      "group": "io.perfmark",
+      "name": "perfmark-api",
+      "version": "0.25.0",
+      "description": "PerfMark API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6860016b29a2dc46de730bfb7c750a23"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "340a0c3d81cdcd9ecd7dc2ae00fb2633b469b157"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2044542933fcdf40ad18441bec37646d150c491871157f288847e29cb81de4cb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c9f4fed240e56db150d178a26ce0836c9efc223c77054e57e429d55296987b971a93a2af0a351856442123857694019eeb85648d892abec3f9c4c0d850e51bb2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b70716efce9b6ead1b5addd4d08bb036833a405d71d8ea70ec5818412f9818b75c3d7651415ca9ba740fff659dc6b8ce"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.perfmark/perfmark-api@0.25.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.perfmark/perfmark-api@0.25.0?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty-transport-native-unix-common",
+      "version": "4.1.79.Final",
+      "description": "Static library which contains common unix utilities.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ded8c3edd05eacfb431337159cadbbf1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "731937caec938b77b39df932a8da8aaca8d5ec05"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5b017dd9600af65ea1746a3b52dabd81ee4bf3df9b50909db4fb49fcb3592970"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1ee3136354c034cbe8810011f5ffcf5378e9ff742da2a5c1998e48465bf6676191d95a4f578487c0b8592661bd4f767ae7965a70dcf87df982a12a7b1348331a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "096686730a4c1bd7e8643e2ca4a2b81f1f9605e1e888c21bb0d82cd0cccd63c90e684cdd1a5cff5dfcd0bb18c338081a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty-transport-native-unix-common@4.1.79.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty-transport-native-unix-common@4.1.79.Final?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-protobuf",
+      "version": "1.53.0",
+      "description": "gRPC: Protobuf",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "19a50985e3eb967dd3cdda411bf2a054"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "41f37de10ef5e4a30cbb9ef89405b864b9342f5e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "eb3c2107f6a6397d9c09179e814e2c6ebc5ff901d67bbf76588e8ef5bb51ca05"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b3ccccc4fa576455713062042f94ae74e44b24d85cecb95d3316606f07de652b1e9d1e6655a6c7ad651b1b2f645a5362b552b611e74d9d2c6a3cd92adea68062"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "907e6c80d89f10f6de70fe954ac2cb49ac17369f00af14ad2183e3a024db96d2cff8f93d2da142a2c5ffae28d38e83ef"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.grpc/grpc-protobuf@1.53.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-protobuf@1.53.0?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-api",
+      "version": "1.53.0",
+      "description": "gRPC: API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7139b0d9d7063b46abfe36b654e02f83"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "968fdbb4369cbf03302b1137e52e97c4d49bd548"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a86967728b17b4edf3c02dbd5011b2e7e323c0b7dd1de899925ca06543467625"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "26147bbb43bd60e13cda07223b3d0e35a4bf887655d35a87a44f0d5234c4d729976148c42624044006a7f8dcb9c8a35348e19883565fb7323a33e8965ce80b2f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a87133149b766315b64de239988ce80604f58b2d6be06db8af7f4867eb4f421f2ef22447d36a10223d43b067096d2c0f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.grpc/grpc-api@1.53.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-api@1.53.0?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-context",
+      "version": "1.53.0",
+      "description": "gRPC: Context",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0e533dab421866b4476d79606b6b16f3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "70aa77c3e715b6f22a42c466eb2f48031bc468fb"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2a6431b5e7bca085b5abd844e30f1270e070c1a179d06b2ea3f83d5f60cc251a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a0d74215d4833096cf5b469eef492ac15fc8a5a2aa1c79315e22def3839878431c689389b03931e125ea98c3df3e2bbd4797faa442b9d125fcf1d4104c84ae66"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "75674d12cebe6305c02b15a5bc6995853a6d5c9827ff81a6bac1d8e05e1effe679b3f0a3adfbc6f34510596b9e9a9b4d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.grpc/grpc-context@1.53.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-context@1.53.0?type=jar"
+    },
+    {
+      "publisher": "Google LLC",
+      "group": "com.google.api.grpc",
+      "name": "proto-google-common-protos",
+      "version": "2.9.0",
+      "description": "PROTO library for proto-google-common-protos",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1ed1601165fd88b371b1f3d8a2e480d6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e4ada41aaaf6ecdedf132f44251d0d50813f7f90"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0d830380ec66bd7e25eee63aa0a5a08578e46ad187fb72d99b44d9ba22827f91"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d52de131cebc0120860effd8a3a0a0a5c0e5744047a3ec47d1e7a982463f0f66131bdcf35f0c49d0dc9d0938e63a3961b6dab6159261a9713da12affa23faf57"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "00cb182ade91d9bd6446970307a698eaa6ac1e618b87d9d2ed8a27cb71ccb5cb0b47c08aed9beeb5182df7cf14d960a9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.api.grpc/proto-google-common-protos@2.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.api.grpc/proto-google-common-protos@2.9.0?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-protobuf-lite",
+      "version": "1.53.0",
+      "description": "gRPC: Protobuf Lite",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "22fe62214e7fa73c39ba700c334731ee"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e54a4ff36048a5a28d033791187b985dc5abbe73"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0e0b234188894ae282f770f85f717f3a2376b5afb5f80c00d664de22fa6cdaa8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2e6122801b0a9a602985901a304adcc8bc322e2b9be204c9411a831eca43dd2d6be696c66473de300dfe49d675fb2505951185eeabd574ada95c6072bc7bd4ee"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "93ca8fd5595819f2b2b4a148873eee018b014fc80987898da357c8cdb3fe193fc534d498a469a23121194dc1b74e6eaf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.grpc/grpc-protobuf-lite@1.53.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-protobuf-lite@1.53.0?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-stub",
+      "version": "1.53.0",
+      "description": "gRPC: Stub",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fc233905eb6e2c2d3f8628f4d4e5e5d2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "391663182785fdb6f92486f432e927cff60c6bcf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f69f8819dd26266e0d8ef62a0f1473894fbdbab9ea459f977037dbc3bc9cf6e4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "08c84ebbe6073075060d1215a76519cde126d8c1a2464b3b82f694814413a9905b6aeeb070bffbcb244a698a3839ea6a78f473504558e37a1b3503ea9cc6e76e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ffe228dcbf7f26d6ba87844e4d911767db5d2b2c123f73da925305824f2af009a6fa3f85824d8bddddf2dc8cfe6c500d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.grpc/grpc-stub@1.53.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-stub@1.53.0?type=jar"
+    },
+    {
+      "group": "com.google.protobuf",
+      "name": "protobuf-java",
+      "version": "3.16.3",
+      "description": "Core Protocol Buffers library. Protocol Buffers are a way of encoding structured data in an efficient yet extensible format.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "64e1c03215de2564e94caa089edf846c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0c5a5719be44c6cd94e478bfe17c4cbe4b0948f4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6d3758b483e1ac7505649371a5b058a717260ef470100fefad7a1e2aba75e06f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a39a05e8374bb6fae5ef7c0927f193d4aad194d5c49a59c41793e2c6ac3b74df1cff4f510149b24599f931788d5811c17546b51df3784520bc641eeb1ffb24ad"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ec21e5dfdcbc2437b1958f1136d3ca5d8ce012bf501ea1d3e4320b8f014fb489c0113dc7ff3be36a80541853966bc637"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.protobuf/protobuf-java@3.16.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.protobuf/protobuf-java@3.16.3?type=jar"
+    },
+    {
+      "group": "org.dom4j",
+      "name": "dom4j",
+      "version": "2.1.3",
+      "description": "flexible XML framework for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "41efcf234c5a05a8c590f9b51d53ca66"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a75914155a9f5808963170ec20653668a2ffd2fd"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "549f3007c6290f6a901e57d1d331b4ed0e6bf7384f78bf10316ffceeca834de6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c17d210d2a3d304ae03f725fcc6644e44185c945807f4980681972cbff946b5468d1dec84eb4f660627ee1f86ad4b8372990cd63ab956d4eb75a22d20dbd9cd1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "930553b442d977537ccc76cf230d28f4c41d19ff438a5a33481942c3cc4dbe42378180c5cfdaf3872a0a8ec5e3518bb5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.dom4j/dom4j@2.1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.dom4j/dom4j@2.1.3?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.curator",
+      "name": "curator-framework",
+      "version": "4.2.0",
+      "description": "High-level API that greatly simplifies using ZooKeeper.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c2f367c709f86c66eff86f3f6bae75aa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5b1cc87e17b8fe4219b057f6025662a693538861"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a2fee0f69261bd1cd2428880395b272d5b4652311b706df9f35278558b1c0573"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "66be718c33e5392f74e299f8e4ce278bd20c7e9b1f4316a68882bd56d8fedb571d937b2bc6d0bacb013062aae35d92565713f1dac9dfd2313696c9e7c2c1cca8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8e1023e1c9169d3767a32b5003e2385a5d31938577d26a020f2db3e02d54d692ec94fc4e1d6943b86f200dd20485a980"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.curator/curator-framework@4.2.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.curator/curator-framework@4.2.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.curator",
+      "name": "curator-client",
+      "version": "4.2.0",
+      "description": "Low-level API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f506448a6bbd0f85e738811f9db387e5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d5d50930b8dd189f92c40258a6ba97675fea3e15"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "67f238d8fb27f1aa271ffdf86aac2a16e0ef0898545fe3287adc6a29a05e604d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a73eceaa1ad24cf65b7f990fc7db05c76b3dac9db1a13dc079058bf589a4d9e13d412e62efca4ad8174633e98a6fbc68aca6be103aaa31a19ea78242e688c77a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fc989f54a81f7485f95f621ad927e36160d0b88ea49e156a8c53f94bc6c90479b11444017b8112ecbd361635e9ad3d1e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.curator/curator-client@4.2.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.curator/curator-client@4.2.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.curator",
+      "name": "curator-recipes",
+      "version": "4.2.0",
+      "description": "All of the recipes listed on the ZooKeeper recipes doc (except two phase commit).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "dfe3f5194166786f7a1736813dea9952"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7f775be5a7062c2477c51533b9d008f70411ba8e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f2c0f6cd57042d6aba7b8222df422edc59b62e25fa89c1305e59dc6cfd9e59d3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2d1ac37cf5629ee02a715ea34a95db4110504bd88390b6963a9ff6677afb8fccfb2f1d9ac076d9bbbef105570f5ca5a54463a37acfad110e6a4ac3deb83d5a55"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9f8a5d432fc873b65e7c4dca75e12b5aef543fe45b4bc84f0d79db60ae5a1943cb8150a4a0e8fa73e71720001263c594"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.curator/curator-recipes@4.2.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.curator/curator-recipes@4.2.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.curator",
+      "name": "curator-test",
+      "version": "2.11.0",
+      "description": "Unit testing utilities.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ed02ba47fef2516a0166f5785482f307"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "681e21e255f01277a3a1f4d92af01e8a8039bf15"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "87d8e9a9b465196e275f1b7773b662b635f74dd6f4b0702c19447d0a40f6f7bc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "95523bd4b84ac5f8d0228e9cb51605134b89d7ff4f706d147733bc9849af6e8baa8ea00c5dd5b4d6f113bf3e4a21b050c96e8c9e90e877936a783987a45b57d8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e059d8a934bcabe9f50757dd8488dfeeddee0ed33d223c6a3cb33019c7022e320014b72fa72ff7ac0c226e844aea73a1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.curator/curator-test@2.11.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.curator/curator-test@2.11.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-math",
+      "version": "2.2",
+      "description": "The Math project is a library of lightweight, self-contained mathematics and statistics components addressing the most common practical problems not immediately available in the Java programming language or commons-lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4b65633769a2d3c532c86188648bb380"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4877b85d388275f994a5cfc7eceb73a8045d3006"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "15993bb2a3cf50f3291b40fc980a3166a0984e7b5f1abbe5232151fd94954584"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f444ead8d025d92ebacc05a366cdfd6f3c9b9788f36961cc66a4c71846b9e953a586268c23268a7a8b9561159fc38f7478daea8142b3b55fb3a8dea756720ab6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "56dde9ba9689a3efae9165010b08469108f4971542809b52facc348a841dbed76d83b5fe218ca24db6d8276f45e39458"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-math@2.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math@2.2?type=jar"
+    },
+    {
+      "group": "org.apache.zookeeper",
+      "name": "zookeeper",
+      "version": "3.4.12",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cce8df8d83715c0b80a8bd54a2a3299a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "cc9c95b358202be355af8abddeb6105f089b1a8c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f8a7e8cb7073603036cec7166aef7df9c9fcc471c2ef58b4776a895313e4e1e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c10df22193579d218e2eedf1ebf1374d507ac22abb27b92fd087a5706982d62050b15d9c8c2d6a080539306bebbb9a451a263bd77320f3898fe9102652c4145a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "72ef17d42efe1d221e296d51814c0d51aaeeec8e98c27fd3669d5e21a72f5ebb78158e52ee9371fa4693d66f542e9325"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.zookeeper/zookeeper@3.4.12?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.zookeeper/zookeeper@3.4.12?type=jar"
+    },
+    {
+      "group": "jline",
+      "name": "jline",
+      "version": "0.9.94",
+      "description": "JLine is a java library for reading and editing user input in console applications. It features tab-completion, command history, password masking, customizable keybindings, and pass-through handlers to use to chain to other console applications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "46235c960277206f00fe24714437bc89"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "99a18e9a44834afdebc467294e1138364c207402"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d8df0ffb12d87ca876271cda4d59b3feb94123882c1be1763b7faf2e0a0b0cbb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "99a9790453eb6f992d574ab6c31e30ecd5055d3ff80fb2ee2f266c4504931a2542da40ecfafd7392f8eb967aaa69a5a7b0b8e076f527dd3c85636e9af7da1983"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2a6d82cfd2c6fc350973929726485547cc7d772868967e260738caf1634ea1078b6eefca99b77714e31c8e14ab81e263"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jline/jline@0.9.94?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jline/jline@0.9.94?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.yetus",
+      "name": "audience-annotations",
+      "version": "0.5.0",
+      "description": "Annotations for defining API boundaries and tools for managing javadocs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "032788f0841d26b027957fe91f2cd696"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "55762d3191a8d6610ef46d11e8cb70c7667342a3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c82631f06c75d46bf6524d95f0d6c2e3aef1b3eb4a7b584ca296624ef0d474be"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7c05f699ba6d63053d513dfc1bdd893f5a76f9973d2bf366c31a5eb99f9954521cb58db0f7d1274fddf2dd39dacbcde6907d5ffc8afc728c91817d2e99ee2a96"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3e2b37e3c3e11a760663b9e4c08c5227d08c3d0924f581284d20afb9361bfb58e4052c255cb5f647b1ae1a2bffc3d10c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.yetus/audience-annotations@0.5.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.yetus/audience-annotations@0.5.0?type=jar"
+    },
+    {
+      "publisher": "The Netty Project",
+      "group": "io.netty",
+      "name": "netty",
+      "version": "3.10.6.Final",
+      "description": "The Netty project is an effort to provide an asynchronous event-driven network application framework and tools for rapid development of maintainable high performance and high scalability protocol servers and clients. In other words, Netty is a NIO client server framework which enables quick and easy development of network applications such as protocol servers and clients. It greatly simplifies and streamlines network programming such as TCP and UDP socket server.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e9cdf01138257f48d796fb2cf67af53e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "18ed04a0e502896552854926e908509db2987a00"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8768a50fbe3d93a88d8e6000ea5d68e30f50dc915b3764c3c5870f70c4fb3b49"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "37cdb98e11b42006fbb26a1c6871261d8e8cb3254183116a550d4971171f576417392395fa0168c68751078148d177af9374ee0f542af527f57531773c62cbc5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7c445aae5d4dd35c2fc8e236589f5711496a4a7ca2a8a4eb47f9359d39db7789f20b0c67f1c28bacf75c2680ba7cbc1e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.netty/netty@3.10.6.Final?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/io.netty/netty@3.10.6.Final?type=jar"
+    },
+    {
+      "publisher": "Joda.org",
+      "group": "joda-time",
+      "name": "joda-time",
+      "version": "2.9.3",
+      "description": "Date and time library to replace JDK date handling",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9ffc66df25680a22463b41de17b3be5d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9e46be514a4ed60bcfbaaba88a3c668cf30476ab"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a05f5b8b021802a71919b18702aebdf286148188b3ee9d26e6ec40e8d0071487"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0d3993b75476050b876e5ead8a85b6db04a5cc586bd4011375b529cfac740a76b268839f5b82c3acc894fca1b583c2d6837f466b224bc262dd6db105d6b2c40d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f59650b9796c548ab07c7301d0a6f898e49f1184a86a83f60854fc92cede6d7b5444768d8a5055eab6f451f3bdbad4f0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/joda-time/joda-time@2.9.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/joda-time/joda-time@2.9.3?type=jar"
+    },
+    {
+      "group": "org.mockito",
+      "name": "mockito-core",
+      "version": "1.9.5",
+      "description": "Mock objects library for java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6f73cf04a56eb60aaa996506e7c10fc7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c3264abeea62c4d2f367e21484fbb40c7e256393"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f97483ba0944b9fa133aa29638764ddbeadb51ec3dbc02074c58fa2caecd07fa"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d50a1b5d3e193d2ba225f40c5fe9179711bd68393493be705139cb8820d1d32be6d4fce973d7e6e25aa9bf6adac28569f5999b374f0326d8b2aa76b2ae68d448"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bc14b7a8eb30d661537c333a12860a29f7b9949a960185cd344fe8e0e74d96979d243b1e80bca0320436d0e9be12c4eb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mockito/mockito-core@1.9.5?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mockito/mockito-core@1.9.5?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "commons-lang",
+      "name": "commons-lang",
+      "version": "2.6",
+      "description": "Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4d5c1693079575b362edf41500630bbd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0ce1edb914c94ebc388f086c6827e8bdeec71ac2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "50f11b09f877c294d56f24463f47d28f929cf5044f648661c0f0cfbae9a2f49c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4a5a3dbe4941c645e2cca068cca5c1882cfe988b02e7cd981d1e51784900767d1deab0e0e0566f559c9fcabb4a180e436d5bb948902d4f4106f37360466afb42"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9725bc421adc1dbcd6f937eca0f3075d186a2b353ece4cef66b0fe81bb8d3f7d7641c43e86d657ef526c719f0c2a8c90"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-lang/commons-lang@2.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-lang/commons-lang@2.6?type=jar"
+    },
+    {
+      "group": "com.sun.tools.btrace",
+      "name": "btrace-client",
+      "version": "1.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "278e1cfddd35c5aa3eb2f18bc33c75b6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "91303af9317ff36a5bc92a73e108f05f7a273072"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8fd059c5b07de771cfcd9a56e7a06a788058d17b172a130a9c5d5aa659f9ff9f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "93eed5755e11b4f166b2d2dd48315bd744b048210b22efc9a16b6065160ff69e370b182daf4acede3550a8950fd4eb261dbd0f450529754f95a34611df4e9a4c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "266b2afbcafe3e78fb100f85a22f3dc67d71089defe68944d194a43c06e74e096d7d521183def8f265b2d54baf1325e8"
+        }
+      ],
+      "licenses": [],
+      "purl": "pkg:maven/com.sun.tools.btrace/btrace-client@1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.sun.tools.btrace/btrace-client@1.2?type=jar"
+    },
+    {
+      "group": "io.jaegertracing",
+      "name": "jaeger-client",
+      "version": "1.1.0",
+      "description": "Jaeger Java bindings for OpenTracing API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "108cdaf757174fb3a65f64d311d4af1e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "22ef5088710d23653367baabc346ff6aa102089f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "827c02a7ee3a3dcfa0368d05fb3d8f3d2d27500e60af1ce2aaf4a524af3c1f8b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0ce07b0f5278e7b9e6455f29b8684127ee6983fa1dbac35ff7b0e7d32c68bb342d7239260e5c70cdc053c3636326a88c38e9330fa1727d7b640b047836aa7093"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b73f0d451049c9aa92ee2edae0a1cd7f344d9e045d28aa06a2ee507e85f58702995f789d9fab29dcd0755a37f9cc7c7e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.jaegertracing/jaeger-client@1.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.jaegertracing/jaeger-client@1.1.0?type=jar"
+    },
+    {
+      "group": "io.jaegertracing",
+      "name": "jaeger-thrift",
+      "version": "1.1.0",
+      "description": "Jaeger Java bindings for OpenTracing API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "48e785bc865de6d7e46b9b1f73fa5b77"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8ca3a1dfd69f9900d3541532fdc767ad24d6c88b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2a40aa43000c631554e166fb74d0436835b8f27c5a41d7cb8418318e5e191dfa"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "67c65248e86a5bae4f02cebaeaee32545d01c32cec8ec991570620666e062817dbccf2a08eb57f0afeb26b0eab53638140e23b1fc48131b66b8c532c60fea388"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "107a10bfddec8d53500d91544469c411b9cea4e1f0b8047f18f200eb39b41cd2289f8df7fd25bb880845d6b7d14735dc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.jaegertracing/jaeger-thrift@1.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.jaegertracing/jaeger-thrift@1.1.0?type=jar"
+    },
+    {
+      "group": "org.apache.thrift",
+      "name": "libthrift",
+      "version": "0.13.0",
+      "description": "Thrift is a software framework for scalable cross-language services development.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "31132a57eacc3e7cd2b7af626b5f1ff9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0e5af3b6dc164eb2c699b70bf67a0babef507faf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f261ec1cfb7452e25c584cb4440389dffce59a6d38dfe91d12ec790594629b6e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0116d91c18d206f1a65c870269d165f3ce70a6c6f78a54e1ab2061d7ac111cf25fec2e60834f39c100f2cec607b510d3bc9cf77fd63f454448c843dcaeac5dcc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8a5064849bd8b3e1aa11866f265664e928d492112de6cbc4c9dd13df6a5d970e98ea09205fca43bc18f70ab736185058"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.thrift/libthrift@0.13.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.thrift/libthrift@0.13.0?type=jar"
+    },
+    {
+      "publisher": "GlassFish Community",
+      "group": "javax.annotation",
+      "name": "javax.annotation-api",
+      "version": "1.3.2",
+      "description": "Common Annotations for the JavaTM Platform API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2ab1973eefffaa2aeec47d50b9e40b9d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "934c04d3cfef185a8008e7bf34331b79730a9d43"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e04ba5195bcd555dc95650f7cc614d151e4bcd52d29a10b8aa2197f3ab89ab9b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "679cf44c3b9d635b43ed122a555d570292c3f0937c33871c40438a1a53e2058c80578694ec9466eac9e280e19bfb7a95b261594cc4c1161c85dc97df6235e553"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fc0058495e54efb6e05a34e3ff422e7c8347bcc77d6d9b87e9253424968dee6ef6a215c318d7e54f8705276be81f0682"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "(CDDL-1.0 OR GPL-2.0-with-classpath-exception)"
+        }
+      ],
+      "purl": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar"
+    },
+    {
+      "group": "com.squareup.okhttp3",
+      "name": "okhttp",
+      "version": "4.2.2",
+      "description": "null",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "93468154bbc0e048492cd39f1055bde7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "39b5a2a8c5fd14fbb7d64c6c606819e3ede5afd2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5064182cff40b100ce57fbf3ce985e12e38cf4433724e81b175c1843eaecbb75"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2c854f97f7b967c8751f1ee64eb104bc02f57fdbeed1c3f1792890a3d56dab9630a533419551c421a9fac39b92eaebf69c561060613612e660a183dd41dae283"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "afe0201740fbbbf869c7eedc414e2a58d6b795b0424f6b7795a7286028ca8c1d30a772fc843e35dc333912dd58f5b432"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.okhttp3/okhttp@4.2.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.okhttp3/okhttp@4.2.2?type=jar"
+    },
+    {
+      "group": "com.squareup.okio",
+      "name": "okio",
+      "version": "2.2.2",
+      "description": "A modern I/O API for Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9e0be6e3ec7bf8c5ede2f329b4c50de6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "36f483536153f15339a8b48d508e22be7c9c531a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e58c97406a6bb1138893750299ac63c6aa04b38b6b49eae1bfcad1a63ef9ba1b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "93e7a41be44cc17fb500ea5cd84d515204c180aec934491d11fc6a71daea761fb0eecef865d6fd5c3d88aaf55dce3c2c424be5ba5d43bebf48d05f1fa63fa8a7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "eabf6f82fa1e2824431af3869c3487de2987fcc10f713d365360b6439e5d0482439ccb6aaa9f1ec64809a896eaa59e60"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup.okio/okio@2.2.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup.okio/okio@2.2.2?type=jar"
+    },
+    {
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib",
+      "version": "1.3.50",
+      "description": "Kotlin Standard Library for JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "99ff15c1ebad291873bb7d93a27ff0f2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b529d1738c7e98bbfa36a4134039528f2ce78ebf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e6f05746ee0366d0b52825a090fac474dcf44082c9083bbb205bd16976488d6c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d99670ca927d0e1b4d3fdcbd1fe549405a9e7b90485b7aa8469493f5a0c5a46ff23b7d4cddfa505deaf62720aa2ca91485c9180d2a5346ba4e7c046e25a9fa4b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dc82d9cad557dd4c3e6e003cfccef3c12d0acfda458704dfe3f77945a740ca2180272dd1fdd4318ea8e98d7f444d5b8c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.3.50?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.3.50?type=jar"
+    },
+    {
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib-common",
+      "version": "1.3.50",
+      "description": "Kotlin Common Standard Library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "42dbb03a04cbcf11a64cc84ce6343324"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3d9cd3e1bc7b92e95f43d45be3bfbcf38e36ab87"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8ce678e88e4ba018b66dacecf952471e4d7dfee156a8a819760a5a5ff29d323c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f436ecdc416af75217ea33431a6406deb58e08b92c9fb14356ae276e5e6ddb1f4af40f5c627c4dcb1099ddf9b1605b4464ad90c8047d22468b8b7c398ee251f8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "082d5dabd4209a15a0c11b45d033be6930b2c77c41c300d1264f76e75aa807e61e7d2f4dd29948aa50f3af8a7a125477"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.3.50?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.3.50?type=jar"
+    },
+    {
+      "group": "org.jetbrains",
+      "name": "annotations",
+      "version": "13.0",
+      "description": "A set of annotations used for code inspection support and code documentation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f4fb462172517b46b6cd90003508515a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "919f0dfe192fb4e063e7dacadee7f8bb9a2672a9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5622d0ffe410e7272e2bb9fae1006caedeb86d0c62d2d9f3929a3b3cdcdef1963218fcf0cede82e95ef9f4da3ed4a173fa055ee6e4038886376181e0423e02ff"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6bcde3a6e471d416522e6288474bc4f9115e2e8abf8ce5d300829bee4aa98dff73be7d8c6f0607f3d6d423c7f5abbf90"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jetbrains/annotations@13.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jetbrains/annotations@13.0?type=jar"
+    },
+    {
+      "group": "io.jaegertracing",
+      "name": "jaeger-core",
+      "version": "1.1.0",
+      "description": "Jaeger Java bindings for OpenTracing API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b1a01f6fef959640889afe70ca0f6d60"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b10186234b35da9c658d40eef9be160f19d89105"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ab944d0d8d04dbc9c67eeeab1f3c583b823c31c4404a91ada3f35c98a26dccb9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9a308b93d09b4624b481f8612c55398d5df992783c39ab662441dc7e1410f4289686795e32f5fdaefc391480348f4ce1fcd247d88889f85df230feecf33663c6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6bcf926b07cbd468a4a8774f467273814da451030799f9e17c19f8e836870133d44783efebd245a9fa5f3b1986cca222"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.jaegertracing/jaeger-core@1.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.jaegertracing/jaeger-core@1.1.0?type=jar"
+    },
+    {
+      "publisher": "OpenTracing",
+      "group": "io.opentracing",
+      "name": "opentracing-api",
+      "version": "0.33.0",
+      "description": "OpenTracing Java API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "bfec41592934f8a1f3e782ff2967c985"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "67336cfb9d93779c02e1fda4c87801d352720eda"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4534541b8e9f41a17bcdf1d09affe45b98c13574db6e529a93a58264b9472c7c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "931197ca33e509570e389cd163af96e277bb3635f019e34e2fc97d3fa9c34bb9042f25b2ba8aa59f8516cc044ec3e9584462601b8aa5f954bbc6ad88e5fbe5cd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "40cecdf9b5b85090c64750949de1c3c0e534904f6a82b4e325cfa8d54ed227c258e26e9b90ded0ecdd8ce06a2f4d76c3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentracing/opentracing-api@0.33.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentracing/opentracing-api@0.33.0?type=jar"
+    },
+    {
+      "publisher": "OpenTracing",
+      "group": "io.opentracing",
+      "name": "opentracing-util",
+      "version": "0.33.0",
+      "description": "OpenTracing utilities",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4256987096519a45c4b781fca070a15c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "132630f17e198a1748f23ce33597efdf4a807fb9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "22c5dfbb9b0e2f08f7371bf3d68372c7604c804d3129499b43f37a8877c4379e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fbba29ff3d6018561077e9539ad9b72876424600eca3addb6a26981a4a3e52cb3dfd30f27945aff2b6c222c42454ce3ba67597171fd809a74c65b920f3a47c7a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "78b82902617ad05d422f2fadf9bc8dc5278fb469c4f15b368dfa5df374e9554e7600666819df7583fa5491527240d913"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentracing/opentracing-util@0.33.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentracing/opentracing-util@0.33.0?type=jar"
+    },
+    {
+      "publisher": "OpenTracing",
+      "group": "io.opentracing",
+      "name": "opentracing-noop",
+      "version": "0.33.0",
+      "description": "OpenTracing NoOp",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a65509c4cc3907bc0691c5141d3f1d2e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "074b9950a587f53fbdb48c3f1f84f1ece8c10592"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8529f91e10047b2b94cb21b50086a3d3913fa4da43594eddbd9ecf5917efe040"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c727bcf20504fa72bfc07456bdde3b0b50988632d85c7af78df742efd90a431c125f5d644273203fa211a62fc4a282455cf281c7c82b82df4695afbc5488577f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "06cc99bd895a70373944254c106ae5d98ddd2ecab4e03e3069260ac464ee3222f784bb169d49c2a54e79b15a7f691e36"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentracing/opentracing-noop@0.33.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentracing/opentracing-noop@0.33.0?type=jar"
+    },
+    {
+      "group": "io.jaegertracing",
+      "name": "jaeger-tracerresolver",
+      "version": "1.1.0",
+      "description": "Jaeger Java bindings for OpenTracing API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2af930f45a619a87a637d27943ac0ee5"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9d653fce8497002fb38b49b56fa14444531c05e8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "41cdaa6741bed70bf9009bc0cd06f7d1ee105ecb0d3a13cf3c4e61d0a07de489"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c4500d5febdf2bec555421d42f8fe0a9b606de23685785e73fb2d08aec7c843582b4bf93c30d71cf94883f871a4986fbf1cb7d6f98cce371505d3b0e4bf597f8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "784f57b6557c456c57fa9061d3d651843cf57e0d1675221bff9ed0a8a34f41a1954f90d2df7cb2bb0eb60a9cbaf10e32"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.jaegertracing/jaeger-tracerresolver@1.1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.jaegertracing/jaeger-tracerresolver@1.1.0?type=jar"
+    },
+    {
+      "group": "io.opentracing.contrib",
+      "name": "opentracing-tracerresolver",
+      "version": "0.1.8",
+      "description": "Resolver API for OpenTracing Tracer implementations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "bdf12ded9b5616dbf97b222f586ed926"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8caff3fab2abecf6a63eaee6c3f298e9aeb50c89"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3e50e423e464f20f8e4030b8dfbf8ccf8c67f1ac25802af69d32e0e4f6974909"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5e4b91e5f0611e85d1a9ae63e6000cffe3fc9d8e15d08cdeaf1ad32d3b80a6f76e05bd61f8d282d0d2abf79592919bbcd77b1d5ba28d36ca0cdbbb7bd4474b9b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4e16bcf1bb707e46d66a718c254162d1d5e5c2954f28a6a1553d06cfbefb8ba6279b2a35c5060406cf731bd4b95577c0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.opentracing.contrib/opentracing-tracerresolver@0.1.8?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentracing.contrib/opentracing-tracerresolver@0.1.8?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.actiontech/dble@9.9.9.9?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.alibaba/druid@1.2.6?type=jar",
+        "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/com.google.protobuf/protobuf-java@3.16.3?type=jar",
+        "pkg:maven/com.lmax/disruptor@3.3.6?type=jar",
+        "pkg:maven/com.sun.tools.btrace/btrace-client@1.2?type=jar",
+        "pkg:maven/com.univocity/univocity-parsers@2.8.3?type=jar",
+        "pkg:maven/commons-lang/commons-lang@2.6?type=jar",
+        "pkg:maven/de.ruedigermoeller/fst@2.57?type=jar",
+        "pkg:maven/io.grpc/grpc-netty@1.53.0?type=jar",
+        "pkg:maven/io.grpc/grpc-protobuf@1.53.0?type=jar",
+        "pkg:maven/io.grpc/grpc-stub@1.53.0?type=jar",
+        "pkg:maven/io.jaegertracing/jaeger-client@1.1.0?type=jar",
+        "pkg:maven/joda-time/joda-time@2.9.3?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/net.sf.ehcache/ehcache-core@2.6.11?type=jar",
+        "pkg:maven/org.apache.curator/curator-framework@4.2.0?type=jar",
+        "pkg:maven/org.apache.curator/curator-recipes@4.2.0?type=jar",
+        "pkg:maven/org.apache.curator/curator-test@2.11.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.18.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.18.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.18.0?type=jar",
+        "pkg:maven/org.apache.zookeeper/zookeeper@3.4.12?type=jar",
+        "pkg:maven/org.dom4j/dom4j@2.1.3?type=jar",
+        "pkg:maven/org.iq80.leveldb/leveldb-api@0.7?type=jar",
+        "pkg:maven/org.iq80.leveldb/leveldb@0.7?type=jar",
+        "pkg:maven/org.mapdb/mapdb@1.0.7?type=jar",
+        "pkg:maven/org.mockito/mockito-core@1.9.5?type=jar",
+        "pkg:maven/org.quartz-scheduler/quartz@2.3.2?type=jar",
+        "pkg:maven/org.rocksdb/rocksdbjni@5.14.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.iq80.leveldb/leveldb@0.7?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/org.iq80.leveldb/leveldb-api@0.7?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.iq80.leveldb/leveldb-api@0.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+        "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+        "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+        "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+        "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@2.11.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.alibaba/druid@1.2.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.quartz-scheduler/quartz@2.3.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.sf.ehcache/ehcache-core@2.6.11?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.mapdb/mapdb@1.0.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.rocksdb/rocksdbjni@5.14.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/de.ruedigermoeller/fst@2.57?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.8?type=jar",
+        "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar",
+        "pkg:maven/org.objenesis/objenesis@2.5.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.8.8?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis@2.5.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.lmax/disruptor@3.3.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.18.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0?type=jar",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.18.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.18.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-1.2-api@2.18.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.univocity/univocity-parsers@2.8.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-netty@1.53.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/io.grpc/grpc-core@1.53.0?type=jar",
+        "pkg:maven/io.netty/netty-codec-http2@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-handler-proxy@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport-native-unix-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.perfmark/perfmark-api@0.25.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-core@1.53.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.android/annotations@4.1.1.4?type=jar",
+        "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/io.grpc/grpc-api@1.53.0?type=jar",
+        "pkg:maven/io.perfmark/perfmark-api@0.25.0?type=jar",
+        "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.21?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-api@1.53.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/io.grpc/grpc-context@1.53.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-context@1.53.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.android/annotations@4.1.1.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.21?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.perfmark/perfmark-api@0.25.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-http2@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec-http@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-handler@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-resolver@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-resolver@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-handler@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-resolver@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport-native-unix-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-transport-native-unix-common@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-http@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-handler@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-handler-proxy@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec-http@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec-socks@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-socks@4.1.79.Final?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-codec@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-common@4.1.79.Final?type=jar",
+        "pkg:maven/io.netty/netty-transport@4.1.79.Final?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-protobuf@1.53.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.api.grpc/proto-google-common-protos@2.9.0?type=jar",
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/com.google.protobuf/protobuf-java@3.16.3?type=jar",
+        "pkg:maven/io.grpc/grpc-api@1.53.0?type=jar",
+        "pkg:maven/io.grpc/grpc-protobuf-lite@1.53.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.protobuf/protobuf-java@3.16.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.api.grpc/proto-google-common-protos@2.9.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.protobuf/protobuf-java@3.16.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-protobuf-lite@1.53.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/io.grpc/grpc-api@1.53.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-stub@1.53.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/io.grpc/grpc-api@1.53.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.dom4j/dom4j@2.1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.curator/curator-framework@4.2.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.curator/curator-client@4.2.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.curator/curator-client@4.2.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.curator/curator-recipes@4.2.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apache.curator/curator-framework@4.2.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.curator/curator-test@2.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.guava/guava@29.0-jre?type=jar",
+        "pkg:maven/org.apache.commons/commons-math@2.2?type=jar",
+        "pkg:maven/org.javassist/javassist@3.21.0-GA?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math@2.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.zookeeper/zookeeper@3.4.12?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty@3.10.6.Final?type=jar",
+        "pkg:maven/jline/jline@0.9.94?type=jar",
+        "pkg:maven/org.apache.yetus/audience-annotations@0.5.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jline/jline@0.9.94?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.yetus/audience-annotations@0.5.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty@3.10.6.Final?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/joda-time/joda-time@2.9.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.mockito/mockito-core@1.9.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+        "pkg:maven/org.objenesis/objenesis@2.5.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/commons-lang/commons-lang@2.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.sun.tools.btrace/btrace-client@1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.jaegertracing/jaeger-client@1.1.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.jaegertracing/jaeger-core@1.1.0?type=jar",
+        "pkg:maven/io.jaegertracing/jaeger-thrift@1.1.0?type=jar",
+        "pkg:maven/io.jaegertracing/jaeger-tracerresolver@1.1.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.jaegertracing/jaeger-thrift@1.1.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.squareup.okhttp3/okhttp@4.2.2?type=jar",
+        "pkg:maven/io.jaegertracing/jaeger-core@1.1.0?type=jar",
+        "pkg:maven/org.apache.thrift/libthrift@0.13.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.jaegertracing/jaeger-core@1.1.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar",
+        "pkg:maven/io.opentracing/opentracing-api@0.33.0?type=jar",
+        "pkg:maven/io.opentracing/opentracing-util@0.33.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.opentracing/opentracing-api@0.33.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentracing/opentracing-util@0.33.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.opentracing/opentracing-api@0.33.0?type=jar",
+        "pkg:maven/io.opentracing/opentracing-noop@0.33.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.opentracing/opentracing-noop@0.33.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.opentracing/opentracing-api@0.33.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.thrift/libthrift@0.13.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.25?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.squareup.okhttp3/okhttp@4.2.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.squareup.okio/okio@2.2.2?type=jar",
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.3.50?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.squareup.okio/okio@2.2.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.3.50?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.3.50?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.3.50?type=jar",
+        "pkg:maven/org.jetbrains/annotations@13.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.3.50?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jetbrains/annotations@13.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.jaegertracing/jaeger-tracerresolver@1.1.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.jaegertracing/jaeger-core@1.1.0?type=jar",
+        "pkg:maven/io.opentracing.contrib/opentracing-tracerresolver@0.1.8?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.opentracing.contrib/opentracing-tracerresolver@0.1.8?type=jar",
+      "dependsOn": [
+        "pkg:maven/io.opentracing/opentracing-api@0.33.0?type=jar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Apache PDFBox parent                                               [pom]
+[INFO] Apache PDFBox io                                                [bundle]
+[INFO] Apache FontBox                                                  [bundle]
+[INFO] Apache XmpBox                                                   [bundle]
+[INFO] Apache PDFBox                                                   [bundle]
+[INFO] Apache PDFBox Debugger                                             [jar]
+[INFO] Apache PDFBox tools                                                [jar]
+[INFO] Apache PDFBox application                                          [jar]
+[INFO] Apache PDFBox Debugger application                                 [jar]
+[INFO] Apache PDFBox examples                                             [jar]
+[INFO] pdfbox-reactor                                                     [pom]
+[INFO] 
+[INFO] ------------------< org.apache.pdfbox:pdfbox-parent >-------------------
+[INFO] Building Apache PDFBox parent 4.0.0-SNAPSHOT                      [1/11]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox-parent ---
+[INFO] org.apache.pdfbox:pdfbox-parent:pom:4.0.0-SNAPSHOT
+[INFO] 
+[INFO] --------------------< org.apache.pdfbox:pdfbox-io >---------------------
+[INFO] Building Apache PDFBox io 4.0.0-SNAPSHOT                          [2/11]
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox-io ---
+[INFO] org.apache.pdfbox:pdfbox-io:bundle:4.0.0-SNAPSHOT
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.23.1:test
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:test - omitted for duplicate)
+[INFO] \- org.junit.jupiter:junit-jupiter:jar:5.11.0:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO]    |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO]    |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO]    |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-params:jar:5.11.0:test
+[INFO]    |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO]    |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    \- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO]       +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO]       |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO]       |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO]       |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]       +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO]       \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] 
+[INFO] ---------------------< org.apache.pdfbox:fontbox >----------------------
+[INFO] Building Apache FontBox 4.0.0-SNAPSHOT                            [3/11]
+[INFO] -------------------------------[ bundle ]-------------------------------
+Downloading from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox-io/4.0.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 782 B
+                   
+Downloaded from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox-io/4.0.0-SNAPSHOT/maven-metadata.xml (782 B at 177 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ fontbox ---
+[INFO] org.apache.pdfbox:fontbox:bundle:4.0.0-SNAPSHOT
+[INFO] +- org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.23.1:test
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:test - omitted for duplicate)
+[INFO] \- org.junit.jupiter:junit-jupiter:jar:5.11.0:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO]    |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO]    |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO]    |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-params:jar:5.11.0:test
+[INFO]    |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO]    |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    \- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO]       +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO]       |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO]       |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO]       |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]       +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO]       \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] 
+[INFO] ----------------------< org.apache.pdfbox:xmpbox >----------------------
+[INFO] Building Apache XmpBox 4.0.0-SNAPSHOT                             [4/11]
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ xmpbox ---
+[INFO] org.apache.pdfbox:xmpbox:bundle:4.0.0-SNAPSHOT
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.11.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.11.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] \- org.apache.logging.log4j:log4j-core:jar:2.23.1:test
+[INFO]    \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:test - omitted for duplicate)
+[INFO] 
+[INFO] ----------------------< org.apache.pdfbox:pdfbox >----------------------
+[INFO] Building Apache PDFBox 4.0.0-SNAPSHOT                             [5/11]
+[INFO] -------------------------------[ bundle ]-------------------------------
+Downloading from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/fontbox/4.0.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 780 B
+                   
+Downloaded from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/fontbox/4.0.0-SNAPSHOT/maven-metadata.xml (780 B at 1.4 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox ---
+[INFO] org.apache.pdfbox:pdfbox:bundle:4.0.0-SNAPSHOT
+[INFO] +- org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] +- org.apache.pdfbox:fontbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  +- (org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO] +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO] |  +- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO] |     \- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.11.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.11.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- com.googlecode.java-diff-utils:diffutils:jar:1.3.0:test
+[INFO] +- org.apache.pdfbox:jbig2-imageio:jar:3.0.4:test
+[INFO] +- org.mockito:mockito-core:jar:5.12.0:test
+[INFO] |  +- net.bytebuddy:byte-buddy:jar:1.14.15:test
+[INFO] |  +- net.bytebuddy:byte-buddy-agent:jar:1.14.15:test
+[INFO] |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] +- com.github.jai-imageio:jai-imageio-core:jar:1.4.0:test
+[INFO] +- com.github.jai-imageio:jai-imageio-jpeg2000:jar:1.4.0:test
+[INFO] |  \- (com.github.jai-imageio:jai-imageio-core:jar:1.4.0:test - omitted for duplicate)
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] \- org.apache.logging.log4j:log4j-core:jar:2.23.1:test
+[INFO]    \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:test - omitted for duplicate)
+[INFO] 
+[INFO] -----------------< org.apache.pdfbox:pdfbox-debugger >------------------
+[INFO] Building Apache PDFBox Debugger 4.0.0-SNAPSHOT                    [6/11]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox/4.0.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 779 B
+                   
+Downloaded from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox/4.0.0-SNAPSHOT/maven-metadata.xml (779 B at 1.4 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox-debugger ---
+[INFO] org.apache.pdfbox:pdfbox-debugger:jar:4.0.0-SNAPSHOT
+[INFO] +- org.apache.pdfbox:pdfbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  +- org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  +- org.apache.pdfbox:fontbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  +- (org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] +- info.picocli:picocli:jar:4.7.6:compile
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.23.1:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] +- org.apache.pdfbox:jbig2-imageio:jar:3.0.4:compile
+[INFO] +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO] |  +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO] |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO] |     \- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] +- com.github.jai-imageio:jai-imageio-core:jar:1.4.0:test
+[INFO] \- com.github.jai-imageio:jai-imageio-jpeg2000:jar:1.4.0:test
+[INFO]    \- (com.github.jai-imageio:jai-imageio-core:jar:1.4.0:test - omitted for duplicate)
+[INFO] 
+[INFO] -------------------< org.apache.pdfbox:pdfbox-tools >-------------------
+[INFO] Building Apache PDFBox tools 4.0.0-SNAPSHOT                       [7/11]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox-debugger/4.0.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 788 B
+                   
+Downloaded from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox-debugger/4.0.0-SNAPSHOT/maven-metadata.xml (788 B at 877 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox-tools ---
+[INFO] org.apache.pdfbox:pdfbox-tools:jar:4.0.0-SNAPSHOT
+[INFO] +- org.apache.pdfbox:pdfbox-debugger:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  +- org.apache.pdfbox:pdfbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  +- org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.pdfbox:fontbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  +- (org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  +- (info.picocli:picocli:jar:4.7.6:compile - omitted for duplicate)
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-core:jar:2.23.1:compile
+[INFO] |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  +- org.apache.pdfbox:jbig2-imageio:jar:3.0.4:compile
+[INFO] |  \- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO] |     +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO] |     \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO] |        \- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] +- info.picocli:picocli:jar:4.7.6:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.11.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.11.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- com.github.jai-imageio:jai-imageio-core:jar:1.4.0:test
+[INFO] \- com.github.jai-imageio:jai-imageio-jpeg2000:jar:1.4.0:test
+[INFO]    \- (com.github.jai-imageio:jai-imageio-core:jar:1.4.0:test - omitted for duplicate)
+[INFO] 
+[INFO] --------------------< org.apache.pdfbox:pdfbox-app >--------------------
+[INFO] Building Apache PDFBox application 4.0.0-SNAPSHOT                 [8/11]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox-tools/4.0.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 785 B
+                   
+Downloaded from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/pdfbox-tools/4.0.0-SNAPSHOT/maven-metadata.xml (785 B at 232 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox-app ---
+[INFO] org.apache.pdfbox:pdfbox-app:jar:4.0.0-SNAPSHOT
+[INFO] +- org.apache.pdfbox:pdfbox-tools:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  +- org.apache.pdfbox:pdfbox-debugger:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  +- org.apache.pdfbox:pdfbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  +- org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.pdfbox:fontbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  |  +- (org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  +- (info.picocli:picocli:jar:4.7.6:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] |  |  +- org.apache.logging.log4j:log4j-core:jar:2.23.1:compile
+[INFO] |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.pdfbox:jbig2-imageio:jar:3.0.4:compile
+[INFO] |  |  \- (org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] |  +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] |  \- info.picocli:picocli:jar:4.7.6:compile
+[INFO] +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO] |  +- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO] |     \- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] \- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO] 
+[INFO] -------------------< org.apache.pdfbox:debugger-app >-------------------
+[INFO] Building Apache PDFBox Debugger application 4.0.0-SNAPSHOT        [9/11]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ debugger-app ---
+[INFO] org.apache.pdfbox:debugger-app:jar:4.0.0-SNAPSHOT
+[INFO] \- org.apache.pdfbox:pdfbox-debugger:jar:4.0.0-SNAPSHOT:compile
+[INFO]    +- org.apache.pdfbox:pdfbox:jar:4.0.0-SNAPSHOT:compile
+[INFO]    |  +- org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile
+[INFO]    |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO]    |  +- org.apache.pdfbox:fontbox:jar:4.0.0-SNAPSHOT:compile
+[INFO]    |  |  +- (org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO]    |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO]    |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO]    +- info.picocli:picocli:jar:4.7.6:compile
+[INFO]    +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO]    +- org.apache.logging.log4j:log4j-core:jar:2.23.1:compile
+[INFO]    |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO]    +- org.apache.pdfbox:jbig2-imageio:jar:3.0.4:compile
+[INFO]    \- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO]       +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO]       \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO]          \- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] 
+[INFO] -----------------< org.apache.pdfbox:pdfbox-examples >------------------
+[INFO] Building Apache PDFBox examples 4.0.0-SNAPSHOT                   [10/11]
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/xmpbox/4.0.0-SNAPSHOT/maven-metadata.xml
+Progress (1): 779 B
+                   
+Downloaded from apache.snapshots: https://repository.apache.org/snapshots/org/apache/pdfbox/xmpbox/4.0.0-SNAPSHOT/maven-metadata.xml (779 B at 355 B/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox-examples ---
+[INFO] org.apache.pdfbox:pdfbox-examples:jar:4.0.0-SNAPSHOT
+[INFO] +- org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile
+[INFO] +- org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile
+[INFO] |  +- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] |  \- org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile
+[INFO] |     \- (org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] +- org.apache.pdfbox:pdfbox-tools:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  +- org.apache.pdfbox:pdfbox-debugger:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  +- org.apache.pdfbox:pdfbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  +- org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.pdfbox:fontbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  |  |  |  +- (org.apache.pdfbox:pdfbox-io:jar:4.0.0-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  +- (info.picocli:picocli:jar:4.7.6:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.logging.log4j:log4j-core:jar:2.23.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.pdfbox:jbig2-imageio:jar:3.0.4:compile
+[INFO] |  |  \- (org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile - omitted for duplicate)
+[INFO] |  +- commons-io:commons-io:jar:2.16.1:compile
+[INFO] |  \- info.picocli:picocli:jar:4.7.6:compile
+[INFO] +- org.apache.pdfbox:xmpbox:jar:4.0.0-SNAPSHOT:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] +- org.apache.lucene:lucene-core:jar:9.9.1:compile
+[INFO] +- org.apache.lucene:lucene-analysis-common:jar:9.9.1:compile
+[INFO] |  \- (org.apache.lucene:lucene-core:jar:9.9.1:compile - omitted for duplicate)
+[INFO] +- org.apache.ant:ant:jar:1.10.14:compile
+[INFO] |  \- org.apache.ant:ant-launcher:jar:1.10.14:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.11.0:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.11.0:test
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.11.0:test
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.11.0:test
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.11.0:test
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.11.0:test - omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.11.0:test - omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- javax.servlet:javax.servlet-api:jar:4.0.1:test
+[INFO] +- org.apache.geronimo.specs:geronimo-jaxrs_1.1_spec:jar:1.0:test
+[INFO] +- commons-net:commons-net:jar:3.11.1:test
+[INFO] +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] +- org.apache.logging.log4j:log4j-core:jar:2.23.1:compile
+[INFO] |  \- (org.apache.logging.log4j:log4j-api:jar:2.23.1:compile - omitted for duplicate)
+[INFO] \- org.verapdf:validation-model:jar:1.26.1:test
+[INFO]    +- org.verapdf:parser:jar:1.26.1:test
+[INFO]    +- org.verapdf:pdf-model:jar:1.26.1:test
+[INFO]    +- org.verapdf:core:jar:1.26.1:test
+[INFO]    |  +- (org.verapdf:pdf-model:jar:1.26.1:test - omitted for duplicate)
+[INFO]    |  +- org.verapdf:verapdf-xmp-core:jar:1.26.1:test
+[INFO]    |  +- org.mozilla:rhino:jar:1.7.13:test
+[INFO]    |  +- javax.xml.bind:jaxb-api:jar:2.4.0-b180830.0359:test
+[INFO]    |  |  \- javax.activation:javax.activation-api:jar:1.2.0:test
+[INFO]    |  +- com.sun.xml.bind:jaxb-impl:jar:2.3.2:test
+[INFO]    |  +- com.sun.xml.bind:jaxb-core:jar:2.3.0.1:test
+[INFO]    |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:test
+[INFO]    |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.0:test
+[INFO]    |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.14.0:test
+[INFO]    |  \- net.java.dev.stax-utils:stax-utils:jar:20070216:test
+[INFO]    +- org.verapdf:feature-reporting:jar:1.26.1:test
+[INFO]    |  +- (org.verapdf:parser:jar:1.26.1:test - omitted for duplicate)
+[INFO]    |  +- (org.verapdf:core:jar:1.26.1:test - omitted for duplicate)
+[INFO]    |  +- (javax.xml.bind:jaxb-api:jar:2.3.1:test - omitted for conflict with 2.4.0-b180830.0359)
+[INFO]    |  +- (com.sun.xml.bind:jaxb-impl:jar:2.3.2:test - omitted for duplicate)
+[INFO]    |  \- (com.sun.xml.bind:jaxb-core:jar:2.3.0.1:test - omitted for duplicate)
+[INFO]    \- org.verapdf:metadata-fixer:jar:1.26.1:test
+[INFO]       +- (org.verapdf:parser:jar:1.26.1:test - omitted for duplicate)
+[INFO]       +- (org.verapdf:verapdf-xmp-core:jar:1.26.1:test - omitted for duplicate)
+[INFO]       \- (org.verapdf:core:jar:1.26.1:test - omitted for duplicate)
+[INFO] 
+[INFO] ------------------< org.apache.pdfbox:pdfbox-reactor >------------------
+[INFO] Building pdfbox-reactor 4.0.0-SNAPSHOT                           [11/11]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ pdfbox-reactor ---
+[INFO] org.apache.pdfbox:pdfbox-reactor:pom:4.0.0-SNAPSHOT
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for pdfbox-reactor 4.0.0-SNAPSHOT:
+[INFO] 
+[INFO] Apache PDFBox parent ............................... SUCCESS [  0.735 s]
+[INFO] Apache PDFBox io ................................... SUCCESS [  0.380 s]
+[INFO] Apache FontBox ..................................... SUCCESS [  4.596 s]
+[INFO] Apache XmpBox ...................................... SUCCESS [  0.010 s]
+[INFO] Apache PDFBox ...................................... SUCCESS [  0.612 s]
+[INFO] Apache PDFBox Debugger ............................. SUCCESS [  0.566 s]
+[INFO] Apache PDFBox tools ................................ SUCCESS [  0.919 s]
+[INFO] Apache PDFBox application .......................... SUCCESS [  3.389 s]
+[INFO] Apache PDFBox Debugger application ................. SUCCESS [  0.007 s]
+[INFO] Apache PDFBox examples ............................. SUCCESS [  2.287 s]
+[INFO] pdfbox-reactor ..................................... SUCCESS [  0.003 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  14.786 s
+[INFO] Finished at: 2024-10-23T14:21:20Z
+[INFO] ------------------------------------------------------------------------

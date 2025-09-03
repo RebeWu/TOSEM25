@@ -1,0 +1,690 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "awaitility__awaitility",
+    "reportDate" : "2024-10-24T12:43:01.036Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "awaitility-4.2.3-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility/target/awaitility-4.2.3-SNAPSHOT.jar",
+    "md5" : "1f71f08cb0d2bdc84b6fa9a009b29028",
+    "sha1" : "1afa98facc4f1eb793eb64b031887eed2485bc7c",
+    "sha256" : "daa3ace3536a83413d3b1d9360c464ca810ff2df3249f7bdba7fa8af399fbf4a",
+    "description" : "A Java DSL for synchronizing asynchronous operations",
+    "license" : "http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://awaitility.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-jdk-spec",
+        "value" : "1.8"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Bundle-Name",
+        "value" : "Awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "bundle-symbolicname",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://awaitility.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "4.2.3-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.awaitility/awaitility@4.2.3-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-groovy-4.2.3-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-groovy/target/awaitility-groovy-4.2.3-SNAPSHOT.jar",
+    "md5" : "87e11fcaefd3a3af2b51b838c26717b8",
+    "sha1" : "1c35e3338edd2e092788d0edb319dd8370c9a508",
+    "sha256" : "f0153e15b4453063ad1739e49bbb1cd58b5b663462a89ae75a2ca84c19d3e22b",
+    "description" : "Simplifies Awaitility usage from Groovy",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-groovy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "groovy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "groovy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility-groovy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility support for Groovy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-groovy"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "groovy"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "groovy"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility-groovy"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility support for Groovy"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "4.2.3-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.awaitility/awaitility-groovy@4.2.3-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.awaitility/awaitility-groovy@4.2.3-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar",
+    "md5" : "26e0f9fdcbad684d4d1930e281e103a7",
+    "sha1" : "9102373c08b756e3b6dbe1a6c3aecf35db143c89",
+    "sha256" : "98966f0516da63e334b453d43a548fbd01a656cf3d28611fc3e6fad9bdf6dd97",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-scala"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-scala"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-scala"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "4.2.3.snapshot"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar: index.js",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar/index.js",
+    "md5" : "83fd3d3f9e7279b210e3c203b5ea4c20",
+    "sha1" : "28f97dd93f46b68d35d8fc5672fd31c466f64f99",
+    "sha256" : "216bbdb394224b9c8a9e2bd934b5e4078de560cf1f66d1815859cc41ba008322",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "index.js",
+      "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/site/scaladocs/index.js",
+      "sha256" : "216bbdb394224b9c8a9e2bd934b5e4078de560cf1f66d1815859cc41ba008322",
+      "sha1" : "28f97dd93f46b68d35d8fc5672fd31c466f64f99",
+      "md5" : "83fd3d3f9e7279b210e3c203b5ea4c20"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar: index.js",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar/lib/index.js",
+    "md5" : "90c1cf888fc5ebfe361dfd9ab8c0eddf",
+    "sha1" : "7bfc864c628654930f17bed8c9dc4e4d7b0b9813",
+    "sha256" : "2d4bd0e0c866b867db9c116d3f63a25c4e80c3b974f7f81d6ba7577e13e90b12",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "index.js",
+      "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/site/scaladocs/lib/index.js",
+      "sha256" : "2d4bd0e0c866b867db9c116d3f63a25c4e80c3b974f7f81d6ba7577e13e90b12",
+      "sha1" : "7bfc864c628654930f17bed8c9dc4e4d7b0b9813",
+      "md5" : "90c1cf888fc5ebfe361dfd9ab8c0eddf"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar: jquery.min.js",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar/lib/jquery.min.js",
+    "md5" : "2c872dbe60f4ba70fb85356113d8b35e",
+    "sha1" : "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+    "sha256" : "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "jquery.min.js",
+      "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/site/scaladocs/lib/jquery.min.js",
+      "sha256" : "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+      "sha1" : "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+      "md5" : "2c872dbe60f4ba70fb85356113d8b35e"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar: scheduler.js",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar/lib/scheduler.js",
+    "md5" : "0a0d28a27d996abff56588994ce544e2",
+    "sha1" : "80370626df86212b4174ce17095abfd6c11105ec",
+    "sha256" : "b38a639a32cfbbfa65bcd0536482c7b8f01e33460a96c1cad2321abf93626d8c",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "scheduler.js",
+      "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/site/scaladocs/lib/scheduler.js",
+      "sha256" : "b38a639a32cfbbfa65bcd0536482c7b8f01e33460a96c1cad2321abf93626d8c",
+      "sha1" : "80370626df86212b4174ce17095abfd6c11105ec",
+      "md5" : "0a0d28a27d996abff56588994ce544e2"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar: template.js",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/awaitility-scala-4.2.3-SNAPSHOT-javadoc.jar/lib/template.js",
+    "md5" : "9f06aa81402ae1737f29245a95912ed8",
+    "sha1" : "c909828618d14648a27789ff45ed7417baec4632",
+    "sha256" : "af5e56923ff38ebb1027983db4e51051ce4e34240b1f92599162bd99eb9979ed",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "template.js",
+      "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/site/scaladocs/lib/template.js",
+      "sha256" : "af5e56923ff38ebb1027983db4e51051ce4e34240b1f92599162bd99eb9979ed",
+      "sha1" : "c909828618d14648a27789ff45ed7417baec4632",
+      "md5" : "9f06aa81402ae1737f29245a95912ed8"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-scala-4.2.3-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-scala/target/awaitility-scala-4.2.3-SNAPSHOT.jar",
+    "md5" : "f2f8706d07c5ae32f6902573acda7ad6",
+    "sha1" : "09398989ecb14c0bafd22bf11d9137773a1f67c2",
+    "sha256" : "4118332e6c3169bc5102f9ad8b7ecc06642f7dabfa29a5a3c43e6273a8f2282b",
+    "description" : "Simplifies Awaitility usage from Scala",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-scala"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "scala"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "scala"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility-scala"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility support for Scala"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-scala"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "scala"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "scala"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility-scala"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility support for Scala"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "4.2.3-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.awaitility/awaitility-scala@4.2.3-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.awaitility/awaitility-scala@4.2.3-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "awaitility-test-support-4.2.3-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/awaitility__awaitility/awaitility-test-support/target/awaitility-test-support-4.2.3-SNAPSHOT.jar",
+    "md5" : "88de4ef384338087a35772e1a96b599f",
+    "sha1" : "23ab6e4886fad8d53d20efe7e459f5c5440ac0a4",
+    "sha256" : "c5a710f6752e91cce34fbf606c4053fdfc9851f979d68950c5e2bebc774b0310",
+    "description" : "Contains shared classes that is used for test purposes",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-test-support"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "classes"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "classes"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility-test-support"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility Test Support"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://awaitility.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "awaitility-test-support"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "classes"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "classes"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "awaitility-test-support"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.awaitility"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Awaitility Test Support"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "awaitility-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://awaitility.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "4.2.3-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.awaitility/awaitility-test-support@4.2.3-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  } ]
+}

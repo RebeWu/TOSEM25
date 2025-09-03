@@ -1,0 +1,2449 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:36eb6f5f-fba1-4bab-ba6d-c71913bdb23a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T13:20:44+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "25bff3b0-98d0-490f-a0ad-2fe30ec096fd",
+      "type": "application",
+      "name": "/home/dataset/build1/qaiu__netdisk-fast-download",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "1c1e8655-e0aa-4b75-9922-b69ffcb36645",
+      "type": "application",
+      "name": "web-front/package-lock.json",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4dbc0f66-fc44-4fd6-a1b2-cc2c13d39df5",
+      "type": "application",
+      "name": "parser/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "72920e0d-c799-4dad-a640-bfe6912b15b0",
+      "type": "application",
+      "name": "web-service/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "970c3ad5-9bbf-4b62-9738-ff258c4ce825",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ad906bfb-582c-41a0-8757-c1ccb1c75abe",
+      "type": "application",
+      "name": "core/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f53f7e75-a724-4d55-a7ce-05a81d0a076c",
+      "type": "application",
+      "name": "core-database/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+      "type": "library",
+      "name": "ch.qos.logback:logback-classic",
+      "version": "1.4.12",
+      "licenses": [
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GNU Lesser General Public License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ch.qos.logback:logback-classic:1.4.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.4.12",
+      "type": "library",
+      "name": "ch.qos.logback:logback-core",
+      "version": "1.4.12",
+      "licenses": [
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GNU Lesser General Public License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/ch.qos.logback/logback-core@1.4.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ch.qos.logback:logback-core:1.4.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cn.qaiu/core-database@0.1.7",
+      "type": "library",
+      "name": "cn.qaiu:core-database",
+      "version": "0.1.7",
+      "purl": "pkg:maven/cn.qaiu/core-database@0.1.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cn.qaiu:core-database:0.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cn.qaiu/core@0.1.7",
+      "type": "library",
+      "name": "cn.qaiu:core",
+      "version": "0.1.7",
+      "purl": "pkg:maven/cn.qaiu/core@0.1.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cn.qaiu:core:0.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cn.qaiu/netdisk-fast-download@0.1.7",
+      "type": "library",
+      "name": "cn.qaiu:netdisk-fast-download",
+      "version": "0.1.7",
+      "purl": "pkg:maven/cn.qaiu/netdisk-fast-download@0.1.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cn.qaiu:netdisk-fast-download:0.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cn.qaiu/parser@0.1.7",
+      "type": "library",
+      "name": "cn.qaiu:parser",
+      "version": "0.1.7",
+      "purl": "pkg:maven/cn.qaiu/parser@0.1.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cn.qaiu:parser:0.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/cn.qaiu/web-service@0.1.7",
+      "type": "library",
+      "name": "cn.qaiu:web-service",
+      "version": "0.1.7",
+      "purl": "pkg:maven/cn.qaiu/web-service@0.1.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cn.qaiu:web-service:0.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.2",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-annotations",
+      "version": "2.14.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-annotations:2.14.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.2",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-core",
+      "version": "2.14.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-core:2.14.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.2",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.14.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-databind:2.14.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.14.2",
+      "type": "library",
+      "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+      "version": "2.14.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.14.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+      "type": "library",
+      "name": "com.google.code.findbugs:jsr305",
+      "version": "3.0.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.google.code.findbugs:jsr305:3.0.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.h2database/h2@2.2.220",
+      "type": "library",
+      "name": "com.h2database:h2",
+      "version": "2.2.220",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "EPL 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.h2database/h2@2.2.220",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.h2database:h2:2.2.220"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.mchange/c3p0@0.9.5.5",
+      "type": "library",
+      "name": "com.mchange:c3p0",
+      "version": "0.9.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License, Version 2.1"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License, Version 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.mchange/c3p0@0.9.5.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.mchange:c3p0:0.9.5.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.mchange/mchange-commons-java@0.2.19",
+      "type": "library",
+      "name": "com.mchange:mchange-commons-java",
+      "version": "0.2.19",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License, Version 2.1"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License, Version 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.mchange/mchange-commons-java@0.2.19",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.mchange:mchange-commons-java:0.2.19"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.melloware/commons-beanutils2@2.0.0",
+      "type": "library",
+      "name": "com.melloware:commons-beanutils2",
+      "version": "2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.melloware/commons-beanutils2@2.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.melloware:commons-beanutils2:2.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "type": "library",
+      "name": "com.zaxxer:HikariCP",
+      "version": "5.0.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.zaxxer:HikariCP:5.0.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/commons-logging/commons-logging@1.2",
+      "type": "library",
+      "name": "commons-logging:commons-logging",
+      "version": "1.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-logging/commons-logging@1.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "commons-logging:commons-logging:1.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-auth-common@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-auth-common",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-auth-common@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-auth-common:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-bridge-common@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-bridge-common",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-bridge-common@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-bridge-common:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-codegen",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-codegen:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-config-yaml@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-config-yaml",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-config-yaml@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-config-yaml:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-config@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-config",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-config@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-config:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-core@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-core",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-core@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-core:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-http-proxy@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-http-proxy",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-http-proxy@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-http-proxy:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-jdbc-client@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-jdbc-client",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-jdbc-client@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-jdbc-client:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-service-proxy@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-service-proxy",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-service-proxy@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-service-proxy:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-sql-client-templates@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-sql-client-templates",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-sql-client-templates@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-sql-client-templates:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-sql-client@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-sql-client",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-sql-client@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-sql-client:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-uri-template@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-uri-template",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-uri-template@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-uri-template:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-web-client@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-web-client",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-web-client@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-web-client:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-web-common@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-web-common",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-web-common@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-web-common:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-web-proxy@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-web-proxy",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-web-proxy@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-web-proxy:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.vertx/vertx-web@4.5.6",
+      "type": "library",
+      "name": "io.vertx:vertx-web",
+      "version": "4.5.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "Eclipse Public License - v 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.vertx/vertx-web@4.5.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.vertx:vertx-web:4.5.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+      "type": "library",
+      "name": "org.apache.commons:commons-lang3",
+      "version": "3.12.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.commons:commons-lang3:3.12.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.fusesource.jansi/jansi@1.17.1",
+      "type": "library",
+      "name": "org.fusesource.jansi:jansi",
+      "version": "1.17.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.fusesource.jansi/jansi@1.17.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.fusesource.jansi:jansi:1.17.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.javassist/javassist@3.28.0-GA",
+      "type": "library",
+      "name": "org.javassist:javassist",
+      "version": "3.28.0-GA",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL 1.1"
+          }
+        },
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        },
+        {
+          "license": {
+            "name": "Apache License 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.javassist/javassist@3.28.0-GA",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.javassist:javassist:3.28.0-GA"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.openjdk.nashorn/nashorn-core@15.4",
+      "type": "library",
+      "name": "org.openjdk.nashorn:nashorn-core",
+      "version": "15.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL v2 with the Classpath exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.nashorn/nashorn-core@15.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.openjdk.nashorn:nashorn-core:15.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-analysis@7.3.1",
+      "type": "library",
+      "name": "org.ow2.asm:asm-analysis",
+      "version": "7.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-analysis@7.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm-analysis:7.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-commons@7.3.1",
+      "type": "library",
+      "name": "org.ow2.asm:asm-commons",
+      "version": "7.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-commons@7.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm-commons:7.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-tree@7.3.1",
+      "type": "library",
+      "name": "org.ow2.asm:asm-tree",
+      "version": "7.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-tree@7.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm-tree:7.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm-util@7.3.1",
+      "type": "library",
+      "name": "org.ow2.asm:asm-util",
+      "version": "7.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm-util@7.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm-util:7.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@7.3.1",
+      "type": "library",
+      "name": "org.ow2.asm:asm",
+      "version": "7.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@7.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm:7.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.reflections/reflections@0.10.2",
+      "type": "library",
+      "name": "org.reflections:reflections",
+      "version": "0.10.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "WTFPL"
+          }
+        },
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.reflections/reflections@0.10.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.reflections:reflections:0.10.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@2.0",
+      "type": "library",
+      "name": "org.yaml:snakeyaml",
+      "version": "2.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.yaml/snakeyaml@2.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.yaml:snakeyaml:2.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/%40babel/parser@7.23.0",
+      "type": "library",
+      "name": "@babel/parser",
+      "version": "7.23.0",
+      "purl": "pkg:npm/%40babel/parser@7.23.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@babel/parser@7.23.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/%40vue/compiler-sfc@2.7.14",
+      "type": "library",
+      "name": "@vue/compiler-sfc",
+      "version": "2.7.14",
+      "purl": "pkg:npm/%40vue/compiler-sfc@2.7.14",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "@vue/compiler-sfc@2.7.14"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/async-validator@1.8.5",
+      "type": "library",
+      "name": "async-validator",
+      "version": "1.8.5",
+      "purl": "pkg:npm/async-validator@1.8.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "async-validator@1.8.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/asynckit@0.4.0",
+      "type": "library",
+      "name": "asynckit",
+      "version": "0.4.0",
+      "purl": "pkg:npm/asynckit@0.4.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "asynckit@0.4.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/axios@1.6.0",
+      "type": "library",
+      "name": "axios",
+      "version": "1.6.0",
+      "purl": "pkg:npm/axios@1.6.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "axios@1.6.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/babel-helper-vue-jsx-merge-props@2.0.3",
+      "type": "library",
+      "name": "babel-helper-vue-jsx-merge-props",
+      "version": "2.0.3",
+      "purl": "pkg:npm/babel-helper-vue-jsx-merge-props@2.0.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "babel-helper-vue-jsx-merge-props@2.0.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/babel-runtime@6.26.0",
+      "type": "library",
+      "name": "babel-runtime",
+      "version": "6.26.0",
+      "purl": "pkg:npm/babel-runtime@6.26.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "babel-runtime@6.26.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/clipboard@2.0.11",
+      "type": "library",
+      "name": "clipboard",
+      "version": "2.0.11",
+      "purl": "pkg:npm/clipboard@2.0.11",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "clipboard@2.0.11"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/combined-stream@1.0.8",
+      "type": "library",
+      "name": "combined-stream",
+      "version": "1.0.8",
+      "purl": "pkg:npm/combined-stream@1.0.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "combined-stream@1.0.8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/core-js@2.6.12",
+      "type": "library",
+      "name": "core-js",
+      "version": "2.6.12",
+      "purl": "pkg:npm/core-js@2.6.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "core-js@2.6.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/core-js@3.27.1",
+      "type": "library",
+      "name": "core-js",
+      "version": "3.27.1",
+      "purl": "pkg:npm/core-js@3.27.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "core-js@3.27.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/csstype@3.1.1",
+      "type": "library",
+      "name": "csstype",
+      "version": "3.1.1",
+      "purl": "pkg:npm/csstype@3.1.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "csstype@3.1.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/deepmerge@1.5.2",
+      "type": "library",
+      "name": "deepmerge",
+      "version": "1.5.2",
+      "purl": "pkg:npm/deepmerge@1.5.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "deepmerge@1.5.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/delayed-stream@1.0.0",
+      "type": "library",
+      "name": "delayed-stream",
+      "version": "1.0.0",
+      "purl": "pkg:npm/delayed-stream@1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "delayed-stream@1.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/delegate@3.2.0",
+      "type": "library",
+      "name": "delegate",
+      "version": "3.2.0",
+      "purl": "pkg:npm/delegate@3.2.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "delegate@3.2.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/element-ui@2.15.12",
+      "type": "library",
+      "name": "element-ui",
+      "version": "2.15.12",
+      "purl": "pkg:npm/element-ui@2.15.12",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "element-ui@2.15.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/follow-redirects@1.15.6",
+      "type": "library",
+      "name": "follow-redirects",
+      "version": "1.15.6",
+      "purl": "pkg:npm/follow-redirects@1.15.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "follow-redirects@1.15.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/form-data@4.0.0",
+      "type": "library",
+      "name": "form-data",
+      "version": "4.0.0",
+      "purl": "pkg:npm/form-data@4.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "form-data@4.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/good-listener@1.2.2",
+      "type": "library",
+      "name": "good-listener",
+      "version": "1.2.2",
+      "purl": "pkg:npm/good-listener@1.2.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "good-listener@1.2.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/mime-db@1.52.0",
+      "type": "library",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "mime-db@1.52.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/mime-types@2.1.35",
+      "type": "library",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "mime-types@2.1.35"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/nanoid@3.3.4",
+      "type": "library",
+      "name": "nanoid",
+      "version": "3.3.4",
+      "purl": "pkg:npm/nanoid@3.3.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "nanoid@3.3.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/normalize-wheel@1.0.1",
+      "type": "library",
+      "name": "normalize-wheel",
+      "version": "1.0.1",
+      "purl": "pkg:npm/normalize-wheel@1.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "normalize-wheel@1.0.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/picocolors@1.0.0",
+      "type": "library",
+      "name": "picocolors",
+      "version": "1.0.0",
+      "purl": "pkg:npm/picocolors@1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "picocolors@1.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/postcss@8.4.21",
+      "type": "library",
+      "name": "postcss",
+      "version": "8.4.21",
+      "purl": "pkg:npm/postcss@8.4.21",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "postcss@8.4.21"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/proxy-from-env@1.1.0",
+      "type": "library",
+      "name": "proxy-from-env",
+      "version": "1.1.0",
+      "purl": "pkg:npm/proxy-from-env@1.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "proxy-from-env@1.1.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/regenerator-runtime@0.11.1",
+      "type": "library",
+      "name": "regenerator-runtime",
+      "version": "0.11.1",
+      "purl": "pkg:npm/regenerator-runtime@0.11.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "regenerator-runtime@0.11.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/resize-observer-polyfill@1.5.1",
+      "type": "library",
+      "name": "resize-observer-polyfill",
+      "version": "1.5.1",
+      "purl": "pkg:npm/resize-observer-polyfill@1.5.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "resize-observer-polyfill@1.5.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/select@1.1.2",
+      "type": "library",
+      "name": "select",
+      "version": "1.1.2",
+      "purl": "pkg:npm/select@1.1.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "select@1.1.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/source-map-js@1.0.2",
+      "type": "library",
+      "name": "source-map-js",
+      "version": "1.0.2",
+      "purl": "pkg:npm/source-map-js@1.0.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "source-map-js@1.0.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/source-map@0.6.1",
+      "type": "library",
+      "name": "source-map",
+      "version": "0.6.1",
+      "purl": "pkg:npm/source-map@0.6.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "source-map@0.6.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/throttle-debounce@1.1.0",
+      "type": "library",
+      "name": "throttle-debounce",
+      "version": "1.1.0",
+      "purl": "pkg:npm/throttle-debounce@1.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "throttle-debounce@1.1.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/tiny-emitter@2.1.0",
+      "type": "library",
+      "name": "tiny-emitter",
+      "version": "2.1.0",
+      "purl": "pkg:npm/tiny-emitter@2.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tiny-emitter@2.1.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/vue-clipboard2@0.3.3",
+      "type": "library",
+      "name": "vue-clipboard2",
+      "version": "0.3.3",
+      "purl": "pkg:npm/vue-clipboard2@0.3.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "vue-clipboard2@0.3.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/vue-json-viewer@2.2.22",
+      "type": "library",
+      "name": "vue-json-viewer",
+      "version": "2.2.22",
+      "purl": "pkg:npm/vue-json-viewer@2.2.22",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "vue-json-viewer@2.2.22"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/vue@2.7.14",
+      "type": "library",
+      "name": "vue",
+      "version": "2.7.14",
+      "purl": "pkg:npm/vue@2.7.14",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "vue@2.7.14"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "npm"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "1c1e8655-e0aa-4b75-9922-b69ffcb36645",
+      "dependsOn": [
+        "pkg:npm/axios@1.6.0",
+        "pkg:npm/core-js@3.27.1",
+        "pkg:npm/element-ui@2.15.12",
+        "pkg:npm/vue-clipboard2@0.3.3",
+        "pkg:npm/vue-json-viewer@2.2.22",
+        "pkg:npm/vue@2.7.14"
+      ]
+    },
+    {
+      "ref": "25bff3b0-98d0-490f-a0ad-2fe30ec096fd",
+      "dependsOn": [
+        "1c1e8655-e0aa-4b75-9922-b69ffcb36645",
+        "4dbc0f66-fc44-4fd6-a1b2-cc2c13d39df5",
+        "72920e0d-c799-4dad-a640-bfe6912b15b0",
+        "970c3ad5-9bbf-4b62-9738-ff258c4ce825",
+        "ad906bfb-582c-41a0-8757-c1ccb1c75abe",
+        "f53f7e75-a724-4d55-a7ce-05a81d0a076c"
+      ]
+    },
+    {
+      "ref": "4dbc0f66-fc44-4fd6-a1b2-cc2c13d39df5",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+        "pkg:maven/cn.qaiu/parser@0.1.7",
+        "pkg:maven/io.vertx/vertx-web-client@4.5.6",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+        "pkg:maven/org.openjdk.nashorn/nashorn-core@15.4"
+      ]
+    },
+    {
+      "ref": "72920e0d-c799-4dad-a640-bfe6912b15b0",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+        "pkg:maven/cn.qaiu/core-database@0.1.7",
+        "pkg:maven/cn.qaiu/core@0.1.7",
+        "pkg:maven/cn.qaiu/parser@0.1.7",
+        "pkg:maven/cn.qaiu/web-service@0.1.7",
+        "pkg:maven/org.fusesource.jansi/jansi@1.17.1"
+      ]
+    },
+    {
+      "ref": "970c3ad5-9bbf-4b62-9738-ff258c4ce825",
+      "dependsOn": [
+        "pkg:maven/cn.qaiu/core-database@0.1.7",
+        "pkg:maven/cn.qaiu/core@0.1.7",
+        "pkg:maven/cn.qaiu/netdisk-fast-download@0.1.7",
+        "pkg:maven/cn.qaiu/parser@0.1.7",
+        "pkg:maven/cn.qaiu/web-service@0.1.7",
+        "pkg:maven/com.h2database/h2@2.2.220",
+        "pkg:maven/com.melloware/commons-beanutils2@2.0.0",
+        "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+        "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+        "pkg:maven/io.vertx/vertx-web-client@4.5.6",
+        "pkg:maven/io.vertx/vertx-web@4.5.6",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+        "pkg:maven/org.fusesource.jansi/jansi@1.17.1",
+        "pkg:maven/org.openjdk.nashorn/nashorn-core@15.4"
+      ]
+    },
+    {
+      "ref": "ad906bfb-582c-41a0-8757-c1ccb1c75abe",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+        "pkg:maven/cn.qaiu/core@0.1.7",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.2",
+        "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.14.2",
+        "pkg:maven/com.melloware/commons-beanutils2@2.0.0",
+        "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+        "pkg:maven/io.vertx/vertx-config-yaml@4.5.6",
+        "pkg:maven/io.vertx/vertx-config@4.5.6",
+        "pkg:maven/io.vertx/vertx-service-proxy@4.5.6",
+        "pkg:maven/io.vertx/vertx-web-proxy@4.5.6",
+        "pkg:maven/io.vertx/vertx-web@4.5.6",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+        "pkg:maven/org.reflections/reflections@0.10.2"
+      ]
+    },
+    {
+      "ref": "f53f7e75-a724-4d55-a7ce-05a81d0a076c",
+      "dependsOn": [
+        "pkg:maven/cn.qaiu/core-database@0.1.7",
+        "pkg:maven/cn.qaiu/core@0.1.7",
+        "pkg:maven/com.h2database/h2@2.2.220",
+        "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+        "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+        "pkg:maven/io.vertx/vertx-jdbc-client@4.5.6",
+        "pkg:maven/io.vertx/vertx-sql-client-templates@4.5.6",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-core@1.4.12"
+      ]
+    },
+    {
+      "ref": "pkg:maven/ch.qos.logback/logback-core@1.4.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/cn.qaiu/core-database@0.1.7",
+      "dependsOn": [
+        "pkg:maven/cn.qaiu/core@0.1.7",
+        "pkg:maven/com.h2database/h2@2.2.220",
+        "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+        "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+        "pkg:maven/io.vertx/vertx-jdbc-client@4.5.6",
+        "pkg:maven/io.vertx/vertx-sql-client-templates@4.5.6",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/cn.qaiu/core@0.1.7",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.2",
+        "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.14.2",
+        "pkg:maven/com.melloware/commons-beanutils2@2.0.0",
+        "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+        "pkg:maven/io.vertx/vertx-config-yaml@4.5.6",
+        "pkg:maven/io.vertx/vertx-config@4.5.6",
+        "pkg:maven/io.vertx/vertx-service-proxy@4.5.6",
+        "pkg:maven/io.vertx/vertx-web-proxy@4.5.6",
+        "pkg:maven/io.vertx/vertx-web@4.5.6",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+        "pkg:maven/org.reflections/reflections@0.10.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/cn.qaiu/netdisk-fast-download@0.1.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/cn.qaiu/parser@0.1.7",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+        "pkg:maven/io.vertx/vertx-web-client@4.5.6",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+        "pkg:maven/org.openjdk.nashorn/nashorn-core@15.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/cn.qaiu/web-service@0.1.7",
+      "dependsOn": [
+        "pkg:maven/ch.qos.logback/logback-classic@1.4.12",
+        "pkg:maven/cn.qaiu/core-database@0.1.7",
+        "pkg:maven/cn.qaiu/core@0.1.7",
+        "pkg:maven/cn.qaiu/parser@0.1.7",
+        "pkg:maven/org.fusesource.jansi/jansi@1.17.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.14.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.h2database/h2@2.2.220",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.mchange/c3p0@0.9.5.5",
+      "dependsOn": [
+        "pkg:maven/com.mchange/mchange-commons-java@0.2.19"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.mchange/mchange-commons-java@0.2.19",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.melloware/commons-beanutils2@2.0.0",
+      "dependsOn": [
+        "pkg:maven/commons-logging/commons-logging@1.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.zaxxer/HikariCP@5.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-logging/commons-logging@1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-auth-common@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-bridge-common@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-codegen@4.5.6",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-config-yaml@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-config@4.5.6",
+        "pkg:maven/io.vertx/vertx-core@4.5.6",
+        "pkg:maven/org.yaml/snakeyaml@2.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-config@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-core@4.5.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-http-proxy@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-jdbc-client@4.5.6",
+      "dependsOn": [
+        "pkg:maven/com.mchange/c3p0@0.9.5.5",
+        "pkg:maven/io.vertx/vertx-core@4.5.6",
+        "pkg:maven/io.vertx/vertx-sql-client@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-service-proxy@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-sql-client-templates@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-sql-client@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-sql-client@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-uri-template@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-web-client@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-auth-common@4.5.6",
+        "pkg:maven/io.vertx/vertx-core@4.5.6",
+        "pkg:maven/io.vertx/vertx-uri-template@4.5.6",
+        "pkg:maven/io.vertx/vertx-web-common@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-web-common@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-web-proxy@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-core@4.5.6",
+        "pkg:maven/io.vertx/vertx-http-proxy@4.5.6",
+        "pkg:maven/io.vertx/vertx-web@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.vertx/vertx-web@4.5.6",
+      "dependsOn": [
+        "pkg:maven/io.vertx/vertx-auth-common@4.5.6",
+        "pkg:maven/io.vertx/vertx-bridge-common@4.5.6",
+        "pkg:maven/io.vertx/vertx-core@4.5.6",
+        "pkg:maven/io.vertx/vertx-web-common@4.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.fusesource.jansi/jansi@1.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.javassist/javassist@3.28.0-GA",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.nashorn/nashorn-core@15.4",
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm-commons@7.3.1",
+        "pkg:maven/org.ow2.asm/asm-tree@7.3.1",
+        "pkg:maven/org.ow2.asm/asm-util@7.3.1",
+        "pkg:maven/org.ow2.asm/asm@7.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm-analysis@7.3.1",
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm-tree@7.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm-commons@7.3.1",
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm-analysis@7.3.1",
+        "pkg:maven/org.ow2.asm/asm-tree@7.3.1",
+        "pkg:maven/org.ow2.asm/asm@7.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm-tree@7.3.1",
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm@7.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm-util@7.3.1",
+      "dependsOn": [
+        "pkg:maven/org.ow2.asm/asm-analysis@7.3.1",
+        "pkg:maven/org.ow2.asm/asm-tree@7.3.1",
+        "pkg:maven/org.ow2.asm/asm@7.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@7.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.reflections/reflections@0.10.2",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+        "pkg:maven/org.javassist/javassist@3.28.0-GA"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.yaml/snakeyaml@2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40babel/parser@7.23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40vue/compiler-sfc@2.7.14",
+      "dependsOn": [
+        "pkg:npm/%40babel/parser@7.23.0",
+        "pkg:npm/postcss@8.4.21",
+        "pkg:npm/source-map@0.6.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/async-validator@1.8.5",
+      "dependsOn": [
+        "pkg:npm/babel-runtime@6.26.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/asynckit@0.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/axios@1.6.0",
+      "dependsOn": [
+        "pkg:npm/follow-redirects@1.15.6",
+        "pkg:npm/form-data@4.0.0",
+        "pkg:npm/proxy-from-env@1.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/babel-helper-vue-jsx-merge-props@2.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/babel-runtime@6.26.0",
+      "dependsOn": [
+        "pkg:npm/core-js@2.6.12",
+        "pkg:npm/regenerator-runtime@0.11.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/clipboard@2.0.11",
+      "dependsOn": [
+        "pkg:npm/good-listener@1.2.2",
+        "pkg:npm/select@1.1.2",
+        "pkg:npm/tiny-emitter@2.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/combined-stream@1.0.8",
+      "dependsOn": [
+        "pkg:npm/delayed-stream@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/core-js@2.6.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/core-js@3.27.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/csstype@3.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/deepmerge@1.5.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/delayed-stream@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/delegate@3.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/element-ui@2.15.12",
+      "dependsOn": [
+        "pkg:npm/async-validator@1.8.5",
+        "pkg:npm/babel-helper-vue-jsx-merge-props@2.0.3",
+        "pkg:npm/deepmerge@1.5.2",
+        "pkg:npm/normalize-wheel@1.0.1",
+        "pkg:npm/resize-observer-polyfill@1.5.1",
+        "pkg:npm/throttle-debounce@1.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/follow-redirects@1.15.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/form-data@4.0.0",
+      "dependsOn": [
+        "pkg:npm/asynckit@0.4.0",
+        "pkg:npm/combined-stream@1.0.8",
+        "pkg:npm/mime-types@2.1.35"
+      ]
+    },
+    {
+      "ref": "pkg:npm/good-listener@1.2.2",
+      "dependsOn": [
+        "pkg:npm/delegate@3.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/mime-db@1.52.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/mime-types@2.1.35",
+      "dependsOn": [
+        "pkg:npm/mime-db@1.52.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/nanoid@3.3.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/normalize-wheel@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/picocolors@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/postcss@8.4.21",
+      "dependsOn": [
+        "pkg:npm/nanoid@3.3.4",
+        "pkg:npm/picocolors@1.0.0",
+        "pkg:npm/source-map-js@1.0.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/proxy-from-env@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/regenerator-runtime@0.11.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/resize-observer-polyfill@1.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/select@1.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/source-map-js@1.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/source-map@0.6.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/throttle-debounce@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/tiny-emitter@2.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/vue-clipboard2@0.3.3",
+      "dependsOn": [
+        "pkg:npm/clipboard@2.0.11"
+      ]
+    },
+    {
+      "ref": "pkg:npm/vue-json-viewer@2.2.22",
+      "dependsOn": [
+        "pkg:npm/clipboard@2.0.11"
+      ]
+    },
+    {
+      "ref": "pkg:npm/vue@2.7.14",
+      "dependsOn": [
+        "pkg:npm/%40vue/compiler-sfc@2.7.14",
+        "pkg:npm/csstype@3.1.1"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

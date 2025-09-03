@@ -1,0 +1,420 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] NettyRpc                                                           [pom]
+[[1;34mINFO[m] netty-rpc-common                                                   [jar]
+[[1;34mINFO[m] netty-rpc-server                                                   [jar]
+[[1;34mINFO[m] netty-rpc-client                                                   [jar]
+[[1;34mINFO[m] netty-rpc-test                                                     [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------------< [0;36mcom.netty.rpc:NettyRpc[0;1m >-----------------------[m
+[[1;34mINFO[m] [1mBuilding NettyRpc 1.0-SNAPSHOT                                     [1/5][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mNettyRpc[0;1m ---[m
+[[1;34mINFO[m] com.netty.rpc:NettyRpc:pom:1.0-SNAPSHOT
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.7:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.7:compile
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:compile
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-beans:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-core:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-jcl:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.2.22.RELEASE:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-all:jar:4.1.42.Final:compile
+[[1;34mINFO[m] +- com.google.guava:guava:jar:32.0.0-jre:compile
+[[1;34mINFO[m] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  +- org.checkerframework:checker-qual:jar:3.33.0:compile
+[[1;34mINFO[m] |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.8:compile
+[[1;34mINFO[m] |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.caucho:hessian:jar:4.0.63:compile
+[[1;34mINFO[m] +- com.esotericsoftware:kryo:jar:4.0.2:compile
+[[1;34mINFO[m] |  +- com.esotericsoftware:reflectasm:jar:1.11.3:compile
+[[1;34mINFO[m] |  |  \- (org.ow2.asm:asm:jar:5.0.4:compile - omitted for conflict with 4.2)
+[[1;34mINFO[m] |  +- com.esotericsoftware:minlog:jar:1.3.0:compile
+[[1;34mINFO[m] |  \- (org.objenesis:objenesis:jar:2.5.1:compile - omitted for conflict with 2.1)
+[[1;34mINFO[m] +- org.apache.curator:curator-framework:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- org.apache.curator:curator-client:jar:2.13.0:compile
+[[1;34mINFO[m] |     +- org.apache.zookeeper:zookeeper:jar:3.4.8:compile
+[[1;34mINFO[m] |     |  +- (org.slf4j:slf4j-api:jar:1.6.1:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] |     |  +- (log4j:log4j:jar:1.2.16:compile - omitted for conflict with 1.2.17)
+[[1;34mINFO[m] |     |  +- jline:jline:jar:0.9.94:compile
+[[1;34mINFO[m] |     |  \- io.netty:netty:jar:3.7.0.Final:compile
+[[1;34mINFO[m] |     +- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 32.0.0-jre)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.6:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] +- org.apache.curator:curator-recipes:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-collections4:jar:4.1:compile
+[[1;34mINFO[m] +- org.objenesis:objenesis:jar:2.1:compile
+[[1;34mINFO[m] +- cglib:cglib:jar:3.1:compile
+[[1;34mINFO[m] |  \- org.ow2.asm:asm:jar:4.2:compile
+[[1;34mINFO[m] +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.0:compile
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] \- com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36mcom.netty.rpc:netty-rpc-common[0;1m >-------------------[m
+[[1;34mINFO[m] [1mBuilding netty-rpc-common 1.0-SNAPSHOT                             [2/5][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mnetty-rpc-common[0;1m ---[m
+[[1;34mINFO[m] com.netty.rpc:netty-rpc-common:jar:1.0-SNAPSHOT
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.7:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.7:compile
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:compile
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-beans:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-core:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-jcl:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.2.22.RELEASE:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-all:jar:4.1.42.Final:compile
+[[1;34mINFO[m] +- com.google.guava:guava:jar:32.0.0-jre:compile
+[[1;34mINFO[m] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  +- org.checkerframework:checker-qual:jar:3.33.0:compile
+[[1;34mINFO[m] |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.8:compile
+[[1;34mINFO[m] |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.caucho:hessian:jar:4.0.63:compile
+[[1;34mINFO[m] +- com.esotericsoftware:kryo:jar:4.0.2:compile
+[[1;34mINFO[m] |  +- com.esotericsoftware:reflectasm:jar:1.11.3:compile
+[[1;34mINFO[m] |  |  \- (org.ow2.asm:asm:jar:5.0.4:compile - omitted for conflict with 4.2)
+[[1;34mINFO[m] |  +- com.esotericsoftware:minlog:jar:1.3.0:compile
+[[1;34mINFO[m] |  \- (org.objenesis:objenesis:jar:2.5.1:compile - omitted for conflict with 2.1)
+[[1;34mINFO[m] +- org.apache.curator:curator-framework:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- org.apache.curator:curator-client:jar:2.13.0:compile
+[[1;34mINFO[m] |     +- org.apache.zookeeper:zookeeper:jar:3.4.8:compile
+[[1;34mINFO[m] |     |  +- (org.slf4j:slf4j-api:jar:1.6.1:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] |     |  +- (log4j:log4j:jar:1.2.16:compile - omitted for conflict with 1.2.17)
+[[1;34mINFO[m] |     |  +- jline:jline:jar:0.9.94:compile
+[[1;34mINFO[m] |     |  \- io.netty:netty:jar:3.7.0.Final:compile
+[[1;34mINFO[m] |     +- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 32.0.0-jre)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.6:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] +- org.apache.curator:curator-recipes:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-collections4:jar:4.1:compile
+[[1;34mINFO[m] +- org.objenesis:objenesis:jar:2.1:compile
+[[1;34mINFO[m] +- cglib:cglib:jar:3.1:compile
+[[1;34mINFO[m] |  \- org.ow2.asm:asm:jar:4.2:compile
+[[1;34mINFO[m] +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.0:compile
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] \- com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36mcom.netty.rpc:netty-rpc-server[0;1m >-------------------[m
+[[1;34mINFO[m] [1mBuilding netty-rpc-server 1.0-SNAPSHOT                             [3/5][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mnetty-rpc-server[0;1m ---[m
+[[1;34mINFO[m] com.netty.rpc:netty-rpc-server:jar:1.0-SNAPSHOT
+[[1;34mINFO[m] +- com.netty.rpc:netty-rpc-common:jar:1.0-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.7:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-all:jar:4.1.42.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.guava:guava:jar:32.0.0-jre:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.caucho:hessian:jar:4.0.63:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.esotericsoftware:kryo:jar:4.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-recipes:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.commons:commons-collections4:jar:4.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.objenesis:objenesis:jar:2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (cglib:cglib:jar:3.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.7:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.7:compile
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:compile
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-beans:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-core:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-jcl:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.2.22.RELEASE:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-all:jar:4.1.42.Final:compile
+[[1;34mINFO[m] +- com.google.guava:guava:jar:32.0.0-jre:compile
+[[1;34mINFO[m] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  +- org.checkerframework:checker-qual:jar:3.33.0:compile
+[[1;34mINFO[m] |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.8:compile
+[[1;34mINFO[m] |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.caucho:hessian:jar:4.0.63:compile
+[[1;34mINFO[m] +- com.esotericsoftware:kryo:jar:4.0.2:compile
+[[1;34mINFO[m] |  +- com.esotericsoftware:reflectasm:jar:1.11.3:compile
+[[1;34mINFO[m] |  |  \- (org.ow2.asm:asm:jar:5.0.4:compile - omitted for conflict with 4.2)
+[[1;34mINFO[m] |  +- com.esotericsoftware:minlog:jar:1.3.0:compile
+[[1;34mINFO[m] |  \- (org.objenesis:objenesis:jar:2.5.1:compile - omitted for conflict with 2.1)
+[[1;34mINFO[m] +- org.apache.curator:curator-framework:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- org.apache.curator:curator-client:jar:2.13.0:compile
+[[1;34mINFO[m] |     +- org.apache.zookeeper:zookeeper:jar:3.4.8:compile
+[[1;34mINFO[m] |     |  +- (org.slf4j:slf4j-api:jar:1.6.1:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] |     |  +- (log4j:log4j:jar:1.2.16:compile - omitted for conflict with 1.2.17)
+[[1;34mINFO[m] |     |  +- jline:jline:jar:0.9.94:compile
+[[1;34mINFO[m] |     |  \- io.netty:netty:jar:3.7.0.Final:compile
+[[1;34mINFO[m] |     +- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 32.0.0-jre)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.6:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] +- org.apache.curator:curator-recipes:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-collections4:jar:4.1:compile
+[[1;34mINFO[m] +- org.objenesis:objenesis:jar:2.1:compile
+[[1;34mINFO[m] +- cglib:cglib:jar:3.1:compile
+[[1;34mINFO[m] |  \- org.ow2.asm:asm:jar:4.2:compile
+[[1;34mINFO[m] +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.0:compile
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] \- com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36mcom.netty.rpc:netty-rpc-client[0;1m >-------------------[m
+[[1;34mINFO[m] [1mBuilding netty-rpc-client 1.0-SNAPSHOT                             [4/5][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mnetty-rpc-client[0;1m ---[m
+[[1;34mINFO[m] com.netty.rpc:netty-rpc-client:jar:1.0-SNAPSHOT
+[[1;34mINFO[m] +- com.netty.rpc:netty-rpc-common:jar:1.0-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.7:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-all:jar:4.1.42.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.guava:guava:jar:32.0.0-jre:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.caucho:hessian:jar:4.0.63:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.esotericsoftware:kryo:jar:4.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-recipes:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.commons:commons-collections4:jar:4.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.objenesis:objenesis:jar:2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (cglib:cglib:jar:3.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.7:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.7:compile
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:compile
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-beans:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-core:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-jcl:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.2.22.RELEASE:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-all:jar:4.1.42.Final:compile
+[[1;34mINFO[m] +- com.google.guava:guava:jar:32.0.0-jre:compile
+[[1;34mINFO[m] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  +- org.checkerframework:checker-qual:jar:3.33.0:compile
+[[1;34mINFO[m] |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.8:compile
+[[1;34mINFO[m] |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.caucho:hessian:jar:4.0.63:compile
+[[1;34mINFO[m] +- com.esotericsoftware:kryo:jar:4.0.2:compile
+[[1;34mINFO[m] |  +- com.esotericsoftware:reflectasm:jar:1.11.3:compile
+[[1;34mINFO[m] |  |  \- (org.ow2.asm:asm:jar:5.0.4:compile - omitted for conflict with 4.2)
+[[1;34mINFO[m] |  +- com.esotericsoftware:minlog:jar:1.3.0:compile
+[[1;34mINFO[m] |  \- (org.objenesis:objenesis:jar:2.5.1:compile - omitted for conflict with 2.1)
+[[1;34mINFO[m] +- org.apache.curator:curator-framework:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- org.apache.curator:curator-client:jar:2.13.0:compile
+[[1;34mINFO[m] |     +- org.apache.zookeeper:zookeeper:jar:3.4.8:compile
+[[1;34mINFO[m] |     |  +- (org.slf4j:slf4j-api:jar:1.6.1:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] |     |  +- (log4j:log4j:jar:1.2.16:compile - omitted for conflict with 1.2.17)
+[[1;34mINFO[m] |     |  +- jline:jline:jar:0.9.94:compile
+[[1;34mINFO[m] |     |  \- io.netty:netty:jar:3.7.0.Final:compile
+[[1;34mINFO[m] |     +- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 32.0.0-jre)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.6:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] +- org.apache.curator:curator-recipes:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-collections4:jar:4.1:compile
+[[1;34mINFO[m] +- org.objenesis:objenesis:jar:2.1:compile
+[[1;34mINFO[m] +- cglib:cglib:jar:3.1:compile
+[[1;34mINFO[m] |  \- org.ow2.asm:asm:jar:4.2:compile
+[[1;34mINFO[m] +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.0:compile
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] \- com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mcom.netty.rpc:netty-rpc-test[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding netty-rpc-test 1.0-SNAPSHOT                               [5/5][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mnetty-rpc-test[0;1m ---[m
+[[1;34mINFO[m] com.netty.rpc:netty-rpc-test:jar:1.0-SNAPSHOT
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] +- com.netty.rpc:netty-rpc-common:jar:1.0-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.7:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-all:jar:4.1.42.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.guava:guava:jar:32.0.0-jre:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.caucho:hessian:jar:4.0.63:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.esotericsoftware:kryo:jar:4.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-recipes:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.commons:commons-collections4:jar:4.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.objenesis:objenesis:jar:2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (cglib:cglib:jar:3.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.netty.rpc:netty-rpc-server:jar:1.0-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (com.netty.rpc:netty-rpc-common:jar:1.0-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.7:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-all:jar:4.1.42.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.guava:guava:jar:32.0.0-jre:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.caucho:hessian:jar:4.0.63:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.esotericsoftware:kryo:jar:4.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-recipes:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.commons:commons-collections4:jar:4.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.objenesis:objenesis:jar:2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (cglib:cglib:jar:3.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.netty.rpc:netty-rpc-client:jar:1.0-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (com.netty.rpc:netty-rpc-common:jar:1.0-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-log4j12:jar:1.7.7:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.springframework:spring-context:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-all:jar:4.1.42.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.guava:guava:jar:32.0.0-jre:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.caucho:hessian:jar:4.0.63:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.esotericsoftware:kryo:jar:4.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.curator:curator-recipes:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.apache.commons:commons-collections4:jar:4.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (org.objenesis:objenesis:jar:2.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (cglib:cglib:jar:3.1:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.slf4j:slf4j-log4j12:jar:1.7.7:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.7:compile
+[[1;34mINFO[m] |  \- log4j:log4j:jar:1.2.17:compile
+[[1;34mINFO[m] +- org.springframework:spring-context:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  +- org.springframework:spring-aop:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  +- (org.springframework:spring-beans:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-beans:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.springframework:spring-core:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  |  \- org.springframework:spring-jcl:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |  \- org.springframework:spring-expression:jar:5.2.22.RELEASE:compile
+[[1;34mINFO[m] |     \- (org.springframework:spring-core:jar:5.2.22.RELEASE:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.springframework:spring-test:jar:5.2.22.RELEASE:test
+[[1;34mINFO[m] |  \- (org.springframework:spring-core:jar:5.2.22.RELEASE:test - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-all:jar:4.1.42.Final:compile
+[[1;34mINFO[m] +- com.google.guava:guava:jar:32.0.0-jre:compile
+[[1;34mINFO[m] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  +- org.checkerframework:checker-qual:jar:3.33.0:compile
+[[1;34mINFO[m] |  +- com.google.errorprone:error_prone_annotations:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- com.google.j2objc:j2objc-annotations:jar:2.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-core:jar:1.0.8:compile
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile
+[[1;34mINFO[m] +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.8:compile
+[[1;34mINFO[m] |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.8:compile
+[[1;34mINFO[m] |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.8:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.caucho:hessian:jar:4.0.63:compile
+[[1;34mINFO[m] +- com.esotericsoftware:kryo:jar:4.0.2:compile
+[[1;34mINFO[m] |  +- com.esotericsoftware:reflectasm:jar:1.11.3:compile
+[[1;34mINFO[m] |  |  \- (org.ow2.asm:asm:jar:5.0.4:compile - omitted for conflict with 4.2)
+[[1;34mINFO[m] |  +- com.esotericsoftware:minlog:jar:1.3.0:compile
+[[1;34mINFO[m] |  \- (org.objenesis:objenesis:jar:2.5.1:compile - omitted for conflict with 2.1)
+[[1;34mINFO[m] +- org.apache.curator:curator-framework:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- org.apache.curator:curator-client:jar:2.13.0:compile
+[[1;34mINFO[m] |     +- org.apache.zookeeper:zookeeper:jar:3.4.8:compile
+[[1;34mINFO[m] |     |  +- (org.slf4j:slf4j-api:jar:1.6.1:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] |     |  +- (log4j:log4j:jar:1.2.16:compile - omitted for conflict with 1.2.17)
+[[1;34mINFO[m] |     |  +- jline:jline:jar:0.9.94:compile
+[[1;34mINFO[m] |     |  \- io.netty:netty:jar:3.7.0.Final:compile
+[[1;34mINFO[m] |     +- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 32.0.0-jre)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.6:compile - omitted for conflict with 1.7.7)
+[[1;34mINFO[m] +- org.apache.curator:curator-recipes:jar:2.13.0:compile
+[[1;34mINFO[m] |  \- (org.apache.curator:curator-framework:jar:2.13.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.commons:commons-collections4:jar:4.1:compile
+[[1;34mINFO[m] +- org.objenesis:objenesis:jar:2.1:compile
+[[1;34mINFO[m] +- cglib:cglib:jar:3.1:compile
+[[1;34mINFO[m] |  \- org.ow2.asm:asm:jar:4.2:compile
+[[1;34mINFO[m] +- com.fasterxml.jackson.core:jackson-databind:jar:2.14.0:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.14.0:compile
+[[1;34mINFO[m] |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile - omitted for duplicate)
+[[1;34mINFO[m] \- com.fasterxml.jackson.core:jackson-core:jar:2.14.0:compile
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for NettyRpc 1.0-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] NettyRpc ........................................... [1;32mSUCCESS[m [  0.643 s]
+[[1;34mINFO[m] netty-rpc-common ................................... [1;32mSUCCESS[m [  0.031 s]
+[[1;34mINFO[m] netty-rpc-server ................................... [1;32mSUCCESS[m [  0.034 s]
+[[1;34mINFO[m] netty-rpc-client ................................... [1;32mSUCCESS[m [  0.026 s]
+[[1;34mINFO[m] netty-rpc-test ..................................... [1;32mSUCCESS[m [  0.035 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  0.936 s
+[[1;34mINFO[m] Finished at: 2024-10-24T13:04:38Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

@@ -1,0 +1,171 @@
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 4 modules...
+[INFO] Installing Nexus Staging features:
+[INFO]   ... total of 4 executions of maven-deploy-plugin replaced with nexus-staging-maven-plugin
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] choco                                                              [pom]
+[INFO] choco-solver                                                       [jar]
+[INFO] choco-parsers                                                      [jar]
+[INFO] examples                                                           [jar]
+[INFO] 
+[INFO] -----------------------< org.choco-solver:choco >-----------------------
+[INFO] Building choco 4.10.15-SNAPSHOT                                    [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ choco ---
+[INFO] org.choco-solver:choco:pom:4.10.15-SNAPSHOT
+[INFO] +- net.sf.trove4j:trove4j:jar:3.0.3:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.5:test
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.5:test
+[INFO] \- org.testng:testng:jar:7.5:test
+[INFO]    +- com.google.code.findbugs:jsr305:jar:3.0.1:test
+[INFO]    +- (org.slf4j:slf4j-api:jar:1.7.32:test - omitted for conflict with 2.0.5)
+[INFO]    +- com.beust:jcommander:jar:1.78:test
+[INFO]    \- org.webjars:jquery:jar:3.5.1:test
+[INFO] 
+[INFO] -------------------< org.choco-solver:choco-solver >--------------------
+[INFO] Building choco-solver 4.10.15-SNAPSHOT                             [2/4]
+[INFO]   from solver/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ choco-solver ---
+[INFO] artifact org.slf4j:slf4j-api: checking for updates from alimaven
+[WARNING] *** CHECKSUM FAILED - Error retrieving checksum file for org/slf4j/slf4j-api/maven-metadata.xml - IGNORING
+[INFO] org.choco-solver:choco-solver:jar:4.10.15-SNAPSHOT
+[INFO] +- dk.brics.automaton:automaton:jar:1.11-8:compile
+[INFO] +- org.jgrapht:jgrapht-core:jar:1.4.0:compile
+[INFO] |  \- org.jheaps:jheaps:jar:0.11:compile
+[INFO] +- org.knowm.xchart:xchart:jar:3.8.3:compile
+[INFO] |  +- de.erichseifert.vectorgraphics2d:VectorGraphics2D:jar:0.13:compile
+[INFO] |  +- de.rototor.pdfbox:graphics2d:jar:0.41:compile
+[INFO] |  |  \- org.apache.pdfbox:pdfbox:jar:2.0.26:compile
+[INFO] |  |     +- org.apache.pdfbox:fontbox:jar:2.0.26:compile
+[INFO] |  |     |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[INFO] |  |     \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  \- com.madgag:animated-gif-lib:jar:1.4:compile
+[INFO] +- org.ehcache:sizeof:jar:0.4.3:compile
+[INFO] |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] +- org.slf4j:slf4j-nop:jar:1.7.36:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for duplicate)
+[INFO] +- net.sf.trove4j:trove4j:jar:3.0.3:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.5:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for duplicate)
+[INFO] \- org.testng:testng:jar:7.5:test
+[INFO]    +- com.google.code.findbugs:jsr305:jar:3.0.1:test
+[INFO]    +- (org.slf4j:slf4j-api:jar:1.7.32:test - omitted for conflict with 1.7.36)
+[INFO]    +- com.beust:jcommander:jar:1.78:test
+[INFO]    \- org.webjars:jquery:jar:3.5.1:test
+[INFO] 
+[INFO] -------------------< org.choco-solver:choco-parsers >-------------------
+[INFO] Building choco-parsers 4.10.15-SNAPSHOT                            [3/4]
+[INFO]   from parsers/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ choco-parsers ---
+[INFO] org.choco-solver:choco-parsers:jar:4.10.15-SNAPSHOT
+[INFO] +- org.choco-solver:choco-solver:jar:4.10.15-SNAPSHOT:compile
+[INFO] |  +- dk.brics.automaton:automaton:jar:1.11-8:compile
+[INFO] |  +- org.jgrapht:jgrapht-core:jar:1.4.0:compile
+[INFO] |  |  \- org.jheaps:jheaps:jar:0.11:compile
+[INFO] |  +- org.knowm.xchart:xchart:jar:3.8.3:compile
+[INFO] |  |  +- de.erichseifert.vectorgraphics2d:VectorGraphics2D:jar:0.13:compile
+[INFO] |  |  +- de.rototor.pdfbox:graphics2d:jar:0.41:compile
+[INFO] |  |  |  \- org.apache.pdfbox:pdfbox:jar:2.0.26:compile
+[INFO] |  |  |     +- org.apache.pdfbox:fontbox:jar:2.0.26:compile
+[INFO] |  |  |     |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[INFO] |  |  |     \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  |  \- com.madgag:animated-gif-lib:jar:1.4:compile
+[INFO] |  +- org.ehcache:sizeof:jar:0.4.3:compile
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- (net.sf.trove4j:trove4j:jar:3.0.3:compile - omitted for duplicate)
+[INFO] +- args4j:args4j:jar:2.33:compile
+[INFO] +- org.xcsp:xcsp3-tools:jar:2.4:compile
+[INFO] |  +- javax.json:javax.json-api:jar:1.1.2:compile
+[INFO] |  +- org.glassfish:javax.json:jar:1.1.2:compile
+[INFO] |  |  \- (javax.json:javax.json-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  \- junit:junit:jar:4.13.1:compile
+[INFO] |     \- org.hamcrest:hamcrest-core:jar:1.3:compile
+[INFO] +- org.antlr:antlr4-runtime:jar:4.9.3:compile
+[INFO] +- org.antlr:antlr4:jar:4.9.3:compile
+[INFO] |  +- (org.antlr:antlr4-runtime:jar:4.9.3:compile - omitted for duplicate)
+[INFO] |  +- org.antlr:antlr-runtime:jar:3.5.2:compile
+[INFO] |  +- org.antlr:ST4:jar:4.3.1:compile
+[INFO] |  |  \- (org.antlr:antlr-runtime:jar:3.5.2:compile - omitted for duplicate)
+[INFO] |  +- org.abego.treelayout:org.abego.treelayout.core:jar:1.0.3:compile
+[INFO] |  +- (org.glassfish:javax.json:jar:1.0.4:compile - omitted for conflict with 1.1.2)
+[INFO] |  \- com.ibm.icu:icu4j:jar:69.1:compile
+[INFO] +- net.sf.trove4j:trove4j:jar:3.0.3:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.5:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - scope updated from test; omitted for duplicate)
+[INFO] \- org.testng:testng:jar:7.5:test
+[INFO]    +- com.google.code.findbugs:jsr305:jar:3.0.1:test
+[INFO]    +- (org.slf4j:slf4j-api:jar:1.7.32:compile - scope updated from test; omitted for duplicate)
+[INFO]    +- com.beust:jcommander:jar:1.78:test
+[INFO]    \- org.webjars:jquery:jar:3.5.1:test
+[INFO] 
+[INFO] ---------------------< org.choco-solver:examples >----------------------
+[INFO] Building examples 4.10.15-SNAPSHOT                                 [4/4]
+[INFO]   from examples/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ examples ---
+[INFO] org.choco-solver:examples:jar:4.10.15-SNAPSHOT
+[INFO] +- org.choco-solver:choco-solver:jar:4.10.15-SNAPSHOT:compile
+[INFO] |  +- dk.brics.automaton:automaton:jar:1.11-8:compile
+[INFO] |  +- org.jgrapht:jgrapht-core:jar:1.4.0:compile
+[INFO] |  |  \- org.jheaps:jheaps:jar:0.11:compile
+[INFO] |  +- org.knowm.xchart:xchart:jar:3.8.3:compile
+[INFO] |  |  +- de.erichseifert.vectorgraphics2d:VectorGraphics2D:jar:0.13:compile
+[INFO] |  |  +- de.rototor.pdfbox:graphics2d:jar:0.41:compile
+[INFO] |  |  |  \- org.apache.pdfbox:pdfbox:jar:2.0.26:compile
+[INFO] |  |  |     +- org.apache.pdfbox:fontbox:jar:2.0.26:compile
+[INFO] |  |  |     |  \- (commons-logging:commons-logging:jar:1.2:compile - omitted for duplicate)
+[INFO] |  |  |     \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  |  \- com.madgag:animated-gif-lib:jar:1.4:compile
+[INFO] |  +- org.ehcache:sizeof:jar:0.4.3:compile
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:1.7.32:compile
+[INFO] |  \- (net.sf.trove4j:trove4j:jar:3.0.3:compile - omitted for duplicate)
+[INFO] +- org.choco-solver:choco-parsers:jar:4.10.15-SNAPSHOT:compile
+[INFO] |  +- (org.choco-solver:choco-solver:jar:4.10.15-SNAPSHOT:compile - omitted for duplicate)
+[INFO] |  +- (args4j:args4j:jar:2.33:compile - omitted for duplicate)
+[INFO] |  +- org.xcsp:xcsp3-tools:jar:2.4:compile
+[INFO] |  |  +- javax.json:javax.json-api:jar:1.1.2:compile
+[INFO] |  |  +- org.glassfish:javax.json:jar:1.1.2:compile
+[INFO] |  |  |  \- (javax.json:javax.json-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  \- junit:junit:jar:4.13.1:compile
+[INFO] |  |     \- org.hamcrest:hamcrest-core:jar:1.3:compile
+[INFO] |  +- org.antlr:antlr4-runtime:jar:4.9.3:compile
+[INFO] |  +- org.antlr:antlr4:jar:4.9.3:compile
+[INFO] |  |  +- (org.antlr:antlr4-runtime:jar:4.9.3:compile - omitted for duplicate)
+[INFO] |  |  +- org.antlr:antlr-runtime:jar:3.5.2:compile
+[INFO] |  |  +- org.antlr:ST4:jar:4.3.1:compile
+[INFO] |  |  |  \- (org.antlr:antlr-runtime:jar:3.5.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.abego.treelayout:org.abego.treelayout.core:jar:1.0.3:compile
+[INFO] |  |  +- (org.glassfish:javax.json:jar:1.0.4:compile - omitted for conflict with 1.1.2)
+[INFO] |  |  \- com.ibm.icu:icu4j:jar:69.1:compile
+[INFO] |  \- (net.sf.trove4j:trove4j:jar:3.0.3:compile - omitted for duplicate)
+[INFO] +- args4j:args4j:jar:2.33:compile
+[INFO] +- net.sf.trove4j:trove4j:jar:3.0.3:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:2.0.5:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - scope updated from test; omitted for duplicate)
+[INFO] \- org.testng:testng:jar:7.5:test
+[INFO]    +- com.google.code.findbugs:jsr305:jar:3.0.1:test
+[INFO]    +- (org.slf4j:slf4j-api:jar:1.7.32:compile - scope updated from test; omitted for duplicate)
+[INFO]    +- com.beust:jcommander:jar:1.78:test
+[INFO]    \- org.webjars:jquery:jar:3.5.1:test
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for choco 4.10.15-SNAPSHOT:
+[INFO] 
+[INFO] choco .............................................. SUCCESS [  0.450 s]
+[INFO] choco-solver ....................................... SUCCESS [  1.048 s]
+[INFO] choco-parsers ...................................... SUCCESS [  0.082 s]
+[INFO] examples ........................................... SUCCESS [  0.017 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.309 s
+[INFO] Finished at: 2025-06-05T08:14:10Z
+[INFO] ------------------------------------------------------------------------

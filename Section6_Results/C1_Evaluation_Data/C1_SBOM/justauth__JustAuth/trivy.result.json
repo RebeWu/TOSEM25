@@ -1,0 +1,422 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:f0207b2c-0b5e-4390-9529-c093f01c9214",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:54:10+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "6f15942c-8a5b-4297-9f8e-f53788df1305",
+      "type": "application",
+      "name": "/home/dataset/build2/justauth__JustAuth",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "e4d726e2-6a9c-46a3-8a65-f69590c749b5",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.alibaba/fastjson@1.2.83",
+      "type": "library",
+      "name": "com.alibaba:fastjson",
+      "version": "1.2.83",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba/fastjson@1.2.83",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.alibaba:fastjson:1.2.83"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.12.7",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-annotations",
+      "version": "2.12.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.12.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-annotations:2.12.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.12.7",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-core",
+      "version": "2.12.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.12.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-core:2.12.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.12.7.1",
+      "type": "library",
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.12.7.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache Software License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.12.7.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.jackson.core:jackson-databind:2.12.7.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.xkcoding.http/simple-http@1.0.5",
+      "type": "library",
+      "name": "com.xkcoding.http:simple-http",
+      "version": "1.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License v3.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.xkcoding.http/simple-http@1.0.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.xkcoding.http:simple-http:1.0.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.jsonwebtoken/jjwt-api@0.12.3",
+      "type": "library",
+      "name": "io.jsonwebtoken:jjwt-api",
+      "version": "0.12.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.jsonwebtoken/jjwt-api@0.12.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.jsonwebtoken:jjwt-api:0.12.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.jsonwebtoken/jjwt-impl@0.12.3",
+      "type": "library",
+      "name": "io.jsonwebtoken:jjwt-impl",
+      "version": "0.12.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.jsonwebtoken/jjwt-impl@0.12.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.jsonwebtoken:jjwt-impl:0.12.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.jsonwebtoken/jjwt-jackson@0.12.3",
+      "type": "library",
+      "name": "io.jsonwebtoken:jjwt-jackson",
+      "version": "0.12.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.jsonwebtoken/jjwt-jackson@0.12.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.jsonwebtoken:jjwt-jackson:0.12.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/me.zhyd.oauth/JustAuth@1.16.6",
+      "type": "library",
+      "name": "me.zhyd.oauth:JustAuth",
+      "version": "1.16.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/me.zhyd.oauth/JustAuth@1.16.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "me.zhyd.oauth:JustAuth:1.16.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.78",
+      "type": "library",
+      "name": "org.bouncycastle:bcpkix-jdk18on",
+      "version": "1.78",
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.78",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.bouncycastle:bcpkix-jdk18on:1.78"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.78",
+      "type": "library",
+      "name": "org.bouncycastle:bcprov-jdk18on",
+      "version": "1.78",
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.78",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.bouncycastle:bcprov-jdk18on:1.78"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.78",
+      "type": "library",
+      "name": "org.bouncycastle:bcutil-jdk18on",
+      "version": "1.78",
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.78",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.bouncycastle:bcutil-jdk18on:1.78"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "6f15942c-8a5b-4297-9f8e-f53788df1305",
+      "dependsOn": [
+        "e4d726e2-6a9c-46a3-8a65-f69590c749b5"
+      ]
+    },
+    {
+      "ref": "e4d726e2-6a9c-46a3-8a65-f69590c749b5",
+      "dependsOn": [
+        "pkg:maven/com.alibaba/fastjson@1.2.83",
+        "pkg:maven/com.xkcoding.http/simple-http@1.0.5",
+        "pkg:maven/io.jsonwebtoken/jjwt-api@0.12.3",
+        "pkg:maven/io.jsonwebtoken/jjwt-impl@0.12.3",
+        "pkg:maven/io.jsonwebtoken/jjwt-jackson@0.12.3",
+        "pkg:maven/me.zhyd.oauth/JustAuth@1.16.6",
+        "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.78"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba/fastjson@1.2.83",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.12.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.12.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.12.7.1",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.12.7",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.12.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.xkcoding.http/simple-http@1.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.jsonwebtoken/jjwt-api@0.12.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.jsonwebtoken/jjwt-impl@0.12.3",
+      "dependsOn": [
+        "pkg:maven/io.jsonwebtoken/jjwt-api@0.12.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.jsonwebtoken/jjwt-jackson@0.12.3",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.12.7.1",
+        "pkg:maven/io.jsonwebtoken/jjwt-api@0.12.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/me.zhyd.oauth/JustAuth@1.16.6",
+      "dependsOn": [
+        "pkg:maven/com.alibaba/fastjson@1.2.83",
+        "pkg:maven/com.xkcoding.http/simple-http@1.0.5",
+        "pkg:maven/io.jsonwebtoken/jjwt-api@0.12.3",
+        "pkg:maven/io.jsonwebtoken/jjwt-impl@0.12.3",
+        "pkg:maven/io.jsonwebtoken/jjwt-jackson@0.12.3",
+        "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.78"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.78",
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.78",
+        "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.78"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.78",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.78",
+      "dependsOn": [
+        "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.78"
+      ]
+    }
+  ],
+  "vulnerabilities": []
+}

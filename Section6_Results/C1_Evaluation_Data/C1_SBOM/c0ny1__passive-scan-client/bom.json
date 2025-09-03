@@ -1,0 +1,91 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:0d0b39a0-7c31-444e-94ca-03d65f6d68ad",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T13:03:47.648Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "me.gv7.tools.burpextend",
+      "name": "passive-scan-client",
+      "version": "0.3.1",
+      "licenses": [],
+      "purl": "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1?type=jar"
+    }
+  },
+  "components": [
+    {
+      "group": "net.portswigger.burp.extender",
+      "name": "burp-extender-api",
+      "version": "1.7.22",
+      "description": "API to reference when building extensions for Burp Suite Pro.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1ef8b30b84876042b1ce0890fd74a439"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "79325774249c57f97d7adb9f0101ca3338c865a5"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cd4be7837756b161e06f30ec7188ac628691a026d9ab64d83a9299eeb5c8a304"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4bf549129aed9e95a7d79670fd4a80e2f606ae6aad2f82a4032d045ff220c50e633c678f3314ea874f9e8549695c681f64c7d72db8be92c55ef96142315cbf41"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1985ecae6488477437e69d95f14ea54533c14ae9933d173b8904fa89602e0045af31fe9257240cfa9494644067458b2b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Burp Suite Professional Licence Agreement",
+            "url": "https://raw.githubusercontent.com/PortSwigger/burp-extender-api/master/LICENSE"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/me.gv7.tools.burpextend/passive-scan-client@0.3.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.portswigger.burp.extender/burp-extender-api@1.7.22?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

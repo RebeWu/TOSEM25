@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:59e6bc9b-acd0-4b86-af4a-c9677f4c7bd2",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T10:09:29+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "86284146-32d0-4de2-8b3c-c561ae5a0f81",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/OpenHFT__Zero-Allocation-Hashing",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "64b3234b-f46e-436e-8ceb-7950a71dad4b",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.openhft/zero-allocation-hashing@0.26ea1-SNAPSHOT",
+      "type": "library",
+      "name": "net.openhft:zero-allocation-hashing",
+      "version": "0.26ea1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.openhft/zero-allocation-hashing@0.26ea1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.openhft:zero-allocation-hashing:0.26ea1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "64b3234b-f46e-436e-8ceb-7950a71dad4b",
+      "dependsOn": [
+        "pkg:maven/net.openhft/zero-allocation-hashing@0.26ea1-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "86284146-32d0-4de2-8b3c-c561ae5a0f81",
+      "dependsOn": [
+        "64b3234b-f46e-436e-8ceb-7950a71dad4b"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.openhft/zero-allocation-hashing@0.26ea1-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,715 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "projectdiscovery__nuclei-burp-plugin",
+    "reportDate" : "2024-10-23T14:21:03.194586Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar (shaded: com.google.code.gson:gson:2.10.1)",
+    "filePath" : "/home/dataset/build1/projectdiscovery__nuclei-burp-plugin/target/nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar/META-INF/maven/com.google.code.gson/gson/pom.xml",
+    "md5" : "c13f373086992bab8989b514941891a6",
+    "sha1" : "ce159faf33c1e665e1f3a785a5d678a2b20151bc",
+    "sha256" : "d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7",
+    "license" : "Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.google.code.gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "gson-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "gson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.google.code.gson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Gson"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "gson-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.10.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.google.code.gson/gson@2.10.1",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.google.code.gson/gson@2.10.1?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:google:gson:2.10.1:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Agoogle&cpe_product=cpe%3A%2F%3Agoogle%3Agson&cpe_version=cpe%3A%2F%3Agoogle%3Agson%3A2.10.1"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar (shaded: org.yaml:snakeyaml:1.33)",
+    "filePath" : "/home/dataset/build1/projectdiscovery__nuclei-burp-plugin/target/nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar/META-INF/maven/org.yaml/snakeyaml/pom.xml",
+    "md5" : "3634e7903fb06acec828a667048af222",
+    "sha1" : "1d2ec974631aa42efee89c0157ddc39c3ad65286",
+    "sha256" : "ea7d48fd45321a6033d97cd288186d48e5e92cc0c7066e7388d7c4ceb4af5957",
+    "description" : "YAML 1.1 parser and emitter for Java",
+    "license" : "Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "snakeyaml"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "alexander.maslov@gmail.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "public.somov@gmail.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "asomov"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "maslovalex"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Alexander Maslov"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Andrey Somov"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.yaml"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SnakeYAML"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://bitbucket.org/snakeyaml/snakeyaml"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "snakeyaml"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "alexander.maslov@gmail.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "public.somov@gmail.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "asomov"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "maslovalex"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Alexander Maslov"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Andrey Somov"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.yaml"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SnakeYAML"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://bitbucket.org/snakeyaml/snakeyaml"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.33"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.yaml/snakeyaml@1.33",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.yaml/snakeyaml@1.33?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:snakeyaml_project:snakeyaml:1.33:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Asnakeyaml_project&cpe_product=cpe%3A%2F%3Asnakeyaml_project%3Asnakeyaml&cpe_version=cpe%3A%2F%3Asnakeyaml_project%3Asnakeyaml%3A1.33"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2022-1471",
+      "severity" : "CRITICAL",
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502", "CWE-20" ],
+      "description" : "SnakeYaml's Constructor() class does not restrict types which can be instantiated during deserialization.��Deserializing yaml content provided by an attacker can lead to remote code execution. We recommend using SnakeYaml's SafeConsturctor when parsing untrusted content to restrict deserialization. We recommend upgrading to version 2.0 and beyond.\n",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve-coordination@google.com",
+        "url" : "http://www.openwall.com/lists/oss-security/2023/11/19/1"
+      }, {
+        "source" : "cve-coordination@google.com",
+        "url" : "https://github.com/google/security-research/security/advisories/GHSA-mjmj-j48q-9wg2",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve-coordination@google.com",
+        "url" : "https://groups.google.com/g/kubernetes-security-announce/c/mwrakFaEdnc"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://github.com/google/security-research/security/advisories/GHSA-mjmj-j48q-9wg2",
+        "name" : "https://github.com/google/security-research/security/advisories/GHSA-mjmj-j48q-9wg2"
+      }, {
+        "source" : "cve-coordination@google.com",
+        "url" : "https://www.github.com/mbechler/marshalsec/blob/master/marshalsec.pdf?raw=true",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2022-1471?component-type=maven&component-name=org.yaml%2Fsnakeyaml&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2022-1471] CWE-20: Improper Input Validation"
+      }, {
+        "source" : "cve-coordination@google.com",
+        "url" : "https://bitbucket.org/snakeyaml/snakeyaml/issues/561/cve-2022-1471-vulnerability-in#comment-64581479",
+        "name" : "ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2022-1471",
+        "name" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2022-1471"
+      }, {
+        "source" : "cve-coordination@google.com",
+        "url" : "http://packetstormsecurity.com/files/175095/PyTorch-Model-Server-Registration-Deserialization-Remote-Code-Execution.html"
+      }, {
+        "source" : "cve-coordination@google.com",
+        "url" : "https://github.com/mbechler/marshalsec",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve-coordination@google.com",
+        "url" : "https://security.netapp.com/advisory/ntap-20230818-0015/"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:snakeyaml_project:snakeyaml:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2.0"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "nuclei-burp-plugin-1.1.3-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/build1/projectdiscovery__nuclei-burp-plugin/target/nuclei-burp-plugin-1.1.3-SNAPSHOT.jar",
+    "md5" : "fc7ab099b1cd485497db0ff4158f529a",
+    "sha1" : "5ef0bbdf50b7577814f67380e12ce1154d6577b4",
+    "sha256" : "b5ff798ac77b128d96d7d20b8bf4724c0be8ce160d9268f65bd46a48b9dbf16f",
+    "description" : "A Burp Suite plugin created to ease nuclei template development.",
+    "license" : "MIT: https://github.com/projectdiscovery/nuclei/blob/master/LICENSE.md",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar",
+      "filePath" : "/home/dataset/build1/projectdiscovery__nuclei-burp-plugin/target/nuclei-burp-plugin-1.1.3-SNAPSHOT-jar-with-dependencies.jar",
+      "sha256" : "90a7182088efffd9f92676120af95df0f67b440fb4b2853d4253a7a9d5ce28d9",
+      "sha1" : "9924c0ed0c07282b35dfd4f884379a71f0f2670d",
+      "md5" : "2ab21b575c473ea745f362147e50454a",
+      "packageIds" : [ {
+        "id" : "pkg:maven/io.projectdiscovery/nuclei-burp-plugin@1.1.3-SNAPSHOT",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.projectdiscovery/nuclei-burp-plugin@1.1.3-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "nuclei-burp-plugin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "burp"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nuclei"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nuclei"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "projectdiscovery"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "projectdiscovery"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "nuclei-burp-plugin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "forgedhallpass"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Project Discovery"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "https://projectdiscovery.io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.projectdiscovery"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Nuclei Burp Suite plugin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "ProjectDiscovery, Inc"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "https://projectdiscovery.io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "projectdiscovery/nuclei"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "nuclei-burp-plugin"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "burp"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nuclei"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nuclei"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "projectdiscovery"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "projectdiscovery"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "nuclei-burp-plugin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "forgedhallpass"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Project Discovery"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "https://projectdiscovery.io"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.projectdiscovery"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Nuclei Burp Suite plugin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "ProjectDiscovery, Inc"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "https://projectdiscovery.io"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "projectdiscovery/nuclei"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.1.3-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.projectdiscovery/nuclei-burp-plugin@1.1.3-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.projectdiscovery/nuclei-burp-plugin@1.1.3-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:burp_project:burp:1.1.3:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aburp_project&cpe_product=cpe%3A%2F%3Aburp_project%3Aburp&cpe_version=cpe%3A%2F%3Aburp_project%3Aburp%3A1.1.3"
+    }, {
+      "id" : "cpe:2.3:a:projectdiscovery:nuclei:1.1.3:snapshot:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aprojectdiscovery&cpe_product=cpe%3A%2F%3Aprojectdiscovery%3Anuclei&cpe_version=cpe%3A%2F%3Aprojectdiscovery%3Anuclei%3A1.1.3"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-37896",
+      "severity" : "HIGH",
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-22" ],
+      "description" : "Nuclei is a vulnerability scanner. Prior to version 2.9.9, a security issue in the Nuclei project affected users utilizing Nuclei as Go code (SDK) running custom templates. This issue did not affect CLI users. The problem was related to sanitization issues with payload loading in sandbox mode. There was a potential risk with payloads loading in sandbox mode. The issue occurred due to relative paths not being converted to absolute paths before doing the check for `sandbox` flag allowing arbitrary files to be read on the filesystem in certain cases when using Nuclei from `Go` SDK implementation. \n\nThis issue has been fixed in version 2.9.9. The maintainers have also enabled sandbox by default for filesystem loading. This can be optionally disabled if required. The `-sandbox` option has been deprecated and is now divided into two new options: `-lfa` (allow local file access) which is enabled by default and `-lna` (restrict local network access) which can be enabled by users optionally. The `-lfa` allows file (payload) access anywhere on the system (disabling sandbox effectively), and `-lna` blocks connections to the local/private network.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/projectdiscovery/nuclei/security/advisories/GHSA-2xx4-jj5v-6mff",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/projectdiscovery/nuclei/pull/3927",
+        "name" : "ISSUE_TRACKING"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/projectdiscovery/nuclei/releases/tag/v2.9.9",
+        "name" : "RELEASE_NOTES"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:projectdiscovery:nuclei:*:*:*:*:*:go:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2.9.9"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2017-18284",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 3.6,
+        "accessVector" : "LOCAL",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "LOW",
+        "version" : "2.0",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "4.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.1,
+        "attackVector" : "LOCAL",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "LOW",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "1.8",
+        "impactScore" : "5.2",
+        "version" : "3.0"
+      },
+      "cwes" : [ "CWE-732" ],
+      "description" : "The Gentoo app-backup/burp package before 2.1.32 sets the ownership of the PID file directory to the burp account, which might allow local users to kill arbitrary processes by leveraging access to this account for PID file modification before a root script sends a SIGKILL.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://bugs.gentoo.org/628770",
+        "name" : "ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://security.gentoo.org/glsa/201806-03",
+        "name" : "VENDOR_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:burp_project:burp:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2.1.32"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2017-18285",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 3.6,
+        "accessVector" : "LOCAL",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "NONE",
+        "severity" : "LOW",
+        "version" : "2.0",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "4.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.1,
+        "attackVector" : "LOCAL",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "LOW",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "1.8",
+        "impactScore" : "5.2",
+        "version" : "3.0"
+      },
+      "cwes" : [ "CWE-732" ],
+      "description" : "The Gentoo app-backup/burp package before 2.1.32 has incorrect group ownership of the /etc/burp directory, which might allow local users to obtain read and write access to arbitrary files by leveraging access to a certain account for a burp-server.conf change.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://security.gentoo.org/glsa/201806-03",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://bugs.gentoo.org/641842",
+        "name" : "ISSUE_TRACKING,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://security.gentoo.org/glsa/201904-05"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:burp_project:burp:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2.1.32"
+        }
+      } ]
+    } ]
+  } ]
+}

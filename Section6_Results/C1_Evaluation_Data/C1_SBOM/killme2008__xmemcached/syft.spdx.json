@@ -1,0 +1,1520 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "/home/dataset/build1/killme2008__xmemcached",
+ "documentNamespace": "https://anchore.com/syft/dir/home/dataset/build1/killme2008__xmemcached-41f9cbfc-8223-45e1-ba4b-a531ed613394",
+ "creationInfo": {
+  "licenseListVersion": "3.21",
+  "creators": [
+   "Organization: Anchore, Inc",
+   "Tool: syft-0.91.0"
+  ],
+  "created": "2024-10-23T15:31:40Z"
+ },
+ "packages": [
+  {
+   "name": "benchmark-base",
+   "SPDXID": "SPDXRef-Package-java-archive-benchmark-base-1de9807dcf4ed5df",
+   "versionInfo": "${project-version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/memcachedjava251/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/benchmark-base@${project-version}"
+    }
+   ]
+  },
+  {
+   "name": "benchmark-base",
+   "SPDXID": "SPDXRef-Package-java-archive-benchmark-base-ccbce53a67ef81bf",
+   "versionInfo": "${project-version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/spymemcached25/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/benchmark-base@${project-version}"
+    }
+   ]
+  },
+  {
+   "name": "benchmark-base",
+   "SPDXID": "SPDXRef-Package-java-archive-benchmark-base-c56058c05a9e0f60",
+   "versionInfo": "${project-version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/xmemcached1261/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/benchmark-base@${project-version}"
+    }
+   ]
+  },
+  {
+   "name": "benchmark-base",
+   "SPDXID": "SPDXRef-Package-java-archive-benchmark-base-d8716ed322f705e5",
+   "versionInfo": "${project-version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/xmemcached200/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/benchmark-base@${project-version}"
+    }
+   ]
+  },
+  {
+   "name": "benchmark-base",
+   "SPDXID": "SPDXRef-Package-java-archive-benchmark-base-26193707236e6739",
+   "versionInfo": "${project-version}",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/xmemcached246/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark-base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark_base:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark-base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:benchmark:benchmark_base:\\$\\{project-version\\}:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/benchmark-base@${project-version}"
+    }
+   ]
+  },
+  {
+   "name": "easymock",
+   "SPDXID": "SPDXRef-Package-java-archive-easymock-d82a991882df9848",
+   "versionInfo": "2.4",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:easymock:easymock:2.4:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.easymock/easymock@2.4"
+    }
+   ]
+  },
+  {
+   "name": "easymockclassextension",
+   "SPDXID": "SPDXRef-Package-java-archive-easymockclassextension-16ba8c112a2a27fc",
+   "versionInfo": "2.4",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:easymockclassextension:easymockclassextension:2.4:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:easymock:easymockclassextension:2.4:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.easymock/easymockclassextension@2.4"
+    }
+   ]
+  },
+  {
+   "name": "java-memcached",
+   "SPDXID": "SPDXRef-Package-java-archive-java-memcached-9c7f81d9ad0a9abe",
+   "versionInfo": "2.5.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/memcachedjava251/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached:java-memcached:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached:java_memcached:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached:java-memcached:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached:java_memcached:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java:java-memcached:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java:java_memcached:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/custom/java-memcached@2.5.1"
+    }
+   ]
+  },
+  {
+   "name": "java_memcached-release",
+   "SPDXID": "SPDXRef-Package-java-archive-java-memcached-release-de12d292bf436718",
+   "versionInfo": "2.5.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "1bbb44e089e286f31e4c5ac368fd61e2bcbeaec1"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/memcachedjava251/lib/java_memcached-release_2.5.1.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached-release:java-memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached-release:java_memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached-release:java_memcached_release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached-release:java-memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached-release:java_memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached-release:java_memcached_release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached_release:java-memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached_release:java_memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached_release:java_memcached_release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached:java-memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached:java_memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java-memcached:java_memcached_release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached:java-memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached:java_memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java_memcached:java_memcached_release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java:java-memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java:java_memcached-release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:java:java_memcached_release:2.5.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/java_memcached-release/java_memcached-release@2.5.1"
+    }
+   ]
+  },
+  {
+   "name": "jta",
+   "SPDXID": "SPDXRef-Package-java-archive-jta-f00631b1811baaec",
+   "versionInfo": "1.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:jta:jta:1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/javax.transaction/jta@1.1"
+    }
+   ]
+  },
+  {
+   "name": "junit",
+   "SPDXID": "SPDXRef-Package-java-archive-junit-106f8e11ac75493b",
+   "versionInfo": "4.13.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:junit:junit:4.13.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/junit/junit@4.13.1"
+    }
+   ]
+  },
+  {
+   "name": "log4j-api",
+   "SPDXID": "SPDXRef-Package-java-archive-log4j-api-bb2def6e04d0006a",
+   "versionInfo": "2.17.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j-api:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j_api:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1"
+    }
+   ]
+  },
+  {
+   "name": "log4j-core",
+   "SPDXID": "SPDXRef-Package-java-archive-log4j-core-4ce197e21b99b271",
+   "versionInfo": "2.17.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j-core:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j_core:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1"
+    }
+   ]
+  },
+  {
+   "name": "log4j-slf4j-impl",
+   "SPDXID": "SPDXRef-Package-java-archive-log4j-slf4j-impl-067584d7fbc9b22b",
+   "versionInfo": "2.17.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j-slf4j-impl:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j_slf4j_impl:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:apache:log4j:2.17.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-slf4j-impl@2.17.1"
+    }
+   ]
+  },
+  {
+   "name": "memcached",
+   "SPDXID": "SPDXRef-Package-java-archive-memcached-078344fd58b962f0",
+   "versionInfo": "2.5",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "c2f032518175925ecda7485265910db0bf45b81c"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/spymemcached25/lib/memcached-2.5.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:2006-2009--dustin-sallings:BuildInfo:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:2006-2009--dustin-sallings:memcached:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:2006_2009__dustin_sallings:BuildInfo:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:2006_2009__dustin_sallings:memcached:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:BuildInfo:BuildInfo:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:BuildInfo:memcached:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:memcached:BuildInfo:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:memcached:memcached:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spy:BuildInfo:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spy:memcached:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/net.spy.memcached.BuildInfo/memcached@2.5"
+    }
+   ]
+  },
+  {
+   "name": "slf4j-api",
+   "SPDXID": "SPDXRef-Package-java-archive-slf4j-api-10b300bcb0e4463a",
+   "versionInfo": "1.7.21",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j-api:slf4j-api:1.7.21:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j-api:slf4j_api:1.7.21:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j_api:slf4j-api:1.7.21:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j_api:slf4j_api:1.7.21:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j:slf4j-api:1.7.21:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j:slf4j_api:1.7.21:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.slf4j/slf4j-api@1.7.21"
+    }
+   ]
+  },
+  {
+   "name": "slf4j-log4j12",
+   "SPDXID": "SPDXRef-Package-java-archive-slf4j-log4j12-6753c03f97adbb32",
+   "versionInfo": "1.7.30",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/benchmark-base/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j-log4j12:slf4j-log4j12:1.7.30:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j-log4j12:slf4j_log4j12:1.7.30:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j_log4j12:slf4j-log4j12:1.7.30:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j_log4j12:slf4j_log4j12:1.7.30:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j:slf4j-log4j12:1.7.30:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:slf4j:slf4j_log4j12:1.7.30:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.slf4j/slf4j-log4j12@1.7.30"
+    }
+   ]
+  },
+  {
+   "name": "spring",
+   "SPDXID": "SPDXRef-Package-java-archive-spring-d968172e2744d737",
+   "versionInfo": "2.5",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:springframework:spring:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spring:spring:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/org.springframework/spring@2.5"
+    }
+   ]
+  },
+  {
+   "name": "spymemcached",
+   "SPDXID": "SPDXRef-Package-java-archive-spymemcached-0fe056c5e2a95b03",
+   "versionInfo": "2.5",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/spymemcached25/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:spymemcached:spymemcached:2.5:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/custom/spymemcached@2.5"
+    }
+   ]
+  },
+  {
+   "name": "xmemcached",
+   "SPDXID": "SPDXRef-Package-java-archive-xmemcached-b00c53858806e8d9",
+   "versionInfo": "1.2.6.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "f8773f57b50564801737a72e4f3d70ab72386bec"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/xmemcached1261/lib/xmemcached-1.2.6.1.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:xmemcached:1.2.6.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:xmemcached:1.2.6.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/xmemcached@1.2.6.1"
+    }
+   ]
+  },
+  {
+   "name": "xmemcached",
+   "SPDXID": "SPDXRef-Package-java-archive-xmemcached-1a6fd755e12fbe8a",
+   "versionInfo": "1.2.6.1",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/xmemcached1261/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:xmemcached:1.2.6.1:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/custom/xmemcached@1.2.6.1"
+    }
+   ]
+  },
+  {
+   "name": "xmemcached",
+   "SPDXID": "SPDXRef-Package-java-archive-xmemcached-3c80aac4278837a2",
+   "versionInfo": "2.0.0",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/xmemcached200/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:xmemcached:2.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:xmemcached:2.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/xmemcached@2.0.0"
+    }
+   ]
+  },
+  {
+   "name": "xmemcached",
+   "SPDXID": "SPDXRef-Package-java-archive-xmemcached-ea248129fd11632e",
+   "versionInfo": "2.4.6",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "sourceInfo": "acquired package info from installed java archive: /benchmark/xmemcached246/pom.xml",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:xmemcached:2.4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:xmemcached:2.4.6:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/xmemcached@2.4.6"
+    }
+   ]
+  },
+  {
+   "name": "xmemcached",
+   "SPDXID": "SPDXRef-Package-java-archive-xmemcached-f2e6455107893b93",
+   "versionInfo": "2.4.9-SNAPSHOT",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "95c518e869d94f24322f803f7f8ae888901f8030"
+    }
+   ],
+   "sourceInfo": "acquired package info from installed java archive: /target/xmemcached-2.4.9-SNAPSHOT.jar",
+   "licenseConcluded": "NOASSERTION",
+   "licenseDeclared": "NOASSERTION",
+   "copyrightText": "NOASSERTION",
+   "externalRefs": [
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:googlecode:xmemcached:2.4.9-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "SECURITY",
+     "referenceType": "cpe23Type",
+     "referenceLocator": "cpe:2.3:a:xmemcached:xmemcached:2.4.9-SNAPSHOT:*:*:*:*:*:*:*"
+    },
+    {
+     "referenceCategory": "PACKAGE-MANAGER",
+     "referenceType": "purl",
+     "referenceLocator": "pkg:maven/com.googlecode.xmemcached/xmemcached@2.4.9-SNAPSHOT"
+    }
+   ]
+  },
+  {
+   "name": "/home/dataset/build1/killme2008__xmemcached",
+   "SPDXID": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "supplier": "NOASSERTION",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false,
+   "primaryPackagePurpose": "FILE"
+  }
+ ],
+ "files": [
+  {
+   "fileName": "/benchmark/benchmark-base/pom.xml",
+   "SPDXID": "SPDXRef-File-benchmark-benchmark-base-pom.xml-cbb323d56ff0f87c",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/memcachedjava251/lib/java_memcached-release_2.5.1.jar",
+   "SPDXID": "SPDXRef-File-...lib-java-memcached-release-2.5.1.jar-6da44293ed6d6c9a",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/memcachedjava251/pom.xml",
+   "SPDXID": "SPDXRef-File-benchmark-memcachedjava251-pom.xml-629626d525832887",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/spymemcached25/lib/memcached-2.5.jar",
+   "SPDXID": "SPDXRef-File-...spymemcached25-lib-memcached-2.5.jar-9e1621017c72a450",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/spymemcached25/pom.xml",
+   "SPDXID": "SPDXRef-File-benchmark-spymemcached25-pom.xml-a496db81463fd3a0",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/xmemcached1261/lib/xmemcached-1.2.6.1.jar",
+   "SPDXID": "SPDXRef-File-...lib-xmemcached-1.2.6.1.jar-7c380b89a6ef2e5c",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/xmemcached1261/pom.xml",
+   "SPDXID": "SPDXRef-File-benchmark-xmemcached1261-pom.xml-5794c28cedda9464",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/xmemcached200/pom.xml",
+   "SPDXID": "SPDXRef-File-benchmark-xmemcached200-pom.xml-e4a2c73f7a179915",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/benchmark/xmemcached246/pom.xml",
+   "SPDXID": "SPDXRef-File-benchmark-xmemcached246-pom.xml-17ec95aad8ab2941",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/pom.xml",
+   "SPDXID": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  },
+  {
+   "fileName": "/target/xmemcached-2.4.9-SNAPSHOT.jar",
+   "SPDXID": "SPDXRef-File-target-xmemcached-2.4.9-SNAPSHOT.jar-84c3cbce6ad225cc",
+   "checksums": [
+    {
+     "algorithm": "SHA1",
+     "checksumValue": "0000000000000000000000000000000000000000"
+    }
+   ],
+   "licenseConcluded": "NOASSERTION",
+   "copyrightText": ""
+  }
+ ],
+ "relationships": [
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-log4j-slf4j-impl-067584d7fbc9b22b",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-memcached-078344fd58b962f0",
+   "relatedSpdxElement": "SPDXRef-File-...spymemcached25-lib-memcached-2.5.jar-9e1621017c72a450",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-spymemcached-0fe056c5e2a95b03",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-spymemcached25-pom.xml-a496db81463fd3a0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-junit-106f8e11ac75493b",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-slf4j-api-10b300bcb0e4463a",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-easymockclassextension-16ba8c112a2a27fc",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-xmemcached-1a6fd755e12fbe8a",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-xmemcached1261-pom.xml-5794c28cedda9464",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-benchmark-base-1de9807dcf4ed5df",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-memcachedjava251-pom.xml-629626d525832887",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-benchmark-base-26193707236e6739",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-xmemcached246-pom.xml-17ec95aad8ab2941",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-xmemcached-3c80aac4278837a2",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-xmemcached200-pom.xml-e4a2c73f7a179915",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-log4j-core-4ce197e21b99b271",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-slf4j-log4j12-6753c03f97adbb32",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-benchmark-base-pom.xml-cbb323d56ff0f87c",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-java-memcached-9c7f81d9ad0a9abe",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-memcachedjava251-pom.xml-629626d525832887",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-xmemcached-b00c53858806e8d9",
+   "relatedSpdxElement": "SPDXRef-File-...lib-xmemcached-1.2.6.1.jar-7c380b89a6ef2e5c",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-log4j-api-bb2def6e04d0006a",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-benchmark-base-c56058c05a9e0f60",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-xmemcached1261-pom.xml-5794c28cedda9464",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-benchmark-base-ccbce53a67ef81bf",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-spymemcached25-pom.xml-a496db81463fd3a0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-easymock-d82a991882df9848",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-benchmark-base-d8716ed322f705e5",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-xmemcached200-pom.xml-e4a2c73f7a179915",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-spring-d968172e2744d737",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-java-memcached-release-de12d292bf436718",
+   "relatedSpdxElement": "SPDXRef-File-...lib-java-memcached-release-2.5.1.jar-6da44293ed6d6c9a",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-xmemcached-ea248129fd11632e",
+   "relatedSpdxElement": "SPDXRef-File-benchmark-xmemcached246-pom.xml-17ec95aad8ab2941",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-jta-f00631b1811baaec",
+   "relatedSpdxElement": "SPDXRef-File-pom.xml-0328106cb52bb1b0",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-Package-java-archive-xmemcached-f2e6455107893b93",
+   "relatedSpdxElement": "SPDXRef-File-target-xmemcached-2.4.9-SNAPSHOT.jar-84c3cbce6ad225cc",
+   "relationshipType": "OTHER",
+   "comment": "evident-by: indicates the package's existence is evident by the given file"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-benchmark-base-1de9807dcf4ed5df",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-benchmark-base-ccbce53a67ef81bf",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-benchmark-base-c56058c05a9e0f60",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-benchmark-base-d8716ed322f705e5",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-benchmark-base-26193707236e6739",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-easymock-d82a991882df9848",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-easymockclassextension-16ba8c112a2a27fc",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-java-memcached-9c7f81d9ad0a9abe",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-java-memcached-release-de12d292bf436718",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-jta-f00631b1811baaec",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-junit-106f8e11ac75493b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-log4j-api-bb2def6e04d0006a",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-log4j-core-4ce197e21b99b271",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-log4j-slf4j-impl-067584d7fbc9b22b",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-memcached-078344fd58b962f0",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-slf4j-api-10b300bcb0e4463a",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-slf4j-log4j12-6753c03f97adbb32",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-spring-d968172e2744d737",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-spymemcached-0fe056c5e2a95b03",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-xmemcached-b00c53858806e8d9",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-xmemcached-1a6fd755e12fbe8a",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-xmemcached-3c80aac4278837a2",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-xmemcached-ea248129fd11632e",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relatedSpdxElement": "SPDXRef-Package-java-archive-xmemcached-f2e6455107893b93",
+   "relationshipType": "CONTAINS"
+  },
+  {
+   "spdxElementId": "SPDXRef-DOCUMENT",
+   "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--home-dataset-build1-killme2008--xmemcached",
+   "relationshipType": "DESCRIBES"
+  }
+ ]
+}

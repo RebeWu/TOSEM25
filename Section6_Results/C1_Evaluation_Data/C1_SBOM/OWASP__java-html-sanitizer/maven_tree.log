@@ -1,0 +1,88 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] OWASP Java HTML Sanitizer Project Parent                           [pom]
+[[1;34mINFO[m] Java 8 Shim                                                        [jar]
+[[1;34mINFO[m] Java 10 Shim                                                       [jar]
+[[1;34mINFO[m] OWASP Java HTML Sanitizer                                       [bundle]
+[[1;34mINFO[m] empiricism                                                         [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------< [0;36mcom.googlecode.owasp-java-html-sanitizer:parent[0;1m >-----------[m
+[[1;34mINFO[m] [1mBuilding OWASP Java HTML Sanitizer Project Parent 20240325.2-SNAPSHOT [1/5][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mparent[0;1m ---[m
+[[1;34mINFO[m] com.googlecode.owasp-java-html-sanitizer:parent:pom:20240325.2-SNAPSHOT
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------< [0;36mcom.googlecode.owasp-java-html-sanitizer:java8-shim[0;1m >---------[m
+[[1;34mINFO[m] [1mBuilding Java 8 Shim 20240325.2-SNAPSHOT                           [2/5][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjava8-shim[0;1m ---[m
+[[1;34mINFO[m] com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT
+[[1;34mINFO[m] \- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------< [0;36mcom.googlecode.owasp-java-html-sanitizer:java10-shim[0;1m >--------[m
+[[1;34mINFO[m] [1mBuilding Java 10 Shim 20240325.2-SNAPSHOT                          [3/5][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mjava10-shim[0;1m ---[m
+[[1;34mINFO[m] com.googlecode.owasp-java-html-sanitizer:java10-shim:jar:20240325.2-SNAPSHOT
+[[1;34mINFO[m] +- com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile
+[[1;34mINFO[m] \- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--< [0;36mcom.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer[0;1m >--[m
+[[1;34mINFO[m] [1mBuilding OWASP Java HTML Sanitizer 20240325.2-SNAPSHOT             [4/5][m
+[[1;34mINFO[m] [1m-------------------------------[ bundle ]-------------------------------[m
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/commons-codec/commons-codec/maven-metadata.xml
+Progress (1): 874 B                   Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/commons-codec/commons-codec/maven-metadata.xml (874 B at 1.2 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/jsr305/maven-metadata.xml
+Progress (1): 462 B                   Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/jsr305/maven-metadata.xml (462 B at 1.2 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/annotations/maven-metadata.xml
+Progress (1): 502 B                   Downloaded from alimaven: https://maven.aliyun.com/nexus/content/repositories/central/com/google/code/findbugs/annotations/maven-metadata.xml (502 B at 2.2 kB/s)
+Downloading from sonatype-nexus-snapshots: https://oss.sonatype.org/content/repositories/snapshots/com/google/code/findbugs/jsr305/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mowasp-java-html-sanitizer[0;1m ---[m
+[[1;34mINFO[m] com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:bundle:20240325.2-SNAPSHOT
+[[1;34mINFO[m] +- com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile
+[[1;34mINFO[m] +- com.googlecode.owasp-java-html-sanitizer:java10-shim:jar:20240325.2-SNAPSHOT:compile
+[[1;34mINFO[m] |  \- (com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] +- commons-codec:commons-codec:jar:1.17.1:test
+[[1;34mINFO[m] +- com.google.code.findbugs:jsr305:jar:3.0.1:provided
+[[1;34mINFO[m] +- com.google.code.findbugs:annotations:jar:3.0.1u2:provided
+[[1;34mINFO[m] |  +- net.jcip:jcip-annotations:jar:1.0:provided
+[[1;34mINFO[m] |  \- (com.google.code.findbugs:jsr305:jar:3.0.1:provided - omitted for duplicate)
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:test
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[[1;34mINFO[m] \- nu.validator.htmlparser:htmlparser:jar:1.4:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------< [0;36mcom.googlecode.owasp-java-html-sanitizer:empiricism[0;1m >---------[m
+[[1;34mINFO[m] [1mBuilding empiricism 20240325.2-SNAPSHOT                            [5/5][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mempiricism[0;1m ---[m
+[[1;34mINFO[m] com.googlecode.owasp-java-html-sanitizer:empiricism:jar:20240325.2-SNAPSHOT
+[[1;34mINFO[m] +- com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:jar:20240325.2-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- (com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- com.googlecode.owasp-java-html-sanitizer:java10-shim:jar:20240325.2-SNAPSHOT:compile
+[[1;34mINFO[m] |     \- (com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.googlecode.owasp-java-html-sanitizer:java8-shim:jar:20240325.2-SNAPSHOT:compile
+[[1;34mINFO[m] +- javax.json:javax.json-api:jar:1.0:compile
+[[1;34mINFO[m] \- org.glassfish:javax.json:jar:1.0.4:compile
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for OWASP Java HTML Sanitizer Project Parent 20240325.2-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] OWASP Java HTML Sanitizer Project Parent ........... [1;32mSUCCESS[m [  0.550 s]
+[[1;34mINFO[m] Java 8 Shim ........................................ [1;32mSUCCESS[m [  0.035 s]
+[[1;34mINFO[m] Java 10 Shim ....................................... [1;32mSUCCESS[m [  0.020 s]
+[[1;34mINFO[m] OWASP Java HTML Sanitizer .......................... [1;32mSUCCESS[m [  2.698 s]
+[[1;34mINFO[m] empiricism ......................................... [1;32mSUCCESS[m [  0.022 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  4.552 s
+[[1;34mINFO[m] Finished at: 2024-10-23T14:19:44Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

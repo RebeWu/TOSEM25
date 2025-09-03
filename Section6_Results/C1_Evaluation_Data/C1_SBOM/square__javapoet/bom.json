@@ -1,0 +1,1101 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:a4ebe7f1-ec15-45ff-af26-c1fa5d145773",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T11:31:31.254Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "publisher": "Square, Inc.",
+      "group": "com.squareup",
+      "name": "javapoet",
+      "version": "1.14.0-SNAPSHOT",
+      "description": "Use beautiful Java code to generate beautiful Java code.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.squareup/javapoet@1.14.0-SNAPSHOT?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/square/javapoet/"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://github.com/square/javapoet/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "http://github.com/square/javapoet/"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/com.squareup/javapoet@1.14.0-SNAPSHOT?type=jar"
+    }
+  },
+  "components": [
+    {
+      "group": "com.google.truth",
+      "name": "truth",
+      "version": "1.4.4",
+      "description": "Parent metadata for Truth, a Java assertion framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e8019c324cfdfffb616c270b695bd430"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "33810058273a2a3b6ce6d1f8c8621bfc85493f67"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "52c86cddadc31bc8457c1e15689fc6b75e2e97ce2a83d8b54b795d556d489f8c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f6b817bd148a4dae757b836d9b9ddc6812a079bebd8febfc34504fc252c8ca2fe895e6978f697d9c64e7255d32611994246dd691a6d3cbea47b3a9bcdb53e282"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "75386608838f5caa0737c0767afd31589d97c3683797de43c838198b60df5b03010cca1b897af41abc42f1011bc5c676"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.truth/truth@1.4.4?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/com.google.truth/truth@1.4.4?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "33.2.1-android",
+      "description": "Guava is a suite of core and expanded libraries that include utility classes, Google's collections, I/O classes, and much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6c73caaf0c25d5058a99d78060c85c3c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e4b6190e40480888763b7ba80b4912a3eb03a3f4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6b55fbe6ffee621454c03df7bea720d189789e136391a524e29506ff40654180"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4f5ec28489b6060d5b320e5f6ac32bd7958ccba3fdafce8e3226501baeb3838e2723398c387fbc0f01a2ee206d5fdfd1fb25a625c33cf5527be4e7dc1bc528d6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a393a56556f6a63e99033deecfcbaff0c2713fb9ba9880ad938db227654aeac0cecde73fdc0dd95db37d612cfa661a09"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@33.2.1-android?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@33.2.1-android?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "failureaccess",
+      "version": "1.0.2",
+      "description": "Contains com.google.common.util.concurrent.internal.InternalFutureFailureAccess and InternalFutures. Most users will never need to use this artifact. Its classes are conceptually a part of Guava, but they're in this separate artifact so that Android libraries can use them without pulling in all of Guava (just as they can use ListenableFuture by depending on the listenablefuture artifact).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3f75955b49b6758fd6d1e1bd9bf777b3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c4a06a64e650562f30b7bf9aaec1bfed43aca12b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ff4ee76aa661708989d53d45576cff3beea9ebbd86481dbbf2ee8c81bb22f882097b430588312b711025f0e890f22c6799d722ccd422a6a7278de08660fe2f51"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "85a7bd379da27ad57a4e5c02099fef206083caa52244597ac858a921b48e2912cfa7ef0e7d0c7a10ab2dd8d0f7d6ada0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava",
+      "description": "An empty artifact that Guava depends on to signal that it is providing ListenableFuture -- but is also available in a second \"version\" that contains com.google.common.util.concurrent.ListenableFuture class, without any other Guava classes. The idea is: - If users want only ListenableFuture, they depend on listenablefuture-1.0. - If users want all of Guava, they depend on guava, which, as of Guava 27.0, depends on listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-... version number is enough for some build systems (notably, Gradle) to select that empty artifact over the \"real\" listenablefuture-1.0 -- avoiding a conflict with the copy of ListenableFuture in guava itself. If users are using an older version of Guava or a build system other than Gradle, they may see class conflicts. If so, they can solve them by manually excluding the listenablefuture artifact or manually forcing their build systems to use 9999.0-....",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d094c22570d65e132c19cea5d352e381"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b421526c5f297295adef1c886e5246c39d4ac629"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5987a979174cbacae2e78b319f080420cc71bcdbcf7893745731eeb93c23ed13bff8d4599441f373f3a246023d33df03e882de3015ee932a74a774afdd0782f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "caff9b74079f95832ca7f6029346b34b606051cc8c5a4389fac263511d277ada0c55f28b0d43011055b268c6eb7184d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar"
+    },
+    {
+      "group": "com.google.code.findbugs",
+      "name": "jsr305",
+      "version": "3.0.2",
+      "description": "JSR305 Annotations for Findbugs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "dd83accb899363c32b07d7a1b2e4ce40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bb09db62919a50fa5b55906013be6ca4fc7acb2e87455fac5eaf9ede2e41ce8bbafc0e5a385a561264ea4cd71bbbd3ef5a45e02d63277a201d06a0ae1636f804"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ca0b169d3eb2d0922dc031133a021f861a043bb3e405a88728215fd6ff00fa52fdc7347842dcc2031472e3726164bdc4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar"
+    },
+    {
+      "group": "com.google.j2objc",
+      "name": "j2objc-annotations",
+      "version": "3.0.0",
+      "description": "A set of annotations that provide additional information to the J2ObjC translator to modify the result of translation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f59529b29202a5baf37f491ea5ec8627"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7399e65dd7e9ff3404f4535b2f017093bdb134c7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "88241573467ddca44ffd4d74aa04c2bbfd11bf7c17e0c342c94c9de7a70a7c64"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1406b1aa53b19f8269129d96ce8b64bf36f215eacf7d8f1e0adadee31614e53bb3f7acf4ff97418c5bfc75677a6f3cd637c3d9889d1e85117b6fa12467c91e9f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "24373643a4e2f8e1cf919d495e1e79b24dd9dbbbeecb06477be8764313f0b3b465fde74ea2cf5542fc8cba090132052f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar"
+    },
+    {
+      "group": "org.jspecify",
+      "name": "jspecify",
+      "version": "0.3.0",
+      "description": "An artifact of well-named and well-specified annotations to power static analysis checks",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "299339fcc251674841e11d099fde6130"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fc1a0c38a07667f2dbbece32164dac2d0056d205"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e1c7e1832b6095fcfcbe57485700c7330d53d4e57e2c5bbf9c71819b02e978be"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6bf95c4bde0953555e4aa734d15b8f6ba82c741d0f078956c468b4ac147bb6d5eff09db8b886aea7bdf4eb66f0065bd0abf4a0c89cea57743157d6870db58da7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5aaf205aefbd44f2e76a27e7b0f80a43519a955e9be093f11e2a528514ea7a992a2577b6ec92d110fc6bbb477e4edbda"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jspecify/jspecify@0.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jspecify/jspecify@0.3.0?type=jar"
+    },
+    {
+      "publisher": "Google LLC",
+      "group": "com.google.auto.value",
+      "name": "auto-value-annotations",
+      "version": "1.11.0",
+      "description": "Immutable value-type code generation for Java 8+.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8fc3c2d0bbdef8927f08a5c7c829a768"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f0d047931d07cfbc6fa4079854f181ff62891d6f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5a055ce4255333b3346e1a8703da5bf8ff049532286fdcd31712d624abe111dd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "339742a85491c0fe529e97668cd86d9c3a7a80061d226e1a51eae45fb9c466e10ee2a4d4fc3b502b96aa473ac4e03850aef8a3b744d3972a934b279ceb80816e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "626c76525b939a087be13919b760b447ef6b8668004634650e9c98105c7b31412c205e022a8ba15ea7bc1c7061a6367c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.0?type=jar"
+    },
+    {
+      "publisher": "Google LLC",
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.28.0",
+      "description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9e5d2181ddb6acb58fe08e86198c4232"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "59fc00087ce372de42e394d2c789295dff2d19f0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f3fc8a3a0a4020706a373b00e7f57c2512dd26d1f83d28c7d38768f8682b231e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7af1de57fa662b27965c24894d2b2f23c43e60cc6ee48742c527784fa382372eb61bc97e8d578a8104874574ccda24ba1bda994273ea314672e9b225bc0fc2ca"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "51e7daa2432317c1e48ac4794ef195cefba1f8d33de340167502657b90d48552aadd503bc62b4a4fcc0414d54c9963f7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar"
+    },
+    {
+      "publisher": "OW2",
+      "group": "org.ow2.asm",
+      "name": "asm",
+      "version": "9.7",
+      "description": "ASM, a very small and fast Java bytecode manipulation framework",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3957b18bf02a62edcb6726d074b90b08"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "073d7b3086e14beb604ced229c302feff6449723"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "adf46d5e34940bdf148ecdd26a9ee8eea94496a72034ff7141066b3eea5c4e9d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ada37fcc95884a4d2cbc64495f5f67556c847e7724e26ccfbb15cc42a476436fa54b5d4fd4d9ed340241d848999d415e1cff07045d9e97d451c16aeed4911045"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b34c6230cd1c46e34067ae8429f72c7e031a1c0fc75b93ef6accf18fd5fe6a74c3659160b3199652d88bd916cbd63d4a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@9.7?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@9.7?type=jar"
+    },
+    {
+      "group": "com.google.testing.compile",
+      "name": "compile-testing",
+      "version": "0.21.0",
+      "description": "Utilities for testing compilation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5bbf9aeb3d4118dfbf7fe6d484b76434"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9b72110aad6c7841ea2970cf9f31bed30215fa05"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "da42c0b350c0e5717df91a7e554ee5acbf07f4b87d4d2240589521070b4bce72"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "31af6a0e998e8b241e9d75a881793c6b1a618323d4140287c80742c2e9e93890508aa50463a8c4cdeb2dfbc3b55101ead6bf4d3d223f84525696181715bbfc4b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e1784754e8dcdb030094ad269c80d3c6004d1d0514d637530d5cd5d0e24c3a4d1b9ec1bd8a051849c3e3d9d814e66e80"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.testing.compile/compile-testing@0.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.testing.compile/compile-testing@0.21.0?type=jar"
+    },
+    {
+      "publisher": "Google LLC",
+      "group": "com.google.auto.value",
+      "name": "auto-value",
+      "version": "1.10",
+      "description": "Immutable value-type code generation for Java 1.7+.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ef4babc77c02149077519d15e336e364"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e97ada61b651d7dff21931c2cc1b158e870cb417"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7ca3edd75517fcc8bfc420fda15d2ae2e89ebd6ed477b351caa746e44b2d5603"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "24674d9f4c82c0e0914bcb54600f5464380aabad69506d2477b2a6e3ecf3c509278dd1ced92e0cb04c2f0a83da57024383daa4d6598ede4e1cd1d6fb29d64850"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7b56356a5ed695a4b537473dfb84d67493a574609d24b84e706735f109cf5e3b1ad1e548feeb173bf5befb54e9ca1543"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto.value/auto-value@1.10?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.auto.value/auto-value@1.10?type=jar"
+    },
+    {
+      "publisher": "Google LLC",
+      "group": "com.google.auto",
+      "name": "auto-common",
+      "version": "1.2.1",
+      "description": "Common utilities for creating annotation processors.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "064eec84b7b36ed1bbf1b43a9fcf513c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f6da26895f759010f5f170c8044e84c1b17ef83e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f43f29fe2a6ebaf04b2598cdeec32a4e346d49a9404e990f5fc19c19f3a28d0e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "838305ba710edd0ba4e7ac2580d6db0b2f7a32ecd5b6dccac65e7e5f9a18d1f3eac47b552bf2283e0b8b7bacf6d8bcc52604a124c4324fa88884c56c1edfbb8b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8f6acbaba33fbdbd1d892121b149eba6d1fa9c661b5c1718b280be7ff3297ea991bd04f4b72774cd7ca253c272bcd580"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.auto/auto-common@1.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.auto/auto-common@1.2.1?type=jar"
+    },
+    {
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "3.26.0",
+      "description": "checker-qual contains annotations (type qualifiers) that a programmer writes to specify Java code for type-checking by the Checker Framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c924eaf24152b97491285a2b19ffe72f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "90fcfd698d7e62fb29230fe70fbc50b2bca6b42d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "13071d3b67326eeec0180d07fcbb1c79b0c27b173f04fea0982203c151160986"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7388c2a812602e3f6af6ca72bf1fc3c3bcce6b877dbb34be05a24619838ff2e0da070f115844d003e6d7a1f9d5a73e23f281b2764294443308dbc3e3e43f96f6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "aa6af00ee18c887baf143ad7f3a5953266a4f08df0eb7450b9d068d1135588ae77d3e3660405cd7433e2207aae99c1fb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.26.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.26.0?type=jar"
+    },
+    {
+      "group": "com.sun",
+      "name": "tools",
+      "version": "1.8.0_312",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c862383ac625ea257350096d602fd080"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "04a117b00adf3b2ff7b3390d247a670093ebb4dc"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e4505af97b6c72e256e6f31fa1f0ffc34d3bcb895185d1ea3347210c7af2570f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7db75ef9c1e3108842596fa823d65c26db37004dd6f34b52012ce3724ea9d990f6a77e44178afa87089d222cd66662ec7860e1773e2dde8314d1067dbf6c603"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "20601414ded7536b2761c749b2c77528806a33842a1c2639fd171f6b2624e53a4e99a6bfcba5b661ce91d70225481914"
+        }
+      ],
+      "purl": "pkg:maven/com.sun/tools@1.8.0_312?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.sun/tools@1.8.0_312?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.2",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d98a9a02a99a9acd22d7653cbcc1f31f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a31b9950f929a7e5a600d89787ef40e42a8a8e2392e210d0c0f45b3572937670a18a524f1815508cd1152cd1eaa7275cb7430ba45c053be365c83c231bccd3f0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9f85c56a77c699eb87630b9e8224068a34c296bcd9aadb52248dd4665036f5bf1048fe75e5cb590b59e7855ca716acae"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.2?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    },
+    {
+      "publisher": "Google Inc.",
+      "group": "com.google.jimfs",
+      "name": "jimfs",
+      "version": "1.3.0",
+      "description": "Jimfs is an in-memory implementation of Java 7's java.nio.file abstract file system API.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "150ec64189c5a9c5795c893f32984d01"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "93096472c3654a761c40c8e5d4ad82a7c1a0fd54"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "82494408bb513f5512652e7b7f63d6f31f01eff57ce35c878644ffc2d25aee4f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "df2f139782789f88ad3d908dcbfc689125a835e38465b278d65780a5af1e3159f34141547b391df0a1501eba24f59ea79e395011990a447fb7c5f04a578ed0ef"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "acc2ba1326db25135d2785333c7631cdb536d02e41697e141aae01541eab298b2bede54e7e1b15bf38e3c2b940a14a9b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.jimfs/jimfs@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.jimfs/jimfs@1.3.0?type=jar"
+    },
+    {
+      "group": "org.mockito",
+      "name": "mockito-core",
+      "version": "4.11.0",
+      "description": "Mockito mock objects library core API and implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9fe6ed240769c4e568ee331e0d850f90"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ce5226440c2ee78915716d4ce3d10aed2dbf26fb"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4b909690cab288c761eb94c0bf0e814496cf3921d8affac84cd87774530351e5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4c6f12cbcf48a2e3f6fe98d61759cef8f927d077baf96a89dd7274b34325d793d9da285d35a3cc874685989dcfdeeafc38f1d64b169871cb246ab9172559c4d9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c890f00840aa7080b8afca34f8589e0f929e39e38452f2f01e0d8dcbc142181d94a829a7b12f57edbc200717e7797742"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mockito/mockito-core@4.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mockito/mockito-core@4.11.0?type=jar"
+    },
+    {
+      "group": "net.bytebuddy",
+      "name": "byte-buddy",
+      "version": "1.12.19",
+      "description": "Byte Buddy is a Java library for creating Java classes at run time. This artifact is a build of Byte Buddy with all ASM dependencies repackaged into its own name space.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cc20a18acdf6e02a5650cb2712da27fe"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "178d26e6a95e50502ae16673e08269797f8b254a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "030704139e46f32c38d27060edee9e0676b0a0fff8a8be53461515154ba8a7be"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "27d993effe7c574d70d9f31f716a533a2e2361c9a0f4ae6f058b31bed4b01c8d97a215848cc4c2ad2d1c76e5ad1ec572448345ba48ce86bad04187fb4db09d26"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ec8410ce1f2f5f09228583753d77d19eb2ac3e911be438c978fe532243a691e3fab3a863ded462e2c2e824089705c612"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.bytebuddy/byte-buddy@1.12.19?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.bytebuddy/byte-buddy@1.12.19?type=jar"
+    },
+    {
+      "group": "net.bytebuddy",
+      "name": "byte-buddy-agent",
+      "version": "1.12.19",
+      "description": "The Byte Buddy agent offers convenience for attaching an agent to the local or a remote VM.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ad6a015319d8cfedbe3e69c9c4ba1c95"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "450917cf3b358b691a824acf4c67aa89c826f67e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3a70240de7cdcde04e7c504c2327d7035b9c25ae0206881e3bf4e6798a273ed8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "28f86e3fd49bff9a1b0b1ad2eae099b10e4ab6d6a3150b72580efb89750c4510123d239fb874ad7c54e507c0865645866b741add4f7966f9a9aa55b127ee1a25"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "34fcccfb18197f7670dc35b8adbb2a8c9e25749b4d200cf9f78cfe2cc3d6b609875af3fd817b3c8c2eb854035164bd2a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.bytebuddy/byte-buddy-agent@1.12.19?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.bytebuddy/byte-buddy-agent@1.12.19?type=jar"
+    },
+    {
+      "publisher": "Joe Walnes, Henri Tremblay, Leonardo Mesquita",
+      "group": "org.objenesis",
+      "name": "objenesis",
+      "version": "3.3",
+      "description": "A library for instantiating Java objects",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ab0e0b2ab81affdd7f38bcc60fd85571"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1049c09f1de4331e8193e579448d0916d75b7631"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "02dfd0b0439a5591e35b708ed2f5474eb0948f53abf74637e959b8e4ef69bfeb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1fa990d15bd179f07ffbc460d580a6fd0562e45dee8bd4a9405917536b78f45c0d6f644b67f85d781c758aa56eff90aef23eedcc9bd7f5ff887a67b716083e61"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2f6878f91a12db32c244afcee619d57c3ad6ff0297f4e41c2247e737c1ccc5fcc1ce03256b479b0f9b87900410bc4502"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.objenesis/objenesis@3.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis@3.3?type=jar"
+    },
+    {
+      "group": "org.eclipse.jdt.core.compiler",
+      "name": "ecj",
+      "version": "4.6.1",
+      "description": "Eclipse JDT Core Batch Compiler",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "127e660140c0b17ef651295287102555"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5555607add54eb79c5a0729134e663fe2e6300c2"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9cddda75f4a1b4469e73f44e7b61a3e897d0f657df4797f9106ffe88c4eeade0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b406977208bb0ee9461089c7356b1c3a13b3487c11542d0a131049ba155b34aaf77a85cb0aff697d801fbf16b0f8469158f0e83cff30a5575ae90195839a44fd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b90ec909392cc5edadb93199fdba6e577881e6525d5c1c8248b66a6116d6e7830956871d375679c8786c38fb8b2676e0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jdt.core.compiler/ecj@4.6.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jdt.core.compiler/ecj@4.6.1?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.squareup/javapoet@1.14.0-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.jimfs/jimfs@1.3.0?type=jar",
+        "pkg:maven/com.google.testing.compile/compile-testing@0.21.0?type=jar",
+        "pkg:maven/com.google.truth/truth@1.4.4?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.eclipse.jdt.core.compiler/ecj@4.6.1?type=jar",
+        "pkg:maven/org.mockito/mockito-core@4.11.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.truth/truth@1.4.4?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.0?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar",
+        "pkg:maven/com.google.guava/guava@33.2.1-android?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.jspecify/jspecify@0.3.0?type=jar",
+        "pkg:maven/org.ow2.asm/asm@9.7?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@33.2.1-android?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar",
+        "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+        "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+        "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+        "pkg:maven/org.checkerframework/checker-qual@3.26.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.26.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jspecify/jspecify@0.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.auto.value/auto-value-annotations@1.11.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@9.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.testing.compile/compile-testing@0.21.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.auto.value/auto-value@1.10?type=jar",
+        "pkg:maven/com.google.auto/auto-common@1.2.1?type=jar",
+        "pkg:maven/com.google.guava/guava@33.2.1-android?type=jar",
+        "pkg:maven/com.google.truth/truth@1.4.4?type=jar",
+        "pkg:maven/com.sun/tools@1.8.0_312?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.checkerframework/checker-qual@3.26.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.auto.value/auto-value@1.10?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.auto/auto-common@1.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.guava/guava@33.2.1-android?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.sun/tools@1.8.0_312?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.jimfs/jimfs@1.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.guava/guava@33.2.1-android?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.mockito/mockito-core@4.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy-agent@1.12.19?type=jar",
+        "pkg:maven/net.bytebuddy/byte-buddy@1.12.19?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.bytebuddy/byte-buddy@1.12.19?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.bytebuddy/byte-buddy-agent@1.12.19?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis@3.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.jdt.core.compiler/ecj@4.6.1?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

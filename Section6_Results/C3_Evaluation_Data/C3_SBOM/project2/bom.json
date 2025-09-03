@@ -1,0 +1,50 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:b5306e5e-f923-46ef-a27b-aaaec884259e",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-28T10:10:40.766Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.dyload",
+      "name": "project2",
+      "version": "1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.dyload/project2@1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.dyload/project2@1?type=jar"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.dyload/project2@1?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

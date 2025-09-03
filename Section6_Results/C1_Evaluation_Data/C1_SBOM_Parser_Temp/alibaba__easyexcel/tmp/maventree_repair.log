@@ -1,0 +1,268 @@
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 5 modules...
+[INFO] Installing Nexus Staging features:
+[INFO]   ... total of 5 executions of maven-deploy-plugin replaced with nexus-staging-maven-plugin
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] easyexcel-parent                                                   [pom]
+[INFO] easyexcel-core                                                     [jar]
+[INFO] easyexcel-support                                                  [jar]
+[INFO] easyexcel-test                                                     [jar]
+[INFO] easyexcel                                                          [jar]
+[INFO] 
+[INFO] --------------------< com.alibaba:easyexcel-parent >--------------------
+[INFO] Building easyexcel-parent 4.0.2                                    [1/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ easyexcel-parent ---
+[INFO] com.alibaba:easyexcel-parent:pom:4.0.2
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] \- org.projectlombok:lombok:jar:1.18.32:provided
+[INFO] 
+[INFO] ---------------------< com.alibaba:easyexcel-core >---------------------
+[INFO] Building easyexcel-core 4.0.2                                      [2/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ easyexcel-core ---
+[INFO] com.alibaba:easyexcel-core:jar:4.0.2
+[INFO] +- com.alibaba:easyexcel-support:jar:3.3.4:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] +- org.apache.poi:poi:jar:5.2.5:compile
+[INFO] |  +- commons-codec:commons-codec:jar:1.16.0:compile
+[INFO] |  +- org.apache.commons:commons-collections4:jar:4.4:compile
+[INFO] |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] |  +- commons-io:commons-io:jar:2.16.1:compile (version managed from 2.15.0)
+[INFO] |  +- com.zaxxer:SparseBitSet:jar:1.3:compile
+[INFO] |  \- org.apache.logging.log4j:log4j-api:jar:2.21.1:compile
+[INFO] +- org.apache.poi:poi-ooxml:jar:5.2.5:compile
+[INFO] |  +- (org.apache.poi:poi:jar:5.2.5:compile - omitted for duplicate)
+[INFO] |  +- org.apache.poi:poi-ooxml-lite:jar:5.2.5:compile
+[INFO] |  |  \- (org.apache.xmlbeans:xmlbeans:jar:5.2.0:compile - omitted for duplicate)
+[INFO] |  +- org.apache.xmlbeans:xmlbeans:jar:5.2.0:compile
+[INFO] |  |  +- (org.apache.logging.log4j:log4j-api:jar:2.21.1:compile - omitted for duplicate)
+[INFO] |  |  \- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO] |  +- org.apache.commons:commons-compress:jar:1.25.0:compile
+[INFO] |  +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.15.0; omitted for duplicate)
+[INFO] |  +- com.github.virtuald:curvesapi:jar:1.08:compile
+[INFO] |  +- (org.apache.logging.log4j:log4j-api:jar:2.21.1:compile - omitted for duplicate)
+[INFO] |  \- (org.apache.commons:commons-collections4:jar:4.4:compile - omitted for duplicate)
+[INFO] +- org.apache.commons:commons-csv:jar:1.11.0:compile
+[INFO] |  +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.15.0; omitted for duplicate)
+[INFO] |  \- (commons-codec:commons-codec:jar:1.16.1:compile - omitted for conflict with 1.16.0)
+[INFO] +- org.ehcache:ehcache:jar:3.9.11:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] \- org.projectlombok:lombok:jar:1.18.32:provided
+[INFO] 
+[INFO] -------------------< com.alibaba:easyexcel-support >--------------------
+[INFO] Building easyexcel-support 4.0.2                                   [3/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ easyexcel-support ---
+[INFO] com.alibaba:easyexcel-support:jar:4.0.2
+[INFO] +- org.springframework:spring-core:jar:5.3.37:compile
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] \- org.projectlombok:lombok:jar:1.18.32:provided
+[INFO] 
+[INFO] ---------------------< com.alibaba:easyexcel-test >---------------------
+[INFO] Building easyexcel-test 4.0.2                                      [4/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ easyexcel-test ---
+[INFO] com.alibaba:easyexcel-test:jar:4.0.2
+[INFO] +- com.alibaba:easyexcel-core:jar:4.0.2:compile
+[INFO] |  +- com.alibaba:easyexcel-support:jar:3.3.4:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  +- org.apache.poi:poi:jar:5.2.5:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.16.0:compile
+[INFO] |  |  +- org.apache.commons:commons-collections4:jar:4.4:compile
+[INFO] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] |  |  +- commons-io:commons-io:jar:2.16.1:compile (version managed from 2.15.0)
+[INFO] |  |  +- com.zaxxer:SparseBitSet:jar:1.3:compile
+[INFO] |  |  \- org.apache.logging.log4j:log4j-api:jar:2.21.1:compile
+[INFO] |  +- org.apache.poi:poi-ooxml:jar:5.2.5:compile
+[INFO] |  |  +- (org.apache.poi:poi:jar:5.2.5:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.poi:poi-ooxml-lite:jar:5.2.5:compile
+[INFO] |  |  |  \- (org.apache.xmlbeans:xmlbeans:jar:5.2.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.xmlbeans:xmlbeans:jar:5.2.0:compile
+[INFO] |  |  |  +- (org.apache.logging.log4j:log4j-api:jar:2.21.1:compile - omitted for duplicate)
+[INFO] |  |  |  \- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO] |  |  +- org.apache.commons:commons-compress:jar:1.25.0:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.15.0; omitted for duplicate)
+[INFO] |  |  +- com.github.virtuald:curvesapi:jar:1.08:compile
+[INFO] |  |  +- (org.apache.logging.log4j:log4j-api:jar:2.21.1:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-collections4:jar:4.4:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-csv:jar:1.11.0:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.15.0; omitted for duplicate)
+[INFO] |  |  \- (commons-codec:commons-codec:jar:1.16.1:compile - omitted for conflict with 1.16.0)
+[INFO] |  +- org.ehcache:ehcache:jar:3.9.11:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] +- com.alibaba.fastjson2:fastjson2:jar:2.0.51:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.7.18:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.7.18:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:2.7.18:compile
+[INFO] |  |  |  +- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.springframework:spring-context:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:2.7.18:compile
+[INFO] |  |  |  \- (org.springframework.boot:spring-boot:jar:2.7.18:compile - omitted for duplicate)
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.7.18:compile
+[INFO] |  |  |  +- (ch.qos.logback:logback-classic:jar:1.2.12:compile - omitted for conflict with 1.5.6)
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.2:compile
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.logging.log4j:log4j-api:jar:2.17.2:compile - omitted for conflict with 2.21.1)
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[INFO] |  |  |     \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.35; omitted for duplicate)
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  +- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.30:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.7.18:compile
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.18:compile - omitted for duplicate)
+[INFO] |  |  +- (org.springframework:spring-web:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:compile
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.5:compile
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.5:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.5:compile
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.5:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:compile - omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.5:compile
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.13.5:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.5:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:compile - omitted for duplicate)
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.5:compile
+[INFO] |  |     +- (com.fasterxml.jackson.core:jackson-core:jar:2.13.5:compile - omitted for duplicate)
+[INFO] |  |     \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.5:compile - omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.7.18:compile
+[INFO] |  |  +- (jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.83:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.83:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.83:compile
+[INFO] |  |     \- (org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.83:compile - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-web:jar:5.3.31:compile
+[INFO] |  |  +- org.springframework:spring-beans:jar:5.3.31:compile
+[INFO] |  |  |  \- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.3.31:compile
+[INFO] |     +- org.springframework:spring-aop:jar:5.3.31:compile
+[INFO] |     |  +- (org.springframework:spring-beans:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     |  \- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-beans:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     +- org.springframework:spring-context:jar:5.3.31:compile
+[INFO] |     |  +- (org.springframework:spring-aop:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     |  +- (org.springframework:spring-beans:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     |  +- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     |  \- (org.springframework:spring-expression:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     +- org.springframework:spring-expression:jar:5.3.31:compile
+[INFO] |     |  \- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |     \- (org.springframework:spring-web:jar:5.3.31:compile - omitted for duplicate)
+[INFO] +- org.springframework.boot:spring-boot-starter-test:jar:2.7.18:compile
+[INFO] |  +- (org.springframework.boot:spring-boot-starter:jar:2.7.18:compile - omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-test:jar:2.7.18:compile
+[INFO] |  |  \- (org.springframework.boot:spring-boot:jar:2.7.18:compile - omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.7.18:compile
+[INFO] |  |  +- (org.springframework.boot:spring-boot:jar:2.7.18:compile - omitted for duplicate)
+[INFO] |  |  +- (org.springframework.boot:spring-boot-test:jar:2.7.18:compile - omitted for duplicate)
+[INFO] |  |  \- (org.springframework.boot:spring-boot-autoconfigure:jar:2.7.18:compile - omitted for duplicate)
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.7.0:compile
+[INFO] |  |  +- net.minidev:json-smart:jar:2.4.7:compile
+[INFO] |  |  |  \- net.minidev:accessors-smart:jar:2.4.7:compile
+[INFO] |  |  |     \- org.ow2.asm:asm:jar:9.1:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.33; omitted for duplicate)
+[INFO] |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile
+[INFO] |  |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[INFO] |  +- org.assertj:assertj-core:jar:3.22.0:compile
+[INFO] |  +- org.hamcrest:hamcrest:jar:2.2:compile
+[INFO] |  +- org.junit.jupiter:junit-jupiter:jar:5.8.2:compile
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.8.2:compile
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.2.0:compile
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.8.2:compile
+[INFO] |  |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:compile
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.8.2:compile
+[INFO] |  |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:compile - omitted for duplicate)
+[INFO] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:runtime
+[INFO] |  |     +- org.junit.platform:junit-platform-engine:jar:1.8.2:runtime
+[INFO] |  |     |  +- (org.opentest4j:opentest4j:jar:1.2.0:runtime - omitted for duplicate)
+[INFO] |  |     |  +- (org.junit.platform:junit-platform-commons:jar:1.8.2:runtime - omitted for duplicate)
+[INFO] |  |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:runtime - omitted for duplicate)
+[INFO] |  |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:runtime - omitted for duplicate)
+[INFO] |  |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:runtime - omitted for duplicate)
+[INFO] |  +- org.mockito:mockito-core:jar:4.5.1:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.12.9:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.12.9:compile
+[INFO] |  |  \- org.objenesis:objenesis:jar:3.2:runtime
+[INFO] |  +- org.mockito:mockito-junit-jupiter:jar:4.5.1:compile
+[INFO] |  |  +- (org.mockito:mockito-core:jar:4.5.1:compile - omitted for duplicate)
+[INFO] |  |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.8.2:runtime - omitted for duplicate)
+[INFO] |  +- org.skyscreamer:jsonassert:jar:1.5.1:compile
+[INFO] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:compile
+[INFO] |  +- org.springframework:spring-core:jar:5.3.31:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.3.31:compile
+[INFO] |  +- org.springframework:spring-test:jar:5.3.31:compile
+[INFO] |  |  \- (org.springframework:spring-core:jar:5.3.31:compile - omitted for duplicate)
+[INFO] |  \- org.xmlunit:xmlunit-core:jar:2.9.1:compile
+[INFO] +- org.slf4j:slf4j-simple:jar:1.7.36:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.33; omitted for duplicate)
+[INFO] +- org.slf4j:jcl-over-slf4j:jar:1.7.36:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.33; omitted for duplicate)
+[INFO] +- org.slf4j:log4j-over-slf4j:jar:1.7.36:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.33; omitted for duplicate)
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] \- org.projectlombok:lombok:jar:1.18.32:provided
+[INFO] 
+[INFO] -----------------------< com.alibaba:easyexcel >------------------------
+[INFO] Building easyexcel 4.0.2                                           [5/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ easyexcel ---
+[INFO] com.alibaba:easyexcel:jar:4.0.2
+[INFO] +- com.alibaba:easyexcel-core:jar:4.0.2:compile
+[INFO] |  +- com.alibaba:easyexcel-support:jar:3.3.4:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  +- org.apache.poi:poi:jar:5.2.5:compile
+[INFO] |  |  +- commons-codec:commons-codec:jar:1.16.0:compile
+[INFO] |  |  +- org.apache.commons:commons-collections4:jar:4.4:compile
+[INFO] |  |  +- org.apache.commons:commons-math3:jar:3.6.1:compile
+[INFO] |  |  +- commons-io:commons-io:jar:2.16.1:compile (version managed from 2.15.0)
+[INFO] |  |  +- com.zaxxer:SparseBitSet:jar:1.3:compile
+[INFO] |  |  \- org.apache.logging.log4j:log4j-api:jar:2.21.1:compile
+[INFO] |  +- org.apache.poi:poi-ooxml:jar:5.2.5:compile
+[INFO] |  |  +- (org.apache.poi:poi:jar:5.2.5:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.poi:poi-ooxml-lite:jar:5.2.5:compile
+[INFO] |  |  |  \- (org.apache.xmlbeans:xmlbeans:jar:5.2.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.xmlbeans:xmlbeans:jar:5.2.0:compile
+[INFO] |  |  |  +- (org.apache.logging.log4j:log4j-api:jar:2.21.1:compile - omitted for duplicate)
+[INFO] |  |  |  \- xml-apis:xml-apis:jar:1.4.01:compile
+[INFO] |  |  +- org.apache.commons:commons-compress:jar:1.25.0:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.15.0; omitted for duplicate)
+[INFO] |  |  +- com.github.virtuald:curvesapi:jar:1.08:compile
+[INFO] |  |  +- (org.apache.logging.log4j:log4j-api:jar:2.21.1:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.commons:commons-collections4:jar:4.4:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-csv:jar:1.11.0:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.16.1:compile - version managed from 2.15.0; omitted for duplicate)
+[INFO] |  |  \- (commons-codec:commons-codec:jar:1.16.1:compile - omitted for conflict with 1.16.0)
+[INFO] |  +- org.ehcache:ehcache:jar:3.9.11:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.36:compile - version managed from 1.7.32; omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] \- org.projectlombok:lombok:jar:1.18.32:provided
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for easyexcel-parent 4.0.2:
+[INFO] 
+[INFO] easyexcel-parent ................................... SUCCESS [  0.394 s]
+[INFO] easyexcel-core ..................................... SUCCESS [  0.298 s]
+[INFO] easyexcel-support .................................. SUCCESS [  0.014 s]
+[INFO] easyexcel-test ..................................... SUCCESS [  0.488 s]
+[INFO] easyexcel .......................................... SUCCESS [  0.012 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.906 s
+[INFO] Finished at: 2024-10-23T15:53:06Z
+[INFO] ------------------------------------------------------------------------

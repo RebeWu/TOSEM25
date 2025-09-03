@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:1360b323-c664-4407-8a09-0bacc8a10746",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T08:27:21+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "0eb2cbca-c765-4fcd-8b6a-5c5a7bb425dd",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/update4j__update4j",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "0802cf73-839b-47cb-9ce8-960a18928586",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.update4j/update4j@1.5.10-SNAPSHOT",
+      "type": "library",
+      "name": "org.update4j:update4j",
+      "version": "1.5.10-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Apache License, Version 2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.update4j/update4j@1.5.10-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.update4j:update4j:1.5.10-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "0802cf73-839b-47cb-9ce8-960a18928586",
+      "dependsOn": [
+        "pkg:maven/org.update4j/update4j@1.5.10-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "0eb2cbca-c765-4fcd-8b6a-5c5a7bb425dd",
+      "dependsOn": [
+        "0802cf73-839b-47cb-9ce8-960a18928586"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.update4j/update4j@1.5.10-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

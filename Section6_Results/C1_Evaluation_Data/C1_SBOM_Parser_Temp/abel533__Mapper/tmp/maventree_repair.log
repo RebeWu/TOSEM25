@@ -1,0 +1,773 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] mapper-modules                                                     [pom]
+[INFO] mapper-core                                                        [jar]
+[INFO] mapper-base                                                        [jar]
+[INFO] weekend                                                            [jar]
+[INFO] mapper-extra                                                       [jar]
+[INFO] mapper-spring                                                      [jar]
+[INFO] mapper-generator                                                   [jar]
+[INFO] mapper-all                                                         [pom]
+[INFO] mapper                                                             [jar]
+[INFO] dependencies                                                       [jar]
+[INFO] mapper-spring-boot                                                 [pom]
+[INFO] mapper-spring-boot-autoconfigure                                   [jar]
+[INFO] mapper-spring-boot-starter                                         [jar]
+[INFO] mapper-spring-boot-samples                                         [pom]
+[INFO] mapper-spring-boot-sample-annotation                               [jar]
+[INFO] mapper-spring-boot-sample-xml                                      [jar]
+[INFO] mapper-solon-plugin                                                [jar]
+[INFO] 
+[INFO] ---------------------< tk.mybatis:mapper-modules >----------------------
+[INFO] Building mapper-modules 5.0.0                                     [1/17]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-modules ---
+[INFO] tk.mybatis:mapper-modules:pom:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] -----------------------< tk.mybatis:mapper-core >-----------------------
+[INFO] Building mapper-core 5.0.0                                        [2/17]
+[INFO]   from core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-core ---
+[INFO] tk.mybatis:mapper-core:jar:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] -----------------------< tk.mybatis:mapper-base >-----------------------
+[INFO] Building mapper-base 5.0.0                                        [3/17]
+[INFO]   from base/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-base ---
+[INFO] tk.mybatis:mapper-base:jar:5.0.0
+[INFO] +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] +- com.mysql:mysql-connector-j:jar:8.0.33:test
+[INFO] |  \- com.google.protobuf:protobuf-java:jar:3.21.9:test
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] ---------------------< tk.mybatis:mapper-weekend >----------------------
+[INFO] Building weekend 5.0.0                                            [4/17]
+[INFO]   from weekend/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-weekend ---
+[INFO] tk.mybatis:mapper-weekend:jar:5.0.0
+[INFO] +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:provided
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:provided - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:provided
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:provided - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:provided - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:test
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:test - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:test - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:test - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] ----------------------< tk.mybatis:mapper-extra >-----------------------
+[INFO] Building mapper-extra 5.0.0                                       [5/17]
+[INFO]   from extra/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-extra ---
+[INFO] tk.mybatis:mapper-extra:jar:5.0.0
+[INFO] +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:provided
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:provided - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:provided
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:provided - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:provided - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-weekend:jar:5.0.0:provided
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:provided - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:provided - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:provided - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:test
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:test - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:test - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:test - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] ----------------------< tk.mybatis:mapper-spring >----------------------
+[INFO] Building mapper-spring 5.0.0                                      [6/17]
+[INFO]   from spring/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-spring ---
+[INFO] tk.mybatis:mapper-spring:jar:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:provided
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:provided - omitted for duplicate)
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:provided
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:provided - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:provided - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:provided
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:provided - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:provided - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:provided - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:provided - omitted for duplicate)
+[INFO] +- org.mybatis:mybatis-spring:jar:3.0.4:provided
+[INFO] +- org.springframework:spring-context:jar:6.1.11:provided
+[INFO] |  +- org.springframework:spring-aop:jar:6.1.11:provided
+[INFO] |  |  +- (org.springframework:spring-beans:jar:6.1.11:provided - omitted for duplicate)
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.1.11:provided - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-beans:jar:6.1.11:provided
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.1.11:provided - omitted for duplicate)
+[INFO] |  +- org.springframework:spring-core:jar:6.1.11:provided
+[INFO] |  |  \- org.springframework:spring-jcl:jar:6.1.11:provided
+[INFO] |  +- org.springframework:spring-expression:jar:6.1.11:provided
+[INFO] |  |  \- (org.springframework:spring-core:jar:6.1.11:provided - omitted for duplicate)
+[INFO] |  \- io.micrometer:micrometer-observation:jar:1.12.8:provided
+[INFO] |     \- io.micrometer:micrometer-commons:jar:1.12.8:provided
+[INFO] +- org.springframework:spring-tx:jar:6.1.11:provided
+[INFO] |  +- (org.springframework:spring-beans:jar:6.1.11:provided - omitted for duplicate)
+[INFO] |  \- (org.springframework:spring-core:jar:6.1.11:provided - omitted for duplicate)
+[INFO] +- org.springframework:spring-jdbc:jar:6.1.11:provided
+[INFO] |  +- (org.springframework:spring-beans:jar:6.1.11:provided - omitted for duplicate)
+[INFO] |  +- (org.springframework:spring-core:jar:6.1.11:provided - omitted for duplicate)
+[INFO] |  \- (org.springframework:spring-tx:jar:6.1.11:provided - omitted for duplicate)
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] --------------------< tk.mybatis:mapper-generator >---------------------
+[INFO] Building mapper-generator 5.0.0                                   [7/17]
+[INFO]   from generator/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-generator ---
+[INFO] tk.mybatis:mapper-generator:jar:5.0.0
+[INFO] +- org.freemarker:freemarker:jar:2.3.33:provided
+[INFO] +- org.mybatis.generator:mybatis-generator-core:jar:1.4.2:provided
+[INFO] +- org.projectlombok:lombok:jar:1.18.34:provided
+[INFO] +- io.swagger:swagger-annotations:jar:1.6.14:provided
+[INFO] +- org.hsqldb:sqltool:jar:2.5.2:test
+[INFO] +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:test
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:test
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:test - omitted for duplicate)
+[INFO] |  +- org.mybatis:mybatis:jar:3.5.16:test
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:test - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] -----------------------< tk.mybatis:mapper-all >------------------------
+[INFO] Building mapper-all 5.0.0                                         [8/17]
+[INFO]   from all/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-all ---
+[INFO] tk.mybatis:mapper-all:pom:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] -------------------------< tk.mybatis:mapper >--------------------------
+[INFO] Building mapper 5.0.0                                             [9/17]
+[INFO]   from all/mapper/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper ---
+[INFO] tk.mybatis:mapper:jar:5.0.0
+[INFO] +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:compile
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-extra:jar:5.0.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-spring:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-weekend:jar:5.0.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-generator:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] -----------------< tk.mybatis:mapper-all-dependencies >-----------------
+[INFO] Building dependencies 5.0.0                                      [10/17]
+[INFO]   from all/dependencies/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-all-dependencies ---
+[INFO] tk.mybatis:mapper-all-dependencies:jar:5.0.0
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:compile
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-extra:jar:5.0.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-spring:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-weekend:jar:5.0.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-generator:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] -------------------< tk.mybatis:mapper-spring-boot >--------------------
+[INFO] Building mapper-spring-boot 5.0.0                                [11/17]
+[INFO]   from spring-boot-starter/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-spring-boot ---
+[INFO] tk.mybatis:mapper-spring-boot:pom:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:2.2:test (version managed from 1.3)
+[INFO] |     \- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] ------------< tk.mybatis:mapper-spring-boot-autoconfigure >-------------
+[INFO] Building mapper-spring-boot-autoconfigure 5.0.0                  [12/17]
+[INFO]   from spring-boot-starter/mapper-spring-boot-autoconfigure/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-spring-boot-autoconfigure ---
+[INFO] tk.mybatis:mapper-spring-boot-autoconfigure:jar:5.0.0
+[INFO] +- org.springframework.boot:spring-boot-autoconfigure:jar:3.3.2:compile
+[INFO] |  \- org.springframework.boot:spring-boot:jar:3.3.2:compile
+[INFO] |     +- org.springframework:spring-core:jar:6.1.11:compile
+[INFO] |     |  \- org.springframework:spring-jcl:jar:6.1.11:compile
+[INFO] |     \- org.springframework:spring-context:jar:6.1.11:compile
+[INFO] |        +- org.springframework:spring-aop:jar:6.1.11:compile
+[INFO] |        |  +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |        |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |        +- org.springframework:spring-beans:jar:6.1.11:compile
+[INFO] |        |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |        +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |        +- org.springframework:spring-expression:jar:6.1.11:compile
+[INFO] |        |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |        \- io.micrometer:micrometer-observation:jar:1.13.2:compile (version managed from 1.12.8)
+[INFO] |           \- io.micrometer:micrometer-commons:jar:1.13.2:compile
+[INFO] +- org.mybatis.scripting:mybatis-freemarker:jar:1.2.4:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - version managed from 3.5.11; omitted for duplicate)
+[INFO] |  +- org.freemarker:freemarker:jar:2.3.33:compile (version managed from 2.3.31)
+[INFO] |  \- org.apache.commons:commons-text:jar:1.10.0:compile
+[INFO] |     \- org.apache.commons:commons-lang3:jar:3.14.0:compile (version managed from 3.12.0)
+[INFO] +- org.mybatis.scripting:mybatis-velocity:jar:2.1.2:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - version managed from 3.5.11; omitted for duplicate)
+[INFO] |  +- org.apache.velocity:velocity-engine-core:jar:2.3:compile
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.14.0:compile - version managed from 3.11; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.7; omitted for duplicate)
+[INFO] |  \- (org.apache.commons:commons-text:jar:1.10.0:compile - omitted for duplicate)
+[INFO] +- org.mybatis.scripting:mybatis-thymeleaf:jar:1.0.4:compile
+[INFO] |  \- org.thymeleaf:thymeleaf:jar:3.1.2.RELEASE:compile (version managed from 3.1.0.RELEASE)
+[INFO] |     +- ognl:ognl:jar:3.3.4:compile
+[INFO] |     |  \- org.javassist:javassist:jar:3.29.0-GA:compile
+[INFO] |     +- org.attoparser:attoparser:jar:2.0.7.RELEASE:compile
+[INFO] |     +- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[INFO] |     \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.7; omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - version managed from 3.5.11; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-spring:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - version managed from 3.5.11; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] +- org.mybatis:mybatis-spring:jar:3.0.4:compile
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- org.springframework.boot:spring-boot-configuration-processor:jar:3.3.2:compile
+[INFO] +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:2.2:test (version managed from 1.3)
+[INFO] |     \- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] ---------------< tk.mybatis:mapper-spring-boot-starter >----------------
+[INFO] Building mapper-spring-boot-starter 5.0.0                        [13/17]
+[INFO]   from spring-boot-starter/mapper-spring-boot-starter/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-spring-boot-starter ---
+[INFO] tk.mybatis:mapper-spring-boot-starter:jar:5.0.0
+[INFO] +- org.springframework.boot:spring-boot-starter:jar:3.3.2:compile
+[INFO] |  +- org.springframework.boot:spring-boot:jar:3.3.2:compile
+[INFO] |  |  +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  \- org.springframework:spring-context:jar:6.1.11:compile
+[INFO] |  |     +- org.springframework:spring-aop:jar:6.1.11:compile
+[INFO] |  |     |  +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     +- org.springframework:spring-expression:jar:6.1.11:compile
+[INFO] |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     \- io.micrometer:micrometer-observation:jar:1.13.2:compile (version managed from 1.12.8)
+[INFO] |  |        \- io.micrometer:micrometer-commons:jar:1.13.2:compile
+[INFO] |  +- org.springframework.boot:spring-boot-autoconfigure:jar:3.3.2:compile
+[INFO] |  |  \- (org.springframework.boot:spring-boot:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  +- org.springframework.boot:spring-boot-starter-logging:jar:3.3.2:compile
+[INFO] |  |  +- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.23.1:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.9; omitted for duplicate)
+[INFO] |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.13:compile
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  +- org.springframework:spring-core:jar:6.1.11:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:6.1.11:compile
+[INFO] |  \- org.yaml:snakeyaml:jar:2.2:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-jdbc:jar:3.3.2:compile
+[INFO] |  +- (org.springframework.boot:spring-boot-starter:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  +- com.zaxxer:HikariCP:jar:5.1.0:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  \- org.springframework:spring-jdbc:jar:6.1.11:compile
+[INFO] |     +- org.springframework:spring-beans:jar:6.1.11:compile
+[INFO] |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |     +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |     \- org.springframework:spring-tx:jar:6.1.11:compile
+[INFO] |        +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |        \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] +- org.mybatis:mybatis-spring:jar:3.0.4:compile
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:compile
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-weekend:jar:5.0.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-spring:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-extra:jar:5.0.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-spring-boot-autoconfigure:jar:5.0.0:compile
+[INFO] |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:2.2:test (version managed from 1.3)
+[INFO] |     \- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] ---------------< tk.mybatis:mapper-spring-boot-samples >----------------
+[INFO] Building mapper-spring-boot-samples 5.0.0                        [14/17]
+[INFO]   from spring-boot-starter/mapper-spring-boot-samples/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-spring-boot-samples ---
+[INFO] tk.mybatis:mapper-spring-boot-samples:pom:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:2.2:test (version managed from 1.3)
+[INFO] |     \- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] ----------< tk.mybatis:mapper-spring-boot-sample-annotation >-----------
+[INFO] Building mapper-spring-boot-sample-annotation 5.0.0              [15/17]
+[INFO]   from spring-boot-starter/mapper-spring-boot-samples/mapper-spring-boot-sample-annotation/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.pom
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.pom
+Progress (1): 3.6/4.0 kB
+Progress (1): 4.0 kB    
+                    
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.pom (4.0 kB at 7.2 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.jar
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.jar
+Progress (1): 3.6/137 kB
+Progress (1): 7.7/137 kB
+Progress (1): 12/137 kB 
+Progress (1): 16/137 kB
+Progress (1): 20/137 kB
+Progress (1): 24/137 kB
+Progress (1): 28/137 kB
+Progress (1): 32/137 kB
+Progress (1): 36/137 kB
+Progress (1): 40/137 kB
+Progress (1): 45/137 kB
+Progress (1): 49/137 kB
+Progress (1): 53/137 kB
+Progress (1): 57/137 kB
+Progress (1): 61/137 kB
+Progress (1): 65/137 kB
+Progress (1): 69/137 kB
+Progress (1): 73/137 kB
+Progress (1): 77/137 kB
+Progress (1): 81/137 kB
+Progress (1): 86/137 kB
+Progress (1): 90/137 kB
+Progress (1): 94/137 kB
+Progress (1): 98/137 kB
+Progress (1): 102/137 kB
+Progress (1): 106/137 kB
+Progress (1): 110/137 kB
+Progress (1): 114/137 kB
+Progress (1): 118/137 kB
+Progress (1): 122/137 kB
+Progress (1): 126/137 kB
+Progress (1): 131/137 kB
+Progress (1): 135/137 kB
+Progress (1): 137 kB    
+                    
+Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/springframework/boot/spring-boot-maven-plugin/3.3.2/spring-boot-maven-plugin-3.3.2.jar (137 kB at 375 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-spring-boot-sample-annotation ---
+[INFO] tk.mybatis:mapper-spring-boot-sample-annotation:jar:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:runtime (scope not updated to compile)
+[INFO] +- tk.mybatis:mapper-spring-boot-starter:jar:5.0.0:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:3.3.2:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:3.3.2:compile
+[INFO] |  |  |  +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |  \- org.springframework:spring-context:jar:6.1.11:compile
+[INFO] |  |  |     +- org.springframework:spring-aop:jar:6.1.11:compile
+[INFO] |  |  |     |  +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     +- org.springframework:spring-expression:jar:6.1.11:compile
+[INFO] |  |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     \- io.micrometer:micrometer-observation:jar:1.13.2:compile (version managed from 1.12.8)
+[INFO] |  |  |        \- io.micrometer:micrometer-commons:jar:1.13.2:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:3.3.2:compile
+[INFO] |  |  |  \- (org.springframework.boot:spring-boot:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:3.3.2:compile
+[INFO] |  |  |  +- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.23.1:compile
+[INFO] |  |  |  |  +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.9; omitted for duplicate)
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.13:compile
+[INFO] |  |  |     \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  |  +- org.springframework:spring-core:jar:6.1.11:compile
+[INFO] |  |  |  \- org.springframework:spring-jcl:jar:6.1.11:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:2.2:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:3.3.2:compile
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:5.1.0:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:6.1.11:compile
+[INFO] |  |     +- org.springframework:spring-beans:jar:6.1.11:compile
+[INFO] |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     \- org.springframework:spring-tx:jar:6.1.11:compile
+[INFO] |  |        +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |        \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] |  +- org.mybatis:mybatis-spring:jar:3.0.4:compile
+[INFO] |  +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-base:jar:5.0.0:compile
+[INFO] |  |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-weekend:jar:5.0.0:compile
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-spring:jar:5.0.0:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-extra:jar:5.0.0:compile
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-spring-boot-autoconfigure:jar:5.0.0:compile
+[INFO] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- com.h2database:h2:jar:2.2.224:runtime
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:2.2:test (version managed from 1.3)
+[INFO] |     \- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] --------------< tk.mybatis:mapper-spring-boot-sample-xml >--------------
+[INFO] Building mapper-spring-boot-sample-xml 5.0.0                     [16/17]
+[INFO]   from spring-boot-starter/mapper-spring-boot-samples/mapper-spring-boot-sample-xml/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-spring-boot-sample-xml ---
+[INFO] tk.mybatis:mapper-spring-boot-sample-xml:jar:5.0.0
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:runtime (scope not updated to compile)
+[INFO] +- tk.mybatis:mapper-spring-boot-starter:jar:5.0.0:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:3.3.2:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:3.3.2:compile
+[INFO] |  |  |  +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |  \- org.springframework:spring-context:jar:6.1.11:compile
+[INFO] |  |  |     +- org.springframework:spring-aop:jar:6.1.11:compile
+[INFO] |  |  |     |  +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     +- org.springframework:spring-expression:jar:6.1.11:compile
+[INFO] |  |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |  |     \- io.micrometer:micrometer-observation:jar:1.13.2:compile (version managed from 1.12.8)
+[INFO] |  |  |        \- io.micrometer:micrometer-commons:jar:1.13.2:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:3.3.2:compile
+[INFO] |  |  |  \- (org.springframework.boot:spring-boot:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:3.3.2:compile
+[INFO] |  |  |  +- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.23.1:compile
+[INFO] |  |  |  |  +- org.apache.logging.log4j:log4j-api:jar:2.23.1:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.9; omitted for duplicate)
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.13:compile
+[INFO] |  |  |     \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  |  +- org.springframework:spring-core:jar:6.1.11:compile
+[INFO] |  |  |  \- org.springframework:spring-jcl:jar:6.1.11:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:2.2:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:3.3.2:compile
+[INFO] |  |  +- (org.springframework.boot:spring-boot-starter:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:5.1.0:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:6.1.11:compile
+[INFO] |  |     +- org.springframework:spring-beans:jar:6.1.11:compile
+[INFO] |  |     |  \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     +- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |     \- org.springframework:spring-tx:jar:6.1.11:compile
+[INFO] |  |        +- (org.springframework:spring-beans:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  |        \- (org.springframework:spring-core:jar:6.1.11:compile - omitted for duplicate)
+[INFO] |  +- org.mybatis:mybatis:jar:3.5.16:compile
+[INFO] |  +- org.mybatis:mybatis-spring:jar:3.0.4:compile
+[INFO] |  +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-base:jar:5.0.0:compile
+[INFO] |  |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-weekend:jar:5.0.0:compile
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-spring:jar:5.0.0:compile
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-extra:jar:5.0.0:compile
+[INFO] |  |  +- (org.mybatis:mybatis:jar:3.5.16:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- tk.mybatis:mapper-spring-boot-autoconfigure:jar:5.0.0:compile
+[INFO] |  |  +- (org.springframework.boot:spring-boot-autoconfigure:jar:3.3.2:compile - omitted for duplicate)
+[INFO] |  |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- com.h2database:h2:jar:2.2.224:runtime
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:2.2:test (version managed from 1.3)
+[INFO] |     \- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] 
+[INFO] -------------------< tk.mybatis:mapper-solon-plugin >-------------------
+[INFO] Building mapper-solon-plugin 5.0.0                               [17/17]
+[INFO]   from solon-plugin/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ mapper-solon-plugin ---
+[INFO] tk.mybatis:mapper-solon-plugin:jar:5.0.0
+[INFO] +- org.noear:mybatis-solon-plugin:jar:2.7.3:compile
+[INFO] |  +- org.noear:solon.data:jar:2.7.3:compile
+[INFO] |  |  +- org.noear:solon:jar:2.7.3:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  \- org.mybatis:mybatis:jar:3.5.16:compile (version managed from 3.5.15)
+[INFO] +- tk.mybatis:mapper-core:jar:5.0.0:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - version managed from 3.5.15; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- tk.mybatis:mapper-base:jar:5.0.0:compile
+[INFO] |  +- (jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile - omitted for duplicate)
+[INFO] |  +- (org.mybatis:mybatis:jar:3.5.16:compile - version managed from 3.5.15; omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- (ch.qos.logback:logback-classic:jar:1.5.6:compile - omitted for duplicate)
+[INFO] +- org.noear:solon-test-junit4:jar:2.7.3:test
+[INFO] |  +- org.noear:solon.test:jar:2.7.3:test
+[INFO] |  |  +- (org.noear:solon:jar:2.7.3:test - omitted for duplicate)
+[INFO] |  |  +- org.noear:solon.aot:jar:2.7.3:test
+[INFO] |  |  |  +- (org.noear:solon:jar:2.7.3:test - omitted for duplicate)
+[INFO] |  |  |  +- org.noear:snack3:jar:3.2.90:test
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  |  |  \- com.squareup:javapoet:jar:1.13.0:test
+[INFO] |  |  +- (org.noear:solon.data:jar:2.7.3:test - omitted for duplicate)
+[INFO] |  |  +- org.noear:solon.proxy:jar:2.7.3:test
+[INFO] |  |  |  +- (org.noear:solon:jar:2.7.3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.16:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  |  |  \- org.ow2.asm:asm:jar:9.6:test
+[INFO] |  |  +- org.noear:solon.config.yaml:jar:2.7.3:test
+[INFO] |  |  |  +- (org.noear:solon:jar:2.7.3:test - omitted for duplicate)
+[INFO] |  |  |  +- org.yaml:snakeyaml:jar:2.2:test
+[INFO] |  |  |  \- (org.noear:snack3:jar:3.2.90:test - omitted for duplicate)
+[INFO] |  |  +- com.squareup.okhttp3:okhttp:jar:3.14.9:test
+[INFO] |  |  |  \- com.squareup.okio:okio:jar:1.17.2:test
+[INFO] |  |  \- (org.mockito:mockito-core:jar:4.11.0:test - omitted for duplicate)
+[INFO] |  +- (junit:junit:jar:4.13.2:test - omitted for duplicate)
+[INFO] |  \- org.mockito:mockito-core:jar:4.11.0:test
+[INFO] |     +- net.bytebuddy:byte-buddy:jar:1.12.19:test
+[INFO] |     +- net.bytebuddy:byte-buddy-agent:jar:1.12.19:test
+[INFO] |     \- org.objenesis:objenesis:jar:3.3:test
+[INFO] +- com.h2database:h2:jar:1.4.200:test
+[INFO] +- com.zaxxer:HikariCP:jar:5.1.0:test
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:test - version managed from 1.7.36; omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] +- junit:junit:jar:4.13.2:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- ch.qos.logback:logback-classic:jar:1.5.6:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.5.6:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.16:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] \- org.hsqldb:hsqldb:jar:2.7.3:test
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for mapper-modules 5.0.0:
+[INFO] 
+[INFO] mapper-modules ..................................... SUCCESS [  1.103 s]
+[INFO] mapper-core ........................................ SUCCESS [  0.047 s]
+[INFO] mapper-base ........................................ SUCCESS [  0.017 s]
+[INFO] weekend ............................................ SUCCESS [  0.052 s]
+[INFO] mapper-extra ....................................... SUCCESS [  0.008 s]
+[INFO] mapper-spring ...................................... SUCCESS [  0.052 s]
+[INFO] mapper-generator ................................... SUCCESS [  0.052 s]
+[INFO] mapper-all ......................................... SUCCESS [  0.010 s]
+[INFO] mapper ............................................. SUCCESS [  0.107 s]
+[INFO] dependencies ....................................... SUCCESS [  0.043 s]
+[INFO] mapper-spring-boot ................................. SUCCESS [  0.198 s]
+[INFO] mapper-spring-boot-autoconfigure ................... SUCCESS [  0.182 s]
+[INFO] mapper-spring-boot-starter ......................... SUCCESS [  0.127 s]
+[INFO] mapper-spring-boot-samples ......................... SUCCESS [  0.009 s]
+[INFO] mapper-spring-boot-sample-annotation ............... SUCCESS [  3.198 s]
+[INFO] mapper-spring-boot-sample-xml ...................... SUCCESS [  0.023 s]
+[INFO] mapper-solon-plugin ................................ SUCCESS [  0.158 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.934 s
+[INFO] Finished at: 2024-10-23T15:23:44Z
+[INFO] ------------------------------------------------------------------------

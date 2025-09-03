@@ -1,0 +1,1471 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Maven Daemon - Parent                                              [pom]
+[INFO] Maven Daemon - Documentation Maven Plugin                 [maven-plugin]
+[INFO] Maven Daemon - Native Library                                      [jar]
+[INFO] Maven Daemon - Agent                                               [jar]
+[INFO] Maven Daemon - Helper Agent                                        [jar]
+[INFO] Maven Daemon - Common                                              [jar]
+[INFO] Maven Daemon - Logging                                             [jar]
+[INFO] Maven Daemon - Client                                              [jar]
+[INFO] Maven Daemon - Daemon                                              [jar]
+[INFO] Maven Daemon - Distribution                                        [pom]
+[INFO] Maven Daemon - Integration Tests                                   [jar]
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-deploy-plugin/3.1.2/maven-deploy-plugin-3.1.2.pom
+Progress (1): 3.6/9.6 kBProgress (1): 7.7/9.6 kBProgress (1): 9.6 kB                        Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-deploy-plugin/3.1.2/maven-deploy-plugin-3.1.2.pom (9.6 kB at 15 kB/s)
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-deploy-plugin/3.1.2/maven-deploy-plugin-3.1.2.jar
+Progress (1): 3.6/40 kBProgress (1): 7.7/40 kBProgress (1): 12/40 kB Progress (1): 16/40 kBProgress (1): 20/40 kBProgress (1): 24/40 kBProgress (1): 28/40 kBProgress (1): 32/40 kBProgress (1): 36/40 kBProgress (1): 40 kB                      Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/org/apache/maven/plugins/maven-deploy-plugin/3.1.2/maven-deploy-plugin-3.1.2.jar (40 kB at 158 kB/s)
+[INFO] 
+[INFO] --------------------< org.apache.maven.daemon:mvnd >--------------------
+[INFO] Building Maven Daemon - Parent 2.0.0-beta-2-SNAPSHOT              [1/11]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd ---
+[INFO] org.apache.maven.daemon:mvnd:pom:2.0.0-beta-2-SNAPSHOT
+[INFO] 
+[INFO] ----------< org.apache.maven.daemon:mvnd-build-maven-plugin >-----------
+[INFO] Building Maven Daemon - Documentation Maven Plugin 2.0.0-beta-2-SNAPSHOT [2/11]
+[INFO]   from build-plugin/pom.xml
+[INFO] ----------------------------[ maven-plugin ]----------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-build-maven-plugin ---
+[INFO] org.apache.maven.daemon:mvnd-build-maven-plugin:maven-plugin:2.0.0-beta-2-SNAPSHOT
+[INFO] +- org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:provided
+[INFO] |  +- org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided
+[INFO] |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided
+[INFO] |  +- org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:provided
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:provided
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:provided - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.1:provided - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model:jar:4.0.0-beta-3:provided (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-api-model:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  +- org.apache.maven:maven-api-core:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-di:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:provided
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:provided - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:provided (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:provided - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:provided (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:provided - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.codehaus.plexus:plexus-interpolation:jar:1.27:provided
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:provided - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:provided - omitted for duplicate)
+[INFO] |  |  |  +- org.slf4j:slf4j-api:jar:2.0.11:provided (version managed from 2.0.13)
+[INFO] |  |  |  \- org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:provided (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |     +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:provided - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |     +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:provided - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |     +- org.apache.maven.resolver:maven-resolver-named-locks:jar:2.0.0:provided
+[INFO] |  |  |     |  \- (org.slf4j:slf4j-api:jar:2.0.11:provided - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |     +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:provided - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:provided - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- org.codehaus.plexus:plexus-xml:jar:3.0.1:provided (version managed from 4.0.4)
+[INFO] |  +- org.apache.maven:maven-artifact:jar:4.0.0-beta-3:provided
+[INFO] |  +- com.fasterxml.woodstox:woodstox-core:jar:6.6.2:provided
+[INFO] |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.2:provided - omitted for conflict with 4.2.1)
+[INFO] |  +- org.codehaus.woodstox:stax2-api:jar:4.2.1:provided
+[INFO] |  +- org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.9.0.M3:provided (version managed from 0.9.0.M2)
+[INFO] |  +- org.codehaus.plexus:plexus-classworlds:jar:2.8.0:provided
+[INFO] |  \- org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:provided (version managed from 2.0.0-alpha-11)
+[INFO] +- org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.13.1:provided
+[INFO] \- org.jboss.forge.roaster:roaster-jdt:jar:2.29.0.Final:compile
+[INFO]    \- org.jboss.forge.roaster:roaster-api:jar:2.29.0.Final:compile
+[INFO] 
+[INFO] ----------------< org.apache.maven.daemon:mvnd-native >-----------------
+[INFO] Building Maven Daemon - Native Library 2.0.0-beta-2-SNAPSHOT      [3/11]
+[INFO]   from native/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-native ---
+[INFO] org.apache.maven.daemon:mvnd-native:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.10.3:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  +- (org.junit.jupiter:junit-jupiter-params:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.3; omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter-params:jar:5.10.3:test (scope not updated to test)
+[INFO] |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] \- info.picocli:picocli-codegen:jar:4.7.6:test
+[INFO]    \- info.picocli:picocli:jar:4.7.6:test
+[INFO] 
+[INFO] -----------------< org.apache.maven.daemon:mvnd-agent >-----------------
+[INFO] Building Maven Daemon - Agent 2.0.0-beta-2-SNAPSHOT               [4/11]
+[INFO]   from agent/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-agent ---
+[INFO] org.apache.maven.daemon:mvnd-agent:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] \- org.javassist:javassist:jar:3.30.2-GA:compile
+[INFO] 
+[INFO] -------------< org.apache.maven.daemon:mvnd-helper-agent >--------------
+[INFO] Building Maven Daemon - Helper Agent 2.0.0-beta-2-SNAPSHOT        [5/11]
+[INFO]   from helper/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-helper-agent ---
+[INFO] org.apache.maven.daemon:mvnd-helper-agent:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] 
+[INFO] ----------------< org.apache.maven.daemon:mvnd-common >-----------------
+[INFO] Building Maven Daemon - Common 2.0.0-beta-2-SNAPSHOT              [6/11]
+[INFO]   from common/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-common ---
+[INFO] org.apache.maven.daemon:mvnd-common:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] +- org.jline:jline-terminal:jar:3.26.3:compile
+[INFO] |  \- org.jline:jline-native:jar:3.26.3:compile
+[INFO] +- org.jline:jline-terminal-jni:jar:3.26.3:compile
+[INFO] |  +- (org.jline:jline-native:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  \- (org.jline:jline-terminal:jar:3.26.3:compile - version managed from 3.26.3; omitted for duplicate)
+[INFO] +- org.slf4j:slf4j-api:jar:2.0.11:compile
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.10.3:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.3; omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.slf4j:slf4j-simple:jar:2.0.11:test
+[INFO]    \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] 
+[INFO] ----------------< org.apache.maven.daemon:mvnd-logging >----------------
+[INFO] Building Maven Daemon - Logging 2.0.0-beta-2-SNAPSHOT             [7/11]
+[INFO]   from logging/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-logging ---
+[INFO] org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] +- org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-xml:jar:3.0.1:compile (version managed from 4.0.4)
+[INFO] |  |  +- com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.2:compile - omitted for conflict with 4.2.1)
+[INFO] |  |  \- org.codehaus.woodstox:stax2-api:jar:4.2.1:compile
+[INFO] |  +- org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-core:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-di:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-resolver-provider:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-connector-basic:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-file:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-apache:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile
+[INFO] |  |  |  |  |  \- (org.apache.httpcomponents:httpcore:jar:4.4.16:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile
+[INFO] |  |  |  |  +- commons-codec:commons-codec:jar:1.16.1:runtime
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:jcl-over-slf4j:jar:2.0.11:runtime - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-named-locks:jar:2.0.0:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.9.0.M3:compile (version managed from 0.9.0.M2)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  \- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-slf4j-wrapper:jar:4.0.0-beta-3:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile
+[INFO] |  |  +- org.codehaus.plexus:plexus-utils:jar:4.0.1:compile (version managed from 3.4.1)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-cipher:jar:2.0:compile
+[INFO] |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-interpolation:jar:1.27:compile
+[INFO] |  +- org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile (version managed from 1.3)
+[INFO] |  +- org.slf4j:slf4j-api:jar:2.0.11:compile (version managed from 2.0.13)
+[INFO] |  +- commons-cli:commons-cli:jar:1.5.0:compile
+[INFO] |  \- org.jline:jline:jar:3.26.3:compile (version managed from 3.26.1)
+[INFO] +- org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile
+[INFO] |  +- (org.jline:jline:jar:3.26.3:compile - version managed from 3.26.1; omitted for duplicate)
+[INFO] |  +- javax.inject:javax.inject:jar:1:compile
+[INFO] |  +- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[INFO] |  \- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile - version managed from 1.3; omitted for duplicate)
+[INFO] +- org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.9.0.M3:provided
+[INFO] +- org.apache.maven.shared:maven-shared-utils:jar:3.4.2:compile
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  \- commons-io:commons-io:jar:2.11.0:compile
+[INFO] +- org.slf4j:log4j-over-slf4j:jar:2.0.11:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.slf4j:jcl-over-slf4j:jar:2.0.11:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] \- org.slf4j:jul-to-slf4j:jar:2.0.11:compile
+[INFO]    \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] 
+[INFO] ----------------< org.apache.maven.daemon:mvnd-client >-----------------
+[INFO] Building Maven Daemon - Client 2.0.0-beta-2-SNAPSHOT              [8/11]
+[INFO]   from client/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-client ---
+[INFO] org.apache.maven.daemon:mvnd-client:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] +- org.apache.maven.daemon:mvnd-common:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  +- org.jline:jline-terminal:jar:3.26.3:compile (version managed from 3.26.3)
+[INFO] |  |  \- org.jline:jline-native:jar:3.26.3:compile
+[INFO] |  +- org.jline:jline-terminal-jni:jar:3.26.3:compile (version managed from 3.26.3)
+[INFO] |  |  +- (org.jline:jline-native:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.jline:jline-terminal:jar:3.26.3:compile - version managed from 3.26.3; omitted for duplicate)
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] +- org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  +- (org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.jline:jline:jar:3.26.3:compile - version managed from 3.26.1; omitted for duplicate)
+[INFO] |  |  +- javax.inject:javax.inject:jar:1:compile
+[INFO] |  |  +- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[INFO] |  |  \- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile - version managed from 1.3; omitted for duplicate)
+[INFO] |  +- org.apache.maven.shared:maven-shared-utils:jar:3.4.2:compile (version managed from 3.4.2)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  \- commons-io:commons-io:jar:2.11.0:compile
+[INFO] |  +- org.slf4j:log4j-over-slf4j:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  +- org.slf4j:jcl-over-slf4j:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  \- (org.slf4j:jul-to-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-xml:jar:3.0.1:compile (version managed from 4.0.4)
+[INFO] |  |  +- com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.2:compile - omitted for conflict with 4.2.1)
+[INFO] |  |  \- org.codehaus.woodstox:stax2-api:jar:4.2.1:compile
+[INFO] |  +- org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-core:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-di:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-resolver-provider:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-connector-basic:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-file:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-apache:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile
+[INFO] |  |  |  |  |  \- (org.apache.httpcomponents:httpcore:jar:4.4.16:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile
+[INFO] |  |  |  |  +- commons-codec:commons-codec:jar:1.16.1:runtime
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:jcl-over-slf4j:jar:2.0.11:runtime - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-named-locks:jar:2.0.0:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.9.0.M3:compile (version managed from 0.9.0.M2)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  \- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-slf4j-wrapper:jar:4.0.0-beta-3:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile
+[INFO] |  |  +- org.codehaus.plexus:plexus-utils:jar:4.0.1:compile (version managed from 3.4.1)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-cipher:jar:2.0:compile
+[INFO] |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-interpolation:jar:1.27:compile
+[INFO] |  +- org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile (version managed from 1.3)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- commons-cli:commons-cli:jar:1.5.0:compile
+[INFO] |  \- org.jline:jline:jar:3.26.3:compile (version managed from 3.26.1)
+[INFO] +- org.slf4j:jul-to-slf4j:jar:2.0.11:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.graalvm.nativeimage:svm:jar:23.1.3:provided
+[INFO] |  +- org.graalvm.sdk:nativeimage:jar:23.1.3:provided
+[INFO] |  |  \- org.graalvm.sdk:word:jar:23.1.3:provided
+[INFO] |  +- org.graalvm.nativeimage:objectfile:jar:23.1.3:provided
+[INFO] |  |  +- (org.graalvm.sdk:nativeimage:jar:23.1.3:provided - omitted for duplicate)
+[INFO] |  |  \- (org.graalvm.compiler:compiler:jar:23.1.3:provided - omitted for duplicate)
+[INFO] |  +- org.graalvm.nativeimage:pointsto:jar:23.1.3:provided
+[INFO] |  |  +- (org.graalvm.compiler:compiler:jar:23.1.3:provided - omitted for duplicate)
+[INFO] |  |  \- (org.graalvm.nativeimage:native-image-base:jar:23.1.3:provided - omitted for duplicate)
+[INFO] |  +- org.graalvm.compiler:compiler:jar:23.1.3:provided
+[INFO] |  |  +- org.graalvm.sdk:collections:jar:23.1.3:provided
+[INFO] |  |  +- (org.graalvm.sdk:word:jar:23.1.3:provided - omitted for duplicate)
+[INFO] |  |  \- org.graalvm.truffle:truffle-compiler:jar:23.1.3:provided
+[INFO] |  \- org.graalvm.nativeimage:native-image-base:jar:23.1.3:provided
+[INFO] |     +- (org.graalvm.compiler:compiler:jar:23.1.3:provided - omitted for duplicate)
+[INFO] |     \- (org.graalvm.sdk:nativeimage:jar:23.1.3:provided - omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.10.3:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.3; omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] \- org.assertj:assertj-core:jar:3.26.3:test
+[INFO]    \- net.bytebuddy:byte-buddy:jar:1.14.18:test
+[INFO] 
+[INFO] ----------------< org.apache.maven.daemon:mvnd-daemon >-----------------
+[INFO] Building Maven Daemon - Daemon 2.0.0-beta-2-SNAPSHOT              [9/11]
+[INFO]   from daemon/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-daemon ---
+[INFO] org.apache.maven.daemon:mvnd-daemon:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] +- org.apache.maven.daemon:mvnd-common:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  +- (org.jline:jline-terminal:jar:3.26.3:compile - version managed from 3.26.3; omitted for duplicate)
+[INFO] |  +- org.jline:jline-terminal-jni:jar:3.26.3:compile (version managed from 3.26.3)
+[INFO] |  |  +- (org.jline:jline-native:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.jline:jline-terminal:jar:3.26.3:compile - version managed from 3.26.3; omitted for duplicate)
+[INFO] |  \- org.slf4j:slf4j-api:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] +- org.apache.maven.daemon:mvnd-native:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] +- org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  +- (org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.jline:jline:jar:3.26.3:compile - version managed from 3.26.1; omitted for duplicate)
+[INFO] |  |  +- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  |  +- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[INFO] |  |  \- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile - version managed from 1.3; omitted for duplicate)
+[INFO] |  +- org.apache.maven.shared:maven-shared-utils:jar:3.4.2:compile (version managed from 3.4.2)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  \- commons-io:commons-io:jar:2.11.0:compile
+[INFO] |  +- (org.slf4j:log4j-over-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  +- (org.slf4j:jcl-over-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  \- (org.slf4j:jul-to-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.apache.maven:maven-core:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-di:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile
+[INFO] |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- org.codehaus.plexus:plexus-xml:jar:3.0.1:compile (version managed from 4.0.4)
+[INFO] |  +- org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  +- com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.2:compile - omitted for conflict with 4.2.1)
+[INFO] |  |  \- org.codehaus.woodstox:stax2-api:jar:4.2.1:compile
+[INFO] |  +- org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  +- org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.9.0.M3:compile (version managed from 0.9.0.M2)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  \- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-resolver-provider:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-connector-basic:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-transport-file:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-transport-apache:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile
+[INFO] |  |  |  |  \- (org.apache.httpcomponents:httpcore:jar:4.4.16:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile
+[INFO] |  |  |  +- commons-codec:commons-codec:jar:1.16.1:runtime
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:jcl-over-slf4j:jar:2.0.11:runtime - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  +- org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-named-locks:jar:2.0.0:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] +- org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile
+[INFO] |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-core:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile
+[INFO] |  +- org.apache.maven:maven-slf4j-wrapper:jar:4.0.0-beta-3:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile
+[INFO] |  |  +- org.codehaus.plexus:plexus-utils:jar:4.0.1:compile (version managed from 3.4.1)
+[INFO] |  |  +- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-cipher:jar:2.0:compile
+[INFO] |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-interpolation:jar:1.27:compile
+[INFO] |  +- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile - version managed from 1.3; omitted for duplicate)
+[INFO] |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- commons-cli:commons-cli:jar:1.5.0:compile
+[INFO] |  \- org.jline:jline:jar:3.26.3:compile (version managed from 3.26.1)
+[INFO] +- org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile (scope not updated to compile)
+[INFO] +- io.takari.maven:takari-smart-builder:jar:1.0.0:compile
+[INFO] +- org.slf4j:log4j-over-slf4j:jar:2.0.11:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.slf4j:jcl-over-slf4j:jar:2.0.11:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.slf4j:jul-to-slf4j:jar:2.0.11:compile
+[INFO] |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.jline:jline-terminal:jar:3.26.3:compile
+[INFO] |  \- org.jline:jline-native:jar:3.26.3:compile
+[INFO] +- org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.9.0.M3:compile
+[INFO] +- com.google.inject:guice:jar:6.0.0:compile
+[INFO] |  +- javax.inject:javax.inject:jar:1:compile
+[INFO] |  +- jakarta.inject:jakarta.inject-api:jar:1.0:compile (version managed from 2.0.1)
+[INFO] |  +- aopalliance:aopalliance:jar:1.0:compile
+[INFO] |  \- com.google.guava:guava:jar:33.2.1-jre:provided (version managed from 31.0.1-jre; scope managed from compile)
+[INFO] |     +- com.google.guava:failureaccess:jar:1.0.2:provided
+[INFO] |     +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |     +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |     +- org.checkerframework:checker-qual:jar:3.42.0:provided
+[INFO] |     +- com.google.errorprone:error_prone_annotations:jar:2.26.1:provided
+[INFO] |     \- com.google.j2objc:j2objc-annotations:jar:3.0.0:provided
+[INFO] \- org.junit.jupiter:junit-jupiter:jar:5.10.3:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test (version managed from 5.10.3)
+[INFO]    |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO]    |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.3)
+[INFO]    |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO]    +- org.junit.jupiter:junit-jupiter-params:jar:5.10.3:test (version managed from 5.10.3)
+[INFO]    |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO]    |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]    \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.3:test (version managed from 5.10.3)
+[INFO]       +- org.junit.platform:junit-platform-engine:jar:1.10.3:test (version managed from 1.10.3)
+[INFO]       |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO]       |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.3; omitted for duplicate)
+[INFO]       |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO]       +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO]       \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] 
+[INFO] -----------------< org.apache.maven.daemon:mvnd-dist >------------------
+[INFO] Building Maven Daemon - Distribution 2.0.0-beta-2-SNAPSHOT       [10/11]
+[INFO]   from dist/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-dist ---
+[INFO] org.apache.maven.daemon:mvnd-dist:pom:2.0.0-beta-2-SNAPSHOT
+[INFO] +- org.apache.maven.daemon:mvnd-agent:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  \- org.javassist:javassist:jar:3.30.2-GA:compile (version managed from 3.30.2-GA)
+[INFO] +- org.apache.maven.daemon:mvnd-helper-agent:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] +- org.apache.maven.daemon:mvnd-client:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  +- org.apache.maven.daemon:mvnd-common:jar:2.0.0-beta-2-SNAPSHOT:compile (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  |  +- (org.jline:jline-terminal:jar:3.26.3:compile - version managed from 3.26.3; omitted for duplicate)
+[INFO] |  |  +- org.jline:jline-terminal-jni:jar:3.26.3:compile (version managed from 3.26.3)
+[INFO] |  |  |  +- (org.jline:jline-native:jar:3.26.3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.jline:jline-terminal:jar:3.26.3:compile - version managed from 3.26.3; omitted for duplicate)
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] |  +- (org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:compile - version managed from 2.0.0-beta-2-SNAPSHOT; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.codehaus.plexus:plexus-xml:jar:3.0.1:compile (version managed from 4.0.4)
+[INFO] |  |  |  +- com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile
+[INFO] |  |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.2:compile - omitted for conflict with 4.2.1)
+[INFO] |  |  |  \- org.codehaus.woodstox:stax2-api:jar:4.2.1:compile
+[INFO] |  |  +- org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-core:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.9.0.M3:compile (version managed from 0.9.0.M2)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-model:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  |  +- org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  \- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- org.apache.maven:maven-slf4j-wrapper:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:compile
+[INFO] |  |  |  +- org.codehaus.plexus:plexus-utils:jar:4.0.1:compile (version managed from 3.4.1)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-cipher:jar:2.0:compile - omitted for duplicate)
+[INFO] |  |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-cipher:jar:2.0:compile
+[INFO] |  |  |  \- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-interpolation:jar:1.27:compile
+[INFO] |  |  +- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile - version managed from 1.3; omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- commons-cli:commons-cli:jar:1.5.0:compile
+[INFO] |  |  \- org.jline:jline:jar:3.26.3:compile (version managed from 3.26.1)
+[INFO] |  \- org.slf4j:jul-to-slf4j:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] |     \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.apache.maven.daemon:mvnd-daemon:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  +- (org.apache.maven.daemon:mvnd-common:jar:2.0.0-beta-2-SNAPSHOT:compile - version managed from 2.0.0-beta-2-SNAPSHOT; omitted for duplicate)
+[INFO] |  +- org.apache.maven.daemon:mvnd-native:jar:2.0.0-beta-2-SNAPSHOT:compile (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  +- (org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:compile - version managed from 2.0.0-beta-2-SNAPSHOT; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-core:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-di:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:compile - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-artifact:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-resolver-provider:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-connector-basic:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-file:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-apache:jar:2.0.0-alpha-11:compile
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:compile
+[INFO] |  |  |  |  |  \- (org.apache.httpcomponents:httpcore:jar:4.4.16:compile - omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:compile
+[INFO] |  |  |  |  +- commons-codec:commons-codec:jar:1.16.1:runtime
+[INFO] |  |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:jcl-over-slf4j:jar:2.0.11:runtime - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:compile
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:compile - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:compile - omitted for duplicate)
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:compile (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven.resolver:maven-resolver-named-locks:jar:2.0.0:compile
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:compile - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-classworlds:jar:2.8.0:compile
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  +- (org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile (version managed from 1.3)
+[INFO] |  +- io.takari.maven:takari-smart-builder:jar:1.0.0:compile (version managed from 1.0.0)
+[INFO] |  +- org.slf4j:log4j-over-slf4j:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  +- org.slf4j:jcl-over-slf4j:jar:2.0.11:compile (version managed from 2.0.11)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  +- (org.slf4j:jul-to-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  +- org.jline:jline-terminal:jar:3.26.3:compile (version managed from 3.26.3)
+[INFO] |  |  \- org.jline:jline-native:jar:3.26.3:compile
+[INFO] |  +- org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.9.0.M3:compile (version managed from 0.9.0.M3)
+[INFO] |  \- (com.google.inject:guice:jar:6.0.0:compile - version managed from 6.0.0; omitted for duplicate)
+[INFO] +- org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:compile
+[INFO] |  +- (org.apache.maven:maven-embedder:jar:4.0.0-beta-3:compile - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-jline:jar:4.0.0-beta-3:compile (version managed from 4.0.0-beta-3)
+[INFO] |  |  +- org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:compile
+[INFO] |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:compile - omitted for duplicate)
+[INFO] |  |  +- (org.jline:jline:jar:3.26.3:compile - version managed from 3.26.1; omitted for duplicate)
+[INFO] |  |  +- (javax.inject:javax.inject:jar:1:compile - omitted for duplicate)
+[INFO] |  |  +- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[INFO] |  |  \- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:compile - version managed from 1.3; omitted for duplicate)
+[INFO] |  +- org.apache.maven.shared:maven-shared-utils:jar:3.4.2:compile (version managed from 3.4.2)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:compile - version managed from 1.7.36; omitted for duplicate)
+[INFO] |  |  \- commons-io:commons-io:jar:2.11.0:compile
+[INFO] |  +- (org.slf4j:log4j-over-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  +- (org.slf4j:jcl-over-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  \- (org.slf4j:jul-to-slf4j:jar:2.0.11:compile - version managed from 2.0.11; omitted for duplicate)
+[INFO] \- com.google.inject:guice:jar:6.0.0:provided (scope not updated to compile)
+[INFO]    +- javax.inject:javax.inject:jar:1:compile
+[INFO]    +- jakarta.inject:jakarta.inject-api:jar:1.0:provided (version managed from 2.0.1)
+[INFO]    +- aopalliance:aopalliance:jar:1.0:provided
+[INFO]    \- com.google.guava:guava:jar:33.2.1-jre:provided (version managed from 31.0.1-jre; scope managed from compile)
+[INFO]       +- com.google.guava:failureaccess:jar:1.0.2:provided
+[INFO]       +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO]       +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO]       +- org.checkerframework:checker-qual:jar:3.42.0:provided
+[INFO]       +- com.google.errorprone:error_prone_annotations:jar:2.26.1:provided
+[INFO]       \- com.google.j2objc:j2objc-annotations:jar:3.0.0:provided
+[INFO] 
+[INFO] -----------< org.apache.maven.daemon:mvnd-integration-tests >-----------
+[INFO] Building Maven Daemon - Integration Tests 2.0.0-beta-2-SNAPSHOT  [11/11]
+[INFO]   from integration-tests/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.7.1:tree (default-cli) @ mvnd-integration-tests ---
+[INFO] org.apache.maven.daemon:mvnd-integration-tests:jar:2.0.0-beta-2-SNAPSHOT
+[INFO] +- jakarta.inject:jakarta.inject-api:jar:1.0:test
+[INFO] +- org.assertj:assertj-core:jar:3.26.3:test
+[INFO] |  \- net.bytebuddy:byte-buddy:jar:1.14.18:test
+[INFO] +- org.apache.maven.daemon:mvnd-dist:pom:2.0.0-beta-2-SNAPSHOT:test
+[INFO] |  +- org.apache.maven.daemon:mvnd-agent:jar:2.0.0-beta-2-SNAPSHOT:test (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  |  \- org.javassist:javassist:jar:3.30.2-GA:test (version managed from 3.30.2-GA)
+[INFO] |  +- org.apache.maven.daemon:mvnd-helper-agent:jar:2.0.0-beta-2-SNAPSHOT:test (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  +- org.apache.maven.daemon:mvnd-client:jar:2.0.0-beta-2-SNAPSHOT:test (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  |  +- org.apache.maven.daemon:mvnd-common:jar:2.0.0-beta-2-SNAPSHOT:test (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  |  |  +- (org.jline:jline-terminal:jar:3.26.3:test - version managed from 3.26.3; omitted for duplicate)
+[INFO] |  |  |  +- org.jline:jline-terminal-jni:jar:3.26.3:test (version managed from 3.26.3)
+[INFO] |  |  |  |  +- (org.jline:jline-native:jar:3.26.3:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.jline:jline-terminal:jar:3.26.3:test - version managed from 3.26.3; omitted for duplicate)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:test - version managed from 2.0.0-beta-2-SNAPSHOT; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-embedder:jar:4.0.0-beta-3:test (version managed from 4.0.0-beta-3)
+[INFO] |  |  |  +- org.apache.maven:maven-settings:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:test - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.1:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.codehaus.plexus:plexus-cipher:jar:2.0:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.codehaus.plexus:plexus-interpolation:jar:1.27:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-core:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-jline:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:test (version managed from 4.0.0-beta-3)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-artifact:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.codehaus.woodstox:stax2-api:jar:4.2.1:test - omitted for duplicate)
+[INFO] |  |  |  |  +- org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.9.0.M3:test (version managed from 0.9.0.M2)
+[INFO] |  |  |  |  +- (org.codehaus.plexus:plexus-classworlds:jar:2.8.0:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:test - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  |  \- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:test
+[INFO] |  |  |  +- org.apache.maven:maven-slf4j-wrapper:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- org.codehaus.plexus:plexus-sec-dispatcher:jar:2.0:test
+[INFO] |  |  |  |  +- org.codehaus.plexus:plexus-utils:jar:4.0.1:test (version managed from 3.4.1)
+[INFO] |  |  |  |  +- (org.codehaus.plexus:plexus-cipher:jar:2.0:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (javax.inject:javax.inject:jar:1:test - omitted for duplicate)
+[INFO] |  |  |  +- org.codehaus.plexus:plexus-cipher:jar:2.0:test
+[INFO] |  |  |  |  \- (javax.inject:javax.inject:jar:1:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-interpolation:jar:1.27:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:test - version managed from 1.3; omitted for duplicate)
+[INFO] |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- commons-cli:commons-cli:jar:1.5.0:test
+[INFO] |  |  |  \- org.jline:jline:jar:3.26.3:test (version managed from 3.26.1)
+[INFO] |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.11:test (version managed from 2.0.11)
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  +- org.apache.maven.daemon:mvnd-daemon:jar:2.0.0-beta-2-SNAPSHOT:test (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  |  +- (org.apache.maven.daemon:mvnd-common:jar:2.0.0-beta-2-SNAPSHOT:test - version managed from 2.0.0-beta-2-SNAPSHOT; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.daemon:mvnd-native:jar:2.0.0-beta-2-SNAPSHOT:test (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |  |  +- (org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:test - version managed from 2.0.0-beta-2-SNAPSHOT; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-core:jar:4.0.0-beta-3:test (version managed from 4.0.0-beta-3)
+[INFO] |  |  |  +- org.apache.maven:maven-di:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-settings:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-settings-builder:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-toolchain-model:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.codehaus.plexus:plexus-xml:jar:3.0.1:test - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-toolchain-builder:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.codehaus.plexus:plexus-xml:jar:3.0.1:test - version managed from 4.0.4; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-artifact:jar:4.0.0-beta-3:test
+[INFO] |  |  |  +- (org.apache.maven:maven-plugin-api:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-resolver-provider:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-model:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-builder-support:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-model-builder:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven:maven-repository-metadata:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.maven.resolver:maven-resolver-connector-basic:jar:2.0.0:test (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-file:jar:2.0.0-alpha-11:test
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  |  +- org.apache.maven.resolver:maven-resolver-transport-apache:jar:2.0.0-alpha-11:test
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  |  |  +- org.apache.httpcomponents:httpclient:jar:4.5.14:test
+[INFO] |  |  |  |  |  |  \- (org.apache.httpcomponents:httpcore:jar:4.4.16:test - omitted for duplicate)
+[INFO] |  |  |  |  |  +- org.apache.httpcomponents:httpcore:jar:4.4.16:test
+[INFO] |  |  |  |  |  +- (commons-codec:commons-codec:jar:1.16.1:test - omitted for conflict with 1.17.1)
+[INFO] |  |  |  |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  |  |  \- (org.slf4j:jcl-over-slf4j:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:test - version managed from 2.0.0-alpha-11; omitted for duplicate)
+[INFO] |  |  |  +- org.codehaus.plexus:plexus-classworlds:jar:2.8.0:test
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-embedder:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-interactivity-api:jar:1.3:test (version managed from 1.3)
+[INFO] |  |  +- io.takari.maven:takari-smart-builder:jar:1.0.0:test (version managed from 1.0.0)
+[INFO] |  |  +- org.slf4j:log4j-over-slf4j:jar:2.0.11:test (version managed from 2.0.11)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  |  +- org.slf4j:jcl-over-slf4j:jar:2.0.11:test (version managed from 2.0.11)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  |  +- (org.slf4j:jul-to-slf4j:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |  |  +- org.jline:jline-terminal:jar:3.26.3:test (version managed from 3.26.3)
+[INFO] |  |  |  \- org.jline:jline-native:jar:3.26.3:test
+[INFO] |  |  +- org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.9.0.M3:test (version managed from 0.9.0.M3)
+[INFO] |  |  \- com.google.inject:guice:jar:6.0.0:test (version managed from 6.0.0)
+[INFO] |  |     +- javax.inject:javax.inject:jar:1:test
+[INFO] |  |     +- (jakarta.inject:jakarta.inject-api:jar:1.0:test - version managed from 2.0.1; omitted for duplicate)
+[INFO] |  |     +- aopalliance:aopalliance:jar:1.0:test
+[INFO] |  |     \- com.google.guava:guava:jar:33.2.1-jre:provided (version managed from 31.0.1-jre; scope managed from compile)
+[INFO] |  |        +- com.google.guava:failureaccess:jar:1.0.2:provided
+[INFO] |  |        +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:provided
+[INFO] |  |        +- com.google.code.findbugs:jsr305:jar:3.0.2:provided
+[INFO] |  |        +- org.checkerframework:checker-qual:jar:3.42.0:provided
+[INFO] |  |        +- com.google.errorprone:error_prone_annotations:jar:2.26.1:provided
+[INFO] |  |        \- com.google.j2objc:j2objc-annotations:jar:3.0.0:provided
+[INFO] |  \- org.apache.maven.daemon:mvnd-logging:jar:2.0.0-beta-2-SNAPSHOT:test (version managed from 2.0.0-beta-2-SNAPSHOT)
+[INFO] |     +- (org.apache.maven:maven-embedder:jar:4.0.0-beta-3:test - version managed from 4.0.0-beta-3; omitted for duplicate)
+[INFO] |     +- org.apache.maven:maven-jline:jar:4.0.0-beta-3:test (version managed from 4.0.0-beta-3)
+[INFO] |     |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |     |  +- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |     |  +- (org.jline:jline:jar:3.26.3:test - version managed from 3.26.1; omitted for duplicate)
+[INFO] |     |  +- (javax.inject:javax.inject:jar:1:test - omitted for duplicate)
+[INFO] |     |  +- javax.annotation:javax.annotation-api:jar:1.3.2:test
+[INFO] |     |  \- (org.codehaus.plexus:plexus-interactivity-api:jar:1.3:test - version managed from 1.3; omitted for duplicate)
+[INFO] |     +- org.apache.maven.shared:maven-shared-utils:jar:3.4.2:test (version managed from 3.4.2)
+[INFO] |     |  +- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 1.7.36; omitted for duplicate)
+[INFO] |     |  \- (commons-io:commons-io:jar:2.11.0:test - omitted for conflict with 2.16.1)
+[INFO] |     +- (org.slf4j:log4j-over-slf4j:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |     +- (org.slf4j:jcl-over-slf4j:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] |     \- (org.slf4j:jul-to-slf4j:jar:2.0.11:test - version managed from 2.0.11; omitted for duplicate)
+[INFO] +- org.junit.jupiter:junit-jupiter:jar:5.10.3:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |  |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |  |  +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |  |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.3:test (version managed from 5.10.3)
+[INFO] |     +- org.junit.platform:junit-platform-engine:jar:1.10.3:test (version managed from 1.10.3)
+[INFO] |     |  +- (org.opentest4j:opentest4j:jar:1.3.0:test - omitted for duplicate)
+[INFO] |     |  +- (org.junit.platform:junit-platform-commons:jar:1.10.3:test - version managed from 1.10.3; omitted for duplicate)
+[INFO] |     |  \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] |     +- (org.junit.jupiter:junit-jupiter-api:jar:5.10.3:test - version managed from 5.10.3; omitted for duplicate)
+[INFO] |     \- (org.apiguardian:apiguardian-api:jar:1.1.2:test - omitted for duplicate)
+[INFO] +- org.apache.maven:maven-model:jar:4.0.0-beta-3:test (scope not updated to test)
+[INFO] |  +- org.apache.maven:maven-api-model:jar:4.0.0-beta-3:test
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test
+[INFO] |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  +- org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test
+[INFO] |  +- org.apache.maven:maven-api-impl:jar:4.0.0-beta-3:test
+[INFO] |  |  +- org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- org.apache.maven:maven-api-plugin:jar:4.0.0-beta-3:test
+[INFO] |  |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-di:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-spi:jar:4.0.0-beta-3:test
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-core:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-metadata:jar:4.0.0-beta-3:test
+[INFO] |  |  |  \- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-toolchain:jar:4.0.0-beta-3:test
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-di:jar:4.0.0-beta-3:test
+[INFO] |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- (org.apache.maven:maven-api-model:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-api-settings:jar:4.0.0-beta-3:test
+[INFO] |  |  |  +- (org.apache.maven:maven-api-meta:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test (version managed from 2.0.0-alpha-11)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:test (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:test (version managed from 2.0.0-alpha-11)
+[INFO] |  |  |  \- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |  +- org.apache.maven:maven-xml-impl:jar:4.0.0-beta-3:test
+[INFO] |  |  |  +- (org.apache.maven:maven-api-xml:jar:4.0.0-beta-3:test - omitted for duplicate)
+[INFO] |  |  |  +- (com.fasterxml.woodstox:woodstox-core:jar:6.6.2:test - omitted for duplicate)
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.1:test - omitted for duplicate)
+[INFO] |  |  +- org.codehaus.plexus:plexus-interpolation:jar:1.27:test
+[INFO] |  |  +- com.fasterxml.woodstox:woodstox-core:jar:6.6.2:test
+[INFO] |  |  |  \- (org.codehaus.woodstox:stax2-api:jar:4.2.2:test - omitted for conflict with 4.2.1)
+[INFO] |  |  +- org.codehaus.woodstox:stax2-api:jar:4.2.1:test
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |  \- org.apache.maven.resolver:maven-resolver-impl:jar:2.0.0:test (version managed from 2.0.0-alpha-11)
+[INFO] |  |     +- (org.apache.maven.resolver:maven-resolver-api:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |     +- (org.apache.maven.resolver:maven-resolver-spi:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |     +- org.apache.maven.resolver:maven-resolver-named-locks:jar:2.0.0:test
+[INFO] |  |     |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  |     +- (org.apache.maven.resolver:maven-resolver-util:jar:2.0.0:test - version managed from 2.0.0; omitted for duplicate)
+[INFO] |  |     \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 2.0.13; omitted for duplicate)
+[INFO] |  \- org.codehaus.plexus:plexus-xml:jar:3.0.1:test (version managed from 4.0.4)
+[INFO] +- org.apache.commons:commons-compress:jar:1.27.1:test
+[INFO] |  +- commons-codec:commons-codec:jar:1.17.1:test
+[INFO] |  +- commons-io:commons-io:jar:2.16.1:test
+[INFO] |  \- org.apache.commons:commons-lang3:jar:3.16.0:test
+[INFO] +- org.testcontainers:testcontainers:jar:1.20.1:test
+[INFO] |  +- junit:junit:jar:4.13.2:test
+[INFO] |  |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] |  +- org.slf4j:slf4j-api:jar:2.0.11:test (version managed from 1.7.36)
+[INFO] |  +- (org.apache.commons:commons-compress:jar:1.27.1:test - version managed from 1.24.0; omitted for duplicate)
+[INFO] |  +- org.rnorth.duct-tape:duct-tape:jar:1.0.8:test
+[INFO] |  |  \- org.jetbrains:annotations:jar:17.0.0:test
+[INFO] |  +- com.github.docker-java:docker-java-api:jar:3.4.0:test
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.10.3:test
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 1.7.30; omitted for duplicate)
+[INFO] |  \- com.github.docker-java:docker-java-transport-zerodep:jar:3.4.0:test
+[INFO] |     +- com.github.docker-java:docker-java-transport:jar:3.4.0:test
+[INFO] |     +- (org.slf4j:slf4j-api:jar:2.0.11:test - version managed from 1.7.25; omitted for duplicate)
+[INFO] |     \- net.java.dev.jna:jna:jar:5.13.0:test
+[INFO] \- org.testcontainers:junit-jupiter:jar:1.20.1:test
+[INFO]    \- (org.testcontainers:testcontainers:jar:1.20.1:test - version managed from 1.20.1; omitted for duplicate)
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Maven Daemon - Parent 2.0.0-beta-2-SNAPSHOT:
+[INFO] 
+[INFO] Maven Daemon - Parent .............................. SUCCESS [  0.490 s]
+[INFO] Maven Daemon - Documentation Maven Plugin .......... SUCCESS [  0.115 s]
+[INFO] Maven Daemon - Native Library ...................... SUCCESS [  0.017 s]
+[INFO] Maven Daemon - Agent ............................... SUCCESS [  0.008 s]
+[INFO] Maven Daemon - Helper Agent ........................ SUCCESS [  0.002 s]
+[INFO] Maven Daemon - Common .............................. SUCCESS [  0.016 s]
+[INFO] Maven Daemon - Logging ............................. SUCCESS [  0.083 s]
+[INFO] Maven Daemon - Client .............................. SUCCESS [  0.040 s]
+[INFO] Maven Daemon - Daemon .............................. SUCCESS [  0.039 s]
+[INFO] Maven Daemon - Distribution ........................ SUCCESS [  0.021 s]
+[INFO] Maven Daemon - Integration Tests ................... SUCCESS [  0.050 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.216 s
+[INFO] Finished at: 2024-10-22T08:52:38Z
+[INFO] ------------------------------------------------------------------------

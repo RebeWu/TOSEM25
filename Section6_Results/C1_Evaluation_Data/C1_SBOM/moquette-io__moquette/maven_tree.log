@@ -1,0 +1,624 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for io.moquette:moquette-broker:jar:0.18-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.version' for org.jetbrains:annotations:jar is either LATEST or RELEASE (both of them are being deprecated) @ line 235, column 22
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Moquette MQTT                                                      [pom]
+[[1;34mINFO[m] Moquette - broker                                                  [jar]
+[[1;34mINFO[m] Moquette - distribution                                            [pom]
+[[1;34mINFO[m] Moquette - Embedded test                                           [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mio.moquette:moquette-parent[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Moquette MQTT 0.18-SNAPSHOT                               [1/4][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mmoquette-parent[0;1m ---[m
+[[1;34mINFO[m] io.moquette:moquette-parent:pom:0.18-SNAPSHOT
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.7.0:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.7.0:test
+[[1;34mINFO[m] |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.junit.platform:junit-platform-commons:jar:1.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-params:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.slf4j:slf4j-reload4j:jar:1.7.36:test
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.36:test
+[[1;34mINFO[m] |  \- ch.qos.reload4j:reload4j:jar:1.2.19:test
+[[1;34mINFO[m] +- org.mockito:mockito-core:jar:3.6.0:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy:jar:1.10.15:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.15:test
+[[1;34mINFO[m] |  \- org.objenesis:objenesis:jar:3.1:test
+[[1;34mINFO[m] +- org.assertj:assertj-core:jar:2.6.0:test
+[[1;34mINFO[m] \- org.awaitility:awaitility:jar:4.0.3:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest:jar:2.1:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------< [0;36mio.moquette:moquette-broker[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding Moquette - broker 0.18-SNAPSHOT                           [2/4][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/bugsnag/bugsnag/maven-metadata.xml
+Downloading from Maven repo: https://repo1.maven.org/maven2/com/bugsnag/bugsnag/maven-metadata.xml
+Downloading from sonatype-snapshots: https://oss.sonatype.org/content/repositories/snapshots/com/bugsnag/bugsnag/maven-metadata.xml
+Downloading from Paho Releases: https://repo.eclipse.org/content/repositories/paho-releases/com/bugsnag/bugsnag/maven-metadata.xml
+Progress (1): 1.8 kB                    Downloaded from Maven repo: https://repo1.maven.org/maven2/com/bugsnag/bugsnag/maven-metadata.xml (1.8 kB at 2.1 kB/s)
+Progress (1): 397 B                   Downloaded from sonatype-snapshots: https://oss.sonatype.org/content/repositories/snapshots/com/bugsnag/bugsnag/maven-metadata.xml (397 B at 351 B/s)
+Progress (1): 1.9 kB                    Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/bugsnag/bugsnag/maven-metadata.xml (1.9 kB at 978 B/s)
+Downloading from Paho Releases: https://repo.eclipse.org/content/repositories/paho-releases/org/jetbrains/annotations/maven-metadata.xml
+Downloading from Maven repo: https://repo1.maven.org/maven2/org/jetbrains/annotations/maven-metadata.xml
+Downloading from sonatype-snapshots: https://oss.sonatype.org/content/repositories/snapshots/org/jetbrains/annotations/maven-metadata.xml
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/annotations/maven-metadata.xml
+Progress (1): 970 B                   Progress (2): 970 B | 1.0 kB                            Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/jetbrains/annotations/maven-metadata.xml (1.0 kB at 3.1 kB/s)
+Downloaded from Maven repo: https://repo1.maven.org/maven2/org/jetbrains/annotations/maven-metadata.xml (970 B at 3.0 kB/s)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mmoquette-broker[0;1m ---[m
+[[1;34mINFO[m] io.moquette:moquette-broker:jar:0.18-SNAPSHOT
+[[1;34mINFO[m] +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] +- org.slf4j:slf4j-reload4j:jar:1.7.36:runtime
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.36:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  \- ch.qos.reload4j:reload4j:jar:1.2.19:runtime
+[[1;34mINFO[m] +- io.netty:netty-common:jar:4.1.100.Final:compile
+[[1;34mINFO[m] +- io.netty:netty-buffer:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  \- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-transport:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- io.netty:netty-resolver:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |     \- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-handler:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-resolver:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-codec:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-codec-http:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (io.netty:netty-handler:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-codec-mqtt:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- io.netty:netty-transport-classes-epoll:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |     +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-transport-native-epoll:jar:linux-aarch_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (io.netty:netty-transport-classes-epoll:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-transport-native-kqueue:jar:osx-aarch_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- io.netty:netty-transport-classes-kqueue:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |     +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |     +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |     \- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-transport-native-kqueue:jar:osx-x86_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (io.netty:netty-transport-classes-kqueue:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  \- io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |     \- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] +- io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] +- com.h2database:h2-mvstore:jar:2.1.212:compile
+[[1;34mINFO[m] +- com.zaxxer:HikariCP:jar:2.4.7:compile
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.21:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] +- io.dropwizard.metrics:metrics-core:jar:3.2.2:compile
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] +- io.dropwizard.metrics:metrics-jvm:jar:3.2.2:compile
+[[1;34mINFO[m] |  +- (io.dropwizard.metrics:metrics-core:jar:3.2.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] +- com.librato.metrics:metrics-librato:jar:5.1.0:compile
+[[1;34mINFO[m] |  +- (com.librato.metrics:librato-java:jar:2.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (io.dropwizard.metrics:metrics-core:jar:3.1.2:compile - omitted for conflict with 3.2.2)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] +- com.librato.metrics:librato-java:jar:2.1.0:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.8.8:compile
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.8.0:compile - omitted for conflict with 2.8.8)
+[[1;34mINFO[m] |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.8.8:compile
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] +- com.bugsnag:bugsnag:jar:3.7.2:compile
+[[1;34mINFO[m] |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile - omitted for conflict with 2.8.8)
+[[1;34mINFO[m] |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] +- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] +- org.fusesource.mqtt-client:mqtt-client:jar:1.12:test
+[[1;34mINFO[m] |  +- org.fusesource.hawtdispatch:hawtdispatch-transport:jar:1.21:test
+[[1;34mINFO[m] |  |  \- org.fusesource.hawtdispatch:hawtdispatch:jar:1.21:test
+[[1;34mINFO[m] |  \- org.fusesource.hawtbuf:hawtbuf:jar:1.10:test
+[[1;34mINFO[m] +- org.eclipse.paho:org.eclipse.paho.client.mqttv3:jar:1.2.5:test
+[[1;34mINFO[m] +- org.eclipse.paho:org.eclipse.paho.mqttv5.client:jar:1.2.5:test
+[[1;34mINFO[m] +- com.hivemq:hivemq-mqtt-client:jar:1.3.3:test
+[[1;34mINFO[m] |  +- io.reactivex.rxjava2:rxjava:jar:2.2.21:test
+[[1;34mINFO[m] |  |  \- (org.reactivestreams:reactive-streams:jar:1.0.3:test - omitted for conflict with 1.0.4)
+[[1;34mINFO[m] |  +- org.reactivestreams:reactive-streams:jar:1.0.4:test
+[[1;34mINFO[m] |  +- (io.netty:netty-buffer:jar:4.1.99.Final:test - omitted for conflict with 4.1.100.Final)
+[[1;34mINFO[m] |  +- (io.netty:netty-codec:jar:4.1.99.Final:test - omitted for conflict with 4.1.100.Final)
+[[1;34mINFO[m] |  +- (io.netty:netty-common:jar:4.1.99.Final:test - omitted for conflict with 4.1.100.Final)
+[[1;34mINFO[m] |  +- (io.netty:netty-handler:jar:4.1.99.Final:test - omitted for conflict with 4.1.100.Final)
+[[1;34mINFO[m] |  +- (io.netty:netty-transport:jar:4.1.99.Final:test - omitted for conflict with 4.1.100.Final)
+[[1;34mINFO[m] |  +- org.jctools:jctools-core:jar:2.1.2:test
+[[1;34mINFO[m] |  +- (org.jetbrains:annotations:jar:16.0.3:test - omitted for conflict with RELEASE)
+[[1;34mINFO[m] |  \- com.google.dagger:dagger:jar:2.27:test
+[[1;34mINFO[m] |     \- javax.inject:javax.inject:jar:1:test
+[[1;34mINFO[m] +- org.eclipse.jetty.websocket:websocket-client:jar:9.2.0.M1:test
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-util:jar:9.2.0.M1:test
+[[1;34mINFO[m] |  +- org.eclipse.jetty:jetty-io:jar:9.2.0.M1:test
+[[1;34mINFO[m] |  |  \- (org.eclipse.jetty:jetty-util:jar:9.2.0.M1:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- org.eclipse.jetty.websocket:websocket-common:jar:9.2.0.M1:test
+[[1;34mINFO[m] |     +- org.eclipse.jetty.websocket:websocket-api:jar:9.2.0.M1:test
+[[1;34mINFO[m] |     +- (org.eclipse.jetty:jetty-util:jar:9.2.0.M1:test - omitted for duplicate)
+[[1;34mINFO[m] |     \- (org.eclipse.jetty:jetty-io:jar:9.2.0.M1:test - omitted for duplicate)
+[[1;34mINFO[m] +- com.h2database:h2:jar:2.1.212:test
+[[1;34mINFO[m] +- org.jetbrains:annotations:jar:RELEASE:test
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.7.0:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.7.0:test
+[[1;34mINFO[m] |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.junit.platform:junit-platform-commons:jar:1.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-params:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.mockito:mockito-core:jar:3.6.0:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy:jar:1.10.15:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.15:test
+[[1;34mINFO[m] |  \- org.objenesis:objenesis:jar:3.1:test
+[[1;34mINFO[m] +- org.assertj:assertj-core:jar:2.6.0:test
+[[1;34mINFO[m] \- org.awaitility:awaitility:jar:4.0.3:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest:jar:2.1:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------------< [0;36mio.moquette:distribution[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding Moquette - distribution 0.18-SNAPSHOT                     [3/4][m
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+Downloading from Maven repo: https://repo1.maven.org/maven2/io/moquette/moquette-broker/0.18-SNAPSHOT/maven-metadata.xml
+Downloading from sonatype-snapshots: https://oss.sonatype.org/content/repositories/snapshots/io/moquette/moquette-broker/0.18-SNAPSHOT/maven-metadata.xml
+Downloading from Paho Releases: https://repo.eclipse.org/content/repositories/paho-releases/io/moquette/moquette-broker/0.18-SNAPSHOT/maven-metadata.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mdistribution[0;1m ---[m
+[[1;34mINFO[m] artifact com.bugsnag:bugsnag: checking for updates from Maven repo
+[[1;34mINFO[m] artifact com.bugsnag:bugsnag: checking for updates from Paho Releases
+[[1;34mINFO[m] artifact com.bugsnag:bugsnag: checking for updates from sonatype-snapshots
+[[1;34mINFO[m] artifact com.bugsnag:bugsnag: checking for updates from aliyunmaven
+[[1;34mINFO[m] io.moquette:distribution:pom:0.18-SNAPSHOT
+[[1;34mINFO[m] +- io.moquette:moquette-broker:jar:0.18-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-reload4j:jar:1.7.36:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-common:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-buffer:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  \- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-resolver:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |     \- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-handler:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-resolver:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-codec:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-codec-http:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-handler:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-codec-mqtt:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-transport-classes-epoll:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |     +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-epoll:jar:linux-aarch_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-transport-classes-epoll:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-kqueue:jar:osx-aarch_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-transport-classes-kqueue:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |     +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-kqueue:jar:osx-x86_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-transport-classes-kqueue:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |     \- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.h2database:h2-mvstore:jar:2.1.212:compile
+[[1;34mINFO[m] |  +- com.zaxxer:HikariCP:jar:2.4.7:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.21:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- io.dropwizard.metrics:metrics-core:jar:3.2.2:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- io.dropwizard.metrics:metrics-jvm:jar:3.2.2:compile
+[[1;34mINFO[m] |  |  +- (io.dropwizard.metrics:metrics-core:jar:3.2.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- com.librato.metrics:metrics-librato:jar:5.1.0:compile
+[[1;34mINFO[m] |  |  +- (com.librato.metrics:librato-java:jar:2.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.dropwizard.metrics:metrics-core:jar:3.1.2:compile - omitted for conflict with 3.2.2)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- com.librato.metrics:librato-java:jar:2.1.0:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.8.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.8.0:compile - omitted for conflict with 2.8.8)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.8.8:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- com.bugsnag:bugsnag:jar:3.7.2:compile
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile - omitted for conflict with 2.8.8)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  \- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] +- org.slf4j:slf4j-reload4j:jar:1.7.36:runtime
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.36:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  \- ch.qos.reload4j:reload4j:jar:1.2.19:runtime
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.7.0:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.7.0:test
+[[1;34mINFO[m] |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.junit.platform:junit-platform-commons:jar:1.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-params:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.mockito:mockito-core:jar:3.6.0:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy:jar:1.10.15:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.15:test
+[[1;34mINFO[m] |  \- org.objenesis:objenesis:jar:3.1:test
+[[1;34mINFO[m] +- org.assertj:assertj-core:jar:2.6.0:test
+[[1;34mINFO[m] \- org.awaitility:awaitility:jar:4.0.3:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest:jar:2.1:test
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36mio.moquette:embedded_test[0;1m >----------------------[m
+[[1;34mINFO[m] [1mBuilding Moquette - Embedded test 0.18-SNAPSHOT                    [4/4][m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36membedded_test[0;1m ---[m
+[[1;34mINFO[m] io.moquette:embedded_test:jar:0.18-SNAPSHOT
+[[1;34mINFO[m] +- io.moquette:moquette-broker:jar:0.18-SNAPSHOT:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.36:compile
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-reload4j:jar:1.7.36:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-common:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  +- io.netty:netty-buffer:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  \- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-resolver:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |     \- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-handler:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-resolver:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-codec:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-codec-http:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-handler:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-codec-mqtt:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-codec:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-transport-classes-epoll:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |     +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-epoll:jar:linux-aarch_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-transport-classes-epoll:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-kqueue:jar:osx-aarch_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-transport-classes-kqueue:jar:4.1.100.Final:compile
+[[1;34mINFO[m] |  |     +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-transport-native-kqueue:jar:osx-x86_64:4.1.100.Final:compile
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport-native-unix-common:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-transport-classes-kqueue:jar:4.1.100.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |     \- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-classes:jar:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:linux-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-tcnative-boringssl-static:jar:osx-aarch_64:2.0.61.Final:runtime - omitted for cycle)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-tcnative-boringssl-static:jar:windows-x86_64:2.0.61.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- com.h2database:h2-mvstore:jar:2.1.212:compile
+[[1;34mINFO[m] |  +- com.zaxxer:HikariCP:jar:2.4.7:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.21:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- io.dropwizard.metrics:metrics-core:jar:3.2.2:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- io.dropwizard.metrics:metrics-jvm:jar:3.2.2:compile
+[[1;34mINFO[m] |  |  +- (io.dropwizard.metrics:metrics-core:jar:3.2.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.22:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- com.librato.metrics:metrics-librato:jar:5.1.0:compile
+[[1;34mINFO[m] |  |  +- (com.librato.metrics:librato-java:jar:2.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.dropwizard.metrics:metrics-core:jar:3.1.2:compile - omitted for conflict with 3.2.2)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- com.librato.metrics:librato-java:jar:2.1.0:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.8.8:compile
+[[1;34mINFO[m] |  |  |  +- (com.fasterxml.jackson.core:jackson-annotations:jar:2.8.0:compile - omitted for conflict with 2.8.8)
+[[1;34mINFO[m] |  |  |  \- (com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.8.8:compile
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  +- com.bugsnag:bugsnag:jar:3.7.2:compile
+[[1;34mINFO[m] |  |  +- (com.fasterxml.jackson.core:jackson-databind:jar:2.14.1:compile - omitted for conflict with 2.8.8)
+[[1;34mINFO[m] |  |  \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for conflict with 1.7.36)
+[[1;34mINFO[m] |  \- commons-codec:commons-codec:jar:1.15:compile
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test
+[[1;34mINFO[m] |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[[1;34mINFO[m] |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[[1;34mINFO[m] |  \- org.junit.platform:junit-platform-commons:jar:1.7.0:test
+[[1;34mINFO[m] |     \- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-engine:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  +- org.junit.platform:junit-platform-engine:jar:1.7.0:test
+[[1;34mINFO[m] |  |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (org.opentest4j:opentest4j:jar:1.2.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (org.junit.platform:junit-platform-commons:jar:1.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.junit.jupiter:junit-jupiter-params:jar:5.7.0:test
+[[1;34mINFO[m] |  +- (org.apiguardian:apiguardian-api:jar:1.1.0:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- (org.junit.jupiter:junit-jupiter-api:jar:5.7.0:test - omitted for duplicate)
+[[1;34mINFO[m] +- org.slf4j:slf4j-reload4j:jar:1.7.36:test (scope not updated to runtime)
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.36:test - omitted for duplicate)
+[[1;34mINFO[m] |  \- ch.qos.reload4j:reload4j:jar:1.2.19:test
+[[1;34mINFO[m] +- org.mockito:mockito-core:jar:3.6.0:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy:jar:1.10.15:test
+[[1;34mINFO[m] |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.15:test
+[[1;34mINFO[m] |  \- org.objenesis:objenesis:jar:3.1:test
+[[1;34mINFO[m] +- org.assertj:assertj-core:jar:2.6.0:test
+[[1;34mINFO[m] \- org.awaitility:awaitility:jar:4.0.3:test
+[[1;34mINFO[m]    \- org.hamcrest:hamcrest:jar:2.1:test
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for Moquette MQTT 0.18-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Moquette MQTT ...................................... [1;32mSUCCESS[m [  0.513 s]
+[[1;34mINFO[m] Moquette - broker .................................. [1;32mSUCCESS[m [  3.653 s]
+[[1;34mINFO[m] Moquette - distribution ............................ [1;32mSUCCESS[m [  3.941 s]
+[[1;34mINFO[m] Moquette - Embedded test ........................... [1;32mSUCCESS[m [  0.088 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  8.419 s
+[[1;34mINFO[m] Finished at: 2024-10-24T09:33:49Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

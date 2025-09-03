@@ -1,0 +1,1916 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:05f44104-d31f-4a8f-8e24-19379707f6ce",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T13:50:48.191Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-benchmark",
+      "version": "1.0.0-SNAPSHOT",
+      "type": "application"
+    }
+  },
+  "components": [
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-common",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-common@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-common@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.8",
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.8?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.8?type=jar"
+    },
+    {
+      "group": "org.slf4j",
+      "name": "slf4j-log4j12",
+      "version": "1.7.32",
+      "purl": "pkg:maven/org.slf4j/slf4j-log4j12@1.7.32?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-log4j12@1.7.32?type=jar"
+    },
+    {
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.32",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.32?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.32?type=jar"
+    },
+    {
+      "group": "log4j",
+      "name": "log4j",
+      "version": "1.2.17",
+      "purl": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/log4j/log4j@1.2.17?type=jar"
+    },
+    {
+      "group": "org.aspectj",
+      "name": "aspectjrt",
+      "version": "1.9.7",
+      "purl": "pkg:maven/org.aspectj/aspectjrt@1.9.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.aspectj/aspectjrt@1.9.7?type=jar"
+    },
+    {
+      "group": "org.aspectj",
+      "name": "aspectjweaver",
+      "version": "1.9.7",
+      "purl": "pkg:maven/org.aspectj/aspectjweaver@1.9.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.aspectj/aspectjweaver@1.9.7?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-plan",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-plan@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-plan@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-proto",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-proto@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-proto@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-netty-shaded",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-netty-shaded@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-netty-shaded@1.43.2?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-protobuf",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-protobuf@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-protobuf@1.43.2?type=jar"
+    },
+    {
+      "group": "com.google.protobuf",
+      "name": "protobuf-java",
+      "version": "3.19.2",
+      "purl": "pkg:maven/com.google.protobuf/protobuf-java@3.19.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.protobuf/protobuf-java@3.19.2?type=jar"
+    },
+    {
+      "group": "com.google.api.grpc",
+      "name": "proto-google-common-protos",
+      "version": "2.0.1",
+      "purl": "pkg:maven/com.google.api.grpc/proto-google-common-protos@2.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.api.grpc/proto-google-common-protos@2.0.1?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-protobuf-lite",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-protobuf-lite@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-protobuf-lite@1.43.2?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-core",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-core@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-core@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-spatial-udf",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-spatial-udf@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-spatial-udf@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "commons-codec",
+      "name": "commons-codec",
+      "version": "1.15",
+      "purl": "pkg:maven/commons-codec/commons-codec@1.15?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-codec/commons-codec@1.15?type=jar"
+    },
+    {
+      "group": "com.google.code.gson",
+      "name": "gson",
+      "version": "2.8.9",
+      "purl": "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar"
+    },
+    {
+      "group": "org.immutables",
+      "name": "value",
+      "version": "2.8.8",
+      "purl": "pkg:maven/org.immutables/value@2.8.8?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.immutables/value@2.8.8?type=jar"
+    },
+    {
+      "group": "org.apache.calcite",
+      "name": "calcite-core",
+      "version": "1.34.0",
+      "purl": "pkg:maven/org.apache.calcite/calcite-core@1.34.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.calcite/calcite-core@1.34.0?type=jar"
+    },
+    {
+      "group": "org.apache.calcite",
+      "name": "calcite-linq4j",
+      "version": "1.34.0",
+      "purl": "pkg:maven/org.apache.calcite/calcite-linq4j@1.34.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.calcite/calcite-linq4j@1.34.0?type=jar"
+    },
+    {
+      "group": "org.locationtech.jts.io",
+      "name": "jts-io-common",
+      "version": "1.19.0",
+      "purl": "pkg:maven/org.locationtech.jts.io/jts-io-common@1.19.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.locationtech.jts.io/jts-io-common@1.19.0?type=jar"
+    },
+    {
+      "group": "com.googlecode.json-simple",
+      "name": "json-simple",
+      "version": "1.1.1",
+      "purl": "pkg:maven/com.googlecode.json-simple/json-simple@1.1.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.googlecode.json-simple/json-simple@1.1.1?type=jar"
+    },
+    {
+      "group": "org.locationtech.proj4j",
+      "name": "proj4j",
+      "version": "1.2.2",
+      "purl": "pkg:maven/org.locationtech.proj4j/proj4j@1.2.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.locationtech.proj4j/proj4j@1.2.2?type=jar"
+    },
+    {
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-annotations",
+      "version": "2.14.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.1?type=jar"
+    },
+    {
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.11.0",
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.11.0?type=jar"
+    },
+    {
+      "group": "org.apache.calcite.avatica",
+      "name": "avatica-core",
+      "version": "1.23.0",
+      "purl": "pkg:maven/org.apache.calcite.avatica/avatica-core@1.23.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.calcite.avatica/avatica-core@1.23.0?type=jar"
+    },
+    {
+      "group": "org.apache.calcite.avatica",
+      "name": "avatica-metrics",
+      "version": "1.23.0",
+      "purl": "pkg:maven/org.apache.calcite.avatica/avatica-metrics@1.23.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.calcite.avatica/avatica-metrics@1.23.0?type=jar"
+    },
+    {
+      "group": "org.apache.httpcomponents.client5",
+      "name": "httpclient5",
+      "version": "5.1.3",
+      "purl": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.1.3?type=jar"
+    },
+    {
+      "group": "org.apache.httpcomponents.core5",
+      "name": "httpcore5-h2",
+      "version": "5.1.3",
+      "purl": "pkg:maven/org.apache.httpcomponents.core5/httpcore5-h2@5.1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents.core5/httpcore5-h2@5.1.3?type=jar"
+    },
+    {
+      "group": "org.apache.httpcomponents.core5",
+      "name": "httpcore5",
+      "version": "5.1.3",
+      "purl": "pkg:maven/org.apache.httpcomponents.core5/httpcore5@5.1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents.core5/httpcore5@5.1.3?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.2",
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+    },
+    {
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "3.12.0",
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.12.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.12.0?type=jar"
+    },
+    {
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.14.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.1?type=jar"
+    },
+    {
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.14.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.1?type=jar"
+    },
+    {
+      "group": "com.fasterxml.jackson.dataformat",
+      "name": "jackson-dataformat-yaml",
+      "version": "2.14.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.14.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.14.1?type=jar"
+    },
+    {
+      "group": "com.google.uzaygezen",
+      "name": "uzaygezen-core",
+      "version": "0.2",
+      "purl": "pkg:maven/com.google.uzaygezen/uzaygezen-core@0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.uzaygezen/uzaygezen-core@0.2?type=jar"
+    },
+    {
+      "group": "com.jayway.jsonpath",
+      "name": "json-path",
+      "version": "2.7.0",
+      "purl": "pkg:maven/com.jayway.jsonpath/json-path@2.7.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.jayway.jsonpath/json-path@2.7.0?type=jar"
+    },
+    {
+      "group": "net.minidev",
+      "name": "json-smart",
+      "version": "2.4.7",
+      "purl": "pkg:maven/net.minidev/json-smart@2.4.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.minidev/json-smart@2.4.7?type=jar"
+    },
+    {
+      "group": "net.minidev",
+      "name": "accessors-smart",
+      "version": "2.4.7",
+      "purl": "pkg:maven/net.minidev/accessors-smart@2.4.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.minidev/accessors-smart@2.4.7?type=jar"
+    },
+    {
+      "group": "org.ow2.asm",
+      "name": "asm",
+      "version": "9.1",
+      "purl": "pkg:maven/org.ow2.asm/asm@9.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@9.1?type=jar"
+    },
+    {
+      "group": "com.yahoo.datasketches",
+      "name": "sketches-core",
+      "version": "0.9.0",
+      "purl": "pkg:maven/com.yahoo.datasketches/sketches-core@0.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.yahoo.datasketches/sketches-core@0.9.0?type=jar"
+    },
+    {
+      "group": "com.yahoo.datasketches",
+      "name": "memory",
+      "version": "0.9.0",
+      "purl": "pkg:maven/com.yahoo.datasketches/memory@0.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.yahoo.datasketches/memory@0.9.0?type=jar"
+    },
+    {
+      "group": "net.hydromatic",
+      "name": "aggdesigner-algorithm",
+      "version": "6.0",
+      "purl": "pkg:maven/net.hydromatic/aggdesigner-algorithm@6.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.hydromatic/aggdesigner-algorithm@6.0?type=jar"
+    },
+    {
+      "group": "commons-lang",
+      "name": "commons-lang",
+      "version": "2.4",
+      "purl": "pkg:maven/commons-lang/commons-lang@2.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-lang/commons-lang@2.4?type=jar"
+    },
+    {
+      "group": "commons-logging",
+      "name": "commons-logging",
+      "version": "1.1.3",
+      "purl": "pkg:maven/commons-logging/commons-logging@1.1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-logging/commons-logging@1.1.3?type=jar"
+    },
+    {
+      "group": "org.apache.commons",
+      "name": "commons-dbcp2",
+      "version": "2.6.0",
+      "purl": "pkg:maven/org.apache.commons/commons-dbcp2@2.6.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-dbcp2@2.6.0?type=jar"
+    },
+    {
+      "group": "org.apache.commons",
+      "name": "commons-pool2",
+      "version": "2.6.1",
+      "purl": "pkg:maven/org.apache.commons/commons-pool2@2.6.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-pool2@2.6.1?type=jar"
+    },
+    {
+      "group": "commons-io",
+      "name": "commons-io",
+      "version": "2.11.0",
+      "purl": "pkg:maven/commons-io/commons-io@2.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.11.0?type=jar"
+    },
+    {
+      "group": "org.codehaus.janino",
+      "name": "commons-compiler",
+      "version": "3.1.8",
+      "purl": "pkg:maven/org.codehaus.janino/commons-compiler@3.1.8?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.janino/commons-compiler@3.1.8?type=jar"
+    },
+    {
+      "group": "org.codehaus.janino",
+      "name": "janino",
+      "version": "3.1.8",
+      "purl": "pkg:maven/org.codehaus.janino/janino@3.1.8?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.janino/janino@3.1.8?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "30.0-jre",
+      "purl": "pkg:maven/com.google.guava/guava@30.0-jre?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@30.0-jre?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "failureaccess",
+      "version": "1.0.1",
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava",
+      "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar"
+    },
+    {
+      "group": "com.google.code.findbugs",
+      "name": "jsr305",
+      "version": "3.0.2",
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar"
+    },
+    {
+      "group": "com.google.j2objc",
+      "name": "j2objc-annotations",
+      "version": "1.3",
+      "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-mpc",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-mpc@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-mpc@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-rpc",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-rpc@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-rpc@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-data",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-data@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-data@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "org.locationtech.jts",
+      "name": "jts-core",
+      "version": "1.19.0",
+      "purl": "pkg:maven/org.locationtech.jts/jts-core@1.19.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.locationtech.jts/jts-core@1.19.0?type=jar"
+    },
+    {
+      "group": "org.apache.commons",
+      "name": "commons-math3",
+      "version": "3.6.1",
+      "purl": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar"
+    },
+    {
+      "group": "org.mockito",
+      "name": "mockito-core",
+      "version": "3.4.0",
+      "purl": "pkg:maven/org.mockito/mockito-core@3.4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mockito/mockito-core@3.4.0?type=jar"
+    },
+    {
+      "group": "net.bytebuddy",
+      "name": "byte-buddy",
+      "version": "1.10.10",
+      "purl": "pkg:maven/net.bytebuddy/byte-buddy@1.10.10?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.bytebuddy/byte-buddy@1.10.10?type=jar"
+    },
+    {
+      "group": "net.bytebuddy",
+      "name": "byte-buddy-agent",
+      "version": "1.10.10",
+      "purl": "pkg:maven/net.bytebuddy/byte-buddy-agent@1.10.10?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.bytebuddy/byte-buddy-agent@1.10.10?type=jar"
+    },
+    {
+      "group": "org.objenesis",
+      "name": "objenesis",
+      "version": "2.6",
+      "purl": "pkg:maven/org.objenesis/objenesis@2.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis@2.6?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-testing",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-testing@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-testing@1.43.2?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-core",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-core@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-core@1.43.2?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-api",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-api@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-api@1.43.2?type=jar"
+    },
+    {
+      "group": "com.google.android",
+      "name": "annotations",
+      "version": "4.1.1.4",
+      "purl": "pkg:maven/com.google.android/annotations@4.1.1.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.android/annotations@4.1.1.4?type=jar"
+    },
+    {
+      "group": "org.codehaus.mojo",
+      "name": "animal-sniffer-annotations",
+      "version": "1.19",
+      "purl": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.19?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.19?type=jar"
+    },
+    {
+      "group": "io.perfmark",
+      "name": "perfmark-api",
+      "version": "0.23.0",
+      "purl": "pkg:maven/io.perfmark/perfmark-api@0.23.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.perfmark/perfmark-api@0.23.0?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-stub",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-stub@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-stub@1.43.2?type=jar"
+    },
+    {
+      "group": "io.opencensus",
+      "name": "opencensus-api",
+      "version": "0.28.0",
+      "purl": "pkg:maven/io.opencensus/opencensus-api@0.28.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opencensus/opencensus-api@0.28.0?type=jar"
+    },
+    {
+      "group": "io.grpc",
+      "name": "grpc-context",
+      "version": "1.43.2",
+      "purl": "pkg:maven/io.grpc/grpc-context@1.43.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/io.grpc/grpc-context@1.43.2?type=jar"
+    },
+    {
+      "group": "org.yaml",
+      "name": "snakeyaml",
+      "version": "1.33",
+      "purl": "pkg:maven/org.yaml/snakeyaml@1.33?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@1.33?type=jar"
+    },
+    {
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.1",
+      "purl": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/junit/junit@4.13.1?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    },
+    {
+      "group": "commons-cli",
+      "name": "commons-cli",
+      "version": "1.4",
+      "purl": "pkg:maven/commons-cli/commons-cli@1.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-cli/commons-cli@1.4?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-owner",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-owner@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-owner@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-user",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-user@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-user@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "sqlline",
+      "name": "sqlline",
+      "version": "1.12.0",
+      "purl": "pkg:maven/sqlline/sqlline@1.12.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/sqlline/sqlline@1.12.0?type=jar"
+    },
+    {
+      "group": "org.jline",
+      "name": "jline-terminal",
+      "version": "3.21.0",
+      "purl": "pkg:maven/org.jline/jline-terminal@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jline/jline-terminal@3.21.0?type=jar"
+    },
+    {
+      "group": "org.jline",
+      "name": "jline-reader",
+      "version": "3.21.0",
+      "purl": "pkg:maven/org.jline/jline-reader@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jline/jline-reader@3.21.0?type=jar"
+    },
+    {
+      "group": "org.jline",
+      "name": "jline-terminal-jansi",
+      "version": "3.21.0",
+      "purl": "pkg:maven/org.jline/jline-terminal-jansi@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jline/jline-terminal-jansi@3.21.0?type=jar"
+    },
+    {
+      "group": "org.fusesource.jansi",
+      "name": "jansi",
+      "version": "2.4.0",
+      "purl": "pkg:maven/org.fusesource.jansi/jansi@2.4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.fusesource.jansi/jansi@2.4.0?type=jar"
+    },
+    {
+      "group": "org.jline",
+      "name": "jline-terminal-jna",
+      "version": "3.21.0",
+      "purl": "pkg:maven/org.jline/jline-terminal-jna@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jline/jline-terminal-jna@3.21.0?type=jar"
+    },
+    {
+      "group": "net.java.dev.jna",
+      "name": "jna",
+      "version": "5.9.0",
+      "purl": "pkg:maven/net.java.dev.jna/jna@5.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.java.dev.jna/jna@5.9.0?type=jar"
+    },
+    {
+      "group": "org.jline",
+      "name": "jline-builtins",
+      "version": "3.21.0",
+      "purl": "pkg:maven/org.jline/jline-builtins@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jline/jline-builtins@3.21.0?type=jar"
+    },
+    {
+      "group": "org.jline",
+      "name": "jline-style",
+      "version": "3.21.0",
+      "purl": "pkg:maven/org.jline/jline-style@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jline/jline-style@3.21.0?type=jar"
+    },
+    {
+      "group": "org.jline",
+      "name": "jline-console",
+      "version": "3.21.0",
+      "purl": "pkg:maven/org.jline/jline-console@3.21.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jline/jline-console@3.21.0?type=jar"
+    },
+    {
+      "group": "org.openjdk.jmh",
+      "name": "jmh-core",
+      "version": "1.23",
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-core@1.23?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.23?type=jar"
+    },
+    {
+      "group": "net.sf.jopt-simple",
+      "name": "jopt-simple",
+      "version": "4.6",
+      "purl": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar"
+    },
+    {
+      "group": "org.openjdk.jmh",
+      "name": "jmh-generator-annprocess",
+      "version": "1.23",
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.23?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.23?type=jar"
+    },
+    {
+      "group": "javax.annotation",
+      "name": "javax.annotation-api",
+      "version": "1.3.2",
+      "purl": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar"
+    },
+    {
+      "group": "com.google.protobuf",
+      "name": "protobuf-java",
+      "version": "3.21.9",
+      "description": "Core Protocol Buffers library. Protocol Buffers are a way of encoding structured data in an efficient yet extensible format.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3b4b9fcc1feaaa49edf970fd4915a0dc"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ed1240d9231044ce6ccf1978512f6e44416bb7e7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1b78b4a76a71512debfdff8f8fc5aef6bfd459f65758fecf7aff245e6e6301e4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "17596641c4a9d1089b186f46f925bf94929f8150bb6a6a9856a9c60f35f0afa28d05672e0a13f48a62164733a5b616227a15e7555530609e15157ca641dc6277"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ca685ebd2bbeeebeb3d204081adaa69df713dea3f3bb0e68121504a70b1a8608a75ec519bd42f381e6f0d0c99870c88e"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "76b08f9dd58bd18ca01e39eb4d21ba2771ce7b2b724bcc38e53d3d02e11569b142311c208c476241e1be11c6b32b146a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d714e7337493707bf4ad7762cb44b1779faf8580bb3e015b6c79653f8210e388"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f555897dc551560f2fc0d103af1e6e6eed4bcaa0e1a14cf9517d73116407b4e441397ed65101fa3d9cfc52d7a85a61429426c01f214bf3db37171eabbc0aeac3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.protobuf/protobuf-java@3.21.9?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.protobuf/protobuf-java@3.21.9?type=jar"
+    },
+    {
+      "group": "net.sourceforge.javacsv",
+      "name": "javacsv",
+      "version": "2.0",
+      "description": "Java CSV is a small fast open source java library for reading and writing CSV and plain delimited text files. All kinds of CSV files can be handled, text qualified, Excel formatted, etc.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "757efcbd31d0aa417ae56686fbe09278"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8092b1ba2d4929f2ec27e58cd240502afdd6a9a7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c287e9d431e4e05a0f7c9c023d133edf8a40112885cdb6e81b07773eee4680ed"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b848a1941fd1a61dfa793a662472f42d0587338017c25e215b9f12a529417dc2277d80ab0200b39f8a3fb27c6d2aa422cce1c5aaa497e2a7c6c8bce952520a8c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ff6b03de2dc08eea2754a2c6fde62122a112c27171d7f620f25862c232aafef1b52000053181ea9cd6239023cfcbd78c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "83cd9d93f92b949af09e390be03fa33e823e42356ac3fb44a8d6add2f8ba848a6339916008504657724643ffcad14ea5"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "35ef8d57ce0f48719957f4a33da61666d9390e2bce08cb8e31fa49fc07b2851e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "ddbce02ebf9e171f2f8034744e9600885a72c490f810a60e48b306011dfc701f3c6e1b0c2ed1ecca51e9f47586a6e570e08f2d810051f68f37b56d82045b9fb5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Library or Lesser General Public License",
+            "url": "http://www.gnu.org/licenses/lgpl.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sourceforge.javacsv/javacsv@2.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sourceforge.javacsv/javacsv@2.0?type=jar"
+    },
+    {
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "3.5.0",
+      "description": "Checker Qual is the set of annotations (qualifiers) and supporting classes used by the Checker Framework to type check Java source code. Please see artifact: org.checkerframework:checker",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4464def1ed5c10f248ebfe1bccbedf1a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2f50520c8abea66fbd8d26e481d3aef5c673b510"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "729990b3f18a95606fc2573836b6958bcdb44cb52bfbd1b7aa9c339cff35a5a4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "407d0ac59b02cbef7d93f25c8b287cd587232aa5ddfee6d2c7ba34d712565b0a5adfe52b5daa20d3e6c3ab1e7a5f8b08698078d9179185a1b35ada1eb92213bf"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "01fb1d7a7440f807b2bdb697c709dfa5897edc0755152c0fef465cf77dd820623fccb410ad033e3d52d4b0bc57409ecf"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "626beff2173578c3a2ad732c81c48a9b091c9ffdea7d50f4b812fd14cd8299ab7a726b052808490b1022faca69aa6e91"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "4fbe95b196e75e549f66831e9b1f8f46cfe1793f4fda350857f5f24349d74af1"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "2c84365b1fcd16a765e49c5d8f30f28c3fe7cfe868ac32be726d8b9351c9053ffea23cfa1db9fb5c59c9928d22ad01c3c894d798e115bc446447228c7c4b24c6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.5.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.5.0?type=jar"
+    },
+    {
+      "publisher": "Google LLC",
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.9.0",
+      "description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "682f270f253a5f96458b5ebcb25e62a9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "74fe3b8b4f3fc84dc940d0ca4c4b270dbc902764"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f947bdc33ae27a6b4aa44799e6c21e1944797bd0010ba43eb82d11446e163694"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0c223f86274bad664b1858f488dacf83e863715e85e81a1affa17aac3258a987e0c26b48866408310fc8f6c5a0971a1a33fd4e0211ddaff70f4ef7b850fa71e1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f4ec13d9b8cc37362f854c544b439819eef3855821c4822671372d4f634b74e4119b50be4743f5ca9a62301b186b8147"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6b45ac101af899a88545e6fe0c14e273f87048907d6d90e46e51bc1e06ceb0ac310e120215ec43d4cf4164ec35d83b0d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "24d547665319dad7a744850a74d1568241cca011ab31a2896627c7bab518b0d8"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8e85037e85a74b8de9531d7434c613f16623feb2d65bcb0d1afba7d40ca982ce2fbdc586511472dac9199234ac4358324edbb1ef127d8b80dba6ec646419d1fd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.9.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.9.0?type=jar"
+    },
+    {
+      "group": "org.apache.tomcat",
+      "name": "annotations-api",
+      "version": "6.0.53",
+      "description": "Annotations Package",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "96cf77b352b720ca302becfa94266625"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "94cfa8a6ebc6b36e966bff433d4eeebf933f3f41"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "253829d3c12b7381d1044fc22c6436cff025fe0d459e4a329413e560a7d0dd13"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9eb3be206924900ad068353013c3c2ae679dd92f8af80036fee1328cc04e3420a2ec03fe9bd57042aee04469e73d28fe618470b3b1702f8262419ed4e5d0e223"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9707c3a62836776c24e8915293d62cde6737637890d7bcb11f9a364e09e00167091cab2ae777097d60ed2c86541c4648"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "85748a03e182d564dd3a4ad60fbcf4a478c5d4958d9834ce898100734d8a2e602c62e6e5f5911b1a31b1f9c1d51d8394"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "15bdd1a0388a2c66b743f912984b308a2af8cd5844569af48b23e1d35d23b9c0"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1c95c89a85ed1a29c85a18aa7976fe8b596c799e08fa994f9583f633235ca9f1c409d5917bbe427074f292ace42a0e4fd52088bd5db31565908b1476103d6ad5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.tomcat/annotations-api@6.0.53?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.tomcat/annotations-api@6.0.53?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-udf",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-udf@1.0.0-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-udf@1.0.0-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-adapter",
+      "version": "1.0.0-SNAPSHOT",
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-adapter@1.0.0-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-adapter@1.0.0-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-adapter-csv",
+      "version": "1.0.0-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-adapter-csv@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-adapter-csv@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-csv",
+      "version": "1.9.0",
+      "description": "The Apache Commons CSV library provides a simple interface for reading and writing CSV files of various types.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "75559edcb39c783299289690c5a45816"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b59d8f64cd0b83ee1c04ff1748de2504457018c1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c418d6aab4db4f1f70983d355de8d7c1e755c754820a92294da2e5f5081022cc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c474adc1b3d64d0eec5aaf54ddf8704d605c9e7be37757b441c32fcf55bd044d314a66faa78970c7fe4964c8e1a627debf51994035498e03c1d1b08d8f6d0149"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4f5e309ec323e84ffce50581b0bbf77cd1c5ea92e89e6067049cec8ef705efe32a785cdfddbc21361acda43b099c79c7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "d2413a200f5c3b5c06ea6834525ded4e84158d9ef2872e082e3d1eab9a09e41d6abbb7ae2e48874b6bb0d117e67566f2"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "21afd20c413723ea1d779d27c0d0e641db8e47cb02bf0b2e6db55f13635431b5"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "de76772a8fc3b1a5132b4656739a56f7aacc4551ebc37ca686bd32b2d717e4ead224e7b6632e4214950a11a511cbb290289c8539bb0f15cece9bb8223df0a814"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-csv@1.9.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-csv@1.9.0?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-adapter-postgis",
+      "version": "1.0.0-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-adapter-postgis@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-adapter-postgis@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "publisher": "PostgreSQL Global Development Group",
+      "group": "org.postgresql",
+      "name": "postgresql",
+      "version": "42.6.0",
+      "description": "PostgreSQL JDBC Driver Postgresql",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "527f2c51d65f6a78d6548c51a35556aa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7614cfce466145b84972781ab0079b8dea49e363"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b817c67a40c94249fd59d4e686e3327ed0d3d3fae426b20da0f1e75652cfc461"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ec3b57d8377715ef6286d457b610a2e056aa99dbf036f750c5e07370fc8b01414b2aef5e0232d561c50f22abf0da961ee432e53734cc193a3e9bdaf6231d4fa1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b554aa24acaf15f3cf749a4801f9864429a7cd122fd5faf9a6e9f866356a04971d965226a893501986e3f56ee26bc287"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "91c931143c56905da147372c2f06763e80a0e67d946fc748323c2219cb6f7647dfd14be7113f7db3dbe795c86d537a3d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f223ddf34881aa7e7837016a1df2749f80ed8f65fe30774fe1b944428751dd6a"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "cd9543c8827304c249d4b4941a7bc72a22f3e30ef36bbeae22a6cf3db09a796e5eae2ee88f23fe8cd41f1fdef040fa5f39b8f0ed5d6c116fc3dee3d9f882ae5f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause",
+            "url": "https://opensource.org/licenses/BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.postgresql/postgresql@42.6.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.postgresql/postgresql@42.6.0?type=jar"
+    },
+    {
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "3.31.0",
+      "description": "checker-qual contains annotations (type qualifiers) that a programmer writes to specify Java code for type-checking by the Checker Framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c53ba1815a65635e97867b07b859ed3a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "eeefd4af42e2f4221d145c1791582f91868f99ab"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1cef5f476d22c6fb45387ddd8404f5e821cbd66487be1bdf8ee64871e63451b9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "98b38bc2c06dd6006e56c48594cfdd5f3e9ff123134e29b411cd18541637d1421612dbadac1e8c92e444a206a534b8a9d5f13798622f5333efb2eb4540b1f4f5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ffcf2934f37da4e3c2694f556e5038323b403ce049f8811aef5005a42aa489228aea728dbe3cb73bcc844f8f31c6954"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "8b549c3f1ace0dd51c7607e416670f361218c7f1854ef34f3ee0b7562baeeb73608021ebdde9fb986081aeae42f26f3e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cba999ab94ed8e3ed79d864c3f24f402d0cf00dd7d863b461e299c0a26f4b7d6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "261f40fefd512af9f657315243636adbb9b4e623bbf95a888a120c22bbcc47eed8f6f830f9ba239355dc1cac5b18de239aaa48c3b14f6168f1f5dc948bafa688"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.31.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.31.0?type=jar"
+    },
+    {
+      "group": "net.postgis",
+      "name": "postgis-jdbc",
+      "version": "2.5.0",
+      "description": "PostGIS adds support for geographic objects to the PostgreSQL object-relational database.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "75a63351bb1ebeb72b6f493c411ff634"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a520d5f95a108c41c7ef39ba135889145a57be3d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ce0fff7d54854db3d0b126eed8081c6bc6c727bd1374fd542e1fbe2ad9500b46"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3e7b8de42a1a08a36f4705edcb8d39323be93fc4bff1229c80bace7b4786bdfce5c515a82c580d464a317c1d2680d9e1decfc5ae06fc2fb667e1c4aa7932f9f9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "62854d7f41a51ca385caaa8bc94729e804ae5bb8da78060d20e009932d2b403bfe9f011610278be15e3b2a033c8b0fba"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "64651c64091b765b9e98a490a76e37c85a7908f011cb401104ddbde07aa619c856b03b670bc2c2e65e42bb620b5cb7b8"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "60e42a242ece718c637373b2b857063d610e9eb7b4251e0a7a5b085134353126"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "09de8f8a6472724c15c0f2f4db256fff316354d19911d2d946271561fb012a2f9a8d08df8a1867005cb45bd185443841c67000cc3b01ca0881bd9cad12c8e492"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License",
+            "url": "http://www.gnu.org/licenses/lgpl-2.1.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.postgis/postgis-jdbc@2.5.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.postgis/postgis-jdbc@2.5.0?type=jar"
+    },
+    {
+      "group": "net.postgis",
+      "name": "postgis-geometry",
+      "version": "2.5.0",
+      "description": "Geometry classes provided by PostGIS JDBC Extension",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7322a4cd268adf8a313f5591178faeac"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8b431978e27777fd57cfa9debb7980d459ee8fde"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ba7f7bcfbed7b9b113bd9b76a289d3c1a521ca7277fc028678a43fecd7a356e5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e75c292d1a9945e4fd7430d9f700b58fdd61dafe6d4d2aaade4f2526ef32e339a96017746418c85fff98b954b7ad9dfa69b7fe30bc0b79e7d2d2cec7c063b4ea"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e395ecdaccc45a8c662dae67e0a7640f2f34e6c89fa6647f4f066521f11e8915e731bdd1716f6ec497f0b80a5ad8a366"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "1bbfddb45d73f70ba53b9d97722346739f8ec90db2e7699631184cd193e54a8baa1816f8a5e7df554bbde2119e7e30e8"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "30fb080c0317d9099518ef1af29ad1631b9232431badc55d5c44c0608bc88d30"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "d5a88ea9c4cffb968fac3024a2d72e6f63639b95a52bc9dd35a60d7399ba60b9461a0f43b3c460cf954dc76477210740a5531624324fe30e14a1b7eab6a11962"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU Lesser General Public License",
+            "url": "http://www.gnu.org/licenses/lgpl-2.1.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.postgis/postgis-geometry@2.5.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.postgis/postgis-geometry@2.5.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.30",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f8be00da99bc4ab64c79ab1e2be7cb7c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b5a4b6d16ab13e34a88fae84c35cd5d68cac922c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cdba07964d1bb40a0761485c6b1e8c2f8fd9eb1d19c53928ac0d7f9510105c57"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e5435852569dda596ba46138af8ee9c4ecba8a7a43f4f1e7897aeb4430523a0f037088a7b63877df5734578f19d331f03d7b0f32d5ae6c425df211947b3e6173"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d8061c2f86f33b813cb86d3d54c615d26aa89afb43cabf8d828ff6a3f4f8e63d4a3b27355033f67ba60c2cdf2558d9de"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9f0fcb3bab20dce3b4cd094145976ce7c9da8702c891ff6f3882072c5a0acc763aeb11c446ef08a80e1bec695b11cb60"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "7fd51c94b174d462a8c7ce103ea7b1858e2c0943da8d21b4407f71a250377c8e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "a51d2d7d68a41e0ef1430c90d5b4f182d34be2233b92ad6fc32c1def5504b5089afcbda3349fd401df5d8accdbb0571096e91b2badadcec275bcf3bb0cacc7f7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar"
+    },
+    {
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.3.4",
+      "description": "Sonatype helps open source projects to set up Maven repositories on https://oss.sonatype.org/",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "67beeee58df00366100061c7da82f4c2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "dac170e4594de319655ffb62f41cbd6dbb5e601e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "baf7d6ea97ce606c53e11b6854ba5f2ce7ef5c24dddf0afa18d1260bd25b002c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d48080d877aa121a7e46323f0af3581c583c6375ad3b4632332a63290c0a4bd454f908caf777448ba83288968d532fcdb5400ea2a84bc0549f4fd4c38a9bfd7a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f034bbbaad111dc7935696875e09d103ae0e4d2e6ae1dab7f69cc93c6d1ebf48d73e7f42c5f7c0610fb43cf528c32049"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "dd8e705636f0ce876bb7d05cb94ffd233599f1e65e618c20a048fa9d1962c494c7c6b61b50cf0504d9db4021043772b7"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "6ea64e731417e1230c440c44f52fffa9b90682249b835e97ca9980ac76ea0742"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9196dde8dbffc6e111d1b17c57709e453dc999e1f8d601cef8d8c1c9618ab1008ff80f132d139b47c3110cbcd6c4e8e565045e55ac43e5653517b0cf0069e2f9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-benchmark",
+      "version": "1.0.0-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-benchmark@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-benchmark@1.0.0-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.hufudb.openhufu",
+      "name": "openhufu-dp",
+      "version": "1.0.0-SNAPSHOT",
+      "licenses": [],
+      "purl": "pkg:maven/com.hufudb.openhufu/openhufu-dp@1.0.0-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.hufudb.openhufu/openhufu-dp@1.0.0-SNAPSHOT?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-owner@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-common@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.8?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-log4j12@1.7.32?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.32?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.aspectj/aspectjrt@1.9.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.aspectj/aspectjweaver@1.9.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-plan@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-proto@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-netty-shaded@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-protobuf@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.protobuf/protobuf-java@3.19.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.api.grpc/proto-google-common-protos@2.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-protobuf-lite@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-core@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-spatial-udf@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-codec/commons-codec@1.15?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.gson/gson@2.8.9?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.immutables/value@2.8.8?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.calcite/calcite-core@1.34.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.calcite/calcite-linq4j@1.34.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.locationtech.jts.io/jts-io-common@1.19.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.googlecode.json-simple/json-simple@1.1.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.locationtech.proj4j/proj4j@1.2.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.14.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.11.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.calcite.avatica/avatica-core@1.23.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.calcite.avatica/avatica-metrics@1.23.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.httpcomponents.core5/httpcore5-h2@5.1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.httpcomponents.core5/httpcore5@5.1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.12.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.14.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.14.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.14.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.uzaygezen/uzaygezen-core@0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.jayway.jsonpath/json-path@2.7.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.minidev/json-smart@2.4.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.minidev/accessors-smart@2.4.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@9.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.yahoo.datasketches/sketches-core@0.9.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.yahoo.datasketches/memory@0.9.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.hydromatic/aggdesigner-algorithm@6.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-lang/commons-lang@2.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-logging/commons-logging@1.1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-dbcp2@2.6.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-pool2@2.6.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-io/commons-io@2.11.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.janino/commons-compiler@3.1.8?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.janino/janino@3.1.8?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@30.0-jre?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/failureaccess@1.0.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-mpc@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-rpc@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-data@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.locationtech.jts/jts-core@1.19.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.mockito/mockito-core@3.4.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.bytebuddy/byte-buddy@1.10.10?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.bytebuddy/byte-buddy-agent@1.10.10?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis@2.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-testing@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-core@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-api@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.android/annotations@4.1.1.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.mojo/animal-sniffer-annotations@1.19?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.perfmark/perfmark-api@0.23.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-stub@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opencensus/opencensus-api@0.28.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.grpc/grpc-context@1.43.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.yaml/snakeyaml@1.33?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-cli/commons-cli@1.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-benchmark@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-user@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/sqlline/sqlline@1.12.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jline/jline-terminal@3.21.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jline/jline-reader@3.21.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jline/jline-terminal-jansi@3.21.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.fusesource.jansi/jansi@2.4.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jline/jline-terminal-jna@3.21.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.java.dev.jna/jna@5.9.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jline/jline-builtins@3.21.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jline/jline-style@3.21.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jline/jline-console@3.21.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.23?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.23?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.protobuf/protobuf-java@3.21.9?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.sourceforge.javacsv/javacsv@2.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-udf@1.0.0-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.5.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.9.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu@1.0.0-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.tomcat/annotations-api@6.0.53?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-adapter@1.0.0-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-adapter-csv@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-csv@1.9.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-adapter-postgis@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.30?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.31.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.postgresql/postgresql@42.6.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.postgis/postgis-jdbc@2.5.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.postgis/postgis-geometry@2.5.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.hufudb.openhufu/openhufu-dp@1.0.0-SNAPSHOT?type=jar",
+      "dependsOn": []
+    }
+  ]
+}

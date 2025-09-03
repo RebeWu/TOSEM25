@@ -1,0 +1,2531 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:69acb54c-ea0c-4a9e-987f-16c2bcca7535",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T13:31:38.777Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine@3.0.1?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/alibaba/SmartEngine"
+        },
+        {
+          "type": "distribution",
+          "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/alibaba/SmartEngine/tree/master"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine@3.0.1?type=pom"
+    }
+  },
+  "components": [
+    {
+      "group": "org.projectlombok",
+      "name": "lombok",
+      "version": "1.18.34",
+      "description": "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "91ce91dbfa7694bff4ddc1e51643f8b2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ec547ef414ab1d2c040118fb9c1c265ada63af14"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c27d6b2aff56241d1b07fcbcc6b183709e6b432c80f7374eeb1d823e86d4b81a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2276a0750ce67ae797648cadcdb43a221405cbb07012a3097a03d0965f45e7865b3a247f089060f1e83dff080594fd79a4f31f2ec69841c99b07b2371a76f3f8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "81fa058958eb965a2ac93914a77ebf0b8424cdc8c71d4f949e4ca8029041c3f30943bcf310660870e0cc9858982a63ce"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.13",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a5168034046d95e07f4aae3f5e2d1c67"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7fcf30c25b8f4a9379b9dad0d3f487b25272c026"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "20d68d0c2e4fb984ffc164852b8b68df49a2b8716076f576881bcef7649a0e35"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a5757241daa34a9643802d864aa61c381e5351556f3b38e4055116355484575300b0477a45c73b7cab67cc33951741db8579f72c8d63330782733c631c6d6f4e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c08d076307f81b74225c67ee426c52c02dec0c629a5e8f61332983e53df2a4d59b009f201def263bb6334f0d528fac2d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar"
+    },
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.1",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "83d91f209ddcb104776fa41c448c7ee2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "cdd00374f1fee76b11e2a9d127405aa3f6be5b6a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c30719db974d6452793fe191b3638a5777005485bae145924044530ffa5f6122"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "29769fb462c7db2fcca6de3a24b445ae252a7570950f9a2163e14c478f854e47056444d90b2d40f4cf4e3f37c03faacf694c2db12763e173c44362af50176b1f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f98da9852bdc5fc022399a85c1fa234ba80d3bf8f492034971175f70464cd9f2d08d65954f92f33ae250050d9f5ae160"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.1?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-api",
+      "version": "5.9.1",
+      "description": "Module \"junit-jupiter-api\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "93dac73a55b522940bf3d5d032a8043a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7bb53fbc0173e9f6a9d21d58297af94b1f2f9ce1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5d2fe4d719dffb25a95d77e9c7a34893cbbb1b4cc6c86f2726af7e0fb7035b2f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9785c7bb2c3e65de7d3647e7760438a18a10515dd3fae46076b0fa7b29b00d1466ca91572b6c806d41f60dd74698d0cd4fbb223dc85d7a6c4ad7faf140b1a5a9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "43d63f4cbcb8833e3570eff76712123b981465d3b1f0aad78ae06b99de64e557b36a88b34cdef23d972a9eb1f81fdddb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar"
+    },
+    {
+      "group": "org.opentest4j",
+      "name": "opentest4j",
+      "version": "1.2.0",
+      "description": "Open Test Alliance for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "45c9a837c21f68e8c93e85b121e2fb90"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "28c11eb91f9b6d8e200631d46e20a7f407f2a046"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "58812de60898d976fb81ef3b62da05c6604c18fd4a249f5044282479fc286af2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "17f77797a260eb2bd1666a90e25efc79a5413afa9df1c1cb6c4cd1949d61c38b241e3bb20956396b5f54d144720303d72a2ac00bc5bf245a260a3c3099e01c74"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ef25f5dd948c9ab7256e896da994871c1645b22a8d2d83f1e9ff7c6562b62acb70fcf0bb976a9580fb955a8e8b9c43dd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-commons",
+      "version": "1.9.1",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5d39e33ed6c2275c75f3ad4d204a9f1f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3145f821b5cd10abcdc5f925baa5fffa6f1b628f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a8e82d510bbbce5fe1777b2ecf7bc68401e9ae8327009e029b2db5798403d25e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "750576c1887d1e3595e538ade132f58e510ce225e41cb12a8d3e264b8fd2c37bbc3d089d5ee0aa918d97797fc606ac5b337b6c99c631718a3c5f16ebcd2e8715"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "407ccefa66c444476839f6534a4ded641b8a30c94f019c7677403176a3849ee010d4c1427007faa36f73758423790d12"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-commons@1.9.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.9.1?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.2",
+      "description": "@API Guardian",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8c7de3f82037fa4a2e8be2a2f13092af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7ccd0e7019f1a997de39d66dc0ad4efe150428fdd7f4c743c93884f1602a3e90135ad34baea96d5b6d925ad6c0c8487c8e78304f0a089a12383d4a62e2c9a61"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ae11cfedcee7da43a506a67946ddc8a7a2622284a924ba78f74541e9a22db6868a15f5d84edb91a541e38afded734ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-engine",
+      "version": "5.9.1",
+      "description": "Module \"junit-jupiter-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "72817d3efd98d986d847c2ed76eef329"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1bf771097bde296c3ab174861954e8aafaaf2e94"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8bbc506b4f603ede1f6bafd8eee69a9cc43de0c26a0ee8d40d583d3feeedc2e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c1b67264ecb7d806a954b80d9836e52c9fd9382eea5f0f564be83b75fee01ad030060dd1508e52efd533b799fe8eea3504166ecffe9d8c8c2aa6d14404c9264d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a7962c23752a83bf58c7bf6105c1fccecc72e98279f87647f82c54d4287559390a2f0e68822ce2fd7bff33a7df346c67"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-engine",
+      "version": "1.9.1",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e5be12dda4695a67bd5768fc396bbe25"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "83591e5089d6cea5f324aa3ecca9b19d5a275803"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f59c3a67087f2b9bbb17a9c06dd416697989b2c53b38843874ebbbbcb0afc23f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "94bd8ab00658b25335d0eb8134de587438a3cb5171fcad648f15d4f1d5a03e87b09187b97acfd7f6a18bc55237b5a3183a1eeca3b605c94cccb0c763aa93d739"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b56f50d18587ca719db02be06b3993e7ceac6cd3ebeab015a94702f1f46f6d119cdbeffbf0f4b4dd9bc026afc1ec9753"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-engine@1.9.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.9.1?type=jar"
+    },
+    {
+      "publisher": "Oracle",
+      "group": "org.openjdk.jmh",
+      "name": "jmh-core",
+      "version": "1.25.2",
+      "description": "The jmh is a Java harness for building, running, and analysing nano/micro/macro benchmarks written in Java and other languages targeting the JVM.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d28a9957de12d9def934bb42d5ee80d4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7be00d3e68e87ea68801847e6af23c8d0e59e558"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1456b5c89944c26444fa04c5942cf496213432c299344b1b04128c1d5993d5e0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "da713e91daa0449d8f6c7d1ade2e4a175353769b033ff971d38cb20eb24dbfd9d0ffd63a227977086467f0d14ae872e7a87017d1d088a21e805278b82bc5f762"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f7504ff91892631d20e9995a6bcbbb0483c930ee71d9e857b39432cc84c6883190e0fd3efc9c40c6aafa30ed28dcbf1b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar"
+    },
+    {
+      "group": "net.sf.jopt-simple",
+      "name": "jopt-simple",
+      "version": "4.6",
+      "description": "A Java library for parsing command line options",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "13560a58a79b46b82057686543e8d727"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "306816fb57cf94f108a43c95731b08934dcae15c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3fcfbe3203c2ea521bf7640484fd35d6303186ea2e08e72f032d640ca067ffda"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "18bf59191d7a456e7675c841df8411ebe425da40532e103db95483be5d2a75510d8a38ad9755cdd4e0be27afe7cfd0b358599388a84fcec1ee27e89caa37f5af"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "501ae288afa2a2cafe2b01e8927d7a31b887c891dc1fb37eafbf525c675161b7af14dba1359db686a104881c3944736e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar"
+    },
+    {
+      "group": "org.openjdk.jmh",
+      "name": "jmh-generator-annprocess",
+      "version": "1.25.2",
+      "description": "JMH benchmark generator, based on annotation processors.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9631d73ea01d89ce24c6bb1f2f9786d8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "52a06d84f909355cbac116932f000fbcd8790e28"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "23b0cda89c144a6b9d2b962fc0550a21d0a01dd595d49844eff13548e2a48ba0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6e0030c9bd29e644404b7837804c1665fdb5936359dae767d2b9895e38aaec6ae550e41ecc821746f3ac1711edaf315302d7d76c7a5ef3a0491f49aa3b0c6976"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "85c8aa31a4195fc640a64a49c9949d0bcf8b73c52e2d6de6c09388d773c8eb5dd2e8f6ee1cfff4c6328056872b00510d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GNU General Public License (GPL), version 2, with the Classpath exception",
+            "url": "http://openjdk.java.net/legal/gplv2+ce.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-math3",
+      "version": "3.6.1",
+      "description": "The Apache Commons Math project is a library of lightweight, self-contained mathematics and statistics components addressing the most common practical problems not immediately available in the Java programming language or commons-lang.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5b730d97e4e6368069de1983937c508e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8bc2438b3b4d9a6be4a47a58410b2d4d0e56e05787ab24badab8cbc9075d61857e8d2f0bffedad33f18f8a356541d00f80a8597b5dedb995be8480d693d03226"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "95d1186d9ca06a3ea2e6437ddec3a55698e2493d3e72f6f554746b74fa929892bd71a2ab501a4e7b1ce56b7cd64e7ab4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "5.3.27",
+      "description": "Spring Core",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c6feecff220538f1cefd68bcc23e2f0e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ff5e35f2d4f72d22c476ff9b7bce1de25c980ebd"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cb12aaf2d17d1d78af1b8d2aa5224d92cda96cd726a7ae321ffb6990fe772a0e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "79356a3be3ec032e1a4bdb5d8ae7f2e24f98d2b2a299a3ac16693597734880f5782203a3d2745a8893f8179ce93cea7ed4e28201ffa55aa9291b82c5e0ac5080"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "37686551c93fb0e2021c0d47c769964a688a37ba01f0b6ee366130b919573b8f4046843aa95156ec52e78b30fad5e6d3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-jcl",
+      "version": "5.3.27",
+      "description": "Spring Commons Logging Bridge",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "efeb725e0f45a7dc1f809d7341b66711"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "09698ea7d5361b5e3a27ed08beb7770279bd2397"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c688bfcf2391b7aff3cf235d5c51f06675f0f7d386c8e645a6594079eef3f745"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b98b1c966ee84c7bd6147c98a4231fec210e3d86da4209c5cb83a76b48d271c29aca87666a995841182c94e20f2f89c5fecbd9e4cbadfbcc29bb1540289cdc14"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9865c38732f93536809dd7b7de5cb36762f4d2c1389ba74dd5a7d286b4cde3d949282593cff9939bf799b009f6f423b6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-jcl@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-jcl@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-jdbc",
+      "version": "5.3.27",
+      "description": "Spring JDBC",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "58380a4baeeff8c8f66b8b4dbcf82f8a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c96414a7531595d9c7d2addee132b362fa5ef65f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4bf7af41f0bd68c56fd19eabfed830d3de6f25497951c5758f035e3253ce1e17"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4136e2563163f2c6134fbea0ac034f846bf8c6522fd65f787d5c2a786094b81345b32bbc0dc2d416d0d5bb35ea888d28038067c0e70668dc388db24bdaeb7fb5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "13c20bcc750d45c1087ce4bcd5351928a00fdd634dee1ae8c6fac9ecf86d4b4e239f2a581ca6c49b9f450f554dcea755"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-tx",
+      "version": "5.3.27",
+      "description": "Spring Transaction",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "acb3a737caf813644342f37b7d7c6942"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "be6e6752ad18f0944af21c3da8987b6506e13c53"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cded2b023d62cd463520395ba4deeb8a2e4922f4c7b70a13b7dfa05abbfefc5a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "57c7134dfb9295f27bec9b4ef03208a8bef09d9e11017e81b3879095e3d3e3444da52d0a6060e5150a0a84958f6e34f0e97affa7748a85c73b61ccfb703474ba"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0266e33934ba0a65568933ea14f8d5e8aff637d885f360e3dd2aaa2c16ad55ed78e61e8a2764d4f9e7f9d093ea3d492b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-tx@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-tx@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-beans",
+      "version": "5.3.27",
+      "description": "Spring Beans",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "329f32db60cbb2ad16c9695f4a1d13f1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "46e7d917551ffcc0a104fd971d1fa207b30d7761"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c9a4c967c231addfcbb1cbc098899c5628c5d01c469664f45bea40eeed7d7278"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "22d63e16c5366926d967fc3e27801bed4951f440608b3e160bba875009219807dba6a578d398d1ad7f31f4071e7f7a15b9e9b88feadd69b23714a5481f5ca669"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e3ca09aa9e18ed4d171a9fe138fb3131c73eb23cd29d82702f362e2f56947aa34b406b72edd3857eb304b9a1f33d88ed"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-context",
+      "version": "5.3.27",
+      "description": "Spring Context",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "bb34a2793b9ca45e030d27c0a91ae8ef"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0251162aa2fe5cb374a482ae87fa6e8e8e747d72"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ca7276d6403670a1896e620efd04dfdff271f6d5083a5d63a6fe85a97cb442af"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "db82198f78721d15d28dcca01bad8acb84a36dfbdd7b51b7ed9d81250a8bb60fc2e1ad60e977698befa7f26b2da623760055417e79f9b12453d9cef356aac369"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "aed59aedcdb982a9b618f95e9a3eb566448fcfa39d5d4c0143957c87afdccef3e204b0d0757e37c0aace3aea19b700c5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-context@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-aop",
+      "version": "5.3.27",
+      "description": "Spring AOP",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b56118bf0c21c608bc04a0ae9c6f5f1e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ecae2962d53c587fd0e405cd60dc8415d1b9e12d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3c4ea9f2074686efda6ec84e63433a3c6b9e1d795fa3442854e6b1445e141607"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7b273131eade41c889134033f72a322f3ec647e2cbf592536bfdfbd1c1a83ff6bb21341173f89598576b99eaca3d56aa10bbff210bfd09fb962e2b4cb9f95a0a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "972923ea0b996d05a7c7662b5094b259b03e35e96d08f51d78ea15437449c8b6d8aa40260df2c65174dcb21b04de7f65"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-aop@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-aop@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "5.3.27",
+      "description": "Spring Expression Language (SpEL)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "751b6816a73755d5ca2bce942e25234a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6225619970e8376df5c3d777610d9d03b977063b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c42dab050e49ee4d8318a08fc37acad6affd3d913d594c077d55fe6e22490835"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2bbb16316dac61dcd5ac628c5d2135fec2a93becbc031d8dd65346c7948b0392fe7dd25eced50a9d88d63dd80d496d60ef0c4cb6f2d2ef86333c227d7177e699"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2897ddc4a73777c5879f0c795555f85627171bc75054cfdeba1249613dd9316b653812902fe3b7feafe59bd4ccb8fb5a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-expression@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-orm",
+      "version": "5.3.27",
+      "description": "Spring Object/Relational Mapping",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1618f7a54f904ef9c198bc649ff61953"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "80823b39c7fe25ec825e7e13cb7ac0053fada349"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "373c6574277adb76a65f28556ed7970d695c6528e826b495fbddf3bee14ddcfd"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c1228a0d6dc64d9d84c0e7d9b2b8c082ad3c64596dd55bec96b9d29c85d1100ae64ceda6cda9b53cc0e944d3422d1f13613e4b01d8934f4165864d9d0db58be9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d2dbd67cc894a5c637fae0b2c864197b6a4c4ca3a118f2d442a9ffe3e3ff4b0b114eddfc163a727c4dcba4db62e1ea4b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-context-support",
+      "version": "5.3.27",
+      "description": "Spring Context Support",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cd0b20b6c68f7d851535b7ec5a873148"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fb913155b6d3e9145747028d0ed2397ad1c828ab"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6a0eac18579a70f120b028045c9e39bdbddd188540707584ea597193a5a63969"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5a98369640cf42cea38c7e1028041cbac7334fcb1e01a1e2f79a58b9c873758b07098c02d4ac2b9c19712dd76ceabe1813fdff56b733e2463c9a7ba6288607a2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "338e51eef44f77db66659702539082d3789ac906fd3d81c84906fa0a1a0ea05c417745df5c6f76e549792393e2870448"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-instrument",
+      "version": "5.3.27",
+      "description": "Spring Instrument",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "503b220cd6dc1c91124f4c960298793d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "487a6bb6fc1e99a3498fe1f19c86f31324726678"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dc64b2c7c8871d8d28a2f92eea45cd6e8018f7509fabc5e2c877a6bc1db64ad5"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "87319d47a69dc5cf4c57d6abca2490641049f62fbb57bcf7da23c0c8ce7d87f207b168d91433d216d21bfdad1bed17fcd0d491f72fc878a8b664ace3763e5915"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3cef917c95970e85fde1d28387985c825faa16e27553ee0221d4b0036c94caac85f4dcad50c3697b17fe50d1025255eb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-test",
+      "version": "5.3.27",
+      "description": "Spring TestContext Framework",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "89e0977018b77db6abd3e75638ba185a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "84e2e80189abd5b74f2b07abde8d179a404a5b71"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a1708f873f8bb840fbd49177efdfc145a78f262b356e74b4d9f1de36d7284cc1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fe74c6135c1b92d0f96e7e2d09fb74084f8fa123829c4ea0631eabbf70a1969542863f95557ad8d7a31b189d168669f0e9ff4889d1c777c11aeb081d904bd83b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "32676cfa5f43dde7bd0f0588e515cc5b5f3e6cadff3a105f197a5bb61c6981a845bf7586e2b5ef069c09ccf9105a3abc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-test@5.3.27?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+    },
+    {
+      "publisher": "JBoss by Red Hat",
+      "group": "org.mvel",
+      "name": "mvel2",
+      "version": "2.5.2.Final",
+      "description": "MVEL is a powerful expression language for Java-based applications. It provides a plethora of features and is suited for everything from the smallest property binding and extraction, to full blown scripts.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b5d5374950fec692bf3627b2d5364975"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "618d6f2c921c087f9230280c5ef428a40240f359"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "77d14116dfad5259aa3c21e177fb5455b2c86f4873f49828fdb6000ebe77660d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "16185157765b9a8bd5d035c68b0330a0de5927a3a2722f801ea297d447abe641d0d48e4a6068e2fedc701c49533f85edd80b6b2921f0311a518c4935552a3195"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "df4f5db89c780e02e20f966adef471a27960dc81f02c5d2459e04f96c81878e6b7639ba34a025e1e6fe2c0ec0e256dbf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-core",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-log4j12",
+      "version": "1.7.13",
+      "description": "SLF4J LOG4J-12 Binding",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5ed0e989781fa39925c0880da3376e00"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "55517a839e93c29d8a6ce8d8504a3e124e3a5a2f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cbc7e496f41f47d1d55e9200b611afe054cf9980a9456a13409df285c1f9cb72"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "9984ed2f981ac443171018e753a3ecd4fa7acc81828846d6580157e858fb1c893ff16cd8fbc8c17b88f6babd1663e6c04a3d252f8173c3bce5c308c49c0b050d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0daf33e4772b7e9bb6a90962750d08ecfb05373917cd9fd1d3be5b41f76a1b5c325b0d7e67abd57e06442667100cb18f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar"
+    },
+    {
+      "publisher": "Apache Software Foundation",
+      "group": "log4j",
+      "name": "log4j",
+      "version": "1.2.17",
+      "description": "Apache Log4j 1.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "04a41f0a068986f0f73485cf507c0f40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5af35056b4d257e4b64b9e8069c0746e8b08629f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1d31696445697720527091754369082a6651bd49781b6005deb94e56753406f9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3f12937a69ba60d0f5e86265168d6a0d069ce20d95b99a3ace463987655e7c63053f4d7e36e32f2b53f86992b888ca477bf81253ad04c721896b397f94ee57fc"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "80b79d5872dec949dff23d221636b5faf312f08fbea2b5e2a8db84a5f5955e13864aff4a288935cb53d4da3d61defbe1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/log4j/log4j@1.2.17?type=jar"
+    },
+    {
+      "group": "com.esotericsoftware",
+      "name": "reflectasm",
+      "version": "1.11.3",
+      "description": "High performance Java reflection using code generation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ccec53db6ffaa007759ca80562ad25be"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2c4881eb0174adf77e6cccfbb55ec03a491b0a97"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "30ccf15690854750045c357e5d2aa013f08c1c906c6914a62bfbbdbadb708310"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d6a569b54f60a940e72c1227fd2a94a8bc7fcb99542150ba8bd51724457d0af209335fa41843867ed746579a19c096c4e7683176eec0ae205bde8493150d7961"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "55c15c97326b64ce78b9b8c80b8926d327fbc348456de2a37e879ae0ea8e1302dcad28822eafa46e1f847a777c74d785"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.esotericsoftware/reflectasm@1.11.3?classifier=shaded&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.esotericsoftware/reflectasm@1.11.3?classifier=shaded&type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-extension-storage-common",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-common@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-common@3.0.1?type=jar"
+    },
+    {
+      "group": "org.aspectj",
+      "name": "aspectjweaver",
+      "version": "1.7.4",
+      "description": "The AspectJ weaver introduces advices to java classes",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1895a32dc8adaccf0aa5236725097339"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d9d511e417710492f78bb0fb291a629d56bf4216"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0fb293eda1d3f19962cbfd7878f0420cfde09a7cb382fd572c6a19b2632b8838"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d112d2fa82638401cfba968d0f3a1f7d05977a8a8549f4c568819d3992196f355032b292c6cf3bc18675dc4892d6fd390f67d1d1132599350c29a85603e9292e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "599ca503cd5fe6b23f3f5a0405ebfe97786d1054dcb820472f79413022c98afa1d070174183db50d96992137060851b5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.aspectj/aspectjweaver@1.7.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.aspectj/aspectjweaver@1.7.4?type=jar"
+    },
+    {
+      "group": "aopalliance",
+      "name": "aopalliance",
+      "version": "1.0",
+      "description": "AOP Alliance",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "04177054e180d09e3998808efa0401c7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0235ba8b489512805ac13a8f9ea77a1ca5ebe3e8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0addec670fedcd3f113c5c8091d783280d23f75e3acb841b61a9cdb079376a08"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3f44a932d8c00cfeee2eb057bcd7c301a2d029063e0a916e1e20b3aec4877d19d67a2fd8aaf58fa2d5a00133d1602128a7f50912ffb6cabc7b0fdc7fbda3f8a1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4dddf44338b5aff9580da2532b81c0ac3e1d09e1f28c6db871a55cad442b705dd7791eb07f9d4577d49d0be3673ba783"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "purl": "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/aopalliance/aopalliance@1.0?type=jar"
+    },
+    {
+      "group": "org.aspectj",
+      "name": "aspectjrt",
+      "version": "1.7.4",
+      "description": "The runtime needed to execute a program using AspectJ",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "da2058b5dd957ee33f6090fee081b6f7"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e49a5c0acee8fd66225dc1d031692d132323417f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "94ed41a45b189ab59a2c8737dc1d5c419a0f30a60f83d87309b74d780afd2768"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ac8c0e603b35cd7d5c7596ef097ca4a4e17f51c5e413044b9062e770697ae35eeec1b947d54a74030e46e5dc36fff740e61fbbd113d7ce1ef5c10a3751061784"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bf1d16c6d7f6c8356a8b8d10fad9d22177fa585de49687261e763e605c13fe2f1670f7e9d621b1d07b389bc950b7f08f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.aspectj/aspectjrt@1.7.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.aspectj/aspectjrt@1.7.4?type=jar"
+    },
+    {
+      "group": "com.h2database",
+      "name": "h2",
+      "version": "2.2.220",
+      "description": "H2 Database Engine",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2e94b69256b1656d29ed23f6b4f894b1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "afd532e4f29d309ae053e57c853916551c777807"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "978ab863018d3f965e38880571c36293ea8b10a8086194159c4d5d20b50f0a57"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "52bece73a5985c7bae0929cd425473b0f105282c8b6e43060286de5a81c62680fc68551abddcb1ecfe7cb5700b69840079b362188dfeb5b7e87282271f503e01"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e8cb6a9cb789fcc33bf12a37ef837e09ecb431c4a6fb14b1d1d56ce16346f83ac7116c6d7bbeb32fbd7f645eb60659e6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "EPL 1.0",
+            "url": "https://opensource.org/licenses/eclipse-1.0.php"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.h2database/h2@2.2.220?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.h2database/h2@2.2.220?type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-extension-storage-custom",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-custom@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-custom@3.0.1?type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-extension-storage-mysql",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mysql@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mysql@3.0.1?type=jar"
+    },
+    {
+      "publisher": "Alibaba Group",
+      "group": "com.alibaba",
+      "name": "fastjson",
+      "version": "1.2.83",
+      "description": "Fastjson is a JSON processor (JSON parser + JSON generator) written in Java",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ec12f33fe03e6ec07fdd9bc7a0624074"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9ee94951bc107d382519975d04bc950b6c6ab297"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "641a4d65ab32fbfdccd9c718e3f83ebc4caabdb5e4fe5b3d51527c5fe692631d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0d60684d09fea4d57c264f3d57241192e10e7a3db23aedae343ae3bf5c59817ac1f15972fe8cb59ab215c1f529bc15659efe1368b4df05e98b7c838767c8ed75"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ec3235c57742093815b81892dbb36f5412f959a618e10b1357b34666657a3468abaee1e16e125a2af34c81429190d5b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba/fastjson@1.2.83?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba/fastjson@1.2.83?type=jar"
+    },
+    {
+      "publisher": "MyBatis.org",
+      "group": "org.mybatis",
+      "name": "mybatis",
+      "version": "3.5.6",
+      "description": "The MyBatis SQL mapper framework makes it easier to use a relational database with object-oriented applications. MyBatis couples objects with stored procedures or SQL statements using a XML descriptor or annotations. Simplicity is the biggest advantage of the MyBatis data mapper over object relational mapping tools.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f5b7b5709729d40e694b8f85447c1704"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "28ea8fe7d6c3998cf1d0cb8af64b9d58f04c7cb3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f32720f23f85d073da04e8d0742f2bdbbd90ca90269057407be4283a673b8f35"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3f5c20f07072d13603a126078440c5de2f8b91dc2edcd115f76988f324366c112e775fd44171fe5c4b28d320cdf2b960f6b5c1a6505a7661bf38a578afdf3b54"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "04e80a8d344ad0ca6e08365ac5b7c8399cba85d19fc8c044cb1cf2f94cf03f8e528fa4c879f5d67a2dec32dfa40b8013"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mybatis/mybatis@3.5.6?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.mybatis/mybatis@3.5.6?type=jar"
+    },
+    {
+      "publisher": "MyBatis.org",
+      "group": "org.mybatis",
+      "name": "mybatis-spring",
+      "version": "1.3.1",
+      "description": "An easy-to-use Spring bridge for MyBatis sql mapping framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b95eca1eb1319be5c61484564e909fc2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5197169e15a43066f177a1cd12a098e1283fdc76"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "45eea802d0968e2fa139dc2df086fbef30ff66a8bd4357185fa584786d82f4ac"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f656db422c61c18a23a5d928c940599cb73e75021f550c06320d6b0dc8479e23ec89e63af8d177d5f4324c54bfd09c560cf10394d2046b643e4d27ceebcaa1e2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b67b6c2dc21c00f0c27797518d5e1e694ca0f666fcc9ee2ebc8fcec1c4e7903fc3099f30a1f200c2098e3612c6f807de"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mybatis/mybatis-spring@1.3.1?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.mybatis/mybatis-spring@1.3.1?type=jar"
+    },
+    {
+      "publisher": "Oracle Corporation",
+      "group": "mysql",
+      "name": "mysql-connector-java",
+      "version": "8.0.28",
+      "description": "JDBC Type 4 driver for MySQL",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "95cde01c78e7b04e13305338d60e056a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "33678b1729d4f832b9e4bcb2d5bbd67940920a7a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a00ccdf537ff50e50067b989108c2235197ffb65e197149bbb669db843cd1c3e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4ae30140e72abea9e40a615748c358ac6079bb22844b08dd29801ef38b66761fa2b5534ca1519feff2fb1c7db3e37a9bdc9504ed5aa97710863a7b49b3fc2238"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1a1926d1ca542e5563ff9cd6c71dc5aab5887f5cb9c9362cf7a30267cf3777a7cc05812200d91f410ffc8e443db39458"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "The GNU General Public License, v2 with FOSS exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/mysql/mysql-connector-java@8.0.28?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/mysql/mysql-connector-java@8.0.28?type=jar"
+    },
+    {
+      "group": "com.google.protobuf",
+      "name": "protobuf-java",
+      "version": "3.11.4",
+      "description": "Core Protocol Buffers library. Protocol Buffers are a way of encoding structured data in an efficient yet extensible format.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c4ceefed77d79affded2a1302e74606d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7ec0925cc3aef0335bbc7d57edfd42b0f86f8267"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "42e98f58f53d1a49fd734c2dd193880f2dfec3436a2993a00d06b8800a22a3f2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0b03d37537c0779f088b77c01f82bddcc962e0e6428303382a7395df2ebc352ff77a38747c689d4ba9405877abda98d840a527abaa500191128f10651186919a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1162b20a630471da3ee284fcc593faaa76ae373a4112a332e8885a706ae5232f399e3f37956beaf33ecb84237808c78f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.protobuf/protobuf-java@3.11.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.protobuf/protobuf-java@3.11.4?type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-extension-storage-mongodb",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mongodb@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mongodb@3.0.1?type=jar"
+    },
+    {
+      "group": "org.mongodb",
+      "name": "mongodb-driver",
+      "version": "3.8.2",
+      "description": "The MongoDB Driver uber-artifact that combines mongodb-driver-sync and the legacy driver",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "60707b4642f7496a818946b73e762756"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d1265023f0b490a2643aa722966c290138eed737"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "15d88297c8229932bbbefdf3c32835df3aa3a1d17298d122c87f194b7db910a8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5d74bdcdeb728ed6018f30d381b5eebb275f73c8dbab67c7dae6b3d516939c37ce7d61a936939b8a8053ed2481b2528c33355fc0650ddf29e55aba2a2b235f66"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4c325088ea95180945e07b872dbebdda3f5d5d293a64b82a10ee6ce4fd9eb470307935f034ff749f2abbb025dd03b64d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mongodb/mongodb-driver@3.8.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mongodb/mongodb-driver@3.8.2?type=jar"
+    },
+    {
+      "group": "org.mongodb",
+      "name": "bson",
+      "version": "3.8.2",
+      "description": "The BSON library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f867544ebb2d314dbf9e0c8b2e5bd0e1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3edc6689b0f15eac0e3d3e7997ddd1bb9b8232f6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e56bf20dce1862c3067e10702ff072d0c30e888b80307afcc91a2440227a993e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "39797ebfb641687d515e09986f275ba9645a6205bba70e7f3d56b6edf8424e404c95fda2ad0b3dbb5e965d1a1239c59222362a7563647438ab4ad44105dcbc40"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8ad548fbd5362e9e1aaa8da295096ef5afc87694cc98a2e030a9fb99359e77326bccd25971d441d51569fc63b298e359"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mongodb/bson@3.8.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mongodb/bson@3.8.2?type=jar"
+    },
+    {
+      "group": "org.mongodb",
+      "name": "mongodb-driver-core",
+      "version": "3.8.2",
+      "description": "The Java operations layer for the MongoDB Java Driver. Third parties can ' + 'wrap this layer to provide custom higher-level APIs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e1070e1ae44fa350c013ef8555743380"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "24b8708db42dde5686ed49fd2c614e66144fa28a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7939d0037db78aaa3c109e4ded359b8209361e0a46214a3a729199d41920307b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "61944f7be61f56d22e7f46e8fb827430861a981e27b4b6836a2ec656d704afbfb525abcbe42dbeeffde81176df1bacb9bc344cbe56989735e210403599e72c72"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8bc55e7a1d2cefaba60db1e94b9e93e0d6ac911deb9f094f2bd284212700ce7f2d01b64ee02a093fedfbc45e07344c76"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.mongodb/mongodb-driver-core@3.8.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.mongodb/mongodb-driver-core@3.8.2?type=jar"
+    },
+    {
+      "publisher": "Pivotal Software, Inc.",
+      "group": "org.springframework.data",
+      "name": "spring-data-mongodb",
+      "version": "3.3.5",
+      "description": "MongoDB support for Spring Data",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "66069e5d9e1c06777c2e54bbbeae5353"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ffb6844317c548eeee5d9ddea29f490c04f7f469"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0fa077d3a34f442da93167200b9a9123160f9ec0a8b84d881ceb669e631390e1"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7f630ced392e0172ff5864a53d7b2841a0d33736fe0e35f3533647c67f6874cfe0f38e36747fbfd5f1313283141fea7dba3f3f5caaa322f61b53a435793b3669"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e4270a88cabf6d3c5693ab6cd128fac7761eee150720635aa4b20738ff514a972d808fa1a415ebfef7cd0a3eac9fd0fd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.data/spring-data-mongodb@3.3.5?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework.data/spring-data-mongodb@3.3.5?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-tx",
+      "version": "5.3.21",
+      "description": "Spring Transaction",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8f1006fedefc7908a1dda91fab7ad497"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "13f4f564024d2f85502c151942307c3ca851a4f7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "70b24945f251ed0eab8dedf4b2c438292824d1a6c432785e92af060162f5877f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ac6ee28fbfcd893cf8af6e147d57ca539bc0addc1b52d6d90cfaabb35733a4b7abfc5f3c79bbaa646d9961cc379bb0f262385eac9a7eaf2b248f1a92a77655e7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "75ad12d5cf273ac11e2673640eda6b0152df443388df2723ecb8e3f9f86a549e9f541bbdfd8773e8f46065934d3aa1b3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-tx@5.3.21?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-tx@5.3.21?type=jar"
+    },
+    {
+      "publisher": "Spring IO",
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "5.3.21",
+      "description": "Spring Expression Language (SpEL)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "96ac38bf30663ec553d2fe9d2096698c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ca8c5822fc528066ec717f1e74160a1575c43192"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7d19a0b76e96ed33cf287c3788f9b1087ab4bfc3a19a5621638a11e44095d6d7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "19551013cdffb53048e50c36635638c51ab2503942745be1b06b9e2e08c5e09bf7bfdc1b3090c9fd0a0c3fbe0ebcfd8fd1d3327184e6119b947f9b0a9f9083f4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "edff33da199d6b942e0569b42ac8ae1cbb2ac3cd4f4181f5dd2aa54607130144401b87ea323ccf50a8d4696bd02ed801"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-expression@5.3.21?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@5.3.21?type=jar"
+    },
+    {
+      "publisher": "Pivotal Software, Inc.",
+      "group": "org.springframework.data",
+      "name": "spring-data-commons",
+      "version": "2.6.5",
+      "description": "Global parent pom.xml to be used by Spring Data modules",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7bbae9b7becadff887dbc9dfdea060aa"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0f3e842586bd73bef818d55692ddf0f0c2158b2d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "615a0d7a57dd730eab068f7cd232b42dcd758cd6a922dc9166e7f728215cf9f7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fc813cfa00c7783253f21b9cd3672ee0068c601737239158d1ec96ae6b628b5dbf5360a9c2b316da828c6b7c83e04cf43fd84a0e9da96ea419984f1d8616c29d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dac69a3e9cea3a34d00fd87ad3057e1a0190e6373c50dd96fefd7224f185dfbe06e1f1fc89f903abb4626fb3953b7262"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.data/spring-data-commons@2.6.5?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.springframework.data/spring-data-commons@2.6.5?type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-extension-retry-common",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-common@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-common@3.0.1?type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-extension-retry-custom",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-custom@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-custom@3.0.1?type=jar"
+    },
+    {
+      "group": "com.alibaba.smart.framework",
+      "name": "smart-engine-extension-retry-mysql",
+      "version": "3.0.1",
+      "description": "SmartEngine is a lightweight business orchestration engine written in Java",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-mysql@3.0.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-mysql@3.0.1?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine@3.0.1?type=pom",
+      "dependsOn": [
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-common@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-custom@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-mysql@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-common@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-custom@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mongodb@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mysql@3.0.1?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/junit/junit@4.13.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.9.1?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.9.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.9.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.9.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.9.1?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.2.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/net.sf.jopt-simple/jopt-simple@4.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-jcl@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-jcl@5.3.27?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-tx@5.3.21?type=jar",
+        "pkg:maven/org.springframework/spring-tx@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-tx@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-aop@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-expression@5.3.21?type=jar",
+        "pkg:maven/org.springframework/spring-expression@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-aop@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-expression@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-tx@5.3.21?type=jar",
+        "pkg:maven/org.springframework/spring-tx@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-test@5.3.27?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.esotericsoftware/reflectasm@1.11.3?classifier=shaded&type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar",
+      "dependsOn": [
+        "pkg:maven/log4j/log4j@1.2.17?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/log4j/log4j@1.2.17?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.esotericsoftware/reflectasm@1.11.3?classifier=shaded&type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-common@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+        "pkg:maven/com.h2database/h2@2.2.220?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.aspectj/aspectjrt@1.7.4?type=jar",
+        "pkg:maven/org.aspectj/aspectjweaver@1.7.4?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.aspectj/aspectjweaver@1.7.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.aspectj/aspectjrt@1.7.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.h2database/h2@2.2.220?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-custom@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-common@3.0.1?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.aspectj/aspectjrt@1.7.4?type=jar",
+        "pkg:maven/org.aspectj/aspectjweaver@1.7.4?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mysql@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/aopalliance/aopalliance@1.0?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-common@3.0.1?type=jar",
+        "pkg:maven/com.alibaba/fastjson@1.2.83?type=jar",
+        "pkg:maven/com.h2database/h2@2.2.220?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/mysql/mysql-connector-java@8.0.28?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.aspectj/aspectjrt@1.7.4?type=jar",
+        "pkg:maven/org.aspectj/aspectjweaver@1.7.4?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.mybatis/mybatis-spring@1.3.1?type=jar",
+        "pkg:maven/org.mybatis/mybatis@3.5.6?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba/fastjson@1.2.83?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.mybatis/mybatis@3.5.6?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.mybatis/mybatis-spring@1.3.1?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/mysql/mysql-connector-java@8.0.28?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.protobuf/protobuf-java@3.11.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.protobuf/protobuf-java@3.11.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mongodb@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-common@3.0.1?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mongodb/mongodb-driver@3.8.2?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.slf4j/slf4j-log4j12@1.7.13?type=jar",
+        "pkg:maven/org.springframework.data/spring-data-mongodb@3.3.5?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.mongodb/mongodb-driver@3.8.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.mongodb/bson@3.8.2?type=jar",
+        "pkg:maven/org.mongodb/mongodb-driver-core@3.8.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.mongodb/bson@3.8.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.mongodb/mongodb-driver-core@3.8.2?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.mongodb/bson@3.8.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework.data/spring-data-mongodb@3.3.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.mongodb/mongodb-driver-core@3.8.2?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.springframework.data/spring-data-commons@2.6.5?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-expression@5.3.21?type=jar",
+        "pkg:maven/org.springframework/spring-tx@5.3.21?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-tx@5.3.21?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-expression@5.3.21?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework.data/spring-data-commons@2.6.5?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-common@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-custom@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-core@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-common@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-custom@3.0.1?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-mysql@3.0.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-retry-common@3.0.1?type=jar",
+        "pkg:maven/com.alibaba.smart.framework/smart-engine-extension-storage-mysql@3.0.1?type=jar",
+        "pkg:maven/junit/junit@4.13.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-math3@3.6.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.9.1?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.9.1?type=jar",
+        "pkg:maven/org.mvel/mvel2@2.5.2.Final?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-core@1.25.2?type=jar",
+        "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess@1.25.2?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.34?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.13?type=jar",
+        "pkg:maven/org.springframework/spring-beans@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context-support@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-context@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-core@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-instrument@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-jdbc@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-orm@5.3.27?type=jar",
+        "pkg:maven/org.springframework/spring-test@5.3.27?type=jar"
+      ]
+    }
+  ]
+}

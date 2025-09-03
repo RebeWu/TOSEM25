@@ -1,0 +1,1871 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:c69d09db-3eb3-4010-9daa-e7086151de7d",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T08:29:02.121Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-parent",
+      "version": "3.16.3-SNAPSHOT",
+      "description": "EqualsVerifier can be used in JUnit unit tests to verify whether the contract for the equals and hashCode methods is met.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-parent@3.16.3-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jqno.nl/equalsverifier"
+        },
+        {
+          "type": "build-system",
+          "url": "https://github.com/jqno/equalsverifier/actions"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/jqno/equalsverifier/issues"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://groups.google.com/group/equalsverifier"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/jqno/equalsverifier"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-parent@3.16.3-SNAPSHOT?type=pom"
+    }
+  },
+  "components": [
+    {
+      "publisher": "Joe Walnes, Henri Tremblay, Leonardo Mesquita",
+      "group": "org.objenesis",
+      "name": "objenesis",
+      "version": "3.4",
+      "description": "A library for instantiating Java objects",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "51242320cb2bb25a3f36e2e21fa87de0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "675cbe121a68019235d27f6c34b4f0ac30e07418"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "95488102feaf2e2858adf6b299353677dac6c15294006f8ed1c5556f8e3cd251"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "951a01075a5462cc989b8d8fb1b7089848eb825ee4e563bab139f121f5f515fbb5cf2ac607a5528cbd3929e610910113346956a4448fa39bf41fd8147e5eac6f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8865ca08b684b72d9dcb620f01974022d864e8e5e0e4b469287bf4720536ee51735f29c7f05da563c967e1e2f1c52589"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.objenesis/objenesis@3.4?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+    },
+    {
+      "group": "net.bytebuddy",
+      "name": "byte-buddy",
+      "version": "1.14.19",
+      "description": "Byte Buddy is a Java library for creating Java classes at run time. This artifact is a build of Byte Buddy with all ASM dependencies repackaged into its own name space.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "745f8db2db7678ff12cb654343cee830"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "4c0c637b8f47dc08f89240e6f59900011752c97b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8415a44d841b2cdecdf5d73a05c29a8cf92dc2b60fca7ff7b3f21cd431b5a4ec"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b3b438c51836b316d504e30ec2d76924fb1961a25a0239c0c99ebe7a07d4fde3ffea8c64b91200c7f1d471302fcbf7e4eb4e3612642ba1518f4c87efa0d6a79c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "52e2eafd77548784c802a5b6f2cbdeb8ea10292d9ac319168125f6559689f5f2d4acb93af5664d06af82939c1bf86599"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-core",
+      "version": "3.16.3-SNAPSHOT",
+      "description": "EqualsVerifier can be used in JUnit unit tests to verify whether the contract for the equals and hashCode methods is met.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "com.github.spotbugs",
+      "name": "spotbugs-annotations",
+      "version": "4.8.6",
+      "description": "Annotations the SpotBugs tool supports",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0806b237c67c69869506ce3ced9a722f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1dcffed3e561ed32134a0dff4717f19bc2fdf4d8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4548b74a815ed44f5480ca4f06204a8b00809dc7e5f6a825a9edf18f40377b65"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ebe5bca26efc72b82c168b65f8f4b1b55768e0464edb9e732e48bcb05b3de7e761e50f0da46e96f02258b4bc4443f4e4a5e7d53956b17161674238b564f6018d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ed8acfde5a975f6aa24930caf2889cddeee21226497ca7ca403a25afdc2a6a32d7a6d53cc117143401e3698c87b33159"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-only"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6?type=jar"
+    },
+    {
+      "group": "com.google.code.findbugs",
+      "name": "jsr305",
+      "version": "3.0.2",
+      "description": "JSR305 Annotations for Findbugs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "dd83accb899363c32b07d7a1b2e4ce40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bb09db62919a50fa5b55906013be6ca4fc7acb2e87455fac5eaf9ede2e41ce8bbafc0e5a385a561264ea4cd71bbbd3ef5a45e02d63277a201d06a0ae1636f804"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ca0b169d3eb2d0922dc031133a021f861a043bb3e405a88728215fd6ff00fa52fdc7347842dcc2031472e3726164bdc4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar"
+    },
+    {
+      "group": "joda-time",
+      "name": "joda-time",
+      "version": "2.12.7",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "878ecdacc1285b51b0f44b46170c501a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e4f9b29c7c5bbd30fb9a18d6a173ad823c8a030c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d2f07d49e85bb89574635747530dd20d7314184da0aa0917e21c617d372b4bf9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d852d497cf95869f882393a2658a25e333725c2a86d914e87cb41cec3f2a639c70ad4e95746998675cc2d281265518dd0e3d24bb9615023994326e421c94fb91"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f20f32b5e2e6c37bae5ef8ae3ca238cfdf81e377ed997cb77964c3c919fc609f5f310b46184244e7ca376e3d44281bff"
+        }
+      ],
+      "purl": "pkg:maven/joda-time/joda-time@2.12.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/joda-time/joda-time@2.12.7?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "33.3.0-jre",
+      "description": "Guava is a suite of core and expanded libraries that include utility classes, Google's collections, I/O classes, and much more.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4dc8e97e29f05936b770daffe940f3af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "13b4d0924e6023eda04b4c7aa83b32dfedf735a7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dfadc3bce3101eff1452aae47d7c833fee443b47bdf9ef13311b6c7cab663ddf"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d4f00bbcbf656eb3b83281e848f9d9e1cc9e03b5af2a32cecdc31ef829c45dac15fa5209912b16aa19b0a49fbf29001aad0e3f7e28f0373bd2322699dc760649"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7580dc3354b5267b139e02fb08803b851331eca034841b6860c2fa20dfa598e0301c6d7304b53e0f2fd24fa855d28469"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@33.3.0-jre?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/guava@33.3.0-jre?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "failureaccess",
+      "version": "1.0.2",
+      "description": "Contains com.google.common.util.concurrent.internal.InternalFutureFailureAccess and InternalFutures. Most users will never need to use this artifact. Its classes are conceptually a part of Guava, but they're in this separate artifact so that Android libraries can use them without pulling in all of Guava (just as they can use ListenableFuture by depending on the listenablefuture artifact).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3f75955b49b6758fd6d1e1bd9bf777b3"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c4a06a64e650562f30b7bf9aaec1bfed43aca12b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ff4ee76aa661708989d53d45576cff3beea9ebbd86481dbbf2ee8c81bb22f882097b430588312b711025f0e890f22c6799d722ccd422a6a7278de08660fe2f51"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "85a7bd379da27ad57a4e5c02099fef206083caa52244597ac858a921b48e2912cfa7ef0e7d0c7a10ab2dd8d0f7d6ada0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar"
+    },
+    {
+      "group": "com.google.guava",
+      "name": "listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava",
+      "description": "An empty artifact that Guava depends on to signal that it is providing ListenableFuture -- but is also available in a second \"version\" that contains com.google.common.util.concurrent.ListenableFuture class, without any other Guava classes. The idea is: - If users want only ListenableFuture, they depend on listenablefuture-1.0. - If users want all of Guava, they depend on guava, which, as of Guava 27.0, depends on listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-... version number is enough for some build systems (notably, Gradle) to select that empty artifact over the \"real\" listenablefuture-1.0 -- avoiding a conflict with the copy of ListenableFuture in guava itself. If users are using an older version of Guava or a build system other than Gradle, they may see class conflicts. If so, they can solve them by manually excluding the listenablefuture artifact or manually forcing their build systems to use 9999.0-....",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d094c22570d65e132c19cea5d352e381"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b421526c5f297295adef1c886e5246c39d4ac629"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c5987a979174cbacae2e78b319f080420cc71bcdbcf7893745731eeb93c23ed13bff8d4599441f373f3a246023d33df03e882de3015ee932a74a774afdd0782f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "caff9b74079f95832ca7f6029346b34b606051cc8c5a4389fac263511d277ada0c55f28b0d43011055b268c6eb7184d5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar"
+    },
+    {
+      "group": "org.checkerframework",
+      "name": "checker-qual",
+      "version": "3.43.0",
+      "description": "checker-qual contains annotations (type qualifiers) that a programmer writes to specify Java code for type-checking by the Checker Framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4f56e65c8f302ca8b4cb384c9b4a53b6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9425eee39e56b116d2b998b7c2cebcbd11a3c98b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3fbc2e98f05854c3df16df9abaa955b91b15b3ecac33623208ed6424640ef0f6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "823ea28e3c822ff48e4e985a421fa0b53ca3419e2c0635c3d4d0a9822399b6491780e26a9161d4733857c97987bff2d725ff4453b2c22ed412eef46ea27f5d84"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "bb0de208c965955c3cd52415db69b9794f475df08ae46da0273c54689a143f0735a52dffaed491d80c137ef14afec1ca"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar"
+    },
+    {
+      "publisher": "Google LLC",
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.28.0",
+      "description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9e5d2181ddb6acb58fe08e86198c4232"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "59fc00087ce372de42e394d2c789295dff2d19f0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f3fc8a3a0a4020706a373b00e7f57c2512dd26d1f83d28c7d38768f8682b231e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7af1de57fa662b27965c24894d2b2f23c43e60cc6ee48742c527784fa382372eb61bc97e8d578a8104874574ccda24ba1bda994273ea314672e9b225bc0fc2ca"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "51e7daa2432317c1e48ac4794ef195cefba1f8d33de340167502657b90d48552aadd503bc62b4a4fcc0414d54c9963f7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar"
+    },
+    {
+      "group": "com.google.j2objc",
+      "name": "j2objc-annotations",
+      "version": "3.0.0",
+      "description": "A set of annotations that provide additional information to the J2ObjC translator to modify the result of translation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f59529b29202a5baf37f491ea5ec8627"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7399e65dd7e9ff3404f4535b2f017093bdb134c7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "88241573467ddca44ffd4d74aa04c2bbfd11bf7c17e0c342c94c9de7a70a7c64"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1406b1aa53b19f8269129d96ce8b64bf36f215eacf7d8f1e0adadee31614e53bb3f7acf4ff97418c5bfc75677a6f3cd637c3d9889d1e85117b6fa12467c91e9f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "24373643a4e2f8e1cf919d495e1e79b24dd9dbbbeecb06477be8764313f0b3b465fde74ea2cf5542fc8cba090132052f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter",
+      "version": "5.11.0",
+      "description": "Module \"junit-jupiter\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c1fb54dff8a4be3014bbdf7ba15d5d48"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "7ded0835a2522be8e559ac09baff3e9fb2607b27"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "234fe3f9118628d6de625ecc3d69140515e786fdf3cef037fc6ec94823c23ab6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d982a2b37a995e8e3b6fd990433a2e28a81a6b99e60d4155a4167ab5a46a592b9f0597ee65cb2fb0ea59cf6436009537921a9d0627fb309609df05729175f562"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "abf76735739b934455ef47f0f912ad7b8cbac8d404d7a128528ab92d2035cc84ab7b7a371faf42f7440df65881359953"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-api",
+      "version": "5.11.0",
+      "description": "Module \"junit-jupiter-api\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fc81c1495c12380b4190f6b69d0be84a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "02093fd814e940224cfa5a1882d87cc9d81e25c3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "42aa202fc862f76cc5af65b47b1c0b1961cdd79cd2216405a6dfa2bd20b20974"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "628606a67a06a8c09aae02e4cbac49364e0dbfbedad550c5cd89d1b744bdba3edf2f4c71f1007dc285bb715952458eae4539775987522aa5617bbb325a4d23ac"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "dd644a861be4dd375d2078cb5cd05b68b5730a6478fc658b4eefdeb26ddb3f1f9e0340a55d18f481795bc698a6aa4112"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar"
+    },
+    {
+      "group": "org.opentest4j",
+      "name": "opentest4j",
+      "version": "1.3.0",
+      "description": "Open Test Alliance for the JVM",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "03c404f727531f3fd3b4c73997899327"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "78fc698a7871bb50305e3657893c10500595f043348d875f57bc39ca4a6a51eda3967b7c8c8a7ec3e8f85f2171bca4aa98823e912e416e87e81c6ba5b70a37c3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "10398b6998c9202a0731e2e19ae1c3f9d8a83582c2663fe7bdda15794ee6fa816727dbd8f7c7164bd5395ee1cfe7c97e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-commons",
+      "version": "1.11.0",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "00f120150f50572c9a0500d3812a4cba"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9bb41eff52781584798c487b68782ae3b4126f14"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "609333a4545f9018eb0c59071efd30663a9e9fdce528121b65a04c27e5fc26a7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2ffa55c14ba25911852406e1974f11e956fd9afd6b4854f9c4db9b85f46e7f1678ab7ebc4780b26f1cb23b41abbf12e568e011d7f47e42b92622a838a8a0c4b0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4380108050b0837cb8b43c6e00fa9a49e8e4a74aa076c346a23b3dbbc06a79bdabdcc6d4e77cf66ed648df1472343e5c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar"
+    },
+    {
+      "group": "org.apiguardian",
+      "name": "apiguardian-api",
+      "version": "1.1.2",
+      "description": "@API Guardian",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "8c7de3f82037fa4a2e8be2a2f13092af"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7ccd0e7019f1a997de39d66dc0ad4efe150428fdd7f4c743c93884f1602a3e90135ad34baea96d5b6d925ad6c0c8487c8e78304f0a089a12383d4a62e2c9a61"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5ae11cfedcee7da43a506a67946ddc8a7a2622284a924ba78f74541e9a22db6868a15f5d84edb91a541e38afded734ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-params",
+      "version": "5.11.0",
+      "description": "Module \"junit-jupiter-params\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "67d4c7e013c0a8d8c86818f468c548a2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "97068da5f462c9a9212516ab58aee632a93c349f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "92ccae2d72e8cc7ac4d3a912fd1a8fecc5e3040a62ac6c667a07a6f55b8023eb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3e718b1b8c5b6f6468eec3897faa9b1e824027cc321911b4950675ff11423fd1ca7dd50e7b5caa2d029ec94084b621af09ee00fd915f7f74b9b14ef8e72f6050"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e734ba824f3148674a0c59ac68906b03893dad4aed77e45c2e591bb0631fa66e156b0d7570c69df1ed94ccf022a6f86c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.0?type=jar"
+    },
+    {
+      "group": "org.junit.jupiter",
+      "name": "junit-jupiter-engine",
+      "version": "5.11.0",
+      "description": "Module \"junit-jupiter-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "add9626a4cad3ac2246ea6d88f39f719"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e0ef3a2222e000e0b5ab76fda0d38d011526f54c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "7012423383d0c79d0347c5cf2bd1996c30a12240fb729e0cdfa954852ec693cc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "33393aca0046556a70296737b8896475aef538ddadf6584d65838e6f5fe5f9fe5432b3369569b1295749595901877e0b16799150853f7fc0b6873042506eb8bb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7075bbe8bcded648bc301b74569aad22c344cb7279fa5061ecc8f91121e77cb1fbb3e7c0e2d69539490d9240b95e9460"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar"
+    },
+    {
+      "group": "org.junit.platform",
+      "name": "junit-platform-engine",
+      "version": "1.11.0",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "652737294f52a90d1b0048cd7b3ca081"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b981f322be92fe343d4a79f28208bb4475806019"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a7e67279c651c516949512b506916475a6d9e284cd4f4c30d029b4ad73a944d8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fdabaf2df1bfe7caf63cb0878f9bb6141f71803c5a554b3accf5816a6d1644b5fcc36b1d328875eb0a1c9d448ecea5237636faced8b25b77d70b3d046c82e014"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "708525856146b3df457b4872f6100496c5f3c7ddfef44e8d22e60724588bcff48e1c3b8dbf251cd42349618facd9fbc0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest",
+      "version": "3.0",
+      "description": "Core API and libraries of hamcrest matcher framework.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "781023c38b054e9cf1c818c77895e1eb"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8fd9b78a8e6a6510a078a9e30e9e86a6035cfaf7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5d66b6a4a680755cb6ed7cb104fa7835ef644667586ff0737adeb977c39ecdbc"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c09968882d8467d43576444b3fab868e175f0826e1d6e2015d1efec8934cdd5ffce8f285a7fc072306711ee0645dea92783a97a9e1dd8206e5e1de5de1ea8e7f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "370f5960e0d1fd7b7729597f9412a388a1fca27a3f097767a11129f6d4487fda27488cc57e5c36eacb476bac12cd93b9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar"
+    },
+    {
+      "publisher": "The Apache Software Foundation",
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.16.0",
+      "description": "Apache Commons Lang, a package of Java utility classes for the classes that are in java.lang's hierarchy, or are considered to be so standard as to justify existence in java.lang. The code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17 and 21 currently. See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml Please ensure your build environment is up-to-date and kindly report any build issues.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "67bc6dbd753fc276d69aeb4cfa205e15"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3eb54effe40946dfb06dc5cd6c7ce4116cd51ea4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "08709dd74d602b705ce4017d26544210056a4ba583d5b20c09373406fe7a00f8"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2dcb5b9403ae6de1be75d06d10b3c0af34465199781878dd4161d00c30eb47a63e7c5cce0317fb301646aac7dc9cb0a6e197e66b45a1177f2c235342d9bb2732"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a2bd4e9d396145632bca41fa383ebae67a7c76b44cb01b7f37394b73fa615634d270fa573ce3028d5b12fb20de431f74"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar"
+    },
+    {
+      "group": "net.jcip",
+      "name": "jcip-annotations",
+      "version": "1.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9d5272954896c5a5d234f66b7372b17a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "afba4942caaeaf46aab0b976afd57cc7c181467e"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "be5805392060c71474bf6c9a67a099471274d30b83eef84bfc4e0889a4f1dcc0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "cb312b3f571d91ef183c119d878f50464ffd97f853b7311cba386463f295e8b7b3a5a89ed4269a045cacd5aa7cb4c803d4882854a0fddefa9bbc28c72aa6c786"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "20d12f4a68736b8df736b1de233baff5d8ac5d71b92a1ca10dc1eb61293ef88bd3cb434ab71e9027a6d303849e098f28"
+        }
+      ],
+      "licenses": [],
+      "purl": "pkg:maven/net.jcip/jcip-annotations@1.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/net.jcip/jcip-annotations@1.0?type=jar"
+    },
+    {
+      "publisher": "GlassFish Community",
+      "group": "javax.annotation",
+      "name": "javax.annotation-api",
+      "version": "1.3.2",
+      "description": "Common Annotations for the JavaTM Platform API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2ab1973eefffaa2aeec47d50b9e40b9d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "934c04d3cfef185a8008e7bf34331b79730a9d43"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e04ba5195bcd555dc95650f7cc614d151e4bcd52d29a10b8aa2197f3ab89ab9b"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "679cf44c3b9d635b43ed122a555d570292c3f0937c33871c40438a1a53e2058c80578694ec9466eac9e280e19bfb7a95b261594cc4c1161c85dc97df6235e553"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "fc0058495e54efb6e05a34e3ff422e7c8347bcc77d6d9b87e9253424968dee6ef6a215c318d7e54f8705276be81f0682"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "(CDDL-1.0 OR GPL-2.0-with-classpath-exception)"
+        }
+      ],
+      "purl": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "org.eclipse.jdt",
+      "name": "org.eclipse.jdt.annotation",
+      "version": "2.3.0",
+      "description": "JDT Annotations for Enhanced Null Analysis",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d07a31c316d5ccef6ffa6ef4ff426d40"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "67f93f0eaa0901968b8231d142e6bb10e0fd270b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "cd2a1e25ac307acbf0019051300afe524b40f277968d143af7382d6bc8068aad"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4046b8b77af47e983be7ba8f39b8b0b9f2e96c66fa65e812c36aef4f04e00a8b8f0a1ef1cb975655b547e990111b0630c2b7ea5a5abcddbda0712dc5b7a6f892"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "69c2f45b62bb0fc9289e31e27135c48f12840055477600f970677569ac4f6df0ed43666c216712902277f5d718d96813"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.annotation@2.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.annotation@2.3.0?type=jar"
+    },
+    {
+      "publisher": "Eclipse Foundation",
+      "group": "jakarta.persistence",
+      "name": "jakarta.persistence-api",
+      "version": "3.0.0",
+      "description": "Eclipse Enterprise for Java (EE4J) is an open source initiative to create standard APIs, implementations of those APIs, and technology compatibility kits for Java runtimes that enable development, deployment, and management of server-side and cloud-native applications.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c7e0e73da3e366f3c87aafdbbeb20068"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "affc7884a85b6876d438a88b5d21ea29b1cc2dd8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "861e79efbedac9bcce1e88874accb1e61083c9dead2769fb45b3960afca98dc7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "ced80d1c680cdcb192f8bba99c9181adc63a2e0947cadace5ddf5557e624fbb65798684e9ed2a61ff33c24f62651503bc3cc48286702905c3489d45a3d8ee72c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "472c65183ef5d2c16803c78c4c4f2be79fd17b3656f99eebd093753ecb1d5735bb25be357fcbbfd7dc5cb438629773e5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.0.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.0.0?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-signedjar-test",
+      "version": "0.2",
+      "description": "POM was created from install:install-file",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "02abdd10d35f0f36708a1fc97e85487a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "16a21459d357a6f2ad535d4f83a0278275f8c1a6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e3793ff9d8c9b6be551ca0e129cdd4f07ac07436be6e79a6333798d7a29dc7a2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "0e2583df438d66ee7d450abbb0671a52fb0ae273042b04b5b5091a6d25c96fa8dde445fdb81e541f74858780b14c26054eebcc8f850b3ebf276e803025c899f1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "51e1ed37791f1a4eb6172132fb9888327c920a681a6491818cc074940c5b5b5f19e70e4b73c62e141b9cc1830165f3ba"
+        }
+      ],
+      "licenses": [],
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.2?type=jar"
+    },
+    {
+      "publisher": "TNG Technology Consulting GmbH",
+      "group": "com.tngtech.archunit",
+      "name": "archunit-junit5",
+      "version": "1.3.0",
+      "description": "A Java architecture test library, to specify and assert architecture rules in plain Java - Module 'archunit-junit5'",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ce30318b2b60019050c16a25752fb9d0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bb8cd9cda506f9e33da30f4eaecbfc707536dc69"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "39c34231eeaba7838139ca7f3a02f6011d9092b94d6151bfa4195caea265f60a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7540824a95b926eafe98f17fc16577c92aed80887024ec79bf27424061ccda4e2dac926910220228162e38a07a55f4ce68b302767e68b00db29d9e10a3ba0e88"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "94d409d9766f0b17aa68490f8bb83b1d7cfd6c4f79a24825c185cfaefefe7367803089cc26fb2f7fc64bcf09f97ebfd8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.tngtech.archunit/archunit-junit5@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.tngtech.archunit/archunit-junit5@1.3.0?type=jar"
+    },
+    {
+      "publisher": "TNG Technology Consulting GmbH",
+      "group": "com.tngtech.archunit",
+      "name": "archunit-junit5-api",
+      "version": "1.3.0",
+      "description": "A Java architecture test library, to specify and assert architecture rules in plain Java - Module 'archunit-junit5-api'",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "740a66dff506548ceb8bd7bc8d9c722e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "21e3e7cf33336a50c3a2fd23e332c1e2438e7d52"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c8f504c709c520e04617b320a7c819294be8d9164cfdcab62764e11f8607e815"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2f2abc43cc182fc6a4c65a0a3b9cc9891c8c51f004b84d236d4b07f286acb4bca4384ba19f3837e88d3d9047ded208461f09b59b1518e4a5beb5b82beafe8862"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4287ff92a855375bfd282dd852c056bc56236fdadc2ce889e2488f230a7c3df870d26968e02e6c3fa94d09182ee5a6f0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.tngtech.archunit/archunit-junit5-api@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.tngtech.archunit/archunit-junit5-api@1.3.0?type=jar"
+    },
+    {
+      "publisher": "TNG Technology Consulting GmbH",
+      "group": "com.tngtech.archunit",
+      "name": "archunit",
+      "version": "1.3.0",
+      "description": "A Java architecture test library, to specify and assert architecture rules in plain Java - Module 'archunit'",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4669abe9421bf57b022b91b588347487"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "004f4c504ec5369491d9d5c16afa6fc5261a5d81"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5362404cb595b31bd92a4d0faef40adcc4bd273da0c8811abef7fcc879e7cb26"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f3d03f1f3c6466c8697182a8393630bd2a09212d11dc2f37dd31ad3707684db8b9676de82c2167191358abf0c03b981195281f9f777fa997aa2256f288a96f01"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "19bfbda623c8eeaf1cfccb302b49d19fe2bfc6e8029ee6a82fe383447de41f5b723c1f2a4ef5a15c7e800d3b36803d76"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        },
+        {
+          "license": {
+            "id": "BSD-4-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.tngtech.archunit/archunit@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.tngtech.archunit/archunit@1.3.0?type=jar"
+    },
+    {
+      "publisher": "TNG Technology Consulting GmbH",
+      "group": "com.tngtech.archunit",
+      "name": "archunit-junit5-engine",
+      "version": "1.3.0",
+      "description": "A Java architecture test library, to specify and assert architecture rules in plain Java - Module 'archunit-junit5-engine'",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0a66f054af6eb1e08067b88c789f99ea"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f183a3b65c02a13a09cf70d478bdafe42c58fd84"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0f967428f2f6fa52fbaecfbe46db8b7a694c4ac27a1ebd96dc053aba644f0afe"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2cce3931eb8693a576e18666fa4452325aa5c77d3b66b2892186264edee59a73e8c350d2222ae10df52484d5377179ad8e691a0a24c31767d2a45c5a42743dd8"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d50e3d3fda9de096f25890caf722f6ecd6881620429c11b21053ca65f5b46eb5eed80344f9d7f13b223daa9363ec4413"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.tngtech.archunit/archunit-junit5-engine@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.tngtech.archunit/archunit-junit5-engine@1.3.0?type=jar"
+    },
+    {
+      "publisher": "TNG Technology Consulting GmbH",
+      "group": "com.tngtech.archunit",
+      "name": "archunit-junit5-engine-api",
+      "version": "1.3.0",
+      "description": "A Java architecture test library, to specify and assert architecture rules in plain Java - Module 'archunit-junit5-engine-api'",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1da8e4bc038299eac360697b30dbfb1e"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b6e9eead54148a6b82d068cfca6cf0df8034d2d9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0c83e4e2747fb1f06e95753954e16b80c10bdf378e9b98bd00c0067f6feb9551"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e1fde7c8e27c686dfb5d4fd727b41253e3a5de2cc3ac8bfb95ec88c1dd8ea86486f4159ad2bedb0b392efb4613be405bc74e7fbe3c130604c1d104a14f7e3117"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ec237d68d76a46303dc23cb17f9d5e25449848d3631663d265c63c4e9c5e1efd6d6af9da22790439e1e4c38f1bca0c29"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.tngtech.archunit/archunit-junit5-engine-api@1.3.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.tngtech.archunit/archunit-junit5-engine-api@1.3.0?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "2.0.16",
+      "description": "The slf4j API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c8de8f5d740584cb24b5652cfba8b3c4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0172931663a09a1fa515567af5fbef00897d3c04"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "91c2e7b30f24649bb3edfc7f138c2b7dc715ad36963af159defb80a71205eb7e4c5bcc80d779ef993b567a56724064f190c93985f32665a8df85198a03a2f1bb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ed0cc7ad67343b9fe4df03ea534025bf9d90c112b33cd8920f29890d923c349b69820c9c42b9e8882047af848b74f99d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar"
+    },
+    {
+      "publisher": "QOS.ch",
+      "group": "org.slf4j",
+      "name": "slf4j-simple",
+      "version": "2.0.16",
+      "description": "SLF4J Simple Provider",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "58c531dfe60020700c53c45fdf6234bf"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "56d3d8e59293543780ad35af4ee4a5d9c111a588"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "effc32018658bea09d1e08c7d1060ccad46c086960f583d07dd7ffe9c1172a47"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3439eeed44c60d2781a7794a515d3c61f4bfcc8d3a88a10279fae76b791fc602908c33d8f1a13e6dd24c36a680d30da75a7022e290aa7bbea4959706f7d0008b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "c1c032be12eeb336106aa99e080460b7fc77fcc7a945dbbdc7ab3aab34c4a85a4e4ff3ee4c47fd9e6be2d2229d087efb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier@3.16.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier@3.16.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-nodep",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-nodep@3.16.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-nodep@3.16.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-11",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-16",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-17",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-core",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-11",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-16",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-17",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "nl.jqno.equalsverifier",
+      "name": "equalsverifier-21",
+      "version": "3.16.3-SNAPSHOT",
+      "scope": "required",
+      "purl": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-21@3.16.3-SNAPSHOT?type=pom",
+      "type": "library",
+      "bom-ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-21@3.16.3-SNAPSHOT?type=pom"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-base",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4c339d668c695dba4ba2e05a88eb8138"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2667dcd38eb1c7d13998b9ce7ff7dd4f9b63c540"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "69ea50ddc22c18c264883a26dd2dfe2edcfa2f6149daf2fa2a24e14cf93078eb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "abeb4b67442c491a2816707fe022ebb8643f5a06888bd8ae5d37535d23463111269770320162d163d7184e6875b16c7604d7ace2d6663b6bb576ac9b581c3bf2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8491f24561ea550468541eeb9115febd4ff6e33f6264f40e7276514771b5d002b9668fc4ffdbca93407e6d78e0c7871f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar"
+    },
+    {
+      "group": "org.openjfx",
+      "name": "javafx-base",
+      "version": "19.0.2.1",
+      "description": "OpenJFX JavaFX",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "7cca1790d701ca3ea3fabc09539d5a1b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9e4ca5ce2b87c479d2cc445ff411a48aeae76936"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d4cd07caf819ce0fc6d4452709ec6cd887bf21ea5840ad0a147ce15c4fcf6bcb"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a75c5423abcc50260e211b6b7ba66a551e4bcc920a9517049e3dd6b63a044e7ad4176a4f594aea1414e65f283ef74c7ab7d500848994ff6cf501f9428ac036fe"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1684370c92cf3d78a3cd6ad1197319001e1a0021d4365d407fabee112b9d009c42d699c5241f5c0268a3b84d6a68b0af"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-with-classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-parent@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.objenesis/objenesis@3.4?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6?type=jar",
+        "pkg:maven/com.google.guava/guava@33.3.0-jre?type=jar",
+        "pkg:maven/com.tngtech.archunit/archunit-junit5@1.3.0?type=jar",
+        "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.0.0?type=jar",
+        "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+        "pkg:maven/joda-time/joda-time@2.12.7?type=jar",
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/net.jcip/jcip-annotations@1.0?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.2?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar",
+        "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.annotation@2.3.0?type=jar",
+        "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/joda-time/joda-time@2.12.7?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/guava@33.3.0-jre?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2?type=jar",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar",
+        "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+        "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+        "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+        "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/failureaccess@1.0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.checkerframework/checker-qual@3.43.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.28.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.jupiter/junit-jupiter-engine@5.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.11.0?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.11.0?type=jar",
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.commons/commons-lang3@3.16.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.jcip/jcip-annotations@1.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.jdt/org.eclipse.jdt.annotation@2.3.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.0.0?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-signedjar-test@0.2?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.tngtech.archunit/archunit-junit5@1.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.tngtech.archunit/archunit-junit5-api@1.3.0?type=jar",
+        "pkg:maven/com.tngtech.archunit/archunit-junit5-engine@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.tngtech.archunit/archunit-junit5-api@1.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.tngtech.archunit/archunit@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.tngtech.archunit/archunit@1.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.tngtech.archunit/archunit-junit5-engine@1.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/com.tngtech.archunit/archunit-junit5-api@1.3.0?type=jar",
+        "pkg:maven/com.tngtech.archunit/archunit-junit5-engine-api@1.3.0?type=jar",
+        "pkg:maven/com.tngtech.archunit/archunit@1.3.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.tngtech.archunit/archunit-junit5-engine-api@1.3.0?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.11.0?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-release-verify@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-nodep@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-nodep@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-nodep@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar",
+        "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-aggregator@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=pom",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=pom",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=pom",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-21@3.16.3-SNAPSHOT?type=pom",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=pom",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-11@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-17@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-21@3.16.3-SNAPSHOT?type=pom",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/nl.jqno.equalsverifier/equalsverifier-21@3.16.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/net.bytebuddy/byte-buddy@1.14.19?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-16@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/nl.jqno.equalsverifier/equalsverifier-core@3.16.3-SNAPSHOT?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.0?type=jar",
+        "pkg:maven/org.objenesis/objenesis@3.4?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.openjfx/javafx-base@19.0.2.1?classifier=linux&type=jar",
+      "dependsOn": []
+    }
+  ]
+}

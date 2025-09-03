@@ -1,0 +1,81 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:dd39f191-cdae-4f20-95f4-e5eda97764be",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-28T10:11:44+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "f9edaa6e-3673-481e-8e64-44927f9fd7f3",
+      "type": "application",
+      "name": "/home/r5/Desktop/icse25/241024R1/toy/toy2/source_toy/commonio-sc",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "02919336-fd55-4ce5-9c45-27180d9780a1",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.example/commonio-sc@1.0-SNAPSHOT",
+      "type": "library",
+      "name": "org.example:commonio-sc",
+      "version": "1.0-SNAPSHOT",
+      "purl": "pkg:maven/org.example/commonio-sc@1.0-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.example:commonio-sc:1.0-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "02919336-fd55-4ce5-9c45-27180d9780a1",
+      "dependsOn": [
+        "pkg:maven/org.example/commonio-sc@1.0-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "f9edaa6e-3673-481e-8e64-44927f9fd7f3",
+      "dependsOn": [
+        "02919336-fd55-4ce5-9c45-27180d9780a1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.example/commonio-sc@1.0-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

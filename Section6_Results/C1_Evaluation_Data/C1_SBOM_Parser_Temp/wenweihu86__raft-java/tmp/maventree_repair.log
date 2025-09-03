@@ -1,0 +1,165 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] raft-java-core                                                     [jar]
+[INFO] raft-java-example                                                  [jar]
+[INFO] raft-java-admin                                                    [jar]
+[INFO] raft-java-parent                                                   [pom]
+[INFO] 
+[INFO] -------------< com.github.wenweihu86.raft:raft-java-core >--------------
+[INFO] Building raft-java-core 1.9.0                                      [1/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ raft-java-core ---
+[INFO] com.github.wenweihu86.raft:raft-java-core:jar:1.9.0
+[INFO] +- com.baidu:brpc-java:jar:2.5.9:compile
+[INFO] |  +- io.netty:netty-all:jar:4.1.42.Final:compile
+[INFO] |  +- com.google.protobuf:protobuf-java:jar:2.5.0:compile
+[INFO] |  +- com.googlecode.protobuf-java-format:protobuf-java-format:jar:1.4:compile
+[INFO] |  +- com.baidu:jprotobuf:jar:1.11.11:compile
+[INFO] |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for duplicate)
+[INFO] |  |  +- com.squareup:protoparser:jar:3.1.5:compile
+[INFO] |  |  +- org.javassist:javassist:jar:3.22.0-CR1:compile
+[INFO] |  |  +- (commons-io:commons-io:jar:2.6:compile - omitted for conflict with 2.5)
+[INFO] |  |  \- (org.slf4j:slf4j-api:jar:1.7.2:compile - omitted for conflict with 1.7.25)
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[INFO] |  +- cglib:cglib:jar:3.2.5:compile
+[INFO] |  |  +- org.ow2.asm:asm:jar:5.2:compile
+[INFO] |  |  \- org.apache.ant:ant:jar:1.9.6:compile
+[INFO] |  |     \- org.apache.ant:ant-launcher:jar:1.9.6:compile
+[INFO] |  +- (org.apache.commons:commons-lang3:jar:3.5:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-collections4:jar:4.1:compile
+[INFO] |  +- org.apache.commons:commons-pool2:jar:2.4.2:compile
+[INFO] |  +- com.google.code.gson:gson:jar:2.8.5:compile
+[INFO] |  +- org.xerial.snappy:snappy-java:jar:1.1.7.2:compile
+[INFO] |  +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.7:compile
+[INFO] |  |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  |  \- (com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  +- com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile
+[INFO] |  +- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.7:compile
+[INFO] |  |  \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  \- com.dyuproject.protostuff:protostuff-core:jar:1.0.7:compile
+[INFO] |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] +- commons-io:commons-io:jar:2.5:compile
+[INFO] +- org.apache.commons:commons-lang3:jar:3.5:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.4:compile
+[INFO] +- com.google.guava:guava:jar:21.0:compile
+[INFO] \- junit:junit:jar:4.12:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] ------------< com.github.wenweihu86.raft:raft-java-example >------------
+[INFO] Building raft-java-example 1.9.0                                   [2/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ raft-java-example ---
+[INFO] com.github.wenweihu86.raft:raft-java-example:jar:1.9.0
+[INFO] +- com.github.wenweihu86.raft:raft-java-core:jar:1.9.0:compile
+[INFO] |  +- com.baidu:brpc-java:jar:2.5.9:compile
+[INFO] |  |  +- io.netty:netty-all:jar:4.1.42.Final:compile
+[INFO] |  |  +- com.google.protobuf:protobuf-java:jar:2.5.0:compile
+[INFO] |  |  +- com.googlecode.protobuf-java-format:protobuf-java-format:jar:1.4:compile
+[INFO] |  |  +- com.baidu:jprotobuf:jar:1.11.11:compile
+[INFO] |  |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- com.squareup:protoparser:jar:3.1.5:compile
+[INFO] |  |  |  +- org.javassist:javassist:jar:3.22.0-CR1:compile
+[INFO] |  |  |  +- (commons-io:commons-io:jar:2.6:compile - omitted for conflict with 2.5)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.2:compile - omitted for conflict with 1.7.25)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[INFO] |  |  +- cglib:cglib:jar:3.2.5:compile
+[INFO] |  |  |  +- org.ow2.asm:asm:jar:5.2:compile
+[INFO] |  |  |  \- org.apache.ant:ant:jar:1.9.6:compile
+[INFO] |  |  |     \- org.apache.ant:ant-launcher:jar:1.9.6:compile
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.commons:commons-collections4:jar:4.1:compile
+[INFO] |  |  +- org.apache.commons:commons-pool2:jar:2.4.2:compile
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.5:compile
+[INFO] |  |  +- org.xerial.snappy:snappy-java:jar:1.1.7.2:compile
+[INFO] |  |  +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.7:compile
+[INFO] |  |  |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  |  +- com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile
+[INFO] |  |  +- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.7:compile
+[INFO] |  |  |  \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  |  \- com.dyuproject.protostuff:protostuff-core:jar:1.0.7:compile
+[INFO] |  |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  +- (commons-io:commons-io:jar:2.5:compile - omitted for duplicate)
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.5:compile
+[INFO] |  +- org.projectlombok:lombok:jar:1.18.4:compile
+[INFO] |  \- com.google.guava:guava:jar:21.0:compile
+[INFO] +- org.rocksdb:rocksdbjni:jar:5.1.4:compile
+[INFO] +- commons-io:commons-io:jar:2.5:compile
+[INFO] +- org.apache.logging.log4j:log4j-slf4j-impl:jar:2.9.1:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.9.1:compile
+[INFO] |  \- org.apache.logging.log4j:log4j-core:jar:2.9.1:runtime
+[INFO] |     \- (org.apache.logging.log4j:log4j-api:jar:2.9.1:runtime - omitted for duplicate)
+[INFO] \- junit:junit:jar:4.12:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] -------------< com.github.wenweihu86.raft:raft-java-admin >-------------
+[INFO] Building raft-java-admin 1.9.0                                     [3/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ raft-java-admin ---
+[INFO] com.github.wenweihu86.raft:raft-java-admin:jar:1.9.0
+[INFO] +- com.github.wenweihu86.raft:raft-java-core:jar:1.9.0:compile
+[INFO] |  +- com.baidu:brpc-java:jar:2.5.9:compile
+[INFO] |  |  +- io.netty:netty-all:jar:4.1.42.Final:compile
+[INFO] |  |  +- com.google.protobuf:protobuf-java:jar:2.5.0:compile
+[INFO] |  |  +- com.googlecode.protobuf-java-format:protobuf-java-format:jar:1.4:compile
+[INFO] |  |  +- com.baidu:jprotobuf:jar:1.11.11:compile
+[INFO] |  |  |  +- (com.google.protobuf:protobuf-java:jar:2.5.0:compile - omitted for duplicate)
+[INFO] |  |  |  +- com.squareup:protoparser:jar:3.1.5:compile
+[INFO] |  |  |  +- org.javassist:javassist:jar:3.22.0-CR1:compile
+[INFO] |  |  |  +- (commons-io:commons-io:jar:2.6:compile - omitted for conflict with 2.5)
+[INFO] |  |  |  \- (org.slf4j:slf4j-api:jar:1.7.2:compile - omitted for conflict with 1.7.25)
+[INFO] |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[INFO] |  |  +- cglib:cglib:jar:3.2.5:compile
+[INFO] |  |  |  +- org.ow2.asm:asm:jar:5.2:compile
+[INFO] |  |  |  \- org.apache.ant:ant:jar:1.9.6:compile
+[INFO] |  |  |     \- org.apache.ant:ant-launcher:jar:1.9.6:compile
+[INFO] |  |  +- (org.apache.commons:commons-lang3:jar:3.5:compile - omitted for duplicate)
+[INFO] |  |  +- org.apache.commons:commons-collections4:jar:4.1:compile
+[INFO] |  |  +- org.apache.commons:commons-pool2:jar:2.4.2:compile
+[INFO] |  |  +- com.google.code.gson:gson:jar:2.8.5:compile
+[INFO] |  |  +- org.xerial.snappy:snappy-java:jar:1.1.7.2:compile
+[INFO] |  |  +- com.dyuproject.protostuff:protostuff-runtime:jar:1.0.7:compile
+[INFO] |  |  |  +- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  |  |  \- (com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  |  +- com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile
+[INFO] |  |  +- com.dyuproject.protostuff:protostuff-collectionschema:jar:1.0.7:compile
+[INFO] |  |  |  \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  |  \- com.dyuproject.protostuff:protostuff-core:jar:1.0.7:compile
+[INFO] |  |     \- (com.dyuproject.protostuff:protostuff-api:jar:1.0.7:compile - omitted for duplicate)
+[INFO] |  +- commons-io:commons-io:jar:2.5:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.5:compile
+[INFO] |  +- org.projectlombok:lombok:jar:1.18.4:compile
+[INFO] |  \- com.google.guava:guava:jar:21.0:compile
+[INFO] +- org.apache.logging.log4j:log4j-slf4j-impl:jar:2.9.1:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-api:jar:2.9.1:compile
+[INFO] |  \- org.apache.logging.log4j:log4j-core:jar:2.9.1:runtime
+[INFO] |     \- (org.apache.logging.log4j:log4j-api:jar:2.9.1:runtime - omitted for duplicate)
+[INFO] \- junit:junit:jar:4.12:test
+[INFO]    \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] 
+[INFO] ------------< com.github.wenweihu86.raft:raft-java-parent >-------------
+[INFO] Building raft-java-parent 1.9.0                                    [4/4]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:tree (default-cli) @ raft-java-parent ---
+[INFO] com.github.wenweihu86.raft:raft-java-parent:pom:1.9.0
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for raft-java-parent 1.9.0:
+[INFO] 
+[INFO] raft-java-core ..................................... SUCCESS [  0.652 s]
+[INFO] raft-java-example .................................. SUCCESS [  0.091 s]
+[INFO] raft-java-admin .................................... SUCCESS [  0.017 s]
+[INFO] raft-java-parent ................................... SUCCESS [  0.002 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.952 s
+[INFO] Finished at: 2024-10-24T10:37:31Z
+[INFO] ------------------------------------------------------------------------

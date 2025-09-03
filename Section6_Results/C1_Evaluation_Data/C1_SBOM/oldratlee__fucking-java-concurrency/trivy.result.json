@@ -1,0 +1,88 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:52c1f105-4512-4dcb-bf9c-a6d043654463",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T17:25:48+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "e8db4210-f510-448f-a0a0-055952cdf981",
+      "type": "application",
+      "name": "/home/dataset/build2/oldratlee__fucking-java-concurrency",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "46aaa870-3a84-4b1c-bd23-9d8a2049dc9a",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.example/fucking-java-concurrency@0.0.1-SNAPSHOT",
+      "type": "library",
+      "name": "com.example:fucking-java-concurrency",
+      "version": "0.0.1-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.example/fucking-java-concurrency@0.0.1-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.example:fucking-java-concurrency:0.0.1-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "46aaa870-3a84-4b1c-bd23-9d8a2049dc9a",
+      "dependsOn": [
+        "pkg:maven/com.example/fucking-java-concurrency@0.0.1-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "e8db4210-f510-448f-a0a0-055952cdf981",
+      "dependsOn": [
+        "46aaa870-3a84-4b1c-bd23-9d8a2049dc9a"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.example/fucking-java-concurrency@0.0.1-SNAPSHOT",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

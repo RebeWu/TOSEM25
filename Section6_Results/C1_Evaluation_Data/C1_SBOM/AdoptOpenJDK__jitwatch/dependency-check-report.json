@@ -1,0 +1,718 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "AdoptOpenJDK__jitwatch",
+    "reportDate" : "2024-10-23T12:51:29.875001Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "jitwatch-core-1.4.9-sources.jar",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/core/target/jitwatch-core-1.4.9-sources.jar",
+    "md5" : "3df871fb71d17f79f20cba50384c64c0",
+    "sha1" : "1d59b4ffe6b32310a8265e218360cd5a31c1cab3",
+    "sha256" : "66394cb5f2da1a3aa0f58a9d0db94f91253e3c68d1a668b254a7e09e699ad0ca",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-core"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-core"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-core"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.4.9"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jitwatch-core-1.4.9.jar",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/core/target/jitwatch-core-1.4.9.jar",
+    "md5" : "46b7c644dd668618821a448f5484d6d7",
+    "sha1" : "b10f3c360a11f075f51c402fd5a3e23f8906a5de",
+    "sha256" : "01cdb7b0ee6d30da30ebde76cf31496563a681d5bde7ca791daa3c2add0d91f7",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "adoptopenjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch Core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch Core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.4.9"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.9"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.chrisnewland/jitwatch-core@1.4.9",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.chrisnewland/jitwatch-core@1.4.9?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jitwatch-ui-1.4.9-sources.jar",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/ui/target/jitwatch-ui-1.4.9-sources.jar",
+    "md5" : "970c0f775503da505f18927a77ad61f4",
+    "sha1" : "4fb23ee5411aaaea0d3bc048df7afcfc5881eefe",
+    "sha256" : "2111073b43368b235a3fa2a039a779b69be981e7e2a7ac3ee39377c9f1ecbee8",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-ui"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-ui"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-ui"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.4.9"
+      } ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jitwatch-ui-1.4.9.jar",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/ui/target/jitwatch-ui-1.4.9.jar",
+    "md5" : "28f6a5d94f7d21773f8a69dbe4899838",
+    "sha1" : "b8d7e5acd41c598aacb3553dc48611de8cdcde70",
+    "sha256" : "8ff50342648413aa37510954e688100016fec04b78620d546e71aee93748a8ed",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-ui"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "adoptopenjdk"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "ui"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "ui"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch-ui"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch UI"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-ui"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "ui"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "ui"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch-ui"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch UI"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.4.9"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.9"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jitwatch-ui-shaded.jar (shaded: com.chrisnewland:FreeLogJ:0.0.1)",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/ui/target/jitwatch-ui-shaded.jar/META-INF/maven/com.chrisnewland/FreeLogJ/pom.xml",
+    "md5" : "3a810f650abd6d9f5172f1d246fb21d8",
+    "sha1" : "85ad720eda8ff824ff110c58f37c30e0dc2b57f3",
+    "sha256" : "c7c54e9376baaaf64ebafd935f10089e9a418b9fe53e2d63c0319673feaeceee",
+    "description" : "Simple logging library",
+    "license" : "Simplified BSD License: http://opensource.org/licenses/BSD-2-Clause",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "FreeLogJ"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "chris@chrisnewland.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Chris Newland"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "FreeLogJ"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "chriswhocodes/FreeLogJ"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "FreeLogJ"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "chris@chrisnewland.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Chris Newland"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "FreeLogJ"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "chriswhocodes/FreeLogJ"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.0.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.chrisnewland/FreeLogJ@0.0.1",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.chrisnewland/FreeLogJ@0.0.1?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jitwatch-ui-shaded.jar",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/ui/target/jitwatch-ui-shaded.jar",
+    "md5" : "759f3bf664bd90fe3520de099813dbf9",
+    "sha1" : "eaa920b7a643ee13a70a6397d18a7c1e43771793",
+    "sha256" : "540c05f63d5cd88fcf5d8694605e676361a99a620dea595bf477d3e2a91974d8",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-ui-shaded"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "chrisnewland"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "ui"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "add-exports",
+        "value" : "jdk.jdeps/com.sun.tools.javap"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch-ui"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch UI"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "jitwatch-ui-shaded"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "chrisnewland"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "javap"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jitwatch"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "parent"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sun"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "ui"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "add-exports",
+        "value" : "jdk.jdeps/com.sun.tools.javap"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch-ui"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch UI"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.9"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.chrisnewland/jitwatch-ui@1.4.9?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "jitwatch-ui-shaded.jar: javafx-swt.jar",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/ui/target/jitwatch-ui-shaded.jar/javafx-swt.jar",
+    "md5" : "a01759ca7de1860396ee86d76a7c524e",
+    "sha1" : "ba9c0ec991eccb37443c203aee828170681603d0",
+    "sha256" : "bcdb629dd398e80ec02c628989580928a3c2011d59325240c63ab6df3bceda7a",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "javafx-swt"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "embed"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "javafx"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "swt"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "javafx-swt"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "embed"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "swt"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "run.js",
+    "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/core/target/classes/examples/run.js",
+    "md5" : "5326d00353515cf27fb2b11e6d794ee4",
+    "sha1" : "eb117534e54ecfccd3aebd1d595d4cd822af746e",
+    "sha256" : "7574c278d35a29cb41acbeff7cdbc9bbe0e843ccd405418fdca55863a4df44e4",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "jitwatch-core-1.4.9-sources.jar: run.js",
+      "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/core/target/jitwatch-core-1.4.9-sources.jar/examples/run.js",
+      "sha256" : "7574c278d35a29cb41acbeff7cdbc9bbe0e843ccd405418fdca55863a4df44e4",
+      "sha1" : "eb117534e54ecfccd3aebd1d595d4cd822af746e",
+      "md5" : "5326d00353515cf27fb2b11e6d794ee4"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "jitwatch-core-1.4.9.jar: run.js",
+      "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/core/target/jitwatch-core-1.4.9.jar/examples/run.js",
+      "sha256" : "7574c278d35a29cb41acbeff7cdbc9bbe0e843ccd405418fdca55863a4df44e4",
+      "sha1" : "eb117534e54ecfccd3aebd1d595d4cd822af746e",
+      "md5" : "5326d00353515cf27fb2b11e6d794ee4"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "jitwatch-ui-shaded.jar: run.js",
+      "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/ui/target/jitwatch-ui-shaded.jar/examples/run.js",
+      "sha256" : "7574c278d35a29cb41acbeff7cdbc9bbe0e843ccd405418fdca55863a4df44e4",
+      "sha1" : "eb117534e54ecfccd3aebd1d595d4cd822af746e",
+      "md5" : "5326d00353515cf27fb2b11e6d794ee4"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "run.js",
+      "filePath" : "/home/dataset/build1/AdoptOpenJDK__jitwatch/core/src/main/resources/examples/run.js",
+      "sha256" : "7574c278d35a29cb41acbeff7cdbc9bbe0e843ccd405418fdca55863a4df44e4",
+      "sha1" : "eb117534e54ecfccd3aebd1d595d4cd822af746e",
+      "md5" : "5326d00353515cf27fb2b11e6d794ee4"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  } ]
+}

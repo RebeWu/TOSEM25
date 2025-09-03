@@ -1,0 +1,119 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:489481f8-eebb-4778-9acb-0b68c36a3d10",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-23T15:37:10+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "4e53138c-b09a-4a1d-8019-8729f5d37e40",
+      "type": "application",
+      "name": "/home/dataset/build1/jmrozanec__cron-utils",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "36dd8d21-d2dc-46d0-bef3-e3c06be7f33b",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.cronutils/cron-utils@9.2.2-SNAPSHOT",
+      "type": "library",
+      "name": "com.cronutils:cron-utils",
+      "version": "9.2.2-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.cronutils/cron-utils@9.2.2-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.cronutils:cron-utils:9.2.2-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "type": "library",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:2.0.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "36dd8d21-d2dc-46d0-bef3-e3c06be7f33b",
+      "dependsOn": [
+        "pkg:maven/com.cronutils/cron-utils@9.2.2-SNAPSHOT",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "4e53138c-b09a-4a1d-8019-8729f5d37e40",
+      "dependsOn": [
+        "36dd8d21-d2dc-46d0-bef3-e3c06be7f33b"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.cronutils/cron-utils@9.2.2-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.7",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

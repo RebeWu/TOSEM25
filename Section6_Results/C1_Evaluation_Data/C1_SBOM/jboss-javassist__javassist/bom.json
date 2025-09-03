@@ -1,0 +1,253 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:51a3eb17-73d8-408e-b2ad-4c7e65c5aa99",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T08:22:03.019Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "component": {
+      "publisher": "Shigeru Chiba, www.javassist.org",
+      "group": "org.javassist",
+      "name": "javassist",
+      "version": "3.30.2-GA",
+      "description": "Javassist (JAVA programming ASSISTant) makes Java bytecode manipulation simple. It is a class library for editing bytecodes in Java.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-1.1"
+          }
+        },
+        {
+          "license": {
+            "id": "LGPL-2.1-only"
+          }
+        },
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.javassist/javassist@3.30.2-GA?type=bundle",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.javassist.org/"
+        },
+        {
+          "type": "distribution",
+          "url": "https://repository.jboss.org/nexus/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://jira.jboss.org/jira/browse/JASSIST/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:git:git@github.com:jboss-javassist/javassist.git"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:maven/org.javassist/javassist@3.30.2-GA?type=bundle"
+    }
+  },
+  "components": [
+    {
+      "publisher": "JUnit",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.3-SNAPSHOT",
+      "description": "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "9fd31f5eb1f911442bc65f3c02aa8940"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "06bc0fab765a41745d974396651b06ee1791403d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6839ad25b6aa22b20e9fd5242778f0875bfefb53a5e423b4e135e4f243d7deb0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "407508b97862c1b1f7ae0c9bd4ca7d8335ee05e3a1dcb7a1433e084abb7264e720ae6f9f9e9004b326d88555b375375a9ff30f0bbc25ca0529b0e6554f20eff1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0489746050c26e8e40b32196dda3bf57f8452f8a9e1eed9782f22995458872f90cccf7bab36412b55e814e7195ef213a"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6534d43923a09a6ebb6723a0b5a366724cccdd50af3bb5451be5a5aed9a9dd1b6dc83dc84f689688f2b2316e21e5a751"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "6c97b21077caa121399f69b2393d5de171d76081d31aec473327092a59980932"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "955634a9eb031ee65e41856048a483c3c84738aff455c44d45a835b6aeeb0043778de46e0f943a09e3a7897749d1300ae1271672fb83c34186c85cfa0b222620"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-1.0",
+            "url": "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/junit/junit@4.13.3-SNAPSHOT?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/junit/junit@4.13.3-SNAPSHOT?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-all",
+      "version": "1.3",
+      "description": "A self-contained hamcrest jar containing all of the sub-modules in a single artifact.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ae5102286b5720dd286d6b606cb891e2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "63a21ebc981131004ad02e0434e799fd7f3a8d5a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4877670629ab96f34f5f90ab283125fcd9acb7e683e66319a68be6eb2cca60de"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "686d7a180f40748572f3cf405719d4804138095ed9343c4f46941d6d2f8fa9034e0e9c9edf32899eb787ae5eba8a784be38d0f55d0311f72b32d3287300558ef"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "9beb14de061d2a9a879845dd4645faa3deaac4dc8d0b15ed07779df722cacdcf436ebe4801020d9a8ad66fd9c091c4c3"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9eaa556dd998256b0e3e04c6f2624dc45b60d9b7c8b2dd140920e2e84ec0fa1bbf9d3fa60176aaf25665677249f49aec"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5913d5f17a510fb37506646045ebbd6e4d7217492269bfd53698191e9129d68c"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b597cc1bb569a4da7c285be5ddfd18b5df3e4e3c8ad1a697ff57d1313ad5b9beeda472acd1942409795dadba6b13fefd527d2c5ce9746505a74281bb5112a00c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-all@1.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-all@1.3?type=jar"
+    },
+    {
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "description": "This is the core API of hamcrest matcher framework to be used by third-party framework providers. This includes the a foundation set of matcher implementations for common operations.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "6393363b47ddcbba82321110c3e07519"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "42a25dc3219429f0e5d060061f71acb49bf010a0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e237ae735aac4fa5a7253ec693191f42ef7ddce384c11d29fbf605981c0be077d086757409acad53cb5b9e53d86a07cc428d459ff0f5b00d32a8cbbca390be49"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "4b5297d2a12cc32b824153afc83f1ba9f1869ca288330f0a2f759659d09e4c420eb6ba4a1efbfa0657b625edd41293d5"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "b14d34985c0a78cf0ba19b5a18bffd403e08adcb2afde228ddef6e16121c7046dbebf58c04d3419311c4496c48aa93be"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "f679af77deedf69b3c3066f7916583848c6fd32a950f9c0b0e2ef1da121717ba"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bca821931e438a1977b7b4356b5f8cebf485634f82159d505c48267c34e6a0f4fde9c2917331365f66dc0e52e2ca3a2db5256863584110c27ecebefc28741f63"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "type": "framework",
+      "bom-ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/junit/junit@4.13.3-SNAPSHOT?type=jar",
+      "dependsOn": [
+        "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-core@1.3?type=jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.hamcrest/hamcrest-all@1.3?type=jar",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "bom-ref": "pkg:maven/org.javassist/javassist@3.30.2-GA?type=bundle",
+      "aggregate": "incomplete"
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:ac039528-67dd-4fae-9e41-434ed7acfa96",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T11:40:00.936Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "9.9.1",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@9.9.1",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@9.9.1",
+          "author": "OWASP Foundation",
+          "publisher": "OWASP Foundation"
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ]
+  },
+  "components": [
+    {
+      "group": "pub.developers",
+      "name": "forum-facade",
+      "version": "0.0.1-SNAPSHOT",
+      "purl": "pkg:maven/pub.developers/forum-facade@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/pub.developers/forum-facade@0.0.1-SNAPSHOT?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-starter/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-starter/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "pub.developers",
+      "name": "forum-portal",
+      "version": "0.0.1-SNAPSHOT",
+      "purl": "pkg:maven/pub.developers/forum-portal@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/pub.developers/forum-portal@0.0.1-SNAPSHOT?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-starter/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-starter/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "pub.developers",
+      "name": "forum-infrastructure",
+      "version": "0.0.1-SNAPSHOT",
+      "purl": "pkg:maven/pub.developers/forum-infrastructure@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/pub.developers/forum-infrastructure@0.0.1-SNAPSHOT?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-starter/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-starter/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "pub.developers",
+      "name": "forum-api",
+      "version": "0.0.1-SNAPSHOT",
+      "purl": "pkg:maven/pub.developers/forum-api@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/pub.developers/forum-api@0.0.1-SNAPSHOT?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-portal/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-portal/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "pub.developers",
+      "name": "forum-common",
+      "version": "0.0.1-SNAPSHOT",
+      "purl": "pkg:maven/pub.developers/forum-common@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/pub.developers/forum-common@0.0.1-SNAPSHOT?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-portal/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-portal/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "org.jsoup",
+      "name": "jsoup",
+      "version": "1.11.3",
+      "purl": "pkg:maven/org.jsoup/jsoup@1.11.3?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jsoup/jsoup@1.11.3?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-portal/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-portal/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "pub.developers",
+      "name": "forum-domain",
+      "version": "0.0.1-SNAPSHOT",
+      "purl": "pkg:maven/pub.developers/forum-domain@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/pub.developers/forum-domain@0.0.1-SNAPSHOT?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "com.corundumstudio.socketio",
+      "name": "netty-socketio",
+      "version": "1.7.7",
+      "purl": "pkg:maven/com.corundumstudio.socketio/netty-socketio@1.7.7?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.corundumstudio.socketio/netty-socketio@1.7.7?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "javax.mail",
+      "name": "mail",
+      "version": "RELEASE",
+      "purl": "pkg:maven/javax.mail/mail@RELEASE?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/javax.mail/mail@RELEASE?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "com.sun.mail",
+      "name": "javax.mail",
+      "version": "1.6.2",
+      "purl": "pkg:maven/com.sun.mail/javax.mail@1.6.2?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.sun.mail/javax.mail@1.6.2?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "com.qiniu",
+      "name": "qiniu-java-sdk",
+      "version": "7.4.0",
+      "purl": "pkg:maven/com.qiniu/qiniu-java-sdk@7.4.0?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/com.qiniu/qiniu-java-sdk@7.4.0?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-infrastructure/pom.xml"
+        }
+      ]
+    },
+    {
+      "group": "pub.developers",
+      "name": "forum-app",
+      "version": "0.0.1-SNAPSHOT",
+      "purl": "pkg:maven/pub.developers/forum-app@0.0.1-SNAPSHOT?type=jar",
+      "type": "library",
+      "bom-ref": "pkg:maven/pub.developers/forum-app@0.0.1-SNAPSHOT?type=jar",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 1,
+          "methods": [
+            {
+              "technique": "manifest-analysis",
+              "confidence": 1,
+              "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-facade/pom.xml"
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "SrcFile",
+          "value": "/home/dataset/rebuild1/Qbian61__forum-java/forum-facade/pom.xml"
+        }
+      ]
+    }
+  ],
+  "dependencies": []
+}

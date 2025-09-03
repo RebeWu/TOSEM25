@@ -1,0 +1,5104 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "9.0.8",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2024-01-31T11:39:24Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2024-01-31T11:15:08Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "questdb__questdb",
+    "reportDate" : "2024-10-24T11:32:55.350Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : false,
+    "fileName" : "benchmarks-8.1.1-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks-8.1.1-SNAPSHOT.jar",
+    "md5" : "2899b252606e357d337645fd7ee809a3",
+    "sha1" : "e04dbb287ae26a3cd7be6d4dd87f642a4c0f67d4",
+    "sha256" : "7702757c9138d1a84bd2aa6e95a441460a1cf1e3428bb78ddb079320eeb86e8b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jmh_generated"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH benchmarks for QuestDB"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jmh_generated"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH benchmarks for QuestDB"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "8.1.1-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.questdb/benchmarks@8.1.1-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.questdb/benchmarks@8.1.1-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: com.chrisnewland:jitwatch:1.1.5)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/com.chrisnewland/jitwatch/pom.xml",
+    "md5" : "ea85b315738e27c4f003e092e98e60e9",
+    "sha1" : "cc38f13221f919210e4935cfa61782d617b08566",
+    "sha256" : "9defbcb5987a6a41eb9be731c8339b32289d7d0dbe0475f15b1741bfd19c1330",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch Core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jitwatch"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.chrisnewland"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JITWatch Core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jitwatch-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.1.5"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.chrisnewland/jitwatch@1.1.5",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.chrisnewland/jitwatch@1.1.5?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: io.prometheus:simpleclient:0.10.0)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/io.prometheus/simpleclient/pom.xml",
+    "md5" : "61e48ad6e0b815e0c8ce95df3813b721",
+    "sha1" : "1719b8ad7591188a75207e24ec026432e3b8cf56",
+    "sha256" : "be867aab251bb39813eb0d74e4e225e7f18fb431b435076329cf523a6f82ae3a",
+    "description" : "\n        Core instrumentation library for the simpleclient.\n    ",
+    "license" : "The Apache Software License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "simpleclient"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brian.brazil@boxever.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brian-brazil"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brian Brazil"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.prometheus"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Prometheus Java Simpleclient"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "simpleclient"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brian.brazil@boxever.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brian-brazil"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brian Brazil"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.prometheus"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Prometheus Java Simpleclient"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.10.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.prometheus/simpleclient@0.10.0",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.prometheus/simpleclient@0.10.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:prometheus:prometheus:0.10.0:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aprometheus&cpe_product=cpe%3A%2F%3Aprometheus%3Aprometheus&cpe_version=cpe%3A%2F%3Aprometheus%3Aprometheus%3A0.10.0"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: io.prometheus:simpleclient_common:0.10.0)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/io.prometheus/simpleclient_common/pom.xml",
+    "md5" : "d20030c997aa8b15977482219b559a64",
+    "sha1" : "2508200d0391fe64a11ecfc018eb3fea1159da12",
+    "sha256" : "42449194af5815af51b7e0d72327ebfe3143a6dac9c3616fedaaa9454aa648eb",
+    "description" : "\n        Common code used by various modules of the Simpleclient. \n    ",
+    "license" : "The Apache Software License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "simpleclient_common"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brian.brazil@boxever.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brian-brazil"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brian Brazil"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.prometheus"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Prometheus Java Simpleclient Common"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "simpleclient_common"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brian.brazil@boxever.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brian-brazil"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brian Brazil"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.prometheus"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Prometheus Java Simpleclient Common"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "0.10.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.prometheus/simpleclient_common@0.10.0",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.prometheus/simpleclient_common@0.10.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:prometheus:prometheus:0.10.0:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aprometheus&cpe_product=cpe%3A%2F%3Aprometheus%3Aprometheus&cpe_version=cpe%3A%2F%3Aprometheus%3Aprometheus%3A0.10.0"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: net.sf.jopt-simple:jopt-simple:5.0.4)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/net.sf.jopt-simple/jopt-simple/pom.xml",
+    "md5" : "e96dd9bda28d263d6763a8449ae40cb4",
+    "sha1" : "c761a09cd9a4695b242c1fc35322d5b1659df7ed",
+    "sha256" : "6a67763b76afcd9c80b95e5c5e24782d18cc1b0e3d9b454ad3f8754c76b76815",
+    "description" : "A Java library for parsing command line options",
+    "license" : "The MIT License: http://www.opensource.org/licenses/mit-license.php",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jopt-simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "pholser@alumni.rice.edu"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pholser"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Paul Holser"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.sf.jopt-simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JOpt Simple"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://jopt-simple.github.io/jopt-simple"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jopt-simple"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "pholser@alumni.rice.edu"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pholser"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Paul Holser"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "net.sf.jopt-simple"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JOpt Simple"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://jopt-simple.github.io/jopt-simple"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "5.0.4"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/net.sf.jopt-simple/jopt-simple@5.0.4?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: org.apache.commons:commons-math3:3.2)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/org.apache.commons/commons-math3/pom.xml",
+    "md5" : "3e7f64b0b79d9abc84b5ffc8d7694fd2",
+    "sha1" : "7828e6c3b4118e5a2f8350db99e60a2be2e3ce29",
+    "sha256" : "2cd0db7bce370c1404025cc013c11f8fd49f3f3c340a6d2dcf99d363d7948a69",
+    "description" : "The Math project is a library of lightweight, self-contained mathematics and statistics components addressing the most common practical problems not immediately available in the Java programming language or commons-lang.",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "commons-math3"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "achou at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "billbarker at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brentworden at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "celestin at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "dimpbx at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "erans at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "gregs at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "j3322ptm at yahoo dot de"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "luc at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mdiggory at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mikl at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "psteitz at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "rdonkin at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tn at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tobrien at apache dot org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "achou"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "billbarker"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brentworden"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "celestin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "dimpbx"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "erans"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "gregs"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "luc"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mdiggory"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mikl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pietsch"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "psteitz"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "rdonkin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tn"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tobrien"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Albert Davidson Chou"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Bill Barker"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brent Worden"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Dimitri Pourbaix"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Gilles Sadowski"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Greg Sterijevski"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "J. Pietschmann"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Luc Maisonobe"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mark Diggory"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mikkel Meyer Andersen"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Phil Steitz"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Robert Burrell Donkin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "S&#233;bastien Brisard"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Thomas Neidhart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Tim O'Brien"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.commons"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Commons Math"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "commons-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://commons.apache.org/proper/commons-math/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "commons-math3"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "achou at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "billbarker at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "brentworden at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "celestin at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "dimpbx at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "erans at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "gregs at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "j3322ptm at yahoo dot de"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "luc at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mdiggory at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "mikl at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "psteitz at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "rdonkin at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tn at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tobrien at apache dot org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "achou"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "billbarker"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "brentworden"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "celestin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "dimpbx"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "erans"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "gregs"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "luc"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mdiggory"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "mikl"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "pietsch"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "psteitz"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "rdonkin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tn"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tobrien"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Albert Davidson Chou"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Bill Barker"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Brent Worden"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Dimitri Pourbaix"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Gilles Sadowski"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Greg Sterijevski"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "J. Pietschmann"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Luc Maisonobe"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mark Diggory"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Mikkel Meyer Andersen"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Phil Steitz"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Robert Burrell Donkin"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "S&#233;bastien Brisard"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Thomas Neidhart"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Tim O'Brien"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.commons"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Commons Math"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "commons-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://commons.apache.org/proper/commons-math/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-version",
+        "value" : "3.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "3.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.apache.commons/commons-math3@3.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.apache.commons/commons-math3@3.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: org.apache.logging.log4j:log4j-api:2.18.0)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/org.apache.logging.log4j/log4j-api/pom.xml",
+    "md5" : "05267b95ac9e63dfe0ba0bd3824196c3",
+    "sha1" : "02d87265c7f2e90d0d4435fc9b46657d6cee8d38",
+    "sha256" : "74a813d40322fa65779f7f6c0f6a81f43c61b018f316b0bdeeaba30ec6568cd8",
+    "description" : "The Apache Log4j API",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "log4j-api"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.logging.log4j"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Apache Log4j API"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "log4j"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "log4j-api"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.logging.log4j"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Apache Log4j API"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "log4j"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.18.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.apache.logging.log4j/log4j-api@2.18.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:apache:log4j:2.18.0:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aapache&cpe_product=cpe%3A%2F%3Aapache%3Alog4j&cpe_version=cpe%3A%2F%3Aapache%3Alog4j%3A2.18.0"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: org.apache.logging.log4j:log4j-core:2.18.0)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/org.apache.logging.log4j/log4j-core/pom.xml",
+    "md5" : "c093c3b28b89e1a57a29497ccc6e3cf3",
+    "sha1" : "7d0a59ef826d959270c7b0f6faba97e6e39c8f70",
+    "sha256" : "094b5f5f9dbcecbdaf1c940686b1d850c9de00ea0ea9eac1bce87185ec0dab7b",
+    "description" : "The Apache Log4j Implementation",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "log4j-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.logging.log4j"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Apache Log4j Core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "log4j"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "log4j-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.apache.logging.log4j"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Apache Log4j Core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "log4j"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.18.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.apache.logging.log4j/log4j-core@2.18.0",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.apache.logging.log4j/log4j-core@2.18.0?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:apache:log4j:2.18.0:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aapache&cpe_product=cpe%3A%2F%3Aapache%3Alog4j&cpe_version=cpe%3A%2F%3Aapache%3Alog4j%3A2.18.0"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar (shaded: org.openjdk.jmh:jmh-core:1.35)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/org.openjdk.jmh/jmh-core/pom.xml",
+    "md5" : "4234e4436c5600686fa9fd361b289865",
+    "sha1" : "ac2ee2036d71a3d35ffd0ff3fb3bd3967894d179",
+    "sha256" : "cbf68737362b26dd929adfe9c042fe7d1e1beeff35fa1827bb75e6e9ef10dea8",
+    "description" : "\n        The jmh is a Java harness for building, running, and analysing\n        nano/micro/macro benchmarks written in Java and other languages\n        targeting the JVM.\n    ",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jmh-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jmh"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH Core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Oracle"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://openjdk.java.net/"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jmh-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom (hint)",
+        "name" : "organization name",
+        "value" : "sun"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jmh-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.openjdk.jmh"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH Core"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Oracle"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://openjdk.java.net/"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "jmh-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.35"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.openjdk.jmh/jmh-core@1.35",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.openjdk.jmh/jmh-core@1.35?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar",
+    "md5" : "f363752e7225047c0de55205dda84c2d",
+    "sha1" : "91d33151eab07e8fb58a7d0be8497cbd5082db4c",
+    "sha256" : "34e94a0a17cb980d9e7c88eb6eca9ea4620cd2d6a4be2b2998d600073175f90f",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jmh"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "benchmarks"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH benchmarks for QuestDB"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "jmh"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "benchmarks"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "JMH benchmarks for QuestDB"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "8.1.1-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.questdb/benchmarks@8.1.1-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.questdb/benchmarks@8.1.1-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar: libquestdb.dll",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/io/questdb/bin/windows-x86-64/libquestdb.dll",
+    "md5" : "08c7e8506440bd0ffb0f5d225e3d791f",
+    "sha1" : "56964bee85f681bb839fc4ffec503e15e47aeec4",
+    "sha256" : "10e4a8aeb18733850811e545f0ca45c4ba8bb5cca10fe19c858338df5b3be9ce",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "libquestdb.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/src/main/resources/io/questdb/bin/windows-x86-64/libquestdb.dll",
+      "sha256" : "10e4a8aeb18733850811e545f0ca45c4ba8bb5cca10fe19c858338df5b3be9ce",
+      "sha1" : "56964bee85f681bb839fc4ffec503e15e47aeec4",
+      "md5" : "08c7e8506440bd0ffb0f5d225e3d791f"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "libquestdb.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/target/classes/io/questdb/bin/windows-x86-64/libquestdb.dll",
+      "sha256" : "10e4a8aeb18733850811e545f0ca45c4ba8bb5cca10fe19c858338df5b3be9ce",
+      "sha1" : "56964bee85f681bb839fc4ffec503e15e47aeec4",
+      "md5" : "08c7e8506440bd0ffb0f5d225e3d791f"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "questdb-8.1.1-SNAPSHOT.jar: libquestdb.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/target/questdb-8.1.1-SNAPSHOT.jar/io/questdb/bin/windows-x86-64/libquestdb.dll",
+      "sha256" : "10e4a8aeb18733850811e545f0ca45c4ba8bb5cca10fe19c858338df5b3be9ce",
+      "sha1" : "56964bee85f681bb839fc4ffec503e15e47aeec4",
+      "md5" : "08c7e8506440bd0ffb0f5d225e3d791f"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "utils-8.1.1-SNAPSHOT.jar: libquestdb.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/utils/target/utils-8.1.1-SNAPSHOT.jar/io/questdb/bin/windows-x86-64/libquestdb.dll",
+      "sha256" : "10e4a8aeb18733850811e545f0ca45c4ba8bb5cca10fe19c858338df5b3be9ce",
+      "sha1" : "56964bee85f681bb839fc4ffec503e15e47aeec4",
+      "md5" : "08c7e8506440bd0ffb0f5d225e3d791f"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "libquestdb"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "libquestdb"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar: questdbr.dll",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/io/questdb/bin/windows-x86-64/questdbr.dll",
+    "md5" : "4625bb7e386d99cd84c6cb35a2dc78de",
+    "sha1" : "f19468fea47ffdea097422a7cb9ce0b95bffee68",
+    "sha256" : "6ca4003a2996ae8c0b58cddd3748d8d0896e82c63832da8c5f5f0234f4827d9d",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "questdb-8.1.1-SNAPSHOT.jar: questdbr.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/target/questdb-8.1.1-SNAPSHOT.jar/io/questdb/bin/windows-x86-64/questdbr.dll",
+      "sha256" : "6ca4003a2996ae8c0b58cddd3748d8d0896e82c63832da8c5f5f0234f4827d9d",
+      "sha1" : "f19468fea47ffdea097422a7cb9ce0b95bffee68",
+      "md5" : "4625bb7e386d99cd84c6cb35a2dc78de"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "questdbr.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/src/main/resources/io/questdb/bin/windows-x86-64/questdbr.dll",
+      "sha256" : "6ca4003a2996ae8c0b58cddd3748d8d0896e82c63832da8c5f5f0234f4827d9d",
+      "sha1" : "f19468fea47ffdea097422a7cb9ce0b95bffee68",
+      "md5" : "4625bb7e386d99cd84c6cb35a2dc78de"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "questdbr.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/target/classes/io/questdb/bin/windows-x86-64/questdbr.dll",
+      "sha256" : "6ca4003a2996ae8c0b58cddd3748d8d0896e82c63832da8c5f5f0234f4827d9d",
+      "sha1" : "f19468fea47ffdea097422a7cb9ce0b95bffee68",
+      "md5" : "4625bb7e386d99cd84c6cb35a2dc78de"
+    }, {
+      "isVirtual" : false,
+      "fileName" : "utils-8.1.1-SNAPSHOT.jar: questdbr.dll",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/utils/target/utils-8.1.1-SNAPSHOT.jar/io/questdb/bin/windows-x86-64/questdbr.dll",
+      "sha256" : "6ca4003a2996ae8c0b58cddd3748d8d0896e82c63832da8c5f5f0234f4827d9d",
+      "sha1" : "f19468fea47ffdea097422a7cb9ce0b95bffee68",
+      "md5" : "4625bb7e386d99cd84c6cb35a2dc78de"
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "questdbr"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "questdbr"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "benchmarks.jar: run.js",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/examples/run.js",
+    "md5" : "5326d00353515cf27fb2b11e6d794ee4",
+    "sha1" : "eb117534e54ecfccd3aebd1d595d4cd822af746e",
+    "sha256" : "7574c278d35a29cb41acbeff7cdbc9bbe0e843ccd405418fdca55863a4df44e4",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "compat-8.1.1-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/compat/target/compat-8.1.1-SNAPSHOT.jar",
+    "md5" : "4cb4391f2d8646f066994559f7d9abc4",
+    "sha1" : "1ecfca670b8591460a238e67d2108a6a0d64d783",
+    "sha256" : "c42b39db715f566af15ed3218e7ee96acdd6a67bd303f6479d5d2a83bd229617",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "compat"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "compat"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Compatibility tests for QuestDB"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "compat"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "compat"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Compatibility tests for QuestDB"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "8.1.1-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.questdb/compat@8.1.1-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.questdb/compat@8.1.1-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: ch.qos.logback:logback-classic:1.2.3)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/ch.qos.logback/logback-classic/pom.xml",
+    "md5" : "0703e3a2583a976219f9703f9c86d343",
+    "sha1" : "bc627b0345626c9dfa55eac703602c3a7846950b",
+    "sha256" : "a051eb1a2548b93c99abca8eb71d5c75d2ff06976682960348124bc4901a5315",
+    "description" : "logback-classic module",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "benchmarks.jar (shaded: ch.qos.logback:logback-classic:1.2.3)",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/ch.qos.logback/logback-classic/pom.xml",
+      "sha256" : "a051eb1a2548b93c99abca8eb71d5c75d2ff06976682960348124bc4901a5315",
+      "sha1" : "bc627b0345626c9dfa55eac703602c3a7846950b",
+      "md5" : "0703e3a2583a976219f9703f9c86d343",
+      "packageIds" : [ {
+        "id" : "pkg:maven/ch.qos.logback/logback-classic@1.2.3",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/ch.qos.logback/logback-classic@1.2.3?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "logback-classic"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "ch.qos.logback"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Logback Classic Module"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "logback-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "logback-classic"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "ch.qos.logback"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Logback Classic Module"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "logback-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.2.3"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/ch.qos.logback/logback-classic@1.2.3",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/ch.qos.logback/logback-classic@1.2.3?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:qos:logback:1.2.3:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aqos&cpe_product=cpe%3A%2F%3Aqos%3Alogback&cpe_version=cpe%3A%2F%3Aqos%3Alogback%3A1.2.3"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-6378",
+      "severity" : "HIGH",
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "A serialization vulnerability in logback receiver component part of \nlogback version 1.4.11 allows an attacker to mount a Denial-Of-Service \nattack by sending poisoned data.\n\n",
+      "notes" : "",
+      "references" : [ {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2023-6378?component-type=maven&component-name=ch.qos.logback%2Flogback-classic&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2023-6378] CWE-502: Deserialization of Untrusted Data"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2023-6378",
+        "name" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2023-6378"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://logback.qos.ch/news.html#1.3.12",
+        "name" : "https://logback.qos.ch/news.html#1.3.12"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://logback.qos.ch/news.html#1.3.12",
+        "name" : "RELEASE_NOTES"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://github.com/advisories/GHSA-vmq6-5m68-f53m",
+        "name" : "https://github.com/advisories/GHSA-vmq6-5m68-f53m"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionStartIncluding" : "1.2.0",
+          "versionEndExcluding" : "1.2.13"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "1.3.0",
+          "versionEndExcluding" : "1.3.12"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "1.4.0",
+          "versionEndExcluding" : "1.4.12"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2021-42550",
+      "severity" : "MEDIUM",
+      "cvssv2" : {
+        "score" : 8.5,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "MEDIUM",
+        "authenticationr" : "SINGLE",
+        "confidentialityImpact" : "COMPLETE",
+        "integrityImpact" : "COMPLETE",
+        "availabilityImpact" : "COMPLETE",
+        "severity" : "HIGH",
+        "version" : "2.0",
+        "exploitabilityScore" : "6.8",
+        "impactScore" : "10.0"
+      },
+      "cvssv3" : {
+        "baseScore" : 6.6,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "HIGH",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "MEDIUM",
+        "exploitabilityScore" : "0.7",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "In logback version 1.2.7 and prior versions, an attacker with the required privileges to edit configurations files could craft a malicious configuration allowing to execute arbitrary code loaded from LDAP servers.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://jira.qos.ch/browse/LOGBACK-1591",
+        "name" : "EXPLOIT,ISSUE_TRACKING,PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "http://packetstormsecurity.com/files/167794/Open-Xchange-App-Suite-7.10.x-Cross-Site-Scripting-Command-Injection.html",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2021-42550?component-type=maven&component-name=ch.qos.logback%2Flogback-classic&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2021-42550] CWE-502: Deserialization of Untrusted Data"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "http://logback.qos.ch/news.html",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://github.com/cn-panda/logbackRceDemo",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://security.netapp.com/advisory/ntap-20211229-0001/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://cert-portal.siemens.com/productcert/pdf/ssa-371761.pdf",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://jira.qos.ch/browse/LOGBACK-1591",
+        "name" : "https://jira.qos.ch/browse/LOGBACK-1591"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "http://seclists.org/fulldisclosure/2022/Jul/11",
+        "name" : "MAILING_LIST,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:cloud_manager:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:service_level_manager:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:snap_creator_framework:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndIncluding" : "1.2.7"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha0:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha1:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha10:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha2:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha3:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha4:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha5:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha6:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha7:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha8:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha9:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:redhat:satellite:6.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:siemens:sinec_nms:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "1.0.3"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: ch.qos.logback:logback-core:1.2.3)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/ch.qos.logback/logback-core/pom.xml",
+    "md5" : "b3162fcaaf3a26bc46fd79258bd6d151",
+    "sha1" : "a8d536fbd395b033310f686c4085eec5d6099b0f",
+    "sha256" : "df4d7181ec51655baaaab067971180d7681643ddd274139f0c3078dba14e97e0",
+    "description" : "logback-core module",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "benchmarks.jar (shaded: ch.qos.logback:logback-core:1.2.3)",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/ch.qos.logback/logback-core/pom.xml",
+      "sha256" : "df4d7181ec51655baaaab067971180d7681643ddd274139f0c3078dba14e97e0",
+      "sha1" : "a8d536fbd395b033310f686c4085eec5d6099b0f",
+      "md5" : "b3162fcaaf3a26bc46fd79258bd6d151",
+      "packageIds" : [ {
+        "id" : "pkg:maven/ch.qos.logback/logback-core@1.2.3",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/ch.qos.logback/logback-core@1.2.3?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "logback-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "ch.qos.logback"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Logback Core Module"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "logback-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "logback-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "ch.qos.logback"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Logback Core Module"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "logback-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.2.3"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/ch.qos.logback/logback-core@1.2.3",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/ch.qos.logback/logback-core@1.2.3?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:qos:logback:1.2.3:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aqos&cpe_product=cpe%3A%2F%3Aqos%3Alogback&cpe_version=cpe%3A%2F%3Aqos%3Alogback%3A1.2.3"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2023-6378",
+      "severity" : "HIGH",
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "A serialization vulnerability in logback receiver component part of \nlogback version 1.4.11 allows an attacker to mount a Denial-Of-Service \nattack by sending poisoned data.\n\n",
+      "notes" : "",
+      "references" : [ {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2023-6378?component-type=maven&component-name=ch.qos.logback%2Flogback-core&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2023-6378] CWE-502: Deserialization of Untrusted Data"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2023-6378",
+        "name" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2023-6378"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2023-6378?component-type=maven&component-name=ch.qos.logback%2Flogback-classic&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2023-6378] CWE-502: Deserialization of Untrusted Data"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://logback.qos.ch/news.html#1.3.12",
+        "name" : "https://logback.qos.ch/news.html#1.3.12"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://logback.qos.ch/news.html#1.3.12",
+        "name" : "RELEASE_NOTES"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://github.com/advisories/GHSA-vmq6-5m68-f53m",
+        "name" : "https://github.com/advisories/GHSA-vmq6-5m68-f53m"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionStartIncluding" : "1.2.0",
+          "versionEndExcluding" : "1.2.13"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "1.3.0",
+          "versionEndExcluding" : "1.3.12"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "1.4.0",
+          "versionEndExcluding" : "1.4.12"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2021-42550",
+      "severity" : "MEDIUM",
+      "cvssv2" : {
+        "score" : 8.5,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "MEDIUM",
+        "authenticationr" : "SINGLE",
+        "confidentialityImpact" : "COMPLETE",
+        "integrityImpact" : "COMPLETE",
+        "availabilityImpact" : "COMPLETE",
+        "severity" : "HIGH",
+        "version" : "2.0",
+        "exploitabilityScore" : "6.8",
+        "impactScore" : "10.0"
+      },
+      "cvssv3" : {
+        "baseScore" : 6.6,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "HIGH",
+        "privilegesRequired" : "HIGH",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "MEDIUM",
+        "exploitabilityScore" : "0.7",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "In logback version 1.2.7 and prior versions, an attacker with the required privileges to edit configurations files could craft a malicious configuration allowing to execute arbitrary code loaded from LDAP servers.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://jira.qos.ch/browse/LOGBACK-1591",
+        "name" : "EXPLOIT,ISSUE_TRACKING,PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "http://packetstormsecurity.com/files/167794/Open-Xchange-App-Suite-7.10.x-Cross-Site-Scripting-Command-Injection.html",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2021-42550?component-type=maven&component-name=ch.qos.logback%2Flogback-classic&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2021-42550] CWE-502: Deserialization of Untrusted Data"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "http://logback.qos.ch/news.html",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://github.com/cn-panda/logbackRceDemo",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://security.netapp.com/advisory/ntap-20211229-0001/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2021-42550?component-type=maven&component-name=ch.qos.logback%2Flogback-core&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2021-42550] CWE-502: Deserialization of Untrusted Data"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "https://cert-portal.siemens.com/productcert/pdf/ssa-371761.pdf",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://jira.qos.ch/browse/LOGBACK-1591",
+        "name" : "https://jira.qos.ch/browse/LOGBACK-1591"
+      }, {
+        "source" : "vulnerability@ncsc.ch",
+        "url" : "http://seclists.org/fulldisclosure/2022/Jul/11",
+        "name" : "MAILING_LIST,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:cloud_manager:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:service_level_manager:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:snap_creator_framework:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndIncluding" : "1.2.7"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha0:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha1:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha10:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha2:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha3:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha4:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha5:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha6:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha7:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha8:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:qos:logback:1.3.0:alpha9:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:redhat:satellite:6.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:siemens:sinec_nms:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "1.0.3"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: com.google.code.gson:gson:2.8.5)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/com.google.code.gson/gson/pom.xml",
+    "md5" : "513c30c3b385f63f2c4575d9e29dc071",
+    "sha1" : "2c18fa1082aa1c422aece88244c084be50c76500",
+    "sha256" : "b8308557a7fccc92d9fe7c8cd0599258b361285d2ecde7689eda98843255a092",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.google.code.gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "gson-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "gson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.google.code.gson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Gson"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "gson-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.8.5"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.google.code.gson/gson@2.8.5",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.google.code.gson/gson@2.8.5?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:google:gson:2.8.5:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Agoogle&cpe_product=cpe%3A%2F%3Agoogle%3Agson&cpe_version=cpe%3A%2F%3Agoogle%3Agson%3A2.8.5"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2022-25647",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.0,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "10.0",
+        "impactScore" : "2.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-502" ],
+      "description" : "The package com.google.code.gson:gson before 2.8.9 are vulnerable to Deserialization of Untrusted Data via the writeReplace() method in internal classes, which may lead to DoS attacks.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "report@snyk.io",
+        "url" : "https://www.oracle.com/security-alerts/cpujul2022.html",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://www.debian.org/security/2022/dsa-5227",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://github.com/google/gson/pull/1991",
+        "name" : "https://github.com/google/gson/pull/1991"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://lists.debian.org/debian-lts-announce/2022/05/msg00015.html",
+        "name" : "MAILING_LIST,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://github.com/google/gson/pull/1991/commits",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://lists.debian.org/debian-lts-announce/2022/09/msg00009.html",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://security.netapp.com/advisory/ntap-20220901-0009/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://snyk.io/vuln/SNYK-JAVA-COMGOOGLECODEGSON-1730327",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "report@snyk.io",
+        "url" : "https://github.com/google/gson/pull/1991",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2022-25647?component-type=maven&component-name=com.google.code.gson%2Fgson&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2022-25647] CWE-502: Deserialization of Untrusted Data"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:google:gson:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionStartIncluding" : "2.2.3",
+          "versionEndExcluding" : "2.8.9"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:active_iq_unified_manager:-:*:*:*:*:linux:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:active_iq_unified_manager:-:*:*:*:*:vmware_vsphere:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:active_iq_unified_manager:-:*:*:*:*:windows:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:financial_services_crime_and_compliance_management_studio:8.0.8.2.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:financial_services_crime_and_compliance_management_studio:8.0.8.3.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:graalvm:20.3.6:*:*:*:enterprise:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:graalvm:21.3.2:*:*:*:enterprise:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:graalvm:22.1.0:*:*:*:enterprise:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:retail_order_broker:18.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:retail_order_broker:19.1:*:*:*:*:*:*:*"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: com.naver.nid:cover-checker-cobertura:1.4.2)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/com.naver.nid/cover-checker-cobertura/pom.xml",
+    "md5" : "ae65c4251f1b64560dee04355be71ecf",
+    "sha1" : "857dcafd894fd87cbee9443dc791cb7e0640da91",
+    "sha256" : "878a952457f08d236f22d7bf5b4e570424163576f661ba7849049636aef95e97",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-cobertura"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-cobertura"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.naver.nid/cover-checker-cobertura@1.4.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.naver.nid/cover-checker-cobertura@1.4.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: com.naver.nid:cover-checker-core:1.4.2)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/com.naver.nid/cover-checker-core/pom.xml",
+    "md5" : "176cd5de2e77d9c1ea2e6e87a65675ba",
+    "sha1" : "5577873f593305709d37e5af1ce450032ca24099",
+    "sha256" : "dc53905631be70380f0be5a14437b1058cc28471c0f938f4c8b7f00c72c7f83b",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.naver.nid/cover-checker-core@1.4.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.naver.nid/cover-checker-core@1.4.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: com.naver.nid:cover-checker-github:1.4.2)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/com.naver.nid/cover-checker-github/pom.xml",
+    "md5" : "1e96bb335f503022a58e5b7f66084609",
+    "sha1" : "ab7cde276eadb990def90968a047541ae686c8a4",
+    "sha256" : "a4728752362a02ff92708c5b9b04afb8d93b7b7483042968b3c17e5c9e62bbfd",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-github"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-github"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.naver.nid/cover-checker-github@1.4.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.naver.nid/cover-checker-github@1.4.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: com.naver.nid:cover-checker-jacoco:1.4.2)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/com.naver.nid/cover-checker-jacoco/pom.xml",
+    "md5" : "0a57456a705df14446e1c4da9aa1d328",
+    "sha1" : "7c2e00dab536034bf5bfc0f6b541d5fa1809687f",
+    "sha256" : "fd4f2a7d55c52e078f248db70aeb4b7116d67825a4e29e7286f8b9e06dc84be2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-jacoco"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-jacoco"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.naver.nid/cover-checker-jacoco@1.4.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.naver.nid/cover-checker-jacoco@1.4.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: commons-cli:commons-cli:1.4)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/commons-cli/commons-cli/pom.xml",
+    "md5" : "8472b782b07f1c3770f74204a58eb417",
+    "sha1" : "c5aed4264ff37247043f6dcb6613d994ea7f8473",
+    "sha256" : "f589bf30a98dc7497410b8eb8d86a167637577ac55cd5dd30cc4b57dbbc6f893",
+    "description" : "\n    Apache Commons CLI provides a simple API for presenting, processing and validating a command line interface.\n  ",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "commons-cli"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "bob@werken.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "ebourg@apache.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "jbjk@mac.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "jstrachan@apache.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "roxspring@imapmail.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tn@apache.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "bob"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "ebourg"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "jkeyes"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "jstrachan"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "roxspring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tn"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Bob McWhirter"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Emmanuel Bourg"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "James Strachan"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "John Keyes"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Rob Oxspring"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Thomas Neidhart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Ariane Software"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Indigo Stone"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "integral Source"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "SpiritSoft, Inc."
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Werken"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "commons-cli"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Apache Commons CLI"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "commons-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-groupid",
+        "value" : "org.apache.commons"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://commons.apache.org/proper/commons-cli/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "commons-cli"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "bob@werken.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "ebourg@apache.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "jbjk@mac.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "jstrachan@apache.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "roxspring@imapmail.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "tn@apache.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "bob"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "ebourg"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "jkeyes"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "jstrachan"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "roxspring"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "tn"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Bob McWhirter"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Emmanuel Bourg"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "James Strachan"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "John Keyes"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Rob Oxspring"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Thomas Neidhart"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Ariane Software"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Indigo Stone"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "integral Source"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "SpiritSoft, Inc."
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "Werken"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "commons-cli"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Apache Commons CLI"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "commons-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-groupid",
+        "value" : "org.apache.commons"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://commons.apache.org/proper/commons-cli/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-version",
+        "value" : "1.4"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/commons-cli/commons-cli@1.4",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/commons-cli/commons-cli@1.4?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: ognl:ognl:3.1.12)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/ognl/ognl/pom.xml",
+    "md5" : "ae121b6e63dabf610898d2b795679160",
+    "sha1" : "b439754e6aa49daf2c4fd88fee664c1dc88037f3",
+    "sha256" : "4a2507e04f978c17ac66423a06f69ef8ba9283f0c8dccaf6016d043a62ed3530",
+    "description" : "OGNL - Object Graph Navigation Library",
+    "license" : "The Apache Software License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "ognl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "lukaszlenart@apache.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "lukaszlenart"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "ognl"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "OGNL - Object Graph Navigation Library"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "OpenSymphony"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://www.opensymphony.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://ognl.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "ognl"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "lukaszlenart@apache.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "lukaszlenart"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "ognl"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "OGNL - Object Graph Navigation Library"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "OpenSymphony"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://www.opensymphony.com"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://ognl.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "3.1.12"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/ognl/ognl@3.1.12",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/ognl/ognl@3.1.12?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:ognl_project:ognl:3.1.12:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aognl_project&cpe_product=cpe%3A%2F%3Aognl_project%3Aognl&cpe_version=cpe%3A%2F%3Aognl_project%3Aognl%3A3.1.12"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: org.eclipse.mylyn.github:org.eclipse.egit.github.core:5.4.0.201905081430-m2)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/org.eclipse.mylyn.github/org.eclipse.egit.github.core/pom.xml",
+    "md5" : "2811a43cd7826363fb6e9e9041f38683",
+    "sha1" : "14cc310dbe79a7bc1d24a7902ebc2501518b0204",
+    "sha256" : "2f734c5aff91318f7373cad7696ae1f1eed6426a9c29f0675dce62cbdd696638",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "eclipse.egit.github.core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.eclipse.mylyn.github"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Eclipse EGit GitHub API Core"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "github-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "eclipse.egit.github.core"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.eclipse.mylyn.github"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Eclipse EGit GitHub API Core"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "github-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "5.4.0.201905081430-m2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.eclipse.mylyn.github/org.eclipse.egit.github.core@5.4.0.201905081430-m2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.eclipse.mylyn.github/org.eclipse.egit.github.core@5.4.0.201905081430-m2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:eclipse:egit:5.4.0.201905081430:m2:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Aeclipse&cpe_product=cpe%3A%2F%3Aeclipse%3Aegit&cpe_version=cpe%3A%2F%3Aeclipse%3Aegit%3A5.4.0.201905081430"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2014-9390",
+      "severity" : "CRITICAL",
+      "cvssv2" : {
+        "score" : 7.5,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "HIGH",
+        "version" : "2.0",
+        "exploitabilityScore" : "10.0",
+        "impactScore" : "6.4"
+      },
+      "cvssv3" : {
+        "baseScore" : 9.8,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "HIGH",
+        "integrityImpact" : "HIGH",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "CRITICAL",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "5.9",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-20" ],
+      "description" : "Git before 1.8.5.6, 1.9.x before 1.9.5, 2.0.x before 2.0.5, 2.1.x before 2.1.4, and 2.2.x before 2.2.1 on Windows and OS X; Mercurial before 3.2.3 on Windows and OS X; Apple Xcode before 6.2 beta 3; mine all versions before 08-12-2014; libgit2 all versions up to 0.21.2; Egit all versions before 08-12-2014; and JGit all versions before 08-12-2014 allow remote Git servers to execute arbitrary commands via a tree containing a crafted .git/config file with (1) an ignorable Unicode codepoint, (2) a git~1/config representation, or (3) mixed case that is improperly handled on a case-insensitive filesystem.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "http://mercurial.selenic.com/wiki/WhatsNew",
+        "name" : "RELEASE_NOTES,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "http://git-blame.blogspot.com/2014/12/git-1856-195-205-214-and-221-and.html",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "http://securitytracker.com/id?1031404",
+        "name" : "THIRD_PARTY_ADVISORY,VDB_ENTRY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "http://support.apple.com/kb/HT204147",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/libgit2/libgit2/commit/928429c5c96a701bcbcafacb2421a82602b36915",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://news.ycombinator.com/item?id=8769667",
+        "name" : "ISSUE_TRACKING,PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://libgit2.org/security/",
+        "name" : "PRODUCT"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "http://article.gmane.org/gmane.linux.kernel/1853266",
+        "name" : "BROKEN_LINK"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "https://github.com/blog/1938-git-client-vulnerability-announced",
+        "name" : "VENDOR_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:apple:xcode:*:*:*:*:*:*:*:*",
+          "versionEndIncluding" : "6.1.1"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:apple:xcode:6.2:-:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:apple:xcode:6.2:beta_2:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:eclipse:egit:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "08-12-2014"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:eclipse:jgit:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "3.4.2"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:eclipse:jgit:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "3.5.0",
+          "versionEndExcluding" : "3.5.3"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "1.8.5.6"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "1.9.0",
+          "versionEndExcluding" : "1.9.5"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "2.0.0",
+          "versionEndExcluding" : "2.0.5"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "2.1.0",
+          "versionEndExcluding" : "2.1.4"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:git-scm:git:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "2.2.0",
+          "versionEndExcluding" : "2.2.1"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:libgit2:libgit2:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "0.21.3"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:mercurial:mercurial:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "3.2.3"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: org.javassist:javassist:3.20.0-GA)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/org.javassist/javassist/pom.xml",
+    "md5" : "22f71cba1b0b5b0e42c350a587426b9a",
+    "sha1" : "9f7a4893d0a08a4ccf3bc59ea61b075035ef429d",
+    "sha256" : "c588a6571150b118a5cdf0ed9255756abb66c8a5ceda62693fe1d718d983e7f3",
+    "description" : "\n  \tJavassist (JAVA programming ASSISTant) makes Java bytecode manipulation\n    simple.  It is a class library for editing bytecodes in Java.\n  ",
+    "license" : "MPL 1.1: http://www.mozilla.org/MPL/MPL-1.1.html\nLGPL 2.1: http://www.gnu.org/licenses/lgpl-2.1.html\nApache License 2.0: http://www.apache.org/licenses/",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "javassist"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "adinn@redhat.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "chiba@javassist.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "kabir.khan@jboss.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "smarlow@redhat.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "adinn"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "chiba"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "kabir.khan@jboss.com"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "scottmarlow"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Andrew Dinn"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Kabir Khan"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Scott Marlow"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Shigeru Chiba"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "JBoss"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "The Javassist Project"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "http://www.javassist.org/"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "http://www.jboss.org/"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.javassist"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Javassist"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Shigeru Chiba, www.javassist.org"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.javassist.org/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "javassist"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "adinn@redhat.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "chiba@javassist.org"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "kabir.khan@jboss.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "smarlow@redhat.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "adinn"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "chiba"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "kabir.khan@jboss.com"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "scottmarlow"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Andrew Dinn"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Kabir Khan"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Scott Marlow"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Shigeru Chiba"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "JBoss"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org",
+        "value" : "The Javassist Project"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "http://www.javassist.org/"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer org URL",
+        "value" : "http://www.jboss.org/"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.javassist"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Javassist"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Shigeru Chiba, www.javassist.org"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.javassist.org/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "3.20.0-GA"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.javassist/javassist@3.20.0-GA",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.javassist/javassist@3.20.0-GA?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: org.jsoup:jsoup:1.11.3)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/org.jsoup/jsoup/pom.xml",
+    "md5" : "69d5c6f8d4b89020a15ac984f55b4761",
+    "sha1" : "0adf4b6abe306af443469df2a4ed4f201529cd37",
+    "sha256" : "2ab5d27158fb407508a72e3f67af212b92e9916cd3e3b5f02b7bc76c010fb26e",
+    "description" : "jsoup is a Java library for working with real-world HTML. It provides a very convenient API for extracting and manipulating data, using the best of DOM, CSS, and jquery-like methods. jsoup implements the WHATWG HTML5 specification, and parses HTML to the same DOM as modern browsers do.",
+    "license" : "The MIT License: https://jsoup.org/license",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jsoup"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "jonathan@hedley.net"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "jhy"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Jonathan Hedley"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.jsoup"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "jsoup Java HTML Parser"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Jonathan Hedley"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://jonathanhedley.com/"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://jsoup.org/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "jsoup"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "jonathan@hedley.net"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer id",
+        "value" : "jhy"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "Jonathan Hedley"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.jsoup"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "jsoup Java HTML Parser"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization name",
+        "value" : "Jonathan Hedley"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "organization url",
+        "value" : "http://jonathanhedley.com/"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://jsoup.org/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.11.3"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.jsoup/jsoup@1.11.3",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.jsoup/jsoup@1.11.3?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:jsoup:jsoup:1.11.3:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Ajsoup&cpe_product=cpe%3A%2F%3Ajsoup%3Ajsoup&cpe_version=cpe%3A%2F%3Ajsoup%3Ajsoup%3A1.11.3"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2021-37714",
+      "severity" : "HIGH",
+      "cvssv2" : {
+        "score" : 5.0,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "LOW",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "PARTIAL",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "10.0",
+        "impactScore" : "2.9"
+      },
+      "cvssv3" : {
+        "baseScore" : 7.5,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "NONE",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "HIGH",
+        "baseSeverity" : "HIGH",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "3.6",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-248", "CWE-835" ],
+      "description" : "jsoup is a Java library for working with HTML. Those using jsoup versions prior to 1.14.2 to parse untrusted HTML or XML may be vulnerable to DOS attacks. If the parser is run on user supplied input, an attacker may supply content that causes the parser to get stuck (loop indefinitely until cancelled), to complete more slowly than usual, or to throw an unexpected exception. This effect may support a denial of service attack. The issue is patched in version 1.14.2. There are a few available workarounds. Users may rate limit input parsing, limit the size of inputs based on system resources, and/or implement thread watchdogs to cap and timeout parse runtimes.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.apache.org/thread.html/r97404676a5cf591988faedb887d64e278f522adcaa823d89ca69defe%40%3Cnotifications.james.apache.org%3E"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://www.oracle.com/security-alerts/cpujul2022.html",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://www.oracle.com/security-alerts/cpuapr2022.html",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.apache.org/thread.html/r215009dbf7467a9f6506d0c0024cb36cad30071010e62c9352cfaaf0%40%3Cissues.maven.apache.org%3E"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.apache.org/thread.html/r3d71f18adb78e50f626dde689161ca63d3b7491bd9718fcddfaecba7%40%3Cissues.maven.apache.org%3E"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://security.netapp.com/advisory/ntap-20220210-0022/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.apache.org/thread.html/r377b93d79817ce649e9e68b3456e6f499747ef1643fa987b342e082e%40%3Cissues.maven.apache.org%3E"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://www.oracle.com/security-alerts/cpujan2022.html",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2021-37714?component-type=maven&component-name=org.jsoup%2Fjsoup&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2021-37714] CWE-248: Uncaught Exception"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.apache.org/thread.html/r685c5235235ad0c26e86d0ee987fb802c9675de6081dbf0516464e0b%40%3Cnotifications.james.apache.org%3E"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-37714",
+        "name" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-37714"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://jsoup.org/news/release-1.14.1",
+        "name" : "RELEASE_NOTES,VENDOR_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://jsoup.org/news/release-1.14.2",
+        "name" : "RELEASE_NOTES,VENDOR_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.apache.org/thread.html/r50e9c9466c592ca9d707a5dea549524d19e3287da08d8392f643960e%40%3Cissues.maven.apache.org%3E"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://lists.apache.org/thread.html/rc3354080fc67fb50b45b3c2d12dc4ca2a3c1c78dad3d3ba012c038aa%40%3Cnotifications.james.apache.org%3E"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://github.com/jhy/jsoup/security/advisories/GHSA-m72m-mhq2-9p6c",
+        "name" : "https://github.com/jhy/jsoup/security/advisories/GHSA-m72m-mhq2-9p6c"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/jhy/jsoup/security/advisories/GHSA-m72m-mhq2-9p6c",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:jsoup:jsoup:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "1.14.2"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:management_services_for_element_software_and_netapp_hci:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:banking_trade_finance:14.5:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:banking_treasury_management:14.5:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:business_process_management_suite:12.2.1.3.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:business_process_management_suite:12.2.1.4.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:financial_services_crime_and_compliance_management_studio:8.0.8.2.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:financial_services_crime_and_compliance_management_studio:8.0.8.3.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:flexcube_universal_banking:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "14.0.0",
+          "versionEndIncluding" : "14.3.0"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:flexcube_universal_banking:14.5:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:hospitality_token_proxy_service:19.2:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:middleware_common_libraries_and_tools:12.2.1.3.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:middleware_common_libraries_and_tools:12.2.1.4.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:peoplesoft_enterprise_peopletools:8.58:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:peoplesoft_enterprise_peopletools:8.59:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:primavera_unifier:20.12:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:primavera_unifier:21.12:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:retail_customer_management_and_segmentation_foundation:*:*:*:*:*:*:*:*",
+          "versionStartIncluding" : "17.0",
+          "versionEndIncluding" : "19.0"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:stream_analytics:*:*:*:*:*:*:*:*",
+          "versionEndExcluding" : "19.1.0.0.6.4"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:stream_analytics:19c:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:webcenter_portal:12.2.1.3.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:oracle:webcenter_portal:12.2.1.4.0:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:quarkus:quarkus:*:*:*:*:*:*:*:*",
+          "versionEndIncluding" : "2.2.3"
+        }
+      } ]
+    }, {
+      "source" : "NVD",
+      "name" : "CVE-2022-36033",
+      "severity" : "MEDIUM",
+      "cvssv3" : {
+        "baseScore" : 6.1,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "REQUIRED",
+        "scope" : "CHANGED",
+        "confidentialityImpact" : "LOW",
+        "integrityImpact" : "LOW",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "MEDIUM",
+        "exploitabilityScore" : "2.8",
+        "impactScore" : "2.7",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-79", "CWE-87" ],
+      "description" : "jsoup is a Java HTML parser, built for HTML editing, cleaning, scraping, and cross-site scripting (XSS) safety. jsoup may incorrectly sanitize HTML including `javascript:` URL expressions, which could allow XSS attacks when a reader subsequently clicks that link. If the non-default `SafeList.preserveRelativeLinks` option is enabled, HTML including `javascript:` URLs that have been crafted with control characters will not be sanitized. If the site that this HTML is published on does not set a Content Security Policy, an XSS attack is then possible. This issue is patched in jsoup 1.15.3. Users should upgrade to this version. Additionally, as the unsanitized input may have been persisted, old content should be cleaned again using the updated version. To remediate this issue without immediately upgrading: - disable `SafeList.preserveRelativeLinks`, which will rewrite input URLs as absolute URLs - ensure an appropriate [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) is defined. (This should be used regardless of upgrading, as a defence-in-depth best practice.)",
+      "notes" : "",
+      "references" : [ {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/jhy/jsoup/security/advisories/GHSA-gp7f-rwcx-9369",
+        "name" : "EXPLOIT,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://jsoup.org/news/release-1.15.3",
+        "name" : "RELEASE_NOTES,VENDOR_ADVISORY"
+      }, {
+        "source" : "OSSINDEX",
+        "url" : "https://ossindex.sonatype.org/vulnerability/CVE-2022-36033?component-type=maven&component-name=org.jsoup%2Fjsoup&utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8",
+        "name" : "[CVE-2022-36033] CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "https://github.com/jhy/jsoup/security/advisories/GHSA-gp7f-rwcx-9369",
+        "name" : "https://github.com/jhy/jsoup/security/advisories/GHSA-gp7f-rwcx-9369"
+      }, {
+        "source" : "OSSIndex",
+        "url" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2022-36033",
+        "name" : "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2022-36033"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://github.com/jhy/jsoup/releases/tag/jsoup-1.15.3",
+        "name" : "RELEASE_NOTES,THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "security-advisories@github.com",
+        "url" : "https://security.netapp.com/advisory/ntap-20221104-0006/",
+        "name" : "THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:jsoup:jsoup:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "1.15.3"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:management_services_for_element_software:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:management_services_for_netapp_hci:-:*:*:*:*:*:*:*"
+        }
+      }, {
+        "software" : {
+          "id" : "cpe:2.3:a:netapp:oncommand_workflow_automation:-:*:*:*:*:*:*:*"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar (shaded: org.slf4j:slf4j-api:1.7.25)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar/META-INF/maven/org.slf4j/slf4j-api/pom.xml",
+    "md5" : "53f7013d37871f9bc0445619999c09bf",
+    "sha1" : "df51c4a85dd6acf8b6cdc9323596766b3d577c28",
+    "sha256" : "7cd9d7a0b5d93dfd461a148891b43509cf403a9c7f9fb49060d3554df1c81e1e",
+    "description" : "The slf4j API",
+    "relatedDependencies" : [ {
+      "isVirtual" : false,
+      "fileName" : "benchmarks.jar (shaded: org.slf4j:slf4j-api:1.7.25)",
+      "filePath" : "/home/dataset/rebuild1/questdb__questdb/benchmarks/target/benchmarks.jar/META-INF/maven/org.slf4j/slf4j-api/pom.xml",
+      "sha256" : "7cd9d7a0b5d93dfd461a148891b43509cf403a9c7f9fb49060d3554df1c81e1e",
+      "sha1" : "df51c4a85dd6acf8b6cdc9323596766b3d577c28",
+      "md5" : "53f7013d37871f9bc0445619999c09bf",
+      "packageIds" : [ {
+        "id" : "pkg:maven/org.slf4j/slf4j-api@1.7.25",
+        "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-api@1.7.25?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+      } ]
+    } ],
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "slf4j-api"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.slf4j"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SLF4J API Module"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "slf4j-parent"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.slf4j.org"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "slf4j-api"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.slf4j"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "SLF4J API Module"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "slf4j-parent"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "http://www.slf4j.org"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.7.25"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.slf4j/slf4j-api@1.7.25",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.slf4j/slf4j-api@1.7.25?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "cover-checker-console-1.4.2-jar-with-dependencies.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/cover-checker-console-1.4.2-jar-with-dependencies.jar",
+    "md5" : "8f597a9e9cfc57aed59df28d54ac604e",
+    "sha1" : "e165873525ba51c5e6db61e6131f909b3f195d7b",
+    "sha256" : "917f3298014cf1756114f6e4bf022504cb33c213ec6f0dbe6120c7928a92ae6a",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "cover-checker-console"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "checker"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "cover"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "coverchecker"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "naver"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nid"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-console"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "cover-checker-console"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "checker"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "cover"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "coverchecker"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "naver"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "nid"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "cover-checker-console"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.naver.nid"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "coverchecker"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "1.4.2"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "1.4.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.naver.nid/cover-checker-console@1.4.2",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.naver.nid/cover-checker-console@1.4.2?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "dangerfile.js",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/validate-pr-title/dangerfile.js",
+    "md5" : "a981a3e64c86cb6546936a09f4d3de5d",
+    "sha1" : "2d30744935e6da1ad0d33c8b73420534ee01ad56",
+    "sha256" : "9c3150d923979bb5514583d87344b4e972708e087847354204b6c0b2bb58f366",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "examples-8.1.1-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/examples/target/examples-8.1.1-SNAPSHOT.jar",
+    "md5" : "de2f7bee822bc7f8155340c74466acad",
+    "sha1" : "afd928ff79b2a28d6f4aa0345e9304a798453d9f",
+    "sha256" : "1783543d88d53c0bbdb36b4e9ab72517de099a0233fff08c78c05ec5ad352667",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "examples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "example"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sender"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "examples"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Examples for QuestDB"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "examples"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sender"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "examples"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Examples for QuestDB"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "8.1.1-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.questdb/examples@8.1.1-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.questdb/examples@8.1.1-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "original-utils-8.1.1-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/utils/target/original-utils-8.1.1-SNAPSHOT.jar",
+    "md5" : "dad349adf85aa8d231844850df4fe2ff",
+    "sha1" : "e8bd897904e2d2376c3931a0781e19a399ca4c2d",
+    "sha256" : "c969d8640026de6d75580d82d3a5661925a317bddf1c5a85103c652555c209da",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "original-utils"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "cliutil"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "original-utils"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "cliutil"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "MEDIUM",
+        "source" : "file",
+        "name" : "name",
+        "value" : "original-utils"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "version",
+        "value" : "8.1.1.snapshot"
+      } ]
+    },
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:utils_project:utils:8.1.1:snapshot:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2021-4277",
+      "severity" : "MEDIUM",
+      "cvssv3" : {
+        "baseScore" : 5.3,
+        "attackVector" : "NETWORK",
+        "attackComplexity" : "LOW",
+        "privilegesRequired" : "NONE",
+        "userInteraction" : "NONE",
+        "scope" : "UNCHANGED",
+        "confidentialityImpact" : "LOW",
+        "integrityImpact" : "NONE",
+        "availabilityImpact" : "NONE",
+        "baseSeverity" : "MEDIUM",
+        "exploitabilityScore" : "3.9",
+        "impactScore" : "1.4",
+        "version" : "3.1"
+      },
+      "cwes" : [ "CWE-330", "CWE-341" ],
+      "description" : "A vulnerability, which was classified as problematic, has been found in fredsmith utils. This issue affects some unknown processing of the file screenshot_sync of the component Filename Handler. The manipulation leads to predictable from observable state. The name of the patch is dbab1b66955eeb3d76b34612b358307f5c4e3944. It is recommended to apply a patch to fix this issue. The identifier VDB-216749 was assigned to this vulnerability.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cna@vuldb.com",
+        "url" : "https://vuldb.com/?id.216749",
+        "name" : "THIRD_PARTY_ADVISORY"
+      }, {
+        "source" : "cna@vuldb.com",
+        "url" : "https://github.com/fredsmith/utils/commit/dbab1b66955eeb3d76b34612b358307f5c4e3944",
+        "name" : "PATCH,THIRD_PARTY_ADVISORY"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:utils_project:utils:*:*:*:*:*:*:*:*",
+          "vulnerabilityIdMatched" : "true",
+          "versionEndExcluding" : "2021-05-14"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "prettier.config.js",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/prettier.config.js",
+    "md5" : "7813eb2da9dc689d46b65b1b07a3e55e",
+    "sha1" : "6bca7f0c3c9242c8a75f8cf194ea4fc702fb2bbf",
+    "sha256" : "756112ed5da17f7088559cb2b54c59dfcb01d6f1dc0de4fa5a034bb920d1e9fe",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "qdbsqllogictest.dll",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/src/test/resources/io/questdb/bin/windows-x86-64/qdbsqllogictest.dll",
+    "md5" : "6451d5941e8ba7bd45a9ff83b5ee22e2",
+    "sha1" : "f1b8fa20b6b7564c2d84a6b71e75a8289df4740d",
+    "sha256" : "b1792a0c26d9785188b6d5a3412015c91dd7c659ffe732910a4e45e47440e44c",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "qdbsqllogictest"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "qdbsqllogictest"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "questdb-8.1.1-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/target/questdb-8.1.1-SNAPSHOT.jar",
+    "md5" : "a202d5257ca77f348001b2cb5fdf57d4",
+    "sha1" : "27eb7b5913c6f0042a0e6190126af1cf7f77c452",
+    "sha256" : "96b1ae66413e9739aa4493be78300f1ff4be2751d36433bdf5483f4a4bea9a32",
+    "description" : "QuestDB is high performance SQL time series database",
+    "license" : "Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sql"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-commit-hash",
+        "value" : "a3be96502d9352896855343e4d7e23395fb9a957"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "implementation-url",
+        "value" : "https://questdb.io/"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "Manifest",
+        "name" : "Implementation-Vendor-Id",
+        "value" : "org.questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "hello@questdb.io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "QuestDB Team"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "QuestDB"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://questdb.io/"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "sql"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "build-commit-hash",
+        "value" : "a3be96502d9352896855343e4d7e23395fb9a957"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Title",
+        "value" : "QuestDB"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "Manifest",
+        "name" : "implementation-url",
+        "value" : "https://questdb.io/"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer email",
+        "value" : "hello@questdb.io"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "developer name",
+        "value" : "QuestDB Team"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "org.questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "QuestDB"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "url",
+        "value" : "https://questdb.io/"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGH",
+        "source" : "Manifest",
+        "name" : "Implementation-Version",
+        "value" : "8.1.1-SNAPSHOT"
+      }, {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "8.1.1-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/org.questdb/questdb@8.1.1-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/org.questdb/questdb@8.1.1-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:www-sql_project:www-sql:8.1.1:snapshot:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "questdb.exe",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/core/src/main/bin/questdb.exe",
+    "md5" : "6b626f5601b5983bf42a3ba0c2b3f0c8",
+    "sha1" : "c161511fa0c1deb5f0529b39a278a9fd0839e1cb",
+    "sha256" : "6213b654673212b355cc57d3c84d07571c60501fe9a2fb3b7f307274f9e8ab19",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "questdb"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "questdb"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "utils-8.1.1-SNAPSHOT.jar (shaded: com.google.code.gson:gson:2.9.1)",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/utils/target/utils-8.1.1-SNAPSHOT.jar/META-INF/maven/com.google.code.gson/gson/pom.xml",
+    "md5" : "7bd7595123078326684b630486e49fa8",
+    "sha1" : "f0cf3edcef8dcb74d27cb427544a309eb718d772",
+    "sha256" : "e5966323d7142570b37a4be979e21bc2dae848107e4dc416d8f44d9aa3f02903",
+    "license" : "Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.google.code.gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Gson"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "gson-parent"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "gson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "com.google.code.gson"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Gson"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "pom",
+        "name" : "parent-artifactid",
+        "value" : "gson-parent"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "2.9.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/com.google.code.gson/gson@2.9.1",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/com.google.code.gson/gson@2.9.1?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:google:gson:2.9.1:*:*:*:*:*:*:*",
+      "confidence" : "HIGHEST",
+      "url" : "https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&search_type=all&cpe_vendor=cpe%3A%2F%3Agoogle&cpe_product=cpe%3A%2F%3Agoogle%3Agson&cpe_version=cpe%3A%2F%3Agoogle%3Agson%3A2.9.1"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "utils-8.1.1-SNAPSHOT.jar",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/utils/target/utils-8.1.1-SNAPSHOT.jar",
+    "md5" : "c1783ad8218acef6fc9b1b03d1bb4bac",
+    "sha1" : "e825bd52f40e0ff0fdb190ad7189912ab77fb9cf",
+    "sha256" : "fe50b9e7cb74f6de8bb4115097fd7569d849befd900044196702b39eb9e4d555",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "utils"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "griffin"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "line"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "LOW",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "utils"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Command line utils for QuestDB"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "utils"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "engine"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "griffin"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "io"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "line"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "LOW",
+        "source" : "jar",
+        "name" : "package name",
+        "value" : "questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "artifactid",
+        "value" : "utils"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "groupid",
+        "value" : "io.questdb"
+      }, {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "pom",
+        "name" : "name",
+        "value" : "Command line utils for QuestDB"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "pom",
+        "name" : "version",
+        "value" : "8.1.1-SNAPSHOT"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:maven/io.questdb/utils@8.1.1-SNAPSHOT",
+      "confidence" : "HIGH",
+      "url" : "https://ossindex.sonatype.org/component/pkg:maven/io.questdb/utils@8.1.1-SNAPSHOT?utm_source=dependency-check&utm_medium=integration&utm_content=9.0.8"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:line:line:8.1.1:snapshot:*:*:*:*:*:*",
+      "confidence" : "LOW"
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "validate.js",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/validate-pr-title/validate.js",
+    "md5" : "2c7a8288bcb4a86ac545f1fe656948be",
+    "sha1" : "2deafd1c630d592dc664e52cf685a99d559dac5e",
+    "sha256" : "7de7317808bc4e1d419fab8e043e53a302e720ce7b0333c68f83bc567d11e07d",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : false,
+    "fileName" : "validate.test.js",
+    "filePath" : "/home/dataset/rebuild1/questdb__questdb/ci/validate-pr-title/validate.test.js",
+    "md5" : "2a40fdcf2aa6378fdc5847926cf011bb",
+    "sha1" : "8d8c8538995ce0074afb36dc220f83996adbdaa9",
+    "sha256" : "0c3b3e23b014acff155a9e47c8aac4b06ab39cddbbf5726d278146b7bcee1898",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ ],
+      "productEvidence" : [ ],
+      "versionEvidence" : [ ]
+    }
+  } ]
+}

@@ -1,0 +1,432 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:d80f5747-3215-4019-a0da-cf61c0bad366",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-10-24T08:10:30+00:00",
+    "tools": [
+      {
+        "vendor": "aquasecurity",
+        "name": "trivy",
+        "version": "0.45.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "4f5cb719-1607-4f0b-9fb2-9696b54394a4",
+      "type": "application",
+      "name": "/home/dataset/rebuild1/BaseXdb__basex",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "51ba149e-5b5b-48bb-885d-4f8ec8481f33",
+      "type": "application",
+      "name": "basex-examples/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "588758df-513d-4f32-9c4c-20a0f17496ec",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "6905d647-4e46-42d9-ade9-626c6ea69277",
+      "type": "application",
+      "name": "basex-core/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8dac7f5a-20a5-4abb-b538-8bdb1ea4ba14",
+      "type": "application",
+      "name": "basex-tests/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b52599fe-b537-403e-9184-09200b882fda",
+      "type": "application",
+      "name": "basex-api/pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.ettrema/milton-api@1.8.1.4",
+      "type": "library",
+      "name": "com.ettrema:milton-api",
+      "version": "1.8.1.4",
+      "purl": "pkg:maven/com.ettrema/milton-api@1.8.1.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.ettrema:milton-api:1.8.1.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/net.xqj/basex-xqj@11.0",
+      "type": "library",
+      "name": "net.xqj:basex-xqj",
+      "version": "11.0",
+      "purl": "pkg:maven/net.xqj/basex-xqj@11.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "net.xqj:basex-xqj:11.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT",
+      "type": "library",
+      "name": "org.basex:basex-api",
+      "version": "11.5-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.basex:basex-api:11.5-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.basex/basex-examples@11.5-SNAPSHOT",
+      "type": "library",
+      "name": "org.basex:basex-examples",
+      "version": "11.5-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.basex/basex-examples@11.5-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.basex:basex-examples:11.5-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.basex/basex-parent@11.5-SNAPSHOT",
+      "type": "library",
+      "name": "org.basex:basex-parent",
+      "version": "11.5-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.basex/basex-parent@11.5-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.basex:basex-parent:11.5-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.basex/basex-tests@11.5-SNAPSHOT",
+      "type": "library",
+      "name": "org.basex:basex-tests",
+      "version": "11.5-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.basex/basex-tests@11.5-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.basex:basex-tests:11.5-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.basex/basex@11.5-SNAPSHOT",
+      "type": "library",
+      "name": "org.basex:basex",
+      "version": "11.5-SNAPSHOT",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.basex/basex@11.5-SNAPSHOT",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.basex:basex:11.5-SNAPSHOT"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "type": "library",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.16",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:2.0.16"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+      "type": "library",
+      "name": "org.slf4j:slf4j-simple",
+      "version": "2.0.16",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-simple:2.0.16"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.xmldb/xmldb-api@1.0",
+      "type": "library",
+      "name": "org.xmldb:xmldb-api",
+      "version": "1.0",
+      "purl": "pkg:maven/org.xmldb/xmldb-api@1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.xmldb:xmldb-api:1.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "4f5cb719-1607-4f0b-9fb2-9696b54394a4",
+      "dependsOn": [
+        "51ba149e-5b5b-48bb-885d-4f8ec8481f33",
+        "588758df-513d-4f32-9c4c-20a0f17496ec",
+        "6905d647-4e46-42d9-ade9-626c6ea69277",
+        "8dac7f5a-20a5-4abb-b538-8bdb1ea4ba14",
+        "b52599fe-b537-403e-9184-09200b882fda"
+      ]
+    },
+    {
+      "ref": "51ba149e-5b5b-48bb-885d-4f8ec8481f33",
+      "dependsOn": [
+        "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT",
+        "pkg:maven/org.basex/basex-examples@11.5-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "588758df-513d-4f32-9c4c-20a0f17496ec",
+      "dependsOn": [
+        "pkg:maven/com.ettrema/milton-api@1.8.1.4",
+        "pkg:maven/net.xqj/basex-xqj@11.0",
+        "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT",
+        "pkg:maven/org.basex/basex-parent@11.5-SNAPSHOT",
+        "pkg:maven/org.basex/basex@11.5-SNAPSHOT",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+        "pkg:maven/org.xmldb/xmldb-api@1.0"
+      ]
+    },
+    {
+      "ref": "6905d647-4e46-42d9-ade9-626c6ea69277",
+      "dependsOn": [
+        "pkg:maven/org.basex/basex@11.5-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "8dac7f5a-20a5-4abb-b538-8bdb1ea4ba14",
+      "dependsOn": [
+        "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT",
+        "pkg:maven/org.basex/basex-tests@11.5-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "b52599fe-b537-403e-9184-09200b882fda",
+      "dependsOn": [
+        "pkg:maven/com.ettrema/milton-api@1.8.1.4",
+        "pkg:maven/net.xqj/basex-xqj@11.0",
+        "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT",
+        "pkg:maven/org.basex/basex@11.5-SNAPSHOT",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+        "pkg:maven/org.xmldb/xmldb-api@1.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.ettrema/milton-api@1.8.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.xqj/basex-xqj@11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/com.ettrema/milton-api@1.8.1.4",
+        "pkg:maven/net.xqj/basex-xqj@11.0",
+        "pkg:maven/org.basex/basex@11.5-SNAPSHOT",
+        "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+        "pkg:maven/org.xmldb/xmldb-api@1.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.basex/basex-examples@11.5-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.basex/basex-parent@11.5-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.basex/basex-tests@11.5-SNAPSHOT",
+      "dependsOn": [
+        "pkg:maven/org.basex/basex-api@11.5-SNAPSHOT"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.basex/basex@11.5-SNAPSHOT",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-simple@2.0.16",
+      "dependsOn": [
+        "pkg:maven/org.slf4j/slf4j-api@2.0.16"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.xmldb/xmldb-api@1.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

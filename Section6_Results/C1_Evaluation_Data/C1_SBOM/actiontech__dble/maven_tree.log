@@ -1,0 +1,188 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------< [0;36mcom.actiontech:dble[0;1m >-------------------------[m
+[[1;34mINFO[m] [1mBuilding dble-server 9.9.9.9[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;33mWARNING[m] The POM for com.alibaba:druid:jar:1.2.6 is invalid, transitive dependencies (if any) will not be available, enable debug logging for more details
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-core/maven-metadata.xml
+Downloading from jenkins: https://repo.jenkins-ci.org/releases/io/grpc/grpc-core/maven-metadata.xml
+Downloading from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-core/maven-metadata.xml
+Progress (1): 3.5/5.7 kBProgress (1): 5.7 kB                        Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-core/maven-metadata.xml (5.7 kB at 7.0 kB/s)
+Progress (1): 2.7/5.7 kBProgress (1): 5.5/5.7 kBProgress (1): 5.7 kB                        Downloaded from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-core/maven-metadata.xml (5.7 kB at 86 B/s)
+Downloading from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-api/maven-metadata.xml
+Downloading from jenkins: https://repo.jenkins-ci.org/releases/io/grpc/grpc-api/maven-metadata.xml
+Downloading from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-api/maven-metadata.xml
+Progress (1): 2.7/4.1 kBProgress (1): 4.1 kB    Progress (2): 4.1 kB | 3.5/4.1 kBProgress (2): 4.1 kB | 4.1 kB                                 Downloaded from alimaven: https://maven.aliyun.com/nexus/content/groups/public/io/grpc/grpc-api/maven-metadata.xml (4.1 kB at 6.7 kB/s)
+Downloaded from repo1: https://repo1.maven.org/maven2/io/grpc/grpc-api/maven-metadata.xml (4.1 kB at 5.8 kB/s)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-dependency-plugin:2.8:tree[m [1m(default-cli)[m @ [36mdble[0;1m ---[m
+[[1;33mWARNING[m] Invalid POM for com.alibaba:druid:jar:1.2.6, transitive dependencies (if any) will not be available, enable debug logging for more details
+[[1;34mINFO[m] artifact io.grpc:grpc-core: checking for updates from repo1
+[[1;34mINFO[m] artifact io.grpc:grpc-core: checking for updates from jenkins
+[[1;34mINFO[m] artifact io.grpc:grpc-core: checking for updates from alimaven
+[[1;34mINFO[m] artifact io.grpc:grpc-api: checking for updates from repo1
+[[1;34mINFO[m] artifact io.grpc:grpc-api: checking for updates from jenkins
+[[1;34mINFO[m] artifact io.grpc:grpc-api: checking for updates from alimaven
+[[1;34mINFO[m] artifact io.grpc:grpc-api: checking for updates from aliyunmaven
+[[1;34mINFO[m] com.actiontech:dble:jar:9.9.9.9
+[[1;34mINFO[m] +- org.iq80.leveldb:leveldb:jar:0.7:compile
+[[1;34mINFO[m] |  +- (org.iq80.leveldb:leveldb-api:jar:0.7:compile - omitted for duplicate)
+[[1;34mINFO[m] |  \- (com.google.guava:guava:jar:16.0.1:compile - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] +- org.iq80.leveldb:leveldb-api:jar:0.7:compile
+[[1;34mINFO[m] +- com.google.guava:guava:jar:29.0-jre:compile
+[[1;34mINFO[m] |  +- com.google.guava:failureaccess:jar:1.0.1:compile
+[[1;34mINFO[m] |  +- com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile
+[[1;34mINFO[m] |  +- com.google.code.findbugs:jsr305:jar:3.0.2:compile
+[[1;34mINFO[m] |  +- org.checkerframework:checker-qual:jar:2.11.1:compile
+[[1;34mINFO[m] |  +- com.google.errorprone:error_prone_annotations:jar:2.3.4:compile
+[[1;34mINFO[m] |  \- com.google.j2objc:j2objc-annotations:jar:1.3:compile
+[[1;34mINFO[m] +- com.alibaba:druid:jar:1.2.6:compile
+[[1;34mINFO[m] +- org.quartz-scheduler:quartz:jar:2.3.2:compile
+[[1;34mINFO[m] +- net.sf.ehcache:ehcache-core:jar:2.6.11:compile
+[[1;34mINFO[m] +- org.mapdb:mapdb:jar:1.0.7:compile
+[[1;34mINFO[m] +- org.rocksdb:rocksdbjni:jar:5.14.2:compile
+[[1;34mINFO[m] +- de.ruedigermoeller:fst:jar:2.57:compile
+[[1;34mINFO[m] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.8.8:compile
+[[1;34mINFO[m] |  +- org.javassist:javassist:jar:3.21.0-GA:compile
+[[1;34mINFO[m] |  \- org.objenesis:objenesis:jar:2.5.1:compile
+[[1;34mINFO[m] +- junit:junit:jar:4.13.1:provided
+[[1;34mINFO[m] |  \- org.hamcrest:hamcrest-core:jar:1.3:provided
+[[1;34mINFO[m] +- com.lmax:disruptor:jar:3.3.6:compile
+[[1;34mINFO[m] +- org.apache.logging.log4j:log4j-slf4j-impl:jar:2.18.0:compile
+[[1;34mINFO[m] |  +- org.slf4j:slf4j-api:jar:1.7.25:compile
+[[1;34mINFO[m] |  +- org.apache.logging.log4j:log4j-api:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- (org.apache.logging.log4j:log4j-core:jar:2.18.0:runtime - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.logging.log4j:log4j-core:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- (org.apache.logging.log4j:log4j-api:jar:2.18.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.logging.log4j:log4j-1.2-api:jar:2.18.0:compile
+[[1;34mINFO[m] |  \- (org.apache.logging.log4j:log4j-api:jar:2.18.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- com.univocity:univocity-parsers:jar:2.8.3:compile
+[[1;34mINFO[m] +- com.google.code.gson:gson:jar:2.8.9:compile
+[[1;34mINFO[m] +- io.grpc:grpc-netty:jar:1.53.0:compile
+[[1;34mINFO[m] |  +- io.grpc:grpc-core:jar:1.53.0:compile
+[[1;34mINFO[m] |  |  +- (io.grpc:grpc-api:jar:1.53.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.google.code.gson:gson:jar:2.9.0:runtime - omitted for conflict with 2.8.9)
+[[1;34mINFO[m] |  |  +- com.google.android:annotations:jar:4.1.1.4:runtime
+[[1;34mINFO[m] |  |  +- org.codehaus.mojo:animal-sniffer-annotations:jar:1.21:runtime
+[[1;34mINFO[m] |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.14.0:runtime - omitted for conflict with 2.3.4)
+[[1;34mINFO[m] |  |  +- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] |  |  \- (io.perfmark:perfmark-api:jar:0.25.0:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-codec-http2:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  +- io.netty:netty-common:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  +- io.netty:netty-buffer:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-transport:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- io.netty:netty-resolver:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  |     \- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-codec:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-handler:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-resolver:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- io.netty:netty-transport-native-unix-common:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  |  \- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-codec:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- io.netty:netty-codec-http:jar:4.1.79.Final:compile
+[[1;34mINFO[m] |  |     +- (io.netty:netty-common:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-buffer:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-transport:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     +- (io.netty:netty-codec:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |     \- (io.netty:netty-handler:jar:4.1.79.Final:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- io.netty:netty-handler-proxy:jar:4.1.79.Final:runtime
+[[1;34mINFO[m] |  |  +- (io.netty:netty-common:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-transport:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (io.netty:netty-codec:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- io.netty:netty-codec-socks:jar:4.1.79.Final:runtime
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-common:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-buffer:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  +- (io.netty:netty-transport:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  |  \- (io.netty:netty-codec:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (io.netty:netty-codec-http:jar:4.1.79.Final:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] |  +- (com.google.errorprone:error_prone_annotations:jar:2.14.0:runtime - omitted for conflict with 2.3.4)
+[[1;34mINFO[m] |  +- io.perfmark:perfmark-api:jar:0.25.0:runtime
+[[1;34mINFO[m] |  \- (io.netty:netty-transport-native-unix-common:jar:4.1.79.Final:compile - scope updated from runtime; omitted for duplicate)
+[[1;34mINFO[m] +- io.grpc:grpc-protobuf:jar:1.53.0:compile
+[[1;34mINFO[m] |  +- io.grpc:grpc-api:jar:1.53.0:compile
+[[1;34mINFO[m] |  |  +- io.grpc:grpc-context:jar:1.53.0:compile
+[[1;34mINFO[m] |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.google.errorprone:error_prone_annotations:jar:2.14.0:compile - omitted for conflict with 2.3.4)
+[[1;34mINFO[m] |  |  \- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.protobuf:protobuf-java:jar:3.21.7:compile - omitted for conflict with 3.16.3)
+[[1;34mINFO[m] |  +- com.google.api.grpc:proto-google-common-protos:jar:2.9.0:compile
+[[1;34mINFO[m] |  |  \- (com.google.protobuf:protobuf-java:jar:3.21.1:compile - omitted for conflict with 3.21.7)
+[[1;34mINFO[m] |  +- io.grpc:grpc-protobuf-lite:jar:1.53.0:compile
+[[1;34mINFO[m] |  |  +- (io.grpc:grpc-api:jar:1.53.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  |  +- (com.google.code.findbugs:jsr305:jar:3.0.2:runtime - omitted for duplicate)
+[[1;34mINFO[m] |  |  \- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] |  \- (com.google.guava:guava:jar:31.1-android:runtime - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] +- io.grpc:grpc-stub:jar:1.53.0:compile
+[[1;34mINFO[m] |  +- (io.grpc:grpc-api:jar:1.53.0:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- (com.google.guava:guava:jar:31.1-android:compile - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] |  \- (com.google.errorprone:error_prone_annotations:jar:2.14.0:runtime - omitted for conflict with 2.3.4)
+[[1;34mINFO[m] +- com.google.protobuf:protobuf-java:jar:3.16.3:compile
+[[1;34mINFO[m] +- org.dom4j:dom4j:jar:2.1.3:compile
+[[1;34mINFO[m] +- org.apache.curator:curator-framework:jar:4.2.0:compile
+[[1;34mINFO[m] |  \- org.apache.curator:curator-client:jar:4.2.0:compile
+[[1;34mINFO[m] |     +- (com.google.guava:guava:jar:27.0.1-jre:compile - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] |     \- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.curator:curator-recipes:jar:4.2.0:compile
+[[1;34mINFO[m] |  \- (org.apache.curator:curator-framework:jar:4.2.0:compile - omitted for duplicate)
+[[1;34mINFO[m] +- org.apache.curator:curator-test:jar:2.11.0:test
+[[1;34mINFO[m] |  +- (org.javassist:javassist:jar:3.18.1-GA:test - omitted for conflict with 3.21.0-GA)
+[[1;34mINFO[m] |  +- org.apache.commons:commons-math:jar:2.2:test
+[[1;34mINFO[m] |  \- (com.google.guava:guava:jar:16.0.1:test - omitted for conflict with 29.0-jre)
+[[1;34mINFO[m] +- org.apache.zookeeper:zookeeper:jar:3.4.12:compile
+[[1;34mINFO[m] |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[[1;34mINFO[m] |  +- jline:jline:jar:0.9.94:compile
+[[1;34mINFO[m] |  +- org.apache.yetus:audience-annotations:jar:0.5.0:compile
+[[1;34mINFO[m] |  \- io.netty:netty:jar:3.10.6.Final:compile
+[[1;34mINFO[m] +- joda-time:joda-time:jar:2.9.3:compile
+[[1;34mINFO[m] +- org.mockito:mockito-core:jar:1.9.5:test
+[[1;34mINFO[m] |  +- (org.hamcrest:hamcrest-core:jar:1.1:test - omitted for conflict with 1.3)
+[[1;34mINFO[m] |  \- (org.objenesis:objenesis:jar:1.0:test - omitted for conflict with 2.5.1)
+[[1;34mINFO[m] +- commons-lang:commons-lang:jar:2.6:compile
+[[1;34mINFO[m] +- com.sun.tools.btrace:btrace-client:jar:1.2:provided
+[[1;34mINFO[m] \- io.jaegertracing:jaeger-client:jar:1.1.0:compile
+[[1;34mINFO[m]    +- io.jaegertracing:jaeger-thrift:jar:1.1.0:compile
+[[1;34mINFO[m]    |  +- (io.jaegertracing:jaeger-core:jar:1.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (org.slf4j:slf4j-api:jar:1.7.28:compile - omitted for conflict with 1.7.25)
+[[1;34mINFO[m]    |  +- org.apache.thrift:libthrift:jar:0.13.0:compile
+[[1;34mINFO[m]    |  |  +- (org.slf4j:slf4j-api:jar:1.7.25:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- javax.annotation:javax.annotation-api:jar:1.3.2:compile
+[[1;34mINFO[m]    |  \- com.squareup.okhttp3:okhttp:jar:4.2.2:compile
+[[1;34mINFO[m]    |     +- com.squareup.okio:okio:jar:2.2.2:compile
+[[1;34mINFO[m]    |     |  +- (com.squareup.okio:okio:jar:2.2.2:compile - omitted for cycle)
+[[1;34mINFO[m]    |     |  +- (com.squareup.okio:okio:jar:2.2.2:compile - omitted for duplicate)
+[[1;34mINFO[m]    |     |  \- (org.jetbrains.kotlin:kotlin-stdlib:jar:1.2.60:runtime - omitted for conflict with 1.3.50)
+[[1;34mINFO[m]    |     \- org.jetbrains.kotlin:kotlin-stdlib:jar:1.3.50:compile
+[[1;34mINFO[m]    |        +- org.jetbrains.kotlin:kotlin-stdlib-common:jar:1.3.50:compile
+[[1;34mINFO[m]    |        \- org.jetbrains:annotations:jar:13.0:compile
+[[1;34mINFO[m]    +- io.jaegertracing:jaeger-core:jar:1.1.0:compile
+[[1;34mINFO[m]    |  +- io.opentracing:opentracing-api:jar:0.33.0:compile
+[[1;34mINFO[m]    |  +- io.opentracing:opentracing-util:jar:0.33.0:compile
+[[1;34mINFO[m]    |  |  +- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  |  \- io.opentracing:opentracing-noop:jar:0.33.0:compile
+[[1;34mINFO[m]    |  |     \- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m]    |  +- (com.google.code.gson:gson:jar:2.8.6:compile - omitted for conflict with 2.8.9)
+[[1;34mINFO[m]    |  \- (org.slf4j:slf4j-api:jar:1.7.28:compile - omitted for conflict with 1.7.25)
+[[1;34mINFO[m]    \- io.jaegertracing:jaeger-tracerresolver:jar:1.1.0:compile
+[[1;34mINFO[m]       +- (io.jaegertracing:jaeger-core:jar:1.1.0:compile - omitted for duplicate)
+[[1;34mINFO[m]       \- io.opentracing.contrib:opentracing-tracerresolver:jar:0.1.8:compile
+[[1;34mINFO[m]          \- (io.opentracing:opentracing-api:jar:0.33.0:compile - omitted for duplicate)
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  01:16 min
+[[1;34mINFO[m] Finished at: 2024-10-23T18:48:27Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
